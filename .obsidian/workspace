@@ -1,0 +1,102 @@
+{
+  "main": {
+    "id": "678e2341f6bdda0e",
+    "type": "split",
+    "children": [
+      {
+        "id": "188b25b74ee5337a",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Book of Webs/1. TOC.md",
+            "mode": "source"
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "74f1da3e1aff3204",
+    "type": "split",
+    "children": [
+      {
+        "id": "b278e1141d2f8537",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "84c0e3ed05beb94d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "092c36f858c48bcd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "morado aguirre",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2fa415d0c22b7c07",
+    "type": "split",
+    "children": [
+      {
+        "id": "57d1a44e6c2b4fa3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "784403df978eb032",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Book of Webs/1. TOC.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "188b25b74ee5337a",
+  "lastOpenFiles": [
+    "Book of Webs/1. TOC.md",
+    "Book of Streams/1. TOC.md",
+    "Book of the Wilderness/For The Roses.md",
+    "Book of Streams/Memes, chain letters, boilerplate.md",
+    "Book of Streams/Intro.md",
+    "Book of Webs/Ecology.md",
+    "Book of the Wilderness/1. TOC.md",
+    "Faux interview.md",
+    "Book of Cycles/Integration, Destruction, Churn.md",
+    "Book of Cycles/Modernity.md"
+  ]
+}
