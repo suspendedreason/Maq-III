@@ -1,3 +1,5 @@
+![[Labyrinth.png]]
+
 "Burnt Norton":
 _Time present and time past  
 Are both perhaps present in time future,  
@@ -22,7 +24,13 @@ Chokepoints:
 -   Researcher degrees of freedom
 -   Values as guiding choice
 -   Ethics as constraint on choice
-    
+
+I said, this is not my groove. [12/24/2022 journal entry]
+
+Enter the maze at a semi-arbitrary point, walk the four corners of the world, to eventually locate its cente
+
+I should re-read the original Borges piece, and see where he got the phrase to boot, and what its history is.
+
 ### Schelling: negotiation & commitment
 
 The questioning of contracts, dropped bonds, loosenings for later opportunity.

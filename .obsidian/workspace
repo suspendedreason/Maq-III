@@ -4,13 +4,14 @@
     "type": "split",
     "children": [
       {
-        "id": "188b25b74ee5337a",
+        "id": "f984ab5fcd991f6f",
         "type": "leaf",
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Book of Webs/1. TOC.md",
-            "mode": "source"
+            "file": "Book of Games/Builds.md",
+            "mode": "source",
+            "source": false
           }
         }
       }
@@ -39,7 +40,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "morado aguirre",
+                "query": "\"growing conditions\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -48,7 +49,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -68,7 +70,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Webs/1. TOC.md",
+                "file": "Book of Games/Builds.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -86,17 +88,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "188b25b74ee5337a",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
-    "Book of Webs/1. TOC.md",
     "Book of Streams/1. TOC.md",
-    "Book of the Wilderness/For The Roses.md",
-    "Book of Streams/Memes, chain letters, boilerplate.md",
     "Book of Streams/Intro.md",
-    "Book of Webs/Ecology.md",
-    "Book of the Wilderness/1. TOC.md",
-    "Faux interview.md",
-    "Book of Cycles/Integration, Destruction, Churn.md",
-    "Book of Cycles/Modernity.md"
+    "Book of the Wilderness/Intro.md",
+    "Book of Streams/Copypasta repository.md",
+    "Book of Provinces/Pseudojournal.md",
+    "Book of Streams/Soda stream (pseudojourno).md",
+    "Book of Streams/Nostalgia.md",
+    "Book of Streams/Memes, chain letters, boilerplate.md",
+    "Book of Provinces/Book of Provinces Intro — Worlds.md",
+    "Book of Provinces/Subcultural histories/UK para-academic history.md"
   ]
 }

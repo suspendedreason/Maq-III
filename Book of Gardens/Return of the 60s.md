@@ -71,3 +71,12 @@ Levin 2017: Fractured Republic
 
 
 > If the old world of magazines was a state of war, then New York was the main battleground. Magazine warfare was intimate and intense because of the similarities between the combatants and the limited territory which they contested. The quintessential New York conflict was fought between the New York Intellectuals of Partisan Review, Commentary, Dissent and the New York Review of Books, “a feisty, battling community”(9) who would eviscerate each other in their magazines and at each others cocktail parties all over the Upper West Side during the 1950s and 60s. The political and cultural distinctions being contested were so subtle and arcane that they could look absurd to the uninitiated (“I heard that Commentary and Dissent had merged and formed Dysentery,” quipped Alvy Singer in Annie Hall), but this only made the fighting more fierce.
+
+
+## Consciousness, vision
+
+So much slang for consciousness and lack thereof—for vision and blindness, access to truth and avoidance of truth. Not just enlightenment and dark ages but “with it” and “woke”, asleep or a sheep. Wake Up Sheeple! an arts t-shirt reads, ironic or sincere it’s unclear. Zombies and non-player characters; the tuned-in and turned-on and tuned-out. Radio metaphors, film metaphors, media the new religion. Redpilled and bluepilled, offered the choice between access to the underlying reality, or persistence of illusion. The tube's full of propaganda and misinformation, some of it anti-regime, some of it pro-. Echoes of the past, echoes of the Sixties in the present day, and all the talk’s of vibes. Stoned and straight and square and skanked. KontextMaschine:
+
+> When I was considering becoming an Army officer a while ago I read up in preparation, because that's what I do, and I remember one piece of advice in a guide that was like “appreciate and indulge the platoon clown; he will be an invaluable renewable source of morale in the field”
+
+> One thread of [Kubrick’s] Full Metal Jacket is about the media supplanting religion as the filter through which man understands the world—closing with the victorious men staggering off singing the Mickey Mouse Club theme as a hymn. Joker's role in the Marines as cynical journalist is chaplain.

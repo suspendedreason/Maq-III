@@ -1,0 +1,13 @@
+Structure is commitment, the dwelling that says “I will rest here for a while, and I will raise my children”; the ritual investment that binds you to a role and line of action. Merely to Be is to renounce a thousand alternate beings; what one will not be always outnumbers what one will be. Pure empowerment is total impotence; any choice better than not choosing. To choose a structure: to implement an organ. Shorter commitments may call for temporary, flimsier structures, but the effort of continually refreshing and resurrecting the structure, of re-propping the tent, drives some to brick and mortar. And there are some capacities which a canvas tent will never fill—will always make up in robustness what it lacks in portability. There are provisional linguistic understandings, and there are conceptual schemas so naturalized we mistake them for the real. These are the structures we dwell in. These are their builds and their frames. And the heaviness of the brick, and the warmth of the brick’s insulation, is tied up. As the folding give of fabric and its easy robbing by the wind, are tied up. As the malleability of gold, and its unsuitedness for broadswords and building pylons, are correlated. Innovation may move the Pareto frontiers, but right now and not for you. There are better and worse exchange rates, but no right answer, except that the cost of absolutism is always too high. All the great materials are hybrid alloys; sex beats cloning in the long duree of selection. 
+
+<Look into karats and gold malleability, metal alloy tradeoff>
+
+What sometimes surprises is how limber the system can be. The uncharted emergent spontaneities, the give to tweak and pull. From marked land, the vast seas of the unsayable recede as far-horizon of the unseeable; from sea, continent appears so vast as to ever be settled or conquered. If built with proper modularity, sections can be swapped out and improved; this very modularity of the body’s organs is what allows donor swaps and surgery. It’s just good domain-driven design, staving off mess with clean APIs.
+
+And there is no making of fine wine without settling, and growing the grapes, and aging it in oak cask barrels, in the cool of the earth. 
+
+The common knowledge rituals of wedding and public disclosure alert the society to the new configuration, the new commitment, and allows its people to participate in the norm and tacit expectations enforcement of its status. 
+
+  
+
+The base criterion of commitment is always certainty. Along those areas of uncertainty will the organism stay empowered, in such a market does an agent maintain optionality. But there is no such thing as free optionality.

@@ -1,3 +1,0 @@
-What are some metaphors of the cactus? Alien, prickly, self-contained. Doesn’t give up its water easily, like a Fremen. It survives in brutal conditions, in the bleak resourceless desert. It’s a girls metaphor: they grow little cactus gardens, identify or envy its relationship-at-a-distance to the world. It puts out beautiful flowers, sometimes for just a few days of the year, sometimes only every thirty years—a glimpse of gorgeous in an empty world. This prickliness gives the cactus its freedom—prevents its being preyed on and eaten.
-
-The desert is a site of hygienic minimalism, a walkable, sea, a foreign planet. I said, “You know me, a vanilla lit boy, came to Underworld for DeLillo and stayed for the desert.”  

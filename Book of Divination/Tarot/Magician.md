@@ -1,0 +1,2 @@
+The magician is enchanted by the world, and so inspired, sets out to enchant others in turn. But his tricks cannot enchant him. “He could see through the magic” (ILM special effects artist on George Lucas.) “I can see all the scotch tape and rubber bands holding it together, but that’s how movies get made. They don’t get made right, they get made the best possible way under the circumstances" (Lucas).
+

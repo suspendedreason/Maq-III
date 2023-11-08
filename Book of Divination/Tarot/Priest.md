@@ -1,0 +1,1 @@
+Not to touch the earth, nor see the sun, but to be holy separate.

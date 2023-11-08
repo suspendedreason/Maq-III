@@ -1,0 +1,105 @@
+---
+tags:
+  - Big-Now
+  - subcultural-society
+  - woo
+  - Bleeding-Edge
+---
+- Mother Ayahuasca’s feminine essence
+- shaman with an ungrammatical Sanskrit name
+- the medicine doesn’t give you what you want; it gives you what you need
+- “You’re responsible for creating your own experience; why are you choosing to manifest pain?”
+- radical inclusion & self-reliance
+- Plug’n’play psilocybin “ceremony”
+- Molly on the playa
+- “You’re projecting your childhood trauma on me”
+- Berlin Wall homeopathic pills to break down barriers & connect yourself to the world
+- “Tired of my own bullshit and surrendering to the process”
+- micro-tribal discourse
+- social sense-making
+- heroic dose
+- realized I’m god
+- Phase 2
+- quantum networking
+- manifesting millions
+- “scaffolding our unfolding”
+- Erhard Seminars Training (EST)
+- Landmark Forum
+- “schizophrenia is a limitation you made up to keep yourself small and forget how powerful you are”
+- feminist spiritual entrepreneurship
+- New Earth
+- heart space, heart energy
+- light something up inside of your being
+- path of service
+- lightworker
+- starseed
+- Call of Source
+- Omega Institute
+- “the universe co-creates with us using that beautiful divine mirror”
+- divine feminine energies
+- “starting a business was one of the most powerful things I’ve done to overcome my trauma”
+- “your highest timeline”
+- limiting beliefs
+- “downloaded spiritual wisdom”
+- “I intuited”
+- abundance flow
+- “I’m an empath”
+- karmic contract
+- doing inner work
+- shifting dimensions
+- manifesting your romantic partner
+- soulmate alchemy
+- dark entities
+- karmic connection
+- “use your perception to collapse the quantum field… reality is non-local… reality isn’t solid, it’s manifesting before your eyes… reality is based off what you’re thinking or believing in this moment”
+- cryptid energetics
+- kundalini-shaktic creativity
+- paradigm-shattering transformative potential
+- “playa name Amethyst”
+- astrology dating app
+- tapping into collective consciousness
+- flaunting my aura
+- law of attraction, so aligned
+- third eye
+- fighting demons
+- “it’s my reality”
+- look in the mirror and say affirmations
+- Power of Now
+- manifest a six-figure online coaching business
+- energetics
+- psytrance DJ
+- offering yoni massages to young woman
+- Koh Phangan
+- I don’t know who needs to hear this today but you are a Goddess
+- the Pussyverse
+- bro bonding ejaculation rituals
+- the sacred masculine
+- souls who chose to be incarnate in a masculine vessel
+- the abundant New Earth reality
+- “you are a fragment of the goddess”
+- show up to worship at the altar of your partner
+- fully activated goddess mode
+- past life regression through meditation, accessing your akashic records
+- reconnect with who you really are and rediscover your soul purpose
+- your soul family travels with your through your life
+- elevating our frequency and vibrations
+- a split from 3D to 5D
+- the 5th dimension reality in 3D density earth
+- tantric goddess online program and retreat
+- you’re constantly tested by the simulation pushing back on you, because it doesn’t want you to vibrate higher than the physical reality around you
+- align the unseen future version of reality you know is real
+- anxious attachment style
+- avoidant attachment style
+- Lion’s Gate Portal peaks on August 8th
+- We live in a simulated time loop harvesting our suffering to sate the hunger of gnostic entities beyond your comprehension. A cybernetic Samsara where transhumanism binds us tighter to the wheel.
+- breathwork and chill
+- light language
+- soulvolution
+- bundle of evolutionary algorithms
+- there are two kinds of people: NPCs, and people who have the ability to become truly free
+- “cognitive closure is bullshit”
+- break through to reality
+- Temple of the Way of Light
+- Shipibo healer
+- doing the work
+- kundalini awakening

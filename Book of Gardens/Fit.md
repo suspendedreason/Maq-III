@@ -15,3 +15,9 @@ Ravyn Lenae, on her gorgeous 2022 album *Hypnos*:
 > And look out for the wellbeing of others perfectly  
 
 But to introduce harmony to the world is the world's hardest alignment problem. It cannot be willed into being, even by God. To stabilize equilibria through drift, entropy, changing environs...
+
+We see fit in Eliot's sense of a sentence "that is right": "where every word is at home / Taking its place to support the others, / The word neither diffident nor ostentatious, / An easy commerce of the old and the new... / ...The complete consort dancing together."^["Little Gidding"]
+
+---
+
+Matisse: "The reaction of each stage is as important as the subject. For this reaction comes from me and not from the subject. It is from the basis of my interpretation that I continually react until my work comes into harmony with me. Like someone writing a sentence, rewrites it, makes new discoveries … At each stage, I reach a balance, a conclusion. At the next sitting, if I find a weakness in the whole, I find my way back into the picture by means of the weakness — I re-enter through the breach — and reconceive the whole."**

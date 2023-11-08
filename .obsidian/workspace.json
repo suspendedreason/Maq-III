@@ -1,0 +1,383 @@
+{
+  "main": {
+    "id": "678e2341f6bdda0e",
+    "type": "split",
+    "children": [
+      {
+        "id": "55979764b3091517",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "445201578efb31dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Gardens/0. Scraps.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "c47b735d0e6ece0b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Streams/1. TOC.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "4fac6c59a5c07ac0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Gardens/Spaceship Earth, Silent Running.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "e557af47713195bf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Cycles/Integration, Destruction, Churn.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "c6a0d87e8905bb61",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Divination/Book of Divination — Sundry.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "3e5318cea3ad0dde",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {}
+            }
+          },
+          {
+            "id": "b7d984172148e94d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Gardens/Labyrinths.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "68650a41ffea6186",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Gardens/Walls.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "33724f9b3bf3eed8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Stamps/Hinge Top 40.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "35f516dee27110a9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Cycles/Ashes to Ashes.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "e6069392523a2374",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Gardens/Walls.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "26cd9fbb8b568852",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Divination/1939 World's Fair.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "ae622b6c075d35c8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaigns/Museum Mile.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "31da9e1124ea016f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaigns/Petting Zoo.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "53ed48732687aef6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaigns/Couch Potato.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "4160a9f81eb068e3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaigns/California Dreamin'.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "2877744bcaaae7d5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaigns/On The Road.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "65cf0c53ad7c4249",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Cycles/Nostalgia.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ],
+        "currentTab": 17
+      },
+      {
+        "id": "7bf88982266a803c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "de49f1a68cc9949a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Streams/Flow philosophy.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "5852d9fc63e145b2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Streams/Accumulation.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "74f1da3e1aff3204",
+    "type": "split",
+    "children": [
+      {
+        "id": "b278e1141d2f8537",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "84c0e3ed05beb94d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "092c36f858c48bcd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "fd5eb85a9d3fd134",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2fa415d0c22b7c07",
+    "type": "split",
+    "children": [
+      {
+        "id": "57d1a44e6c2b4fa3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "784403df978eb032",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Book of Cycles/Nostalgia.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "command-palette:Open command palette": false,
+      "markdown-importer:Open format converter": false,
+      "khoj:Khoj": false
+    }
+  },
+  "active": "65cf0c53ad7c4249",
+  "lastOpenFiles": [
+    "Book of Streams/Nostalgia.md",
+    "Book of Cycles/Nostalgia.md",
+    "Book of Cycles/Ashes to Ashes.md",
+    "Book of Cycles/Fire.md",
+    "Book of Cycles/Integration, Destruction, Churn.md",
+    "Book of Cycles/1. Intro.md",
+    "Book of Cycles/Modernity.md",
+    "Book of Cycles/Vico, to Dansereau.md",
+    "Book of Gardens/Structure.md",
+    "Book of Gardens/1. TOC.md",
+    "Book of Gardens/0. Scraps.md",
+    "Book of Gardens/City Pseudojourno.md",
+    "Untitled.md",
+    "Book of Gardens/Hybrids.md",
+    "Book of Gardens/Fit.md",
+    "Book of Gardens/Center, Periphery.md",
+    "Book of Divination/Tarot/L. Ron Hubbard & Scientology.md",
+    "Book of Divination/Tarot/Prophet.md",
+    "Book of Gardens/Pasadena.md",
+    "Book of Games/Aqueduct Racetrack.md",
+    "Book of Glass.md",
+    "Book of Streams/0. Scraps.md",
+    "Book of Streams/Flow philosophy.md",
+    "Book of Streams/2. Intro.md",
+    "Book of Streams/Accumulation.md",
+    "Book of Streams/1. TOC.md",
+    "Untitled",
+    "Book of Maps",
+    "Book of Tunnels",
+    "Book of Divination/Tarot",
+    "Assets/Labyrinth.png",
+    "Assets/Postrat vs artworld.png",
+    "Campaigns"
+  ]
+}
