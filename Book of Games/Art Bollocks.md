@@ -27,3 +27,14 @@ BANALITY, THE CRITIC'S FRIEND There is no aspect of the work of art, however ban
 [...]
 
 _X's work wryly deconstructs popular notions of gender by... mockingly subverts stereotypes representation... cunningly disrupts archetypes /style... innocently parodies conventions / sexuality..._
+
+*
+
+At the panel talk it's the usual rhetoric. His creativity had no bounds. An impossible breadth of technique, and wide-ranging interests: theater, fashion, pop culture, design. He scandalized his society, and defined the conventionality of the art world. He pushed formal and cultural boundaries. He challenged the reigning paradigms. He defied all the rules while participating in the conversation. Truly one of a kind, an original, a genius. 
+
+All this delivered in a reverent, priestly voice, its assuring tone and diction that at once standardizes and sanctifies its subject. When she pronounces a Latin name, she puts an accent on it, as if speaking Spanish. Sometimes she slips up, pronouncing "risograph" ree-sograph, not quite code-switching fast enough in her treatment of vowels. 
+
+He was unafraid of his queer identity. He reveled in the cult of his image. His visual style is full of dynamic, bold gestures. He wasn't static. He never stopped developing and experimenting. He was constantly evolving while staying true to his roots. He was always getting himself out of his own box. 
+
+
+*

@@ -1,0 +1,4 @@
+First, a challenge, to weed the unworthy. This is a little game we play; I try to keep you reading; you try to get something out of my signs. I try to spread the pathogen, and you try to find a tool. A thousand different metaphors, with a thousand different subtles of implication, intention, and extension. Me, I'm tryna maketh implicit, put out the dinner table for consideration, maybe even set the placemat and silver. For I rely on common context, use what you know to point at and hint at some newnesses, relink networks betting and guessing nextness.
+
+Some play at exploitative tack to the keeping; some take a defensive stance to the reading, diving for dear life when they could be diving for pearls. Better yet an extractive reading; Be not my bidder, but my auctioneer. The paretophiles will preach temperate but I say moderation in moderation, and like the giving tree, take all of e that ye may like! For tis scripted to be, in this manner, 'tween us aligned.
+

@@ -138,6 +138,12 @@ How to write? Accumulation the name of the game, this business of smithing, of m
   
 *Start with crude and intuitive generalizations, which are re-iteratedly qualified and reconceptualized—a process made easier by the fact of having a precedent opponent paradigm to contradict—as the theory becomes increasingly complex, counter-intuitive, and predictive.*
 
+At first, all there is is noticing. You Notice The World. Then, at some point, you may tire of Noticing The World, or grow tired of the Way by which you Notice the World, or even grow interested in one’s Noticings, as well as the world! Or you notice others’ noticings, which is a subset if notable one of World Noticing, for it displays unique properties and occupies so large a portion of our attention. 
+
+So one remarks about what one finds interesting about the world, and then may read back the remarks and comment on, or waffle and qualify, or expand, or defensively pre-empt—And questions will arise and those are noticed and noted, and when problems are solved or questions feel satisfactorily answer, earlier formulations are compressed and refactored. There will be inferences to make from the remarks so far given, which may want for adjusting, and there will be things originally felt in the Spirit of the Idea that were not sufficiently conveyed, and that will be adjusted. 
+
+The words and thoughts accrete, accumulate, binding to the starter seed. Like rolling up a snow man. Like moss collecting on a stone.
+
 *
 
 In other words: "Particles of organic matter act as hotspots of biological activity & community assembly scaffolds."[^9] Walking the beaches of Corvo Island, a remote cattle community in the Azores, I see dozens of Portuguese Man'o'Wars washed up; next to them, a massive, safety-orange buoy, covered in barnacles. They have lashed themselves to solid ground, so as not to be strewn by the tides, which served instead to bring them food and wash away their waste. But when the buoy washes up, the colony goes with it; the limpets hang open, their long muscled tongues sagging and rotting, surrounded by swarms of flies.

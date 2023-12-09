@@ -213,7 +213,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Cycles/Nostalgia.md",
+                "file": "Book of Provinces/Book of Provinces Intro — Worlds.md",
                 "mode": "source",
                 "source": false
               }
@@ -232,7 +232,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Streams/Flow philosophy.md",
+                "file": "Book of Cycles/1. Intro.md",
                 "mode": "source",
                 "source": false
               }
@@ -279,7 +279,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "\"in the beginning",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -296,7 +296,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -316,7 +317,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Cycles/Nostalgia.md",
+                "file": "Book of Cycles/1. Intro.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -344,34 +345,34 @@
       "khoj:Khoj": false
     }
   },
-  "active": "65cf0c53ad7c4249",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
-    "Book of Streams/Nostalgia.md",
-    "Book of Cycles/Nostalgia.md",
-    "Book of Cycles/Ashes to Ashes.md",
-    "Book of Cycles/Fire.md",
-    "Book of Cycles/Integration, Destruction, Churn.md",
+    "Book of Provinces/Subcultural histories/UK para-academic history.md",
+    "Book of Gardens/Hybrids.md",
+    "S.I. Hayakawa.md",
+    "Book of Streams/Accumulation.md",
+    "Book of Cycles/Manic-Depressive.md",
     "Book of Cycles/1. Intro.md",
+    "Book of the Wilderness/Desert Father Sayings.md",
+    "Book of Provinces/James Rebanks on the Shepherd's Life.md",
+    "Book of Provinces/Center, Periphery.md",
+    "Book of Streams/Flow philosophy.md",
+    "Book of Provinces/Book of Provinces Intro — Worlds.md",
+    "Book of Games/Art Bollocks.md",
+    "Book of Cycles/Integration, Destruction, Churn.md",
+    "Book of Cycles/Ashes to Ashes.md",
+    "Book of Games/Intro.md",
+    "Book of Cycles/Nostalgia.md",
+    "Book of Streams/Nostalgia.md",
+    "Book of Cycles/Fire.md",
     "Book of Cycles/Modernity.md",
     "Book of Cycles/Vico, to Dansereau.md",
     "Book of Gardens/Structure.md",
     "Book of Gardens/1. TOC.md",
     "Book of Gardens/0. Scraps.md",
     "Book of Gardens/City Pseudojourno.md",
-    "Untitled.md",
-    "Book of Gardens/Hybrids.md",
     "Book of Gardens/Fit.md",
-    "Book of Gardens/Center, Periphery.md",
     "Book of Divination/Tarot/L. Ron Hubbard & Scientology.md",
-    "Book of Divination/Tarot/Prophet.md",
-    "Book of Gardens/Pasadena.md",
-    "Book of Games/Aqueduct Racetrack.md",
-    "Book of Glass.md",
-    "Book of Streams/0. Scraps.md",
-    "Book of Streams/Flow philosophy.md",
-    "Book of Streams/2. Intro.md",
-    "Book of Streams/Accumulation.md",
-    "Book of Streams/1. TOC.md",
     "Untitled",
     "Book of Maps",
     "Book of Tunnels",
