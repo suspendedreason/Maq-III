@@ -5,15 +5,17 @@ tags:
 ---
 BQ Convenience, 1508 Newkirk. Awning text: "Cigarettes, tobaccos, candy, soda, Juul, lotto, coffee, ice cream, snack, EBT." The window displays are lined with giant glassware bongs, and a poster of Mona Lisa ripping from a RAW reefer adorns the push-cart entrance.  
   
-Me, a pedestrian, looking away at an ambiguous intersection so the car will go, feigning obliviousness so it won't accomodate me in its calculus.  
+Me, a pedestrian, looking away at an ambiguous intersection so the car will go, feigning obliviousness so it won't accommodate me in its calculus.  
   
 Sometimes the streetlight rhythms are with you, at your back, just green pastures for miles of city-block. Sometimes the lights are against you, sometimes they switch full-stop just as you pull up to the curb, nipping your momentum in its bud.
+
+I drop my phone; the view-screen splinters; a crack snakes across it, the transparent made apparent and present-at-hand. I drop my phone; a cracking spreads across it like a spiderweb, radial and epicentric.
 
 *
 
  > Glass to refract and absorb. Glass for looking and glass for reflecting—a mirror, a crystal ball, a glass of water, a glass of wine, all turned into one another by the tired savior who waits my table. Raise a glass, always half-full. So sing glassy-eyed men who lean on their elbows, neckties loose. They drink and consider their glasses, jagged crystal ones... With glass, there is little difference between access and containment. Consider these glass screens through which we might simulate any need unmet. Glass women into whom we put our prayer to be touched. Glass-bottomed boats upon which men in crème turtlenecks drink champagne and lipsync while we eat our demi-glace. Glass made of sugar so as to safely break when our hero comes crashing through, though to some he is a villain... In a glass city there are more people than there are people. The little boy on my bus speaks to his imaginary friend, actually the new device his dad bought him... The actress sitting in front of her vanity applies makeup to her double, only to become a third person on stage. Her understudy practices the version of herself that gets the part by whatever means, but in doing so she will become someone she doesn’t recognize...[^3] 
 
-We live in the Age of Glass. Gorilla glass in our laptop and mobile screens; the borosilicate-glass cathode ray bulb in our early televisions, and the liquid crystal display panels of modern. Glass in our skyscrapers, our underground fiber optic cables, our silicon chips. The glass of panopticon and surveillance space.
+Life in the Age of Glass. Gorilla glass in our laptop and mobile screens; the borosilicate-glass cathode ray bulb in our early televisions, and the liquid crystal display panels of modern. Glass in our skyscrapers, our underground fiber optic cables, our silicon chips. The glass of panopticon and surveillance space.
 
 Perhaps we mark its start with spectacle-maker Zacharias Janssen's early compound microscope, or van Leeuwenhoek's 200x magnifiers, or Robert Hooke's Micrographia (the first images of cells). Perhaps we date it to Newton's optical experiments with prisms (with dispersion and refraction)
 
@@ -31,6 +33,37 @@ After the Exhibition, the Palace was relocated, seventeen men losing their lives
 
 *
 
+"Glass fell amid the traffic" as Eli Black, an ordained Long Island rabbi and head of the newly acquired United Fruit Company, plunged to his death on Park Avenue. Motives were unclear; tampering and assassinations were speculated. Perhaps it was the poor fortunes of the company, of late: the Panama Disease post-War had begun wiping out the Gros Michel, or "Big Mike" cultivar, that had dominated United Fruit production, and led to the introduction of the Cavendish banana, preferred for its resistance to the present strain of vascular wilt. (The fungal disease is transmitted by wind-swept spores; it kills but cutting off the plant's water supply, its hydrating stream.) Then the company's Honduran plantations had been wrecked by the "near biblical" winds of a tropical cyclone which killed eight thousand in September of 1974.[^5]
+
+"Multi-national colossus"—the Octopus, they called United Fruit. It was their Santa Marta massacre—right at the peak of the banana craze—that inspired Márquez to write the tragedy into literature. He called the fictionalized scene of the crime a "city of mirrors (or mirages)," the company's rule maintained through "a huge confidence trick as practised by a collection of chancers and charlatans, philanthropists and fakirs." Back in the states (between mahjong games) they were donning the tutti-frutti hats popularized by Carmen Miranda,[^4] "in love with the trance of her dances"; were singing along to Silver & Cohn's "Yes! We Have No Bananas," Al Jolson in blackface. ("Bananas" was taken by songwriters and commentators as a marker of American decline, a moral and aesthetic degeneration. And musicologist Sigmund Spaeth would claim that the hit's virality came from its frankenhybrid assembly of existing melodies: Handel's Hallelujah chorus, Scottish folk tune "My Bonnie Lies Over the Ocean," and 1843's Bohemian Girl operetta "I Dreamt I Dwelt in Marble Halls").
+
+But perhaps the fruit had first entered consciousness in the glass and steel hothouse of the Centennial Exhibition's horticultural hall. The Centennial, like the Columbian Exposition, was a precursor to the coming [[1939 World's Fair|World's Fairs]]; one young visitor, Frederick Upham Adams, described the "scrubby banana tree" displayed in that hall as "the most romantic of all the innumerable things I had seen in any of the (Centennial's) vast buildings"; a guard was positioned in front of the tree to prevent crowds from picking its fingers from its hands
+
+The Captains of Industry were also, at this time, suspected of smoke-and-mirror tricks. Were they true Paters, or mere manipulators of image?[^6] With income inequality high, and the Western frontier beginning to close, the Southern continent began gaining awareness in national consciousness.
+
+In the banana republics themselves (Guatemala, El Salvador, Honduras, Nicaragua, Costa Rica, and Panama), the bad behavior of UFC (or "El Yunay," or "La Compañía," or "El Pulpo") was well-known, passed through laborer's whisper networks. But the American public, so distant from the actual operations of United, could only learn about the colossus through photographic glass (reprinted in the papers) and television screens (or their predecessors, the radio)—mediums highly subject to propagandistic manipulation. Even as a wave of anti-trust sentiment swept across Woodrow Wilson's America, the company managed to convince the public that it was somehow an exception, a benevolent and civilizing force in the darkness of jungle. "The _New York Times_," true to form, provided the mouthpiece, opining that "if the 'trust' in question, United Fruit, did trade in luxuries, then it was for the poor, who were 'entitled to their little luxuries.'"
+
+United Fruit (much hated by "bolshie students, academic polemicists, and Latin American magic realists") was one of the first megacorps of modernity, a company that quickly exceeded the political and economic power of many countries:
+
+> United Fruit's Great White Fleet of refrigerated ships, "reefers," comprised the world's largest private navy. Painted against the heat, its ships ran cruises to places of which people could scarcely dream: Havana with its casinos, brothels and palaces of entertainment; the cays of Belize; the Panama Canal... Its plantation hospitals, which were mainly built to accomodate its supervisors and managers brought down from the US, formed the largest private health system in the world. In Guatemala the company saved the Mayan ruins of Quiriguá from the jungle. It installed the tramways and electric street lighting of the Costa Rican capital, San José. United Fruit was power.
+
+The world's tallest species of grass, the banana, no tree at all, lacking wood or bough. "The fruit does not ripen well when still on the plant and tends to grow sour. It is best picked and shipped when green," a sort of metaphor. Their preferred soil is sandy loam, with good drainage to avoid root rot. Their clustered bunches of fruit are known, in the industry, as "hands," each individual banana a finger. 
+
+[Bernays, coups, political intrigues, role of PR and propaganda, "distant evaluation" in the opticratics sense]
+
+Fidel Castro's father had worked as a laborer for United Fruit, and in 1961, the company had sent their ships to the Bay of Pigs. [Kennedy assassination ties]
+
+Now the Cavendish, too, is threatened—its spread temporarily contained, but inevitable. The crop is so precarious because it's clonal, the ultimate modernist plantation symbol, a lack of hybrid vigor. "Without sexual reproduction to re-combine its genes in new arrangements, the banana has become more vulnerable to disease... The banana is ripe for attack from any potential pest since, while its pests are constantly evolving to find ways of carrying out their onslaught, the banana is not evolving at all."
+
+- going bananas
+- slipping on a peel and _Inside Jokes_
+- Donovan's "Mellow Yellow," getting high by smoking the skins
+- "With phallic symbolism in mind, manuals on etiquette at the turn of the nineteenth and twentieth centuries taught well-bred American ladies the correct way to eat bananas."
+- East Germans constructed altars and shrines for their bananas, a symbol of Western capital's incredible supply chains; when the wall fell they marched through its ruins singing "Take me to Banana Land."
+- Big Mike was the epitome of generic fit, lowering its ceiling in order to raise its floor, preferring lack of controversy over the pinnacles of aesthetic experience. "It was not too big or too small, too yellow, or too sweet. In fact, it was a little bland. After a while no one really knew any different, incapable as they were of remembering any other kind."
+
+*
+
 glass containers, glass vessels, eye glasses, Google Glass, fiberglass, mosaic tile, pyrex dish-ware, pre-glass sand slips through post-fire hourglass, jars, light bulbs, mirrors and marbles, petri dishes, test tubes, microscope slides, lenses (tele-, micro-, camera), sunglasses, windows and skylights and sunroofs and windshields, terrariums and aquariums, perfume bottles, picture frames, glass bricks, costume jewelry, sea glass, fresnel lenses, optical fibers, prisms, fire-resistant clothing, silicon chips, computer and television and phone screens, watch covers, thermal and electrical insulation, boat hulls, car fenders
 
 Browsing the shelves downtown, running eyes over Bazooko Circus reading glasses, the Downtown Purr with polarized lenses and sky tortoise rims, Bikini Vision polarized with crystal bourbon lens, the Spaced Ranger's brown lenses, The Groove Pilot with purple lenses, the Doctor Love 2000 designed a block from the beach at Venice HQ with nylon lenses and silicone nose pads and nickel accents, The Love Hangover with a handcrafted bioacetate, biodegradable & plant-based frame, 100% UVA/UVB protection, five-barrel hinges, and custom LSG wire temple cores for added strength and superior fit, with beveled coffin temple accents.
@@ -42,6 +75,37 @@ Descartes writes of the glass delusion, a sensation of hyper-fragility experienc
 Subway: staring out the window, sucking straw from a sugarfree Red Bull, airpods in, a green felt coat and a Y2K umbrella, hair red as a maple leaf, black'n'white penny loafers with animal girls on them, clear-plastic carpenter's glasses. Next car, Eastern European with blue eyes, gray blonde hair, boyish face, maybe early 20s in light heather'n'cloud gray sweats and leaden, segmented Uniqlo puffer jacket, like the legs of the Stay Puft mascot; white Airpods, a nicotine vape, an electric bike for making deliveries.  
   
 Emerge into the atmosphere upstairs; the Athleta window is decorated by printed graphics, in a hand-drawn style, of leaves and branches and mushrooms in Easter yellow, light purple, teal, green. Against the glass doorway, a teal cutout of a woman, maybe size 10, not an hourglass shape but not overweight, with her hair up in a bun, puts one hand on her well-endowed hips and raises another to flex her bicep. In the window panels which surround her reads the copy "You Are Strong. You Are Radiant. You Are Growing."
+
+*
+
+City of a million mirrors, millionwindowed scrapers. Lou Reed like Chauncey Gardener, volunteering for the role of reflector. 
+
+"New York is more full of reflections than of itself," Zelda says. Always catching a view of yourself in storefront windows, the glass covering of an Armani Exchange ad, the tinted windows of a limousine. "Self-consciousness has come to suggest a beam of light thrown back upon itself after impact with a reflecting surface" (Rodolphe Gasche on Derrida). And why is it that the child, like the fool, seems unburdened by such self-consciousness, before it comes with the tides of testosterone and estrogen in adolescence, surging stronger than ever it will again? And why is it that the enlightened sage trains a lifetime aspiring to the pre-adult stage? Was New York a city trapped in perma-adolescence?
+
+(A heresiarch of Uqbar: “Mirrors and copulation are abominable, because they increase the number of men.”)
+
+How many of us would prefer to be behind a two-way mirror, able to see but not be seen? And how many of us live as though we are in front of such a two-way mirror, ever performing for an audience who we look not at in turn?
+
+The tree branch scrapes its little melody all night against the window. The glass (the windshield) lifts, and a breeze blows through the modal filter that lets in gas but keeps out bugs and birds and large particles. A room with a view is a woman's place, they say, watching the battle unfold and weaving its patterns as doomsday looms, a heroine—like Penelope—who watches, and weaves, and waits for deus ex machina. The Fresnel lens of the lighthouse, with its glass prisms, sweeps across the landscape like an all-seeing eye, steering ships from shallow shores, and peering inside the windows of seaside homes of Fazenda das Lajes, locals hanging blackout curtains for their bedrooms to sleep through the night. Meanwhile Lily Brisco, like Vanessa Bell before her, puts the window of her eyes down on canvas, mapping light rays with pigment, Mrs. Ramsay in her woman's place with child. A framed view—perhaps we contemplate it mutually, compare notes. 
+
+The curtain, with its flight of birds of paradise, billows as the outside blows in, as the breezes bring to life a stuffy interior, the parlor enlivened by a party, the private made public. (A stream, running through a walled garden and irrigating it.)
+
+The VIP is ferried in his motorcar, anonymous behind its tinted windows til the motor backfires and a crowd gathers. (*The Queen? The Prince of Wales?*) The voyeur hides behind a glass which does not quite conceal him, but lends a sense of protection. Perhaps the glass shortens the space between them, so the voyeur can see the exhibit but not vice-versa. (A one-way bridge, like the Polynesian Tupaia telling the English Cook that Tonga was ten days from Tahiti, but Tahiti thirty days from Tonga, given how the wind blows.) An eye peeks between the blinds (Are they vertical? Venetian? Bamboo matchstick?). Were the the wide-louvered plantation shutters that ward against storms, and let a warm breeze whisk away mosquitos? Window from Old Norse _vindr_ (wind) and _auga_ (eye). "There must be eyes upon the street," wrote Jane Jacobs, and she's right, but also the first panopticon was a Dunbar village, and her cry's a rally-call for a surveillance state. 
+
+She opens the window (...He breaks the Pan Am glass with an attaché case...) and stands on the ledge (Do we pity her?) and plunges (Oh Evelyn!) eighty-six stories, indenting the car's reflective aluminum body and shattering its rear windshield. The light enters the glass of Robert Wiles's camera lens, enters Andy's corneas, shines back through an LCD screen four-score and seven years later.
+
+*
+
+Compare the old Romanesque style with its Gothic successor, a "Let there be light" for the faithful. But these trends they come in cycles, and the late Renaissance shuttered to darkness once again. The French Directory settles on windows as surrogate marker of dwelling size, a simpler assessment for a tax assessor than measuring a building's interior. Suddenly, live-in help lost their central source of light; maids quarters and peasant rentals were systematically stripped of openings, and began their centuries of darkness. A tax on daylight they called it, a robbery leading up to riot. Not til 1851, the year of our Crystal Palace, was an equivalent bill in Britain repealed; not until the Great War did France tear down their brick-blinds.
+
+*
+
+And who could fault a map for the failures of its territory?  
+  
+Stendahl:  
+> Ah, Sir, a novel is a mirror carried along a high road. At one moment it reflects to your vision the azure skies, at another the mire of the puddles at your feet. And the man who carries this mirror in his pack will be accused by you of being immoral! His mirror shews the mire, and you blame the mirror! Rather blame that high road upon which the puddle lies, still more the inspector of roads who allows the water to gather and the puddle to form.
+
+But we have left a picture theory of representation long behind. What we see and say cannot be separated from what we desire; from our biography of seeing, and of hearing others' saying. And even if it were not complicated so, we might ask the mirror-bearer, why hold up a hand mirror to this particular area? What are you trying to tell us, to communicate? Of all the reflections one might have chosen? But we know that a novel is not a mirror. It is a composition, a model, a compression, helplessly value-laden (no compression could ever not be value-laden, for compression is the act of deciding what matters and what does not).
 
 *
 
@@ -202,3 +266,6 @@ It’s a sky of stars again, the fairytale abstractions of Jeremy Blake. People 
 [^1]: William McGuire Bryson, *At Home*
 [^2]: Wormhole to Book of Games "Empress of India" ref
 [^3]: Nick Greer's _Glass City_
+[^4]: The Brazilian Bombshell and Tropicalismo forerunner starred in one last film, _Banana da Terra_, before heading to Hollywood's ex-garden (which had grown bananas once, but no longer); one of the film's musical numbers, "A Jardineira" (The Gardener) became the central theme of the 1939 Carnival. 
+[^5]: Marquez: _Macondo era ya un pavoroso remolino de polvo y escombros centrifugado por la cólera del huracán... estaba previsto que la ciudad de los espejos (o los espejismos) sería arrasada por el viento y desterrada de la memoria de los hombres._
+[^6]: Wormhole to Gossip Girl's fraudulent/embezzling Captain, and the Drowned Father archetype.

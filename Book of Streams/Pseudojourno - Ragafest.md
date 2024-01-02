@@ -3,6 +3,8 @@ tags:
   - pseudojourno
   - NYC
 ---
+"Let the gamaka flow like the Ganges," says the vocal instructor in her online film.
+
 Love strikes you just when you give up on it. How do you tune a guitar? First you go way flat, so the sin is obvious, easy to sharpen out of back to pitch. I asked the man which yerba latte he preferred; he said the coconut was sweeter, and the oat was earthier—suddenly it became a matter of identity, a question of what sorta person I was. I was a performer for an audience of one, two if you count myself. I picked oat, its naturalistic grounding over the child-femininity of sugar. Bang! on a Can came in playing PVC pipes like didgeridoos, a gentle droning that gradually reveals itself as Eno. "Airports" simplicity foregrounds tone; in the absence of complexity, "how" surpasses "what" in importance.
 
 The midnight snack shop sells Lay's Masala, English biscuits by way of India—Hindu spices  attached to Western forms, a superficial service of exoticism.[^1] A singer I'd seen previously in Robert Ashley's *Improvement* is performing with a sitar and tabla player; she is "sorry but not sorry" to do this, to bring up the Palestine and its presently displaced. It's one week after the Re'im music festival massacre, several hundred Israeli concert-goers killed at the open-air, psychedelic Supernova Sukkot, and now state retaliation in Gaza was racking up the death toll.
