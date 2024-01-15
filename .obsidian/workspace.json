@@ -142,7 +142,67 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Glass.md",
+                "file": "Book of Glass/Book of Glass.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "f8d0bbc942b38533",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pseudojournos/The Columbia Years.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "41cd97b420eeac42",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Biographies/Clinton Ignatov.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "c40c41cffcc8b324",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Biographies/Clinton Ignatov.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "60242bcabc5a8988",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pseudojournos/Pseudojourno (Pearl Street).md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "71998340c47b16ae",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pseudojournos/Pseudojourno II (Reggio).md",
                 "mode": "source",
                 "source": false
               }
@@ -202,26 +262,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaigns/On The Road.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "65cf0c53ad7c4249",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Provinces/Book of Provinces Intro — Worlds.md",
+                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 11
+        "currentTab": 21
       },
       {
         "id": "7bf88982266a803c",
@@ -258,7 +306,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojourno II (Games).md",
+                "file": "Pseudojournos/Pseudojourno II (Reggio).md",
                 "mode": "source",
                 "source": false
               }
@@ -294,7 +342,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "joanna",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -332,7 +380,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojourno II (Games).md",
+                "file": "Pseudojournos/Pseudojourno II (Reggio).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -362,33 +410,36 @@
   },
   "active": "a62185da24e742cd",
   "lastOpenFiles": [
+    "Pseudojournos/NYC Pseudojourno Scraps.md",
+    "Pseudojournos/Pseudojourno (NYGSI).md",
+    "Campaigns/On The Road.md",
+    "Book of Provinces/Book of Provinces Intro — Worlds.md",
+    "Pseudojournos/Pseudojourno II (Reggio).md",
+    "Book of Pearls/Book of Pearls.md",
+    "Pseudojournos/Pseudojourno (Pearl Street).md",
+    "Pseudojournos/The Columbia Years.md",
+    "Biographies",
+    "Book of Pearls",
+    "Book of Glass",
+    "Pseudojournos",
+    "Book of Glass/Book of Glass.md",
+    "Book of Cycles/Ashes to Ashes.md",
+    "Biographies/Clinton Ignatov.md",
+    "Meta.md",
     "Book of Games/Pseudojourno I (Games).md",
     "Book of Games/Book of Games — Sundry.md",
-    "Book of Glass.md",
-    "Pseudojourno II (Games).md",
     "Book of Gardens/Walls.md",
     "Book of Cycles/Pseudojourno (Cycles).md",
     "Book of Divination/1939 World's Fair.md",
     "Book of Provinces/S.I. Hayakawa.md",
     "Book of Streams/Pseudojourno - Ragafest.md",
     "Book of Gardens/Earl McGrath’s scene.md",
-    "A Wook Wordbank.md",
+    "Stamps/A Wook Wordbank.md",
     "Book of Cycles/1. Intro.md",
     "Book of Provinces/Subcultural histories/UK para-academic history.md",
     "Book of Gardens/Hybrids.md",
     "Book of Streams/Accumulation.md",
     "Book of Cycles/Manic-Depressive.md",
-    "Book of the Wilderness/Desert Father Sayings.md",
-    "Book of Provinces/James Rebanks on the Shepherd's Life.md",
-    "Book of Provinces/Center, Periphery.md",
-    "Book of Streams/Flow philosophy.md",
-    "Book of Provinces/Book of Provinces Intro — Worlds.md",
-    "Book of Games/Art Bollocks.md",
-    "Book of Cycles/Integration, Destruction, Churn.md",
-    "Book of Cycles/Ashes to Ashes.md",
-    "Book of Games/Intro.md",
-    "Book of Cycles/Nostalgia.md",
-    "Untitled",
     "Book of Maps",
     "Book of Tunnels",
     "Book of Divination/Tarot",
