@@ -1,0 +1,46 @@
+_Never get so attached to a poem you / Forget a truth that lacks lyricism._
+
+“I can’t forget the one they call Joanna… ,” her harp a shifting field of vibrations, tracers of resonance like starlings across its body. Polyrhythmic lyrecist, negligent mother of Management’s Kids. Birdwatcher, gardener, manager of a system of strings, a cardboard cut’n’paste job of old magazines. Reader of Jung, dropper of “archetype” and “synchronicity” in Berlin conversation, in golden fields, singing odes to Tom Bombadil, can a harp fit in hatchbacks? 
+
+Opening antediluvian setlists with Yarn and Glue
+
+A voice “eight and eighty, dawn and dusk”[^1] over a Lyon & Healy pedal harp
+
+Egghead writers half fallen for her
+
+“This is an old song; these are old blues; this is not my tune, but it’s mine to use”
+
+“Colleen” tells a Selkie story—an amnesiac Fall in reverse, a spirit lifted and dragged out from the sea, “surf a-pounding,” “run aground.” Her bare feet shod; Christian prayer is she (a Celtic pagan) taught. She kills her plants by overwatering, oversaturating (by flood); and the air) compared to the tractable buoyancy of water feels empty; her efforts to ascend to its surface (as if waking from a dream) thwarted (“a missing stair”). Still she dreams of the sea, which cries for her like a child for its mother. In her sleep she “dive[s] for [her] child with a wildness.” Or sees a humpback whale, a gray and sloping-shouldered thing, who asks why she is corseted in his baleen. (“The Duchess,” one patent for baleen corsets was called—“the shape being permanently retained by a series of narrow whalebones… [such that] a fashionable and elegant appearance [is] secured.”) It is a visiting sailor who, showing her a leatherbound book with an image of a narwhale (“He-Who-Easily-Can-Curve-Himself-Across-The-Sky”) awakens old memories of self in her, a light in her eyes—invites her to flee the boundaried land with him and return to the freedom of the sea. (One remembers _Acts of Thomas_ and the Hymn of the Pearl—but also the warning of “Monkey and Bear,” and Monkey’s similar promise of freedom.) 
+
+The selkie story recalls another: Ursilla (like Ursula; the homonym could not go unmissed)—handsome but with a sternness of manner and firmness of features (hiding, as with a film of ice, a loving heart within). This masculine feature extended to her choice of husband, rather than waiting to be chosen; she selected her father's barn-man, but feared an injury to family pride, and disinheritance, the laborer being beneath her. Only upon her father's death was she liberated (Virginia comes to mind, her liberation on the passing of pater Leslie in 1904). But the marriage was not happy; she sat on a rock at high-tide, shedding seven tears into the sea, to start speech with the selkie folk, and lay with a selkie man, so that her children were born with webbed hands and feet.
+
+Now Ys. Quivering coloratura, microtonal melisma. A ship doth founder / from an excess of water. A liquid death, darling. Out with the courage of a clown, or a cur, or a kite, jerking tight in the wind at its tether. The orchestra strings are like creatures with wings: restless, aimless, drunk and dour; like swarming bees and bats; like flocks of starlings.
+
+See her posture immortalized: in egg and oil alternately layered, the technique of old Flemish masters. The layering creates a richness, a depth and a shine. Techgnostic and PKD scholar, editor of Philip’s ichthys-inspired exegesis, Erik Davis describes the record’s cover:
+
+> In the portrait, Newsom sits stiffly in an old oak chair, wearing a plain brown maiden’s dress, a broad leather belt, and a wreath of wheat and flowers in her loosely braided hair. She is framed by a horse skull, a blackbird, and more flowers, some of which—like the poppy in her hair and the morning glories surrounding her chair—are visionary plants. The color of the morning glories, which are somehow growing out of the floorboards, echoes the hues of the sky. The outside is within, they seem to say, just as the ordered, formal composition is fringed with wildness. But the symbolic heart of the painting lies in Newsom’s hands. Like the skull on the wall, the nicked sickle in her left hand is a memento mori, a reminder of death, its lunar shape echoed by the airplane contrail in the sky, another image of impermanence. In her right hand, she holds a framed and mounted specimen of the order Lepidoptera. At first I took the critter to be a butterfly, which made sense, if for no other reason than the fact that Newsom loves Nabokov. The butterfly also represents the transformative emergence from a death-like state, and is a traditional symbol of the soul (the Greek word psyche, or soul, also means butterfly). But after a round of late-night Google searching, I finally discovered that the thing is actually a moth—a Cosmia moth, to be exact, pinned and framed and protected, after a fashion, from the ravages of time.
+
+True to birth country she became a miner of memory, language. Underground as soon she'd go undersea. Meteorites overhead streaking like gold veins lit up like Chinese lanterns tracing parabolic; like nite-kites half-flying half-falling.
+
+Sink to the depths and dissolve; or evaporate, ascend, to the heavens to join the stars. An extinct Ursus arctos californicus last seen in Yosemite, 1924, surviving only as image in the sky, a flapping motto “Bear State” among the fifty stars. A bait ball dangling from a Bixby tree-branch, bundled suet with strychnine, the corpse skinned and furnished into Andrew Johnson's armchair. Man offers his hand; where is your paw? Try to understand my plan, Ursula.
+
+Beskirted, led by a neotenous monkey, seeking that country tea-steeped, with milk and honey… Bear dressed in fancy, feminine clothes—when will Bear step clear of Bear; when will she bare her teeth? Spelunking down to the seaside underworld where Ursula bathes (“What would the village people say?”). Washing in the tidal caves, among kelp and brine—will she bridle with pride, til Monkey casts a different spell with words—she's been rolling in muck, smells of garbage and grime. How to escape this body? How to escape this earth?
+
+An animal farm's economy, a monkey prophet, "follow me from this place.” Shed your shackles, all your allegiance to a life of service / so you'll be free / to re-pledge it to me. Male love interest as cult leader... Monkey advertising an alternate values system that turns out to be anything but, a hierarchy reiterated (the only swap, with him on top). Love is revealed as lust for power; Samuel donates the proceeds to Lucia's confinement. “He controlled every aspect of our lives once we were in the apartment. When we ate, what we did, when we went to bed.” 
+
+The gate left open wide, out to open pastures and tall grasses—but still girdled within / the borders of the land that man has girded. Killed perhaps by an excess of freedom? Or is that some story of the jailers? The grasses outside are greener, but but do bacterial toxins lie among their blades? Foundering for stepping outside their place and season, neglecting the gate they were given. (But what a cry for status quo, against hopping GK’s fence…) 
+
+Ursula shedding her body, transcendent, transhuman.
+
+ “A punishment for decadence, a metaphor for the triumph of Christianity over druidism,” Joanna calls the Isle of Ys. Davis:
+
+> Dahut, the blond daughter of King Gradlon, begs her father to build her a citadel by the sea. And so he does, creating a city that’s protected from the waves by an enormous wall of stone whose one entrance, a gigantic bronze door, is opened by a key that Gradlon carries around his neck. Like a lot of seaside towns, Ys attracts horny sailors laden with goods, and Dahut makes a wicked pact with the powers of the ocean to make the already decadent city rich. The agreement is rather kinky: every night the princess takes a new sailor as a lover, and places a black mask on his head. In the morning, when the song of the meadowlark is heard, the mask strangles the guy, whose body is then offered to the waves. Eventually Dahut meets her match: a haughty crimson-clad lover who persuades her to slip the key from around the neck of her sleeping father. The rake then opens the gates of Ys to the raging ocean, which swallows the city… Newsom saw so many parallels between this story and her own that it freaked her out. There were the themes of decadence and excess, of fathers and daughters and boundaries burst, not to mention details like the meadowlark and the heroine’s underwater metamorphosis. Then Newsom stumbled across the clincher: according to Breton folklore, on calm days along the coast you can hear the sunken bell of the cathedral of Ys, tolling evermore.
+
+
+*
+
+There are cycles to this thing. Persephone spends half the year beneath ground and Earth becomes a wasteland; Persephone arises, is reunited with Demeter. (A sun that banishes winter.) 
+
+Now she takes a numbing bath, soaking fingers hard and calloused from plucking. There’s the time you let the world in, and there’s the time you show what’s been caught in the net. 
+
+[^1]:      Currituck Co.’s Kevin Barker

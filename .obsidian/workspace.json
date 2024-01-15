@@ -311,9 +311,17 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "1de03f3cfb5f4356",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {}
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -342,7 +350,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "joanna",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -380,7 +388,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/Pseudojourno II (Reggio).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -408,13 +415,24 @@
       "khoj:Khoj": false
     }
   },
-  "active": "a62185da24e742cd",
+  "active": "1de03f3cfb5f4356",
   "lastOpenFiles": [
+    "conflict-files-obsidian-git.md",
+    "Book of Games/Pseudojourno I (Ridgewood).md",
+    "Book of Games/Pseudojourno II (Greenwich).md",
+    "Book of Right-On/Z. Runoff & Notes.md",
+    "Book of Right-On/V. Moorcrest.md",
+    "Book of Right-On/IV. Divers.md",
+    "Book of Right-On/III. Have One On Me.md",
+    "Book of Right-On/II. Ys.md",
+    "Book of Right-On/I. Kite Unspools.md",
+    "Book of Right-On",
+    "Book of Games/Pseudojourno III (SoHo).md",
+    "Pseudojournos/Pseudojourno II (Reggio).md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Pseudojournos/Pseudojourno (NYGSI).md",
     "Campaigns/On The Road.md",
     "Book of Provinces/Book of Provinces Intro — Worlds.md",
-    "Pseudojournos/Pseudojourno II (Reggio).md",
     "Book of Pearls/Book of Pearls.md",
     "Pseudojournos/Pseudojourno (Pearl Street).md",
     "Pseudojournos/The Columbia Years.md",
@@ -430,16 +448,6 @@
     "Book of Games/Book of Games — Sundry.md",
     "Book of Gardens/Walls.md",
     "Book of Cycles/Pseudojourno (Cycles).md",
-    "Book of Divination/1939 World's Fair.md",
-    "Book of Provinces/S.I. Hayakawa.md",
-    "Book of Streams/Pseudojourno - Ragafest.md",
-    "Book of Gardens/Earl McGrath’s scene.md",
-    "Stamps/A Wook Wordbank.md",
-    "Book of Cycles/1. Intro.md",
-    "Book of Provinces/Subcultural histories/UK para-academic history.md",
-    "Book of Gardens/Hybrids.md",
-    "Book of Streams/Accumulation.md",
-    "Book of Cycles/Manic-Depressive.md",
     "Book of Maps",
     "Book of Tunnels",
     "Book of Divination/Tarot",
