@@ -1,25 +1,86 @@
-Walking the tobacco fields of the West Village. A brief crack of light between two symmetric eternities of darkness. A slim margin between sea and sky and the land at shore. Winter had come to the Noreast. Icarus, we must remember, was first trapped in a tower (an Oedipa Maas, in a glass city).
+_This piece, a palimpsest in its own right, would not have been written as written, without drawing extensively on the research of Michael Hicks, Christopher Law, Nikki Fortier and Samantha Morgan of Hopeless Endeavour, Erik Davis at Arthur Mag, Melissa Marturano and Rachel Parent of Blessing All the Birds, and Rufous Nightjar of Warp Woof Wimble._
+
+_For liberties taken, my apologies to Messrs. Kenner, Pound, M. Hicks, C. Law, E. Davis, R. Nightjar, & Joyce, as well as Mme. Joyce, Fortier, Morgan, Marturano, & Parent_
+
+"...A dawn, unmarked, undone, undarked, a god... White star, white ship, Nightjar, transmit, transending the first scouts over. Back from the place beyond the dawn..."
+
+poiesis of loss
+
+_En promenade_ across West Village tobacco fields. A brief crack of light between two symmetric eternities of darkness. A slim margin between sea and sky and the land at shore. Winter had come to the Noreast. Icarus, we must remember, was first trapped in a tower (an Oedipa Maas, in a glass city).
 
 On the pavement-covered scrapyards she'd become “a mistress of structure and time" (Nico Muhly)
 
-There are cycles to this thing. “A cave, a grave, a day: arise, ascend.” Brother Lazarus entombed is raised; the mother is the daughter of the mother.
+the album art a photograph of of sky-dyes suspended in an aquarium tank[^5 ]
+(The artist encountered walking around New York)
+
+There are cycles to this thing. A mighty sun; a rosy-fingered moon; a golden-sandalled dawn. “A cave, a grave, a day: arise, ascend.” Brother Lazarus entombed is raised; the mother is the daughter of the mother. "The first aorist of the verb *to raise*"—or was it _springtime_? How did we get here? Milk-Eyed Mender Newsom's short-story Dubliners; Ys a 5-chaptered Portrait; Have One an 18-chapter trilogy; Divers a ring composition a la Wake.
 
 She'd come to write music as if from a bomb shelter in some post-apocalyptic future, a scratchy radio and canned vegetables, pepper staples. (“And no one’s listening anyhow”—that in regards to expressed shame, remorse over “half the things I say,” but it “don’t make no difference, now”—the imagined situation, a self-isolation with no eventual presentation, allowing her to speak openly.)
+
+The record a careful sedimendation: Eight rounds of notes for the arrangers; six months spent mixing; eleven masterings; all these versions and variations, the demos and ungrown stems and fallen leaves, layers accumulating ground, time decomposing differences into integrated composition. Every instrument a quotation: the guitars from _First Light_, a borrowed synth, woodwinds mimicking birds at first sun-up. Always cutting and adding, arranging and re-arranging; a whole song cut from the final tracklisting, only a lyrical remnant remembering its presence ("I was wrong, it pains me to say... Love is not a symptom of time; time is a symptom of love"). One of the primary goals: to capture the prismatic, lush, spectral sonic presence of the harp, its "breath," the vibrations that ripple through the harpist's ribs and collarbone, every string vibrating on a single note's pluck, setting of second third and fourth harmonics, thrumming and shaking and shimmering and modulating constantly, a chain reaction, a given note encircled by endless concentric bands of shifting sound...
+
+Perhaps humming Eliphalet as they went—"Row, row, row your boat, gently down the stream / Merrily merrily merrily, life is but a dream." A rotating round, the voices layering and harmonizing, the next generation stacking atop the last. (One variant lyric-set reading: "Row your boat / underneath the stream / Haha, fooled you / I'm a submarine.")
+
+Producer Noah Georgeson: "Nothing was to a click or a grid, and the edits were not designed to make things sound perfect in an objective way. It was about pushing and pulling the rhythm and the flow of the track."
+
+> As I was writing this record, one thing that kept coming up formally or stylistically was recontextualizing quotes—fragments of a thing—either newspaper articles or quotes from novels or quotes from poetry. Some of them are not so much quotes but descriptions of paintings or works of art. The governing principle behind these quotes is this recontextualization. A collaging thing happens, even within one line or two quotes, [which] might be mashed together in a way that creates a new meaning.
+
+Like Whitman: “I find I incorporate gneiss, coal, long-threaded moss, fruits, grains, esculent roots,/ And am stucco’d with quadrupeds and birds all over,/ And have distanced what is behind me for good reasons,/ But call any thing back again when I desire it.” Diverse as in "diverse"; as in French *divers*, as in various and sundry.
+
+### Anecdotes
+
+"But what is this sample proving? / Anecdotes cannot say what time may do"
+
+"Anecdotes can't tell..."; the bleed between divination and magic, prophecy and spell-casting, in that one word told; Cassandra an approached asymptote, her mute lack of consequence a horrible fantasy, an impossible freedom from the anxiety of influence. "If a tree falls in a forest..." (the forest hears). Some ripples, amplified by resonance, echo, can last a thousand years without absorption in the mainstream, the maelstrom, still reverberating; sound waves causing shifts in bodies of water.
+### Pin-Light Bent
+
+In our lives is a common sense
+That relies on the common fence
+That divides, and attends
+But provides scant defense
+From the Great Light that shines through a pin-hole
+When the pin-light calls itself Selfhood
+### Divers
 
 June 25, 2012 at San Fran’s Warfield—how easily I might have been there in the flesh!—and Joanna takes to the stage with Phil Glass, playing together to save the old Henry Miller Library, where I’d see Owen Pallett just nine months later. Phil playing _Glassworks_ on piano (how it sounds like rushing water; how loops in its glinting polyrhythmic time, ode to the Glass Age). They do Glass and Suso’s “Orchard” together, and “France”—before rotating individual, Joanna on “Sawdust” and “Sadie” before debuting a new song from _Divers_—erroneously called, in press coverage and leaks, “The Diver’s Wife,” to the consternation of Joanna (“it shifts the meaning entirely”). 
 
 She was the diver, searching for pearls, always submerged, punctured by fresh-air kisses. Stringing the pearls together into necklace.
 
-Lucia: Some lines aimed at Joyce: “What happened to the man you were, / when you loved somebody before her?”
+To dive, to die and roll the die, a dire fate gainst diorama.
+
+
 
 Twinning, gender, the boundary (“cross the border of my heart”) between men and women, ocean and shore. These some of the themes of the new record, whose harps plunge and surface (_Dalloway_), seeming to fall and rise and yet stay in the same place, like a Shepard scale. 
 
-“Same ole man, sittin at the mill; mill turns round of its own free will. Yes I’m certainly glad to be home; New York City will keep turnin on its own.” The mill in question built in 1746 off the coast of Nantucket in the Dutch Style, one Nathaniel Wilbur—sailor, off-islander—claiming to have visited Holland and gained a knowledge of the methods by which they employed wind power for grinding grain. “Like fools” did locals contract and pool funds, our Wilbur disappearing upon touching mainland (death perhaps faked). Was the Mill built from oak beams washed ashore from wrecked vessels? Or with timber grown across Dead Horse Valley? The record is unclear. Either way, Eliakim Swain appears to be our same ole miller, keeping at his post for decades until (deceased) the mill was sold to one Jared Gardner as firewood, such bad shape was it in, but Gardner (a carpenter by actual trade) restored it to working condition before its sale again in the post-bellum to Azorean miller John Francis Sylvia. 
-
 Pier-bound Penelope, pearls as dew drops, a shawl spun from dew threads and ocean spray; and the widow on her widow-walk who does not know she is a widow. Some crossings cost everything. Emmet D. Lazarus, a new colossus salutes your weary wagons like galleons crossing seaplains.
 
+### Goose Eggs
+
+Michael Hicks on "Goose Eggs":
+> Throughout Divers, we see things descending to earth: little leaves, poor flight attendants, hotdogging loons, daredevilish pilots. At first glance, however, “Goose Eggs” appears to focus more on taking flight, lifting off, rather than landing.  
+  
+> In one of her most deft displays of polysemy in Divers, Newsom writes of how three characters “spoke / of the scrambling of broken hopes and goose eggs, / and of a stranger long ago”. Notice how much that word does: scrambling. 1, we’re in Sam-I-Am’s familiar territory, whipping up some eggs. 2, we see that aspirations can get jumbled and dashed. But “scramble” also has a few more meanings we should take into account. 3, a military maneuver, the speedy preparation and takeoff of war planes. And 4, the scrambling of communications, encoded messages, cryptic words. A “text [that] will not yield”.  
+  
+> He was given wings by his masterful father, Daedalus (you’ll recall that Joyce had a fascination with the famed labyrinth-designer, and I’d speculate that JN can’t help but see her own similarities to him), but he couldn’t restrain himself. A poor-willed pilot, of sorts. Throughout mythology and history, we see these hubristic falls repeat themselves. Phaethon, who mistakenly thought he could drive the sun god’s chariot, only to scorch the earth. Milton’s Lucifer (first mentioned by Dr. Rebecca Varley-Winter), “Hurld headlong flaming from th’ Ethereal Skie”. The first balloonist, Pilâtre de Rozier, who set his experimental hydrogen/hot-air balloon aflame.  
+  
+Covalo B-17 №318, Goose in Top Gun
+
+The lyrics sporting so many raptors, warblers, fledglings, fowl—birds being the inventors of writing, Tsang-kié taking inspiration from bird tracks in fluvial sand, "by whose print we know what songs were heard there."[^8] We are earthbound, held here by gravity, anchored against the winds which blow across the earth. But the birds are not so bound; the air is their medium; they swim in it like the tide, transcend our natural laws.[^6 ]
 
 Humpty Dumpty's eggshells scatter; break a work into parts and reassemble them, mosaic constellated by tesserae grant admission to mystery rites. As for myself Iam diving for pearls, passages in interviews, encyclopedias, lyrical close-reads. Collecting them, stringing them together, a necklace of great price (and must be, the time I spend a-making). What odd combinations did Septimus string before plunge but how they sometimes worked. So Joanna sings like a bird when pressed: “I saw a painting the other day of this gypsy lady that had a skirt covered in pockets everywhere and there were little things in all her pockets. Sometimes I feel like that: I have little objects and everyone in a while I take them out of my pockets, lay them all in a row and I like the way they look next to each other…”
+
+### The Things You Say
+
+Lucia: Some lines aimed at Joyce: “What happened to the man you were, / when you loved somebody before her?”
+
+
+### Same Old Man
+
+“Same ole man, sittin at the mill; mill turns round of its own free will. Yes I’m certainly glad to be home; New York City will keep turnin on its own.” The mill in question built in 1746 off the coast of Nantucket in the Dutch Style, one Nathaniel Wilbur—sailor, off-islander—claiming to have visited Holland and gained a knowledge of the methods by which they employed wind power for grinding grain. “Like fools” did locals contract and pool funds, our Wilbur disappearing upon touching mainland (death perhaps faked). Was the Mill built from oak beams washed ashore from wrecked vessels? Or with timber grown across Dead Horse Valley? The record is unclear. Either way, Eliakim Swain appears to be our same ole miller, keeping at his post for decades until (deceased) the mill was sold to one Jared Gardner as firewood, such bad shape was it in, but Gardner (a carpenter by actual trade) restored it to working condition before its sale again in the post-bellum to Azorean miller John Francis Sylvia. 
+
+"creek is lying flat & still" / in "winter round the ruined mill" / "it is water though it's frozen" ("On A Good Day")
+
+
 
 
 
@@ -27,11 +88,77 @@ Humpty Dumpty's eggshells scatter; break a work into parts and reassemble them, 
 
 # Sapokanikan
 
-a "ragtimey encomium to the forces of remembrance, forgetting, accretion, concealment, amendment, erasure, distortion, canonization, obsolescence and immortality"[^1]
+"An indelibly American song"[^3]; a "ragtimey encomium to the forces of remembrance, forgetting, accretion, concealment, amendment, erasure, distortion, canonization, obsolescence and immortality,"[^1] a flâneuse round the park, pathway tracings, new steps compacting dirt and dust a'layering, on the pavement's blank canvas, boundless and bare (wintry frozen, life's Gray December) beckoning the hand, the crayon-scribble, sleigh-ruts in the snow-covered Wisconsin Ice Sheet, which reveals millennia-young mammoth-flesh, consumed at Natural History banquet—the ice revealed not as tabula rasa but as palimpsest, erasure an approached and impossible asymptote.[^2]
 
-flâneuse round the park
 
-The blank canvas (wintry frozen, projected, tabula rasa) "beckon" the hand, the crayon-scribble, sleigh-ruts in the snow-covered Wisconsin Ice Sheet. A cycle of marking and erasure, sand covering and beveling, a palimpsest.[^2]
+
+- Time sanding—not just down, with grit—but covering up with shifting desert dunes
+- Durer clasps; Escher's hands an ouroboros.
+- Isle of Manyhills 
+- "A sonnet is a moment's monument"
+- Ramesses II, known for his military campaigns in the Levant 
+- 1818's missive 
+- Stonework stored in the British Museum 
+- The Younger Memnon
+- Power ephemeral, memory lossily rewritten
+- dominion's faded lustre
+- the colossus wreck
+- A pentimento, penance
+- (A flock of sheep, raised and slaughtered and skinned for a single book.)
+- The muse in tatters, the Sapphic fragments patiently "restored"
+- a milk or lemon juice wash, the new text layered at a right angle perpendicular
+	- "What Sappho conceived on one occasion on Mitylene is gone beyond reconstitution; the sole proof that she ever conceived it is a scrap from a parchment copy made thirteen centuries later; on an upper left-hand corner learning assisted by chemicals makes out a few letters."[^7]
+	- So too do we learn from papyrus, "Alexandrian equivalent of old newspapers," which, unwanted, were wound into "pasteboard sheaths of middle-class mummies," or crumpled into the "interior of mummified crocodiles," or piled in scrap heaps—these fragments having been inked on both sides (a recto as farm accounts; a verso of Aristotle) and thus rendered useless, the medium more valued than the meditations it hosted.
+	- "I’m struck, in looking at the image on the left, by the criss-crossing of texts, like busy lanes of textual traffic bumping into each other and carrying forward. Or maybe like the grid of a city. Or a map of a city. Like precious vellum, the few square miles of that small island scraped again and again, but leaving some trace of the layers below."[^4]
+	- Ultraviolet light applied and photographed, picking up the spectral fingerprints
+	- The resurrection-men using subtler tools than shovels: x-ray fluorescence (XRF): "high-energy radiation excites atoms by shooting out electrons from the innermost orbitals..." into the outer rim; and when "the atom relaxes," electrons retreating to inner orbital, radiation emits, "like a fingerprint of the atom," precisely identify the fluorescence of one periodic element from another
+	- Titian arrived in Antwerp with (Prof. Anderson synopsizes) a mistress and daughter, painted over ("perhaps") by the "legitimate" heir, Pomponio Vecellio. So long interred with other dotters, with a peasant in the tall grass, here resurrected, renamed, the history amended.
+	- Florence immortalized in etching
+- thro' the wilderness where London stood, the hunter holding wolf in chase
+- Minuit's minuet minute in memory, now on the Minettas's charming corso swerve'n'bend where Mannette brook once ran. (Shine a flashlight down the Victorian manhole, or a grate in the Law School basement, you'll see the stream still flowing through the sewers.)
+	- occasionally bubbling up through a glass tube installed at 2 5th Avenue? (Or is it mere publicity stunt, tap water diverted? The mineral deposits and soil stains accumulated in the wake of its anti-gravity travels doth attest a verisimilitude.) 
+	- babbling from Union through Washington Square, passing under arch's inscribed Tuckahoe marble and exiting downingstream and seaward. A drain diverting the stream round the new burial ground of 1808, a wooden culvert westward rerouting
+	- Colonel Viele's 1874 map of watery idyls still the engineers' authority, traces passed and perdured from the Zelig-like Egbert (see his pyramidal mauseoleum at West Point, guarded by sphinxes, and a buzzer installed in the coffin in case of animate burial.)
+	- A mile south, the County Courthouse constantly pumping out the old pond, ever on the verge of deluge 
+	- First farmland, then Little Africa, then Bohemian for Beats
+	- trout carved into the bluestone paths terranean green space, a simulacra of the living things which swam there once. (Up simulacra levels: like fish to fish fillet to fish sticks to Swedish fish to Swedish fish-flavored Oreos.)
+	- Winds past where Zimmerman penned his "Blowin" at Pussycat's (now Pepito's)
+	- A century ago, a Mr. Galligan, charged with erection of a mammoth dry goods, saw his excavation flood a thousand gals per minute. ("Not anywhere near as bad as when I dug the foundations for the Waldorf-Astoria," did Galligan report, skeletons dredged from the pond at 45th.)
+- (1)911's Triangle Shirtwaist catastrophe, the seamstresses plunging to pavement, maimed trees and twisted broken limbs. A sound and fury; the shadow disappears, etched in stone, captured in a photograph, 人影の石.
+	- the structure remodeled for biology labs, the event living on in history books and changed legislation, improved safety and the gradual end of American sweatshops. (Was it arson? A seamstress sneaking cigarettes? An overworked engine?)
+- Odysseus, belt unfastened, plunges from his plane; Penelope bears the shock with fortitute: "Tell it; tell it all; I am prepared and can bear it."
+	- Tamanend reportedly declaring to William Penn, in Shackamaxon meeting, that Lenape & English would live in peace, so long as the waters still run in the rivers and creeks; his memory irridescently layered with Herculean embellishment, eventually becoming the patron saint for American Revolutionaries and inspiring a New York political movement, Tammany Hall, gaining and maintaining power through the support of immigrants, becoming a corrupt machine against which Columbia alumnus John Purroy Mitchel stood and won, a David gainst Goliath, surviving assassination attempts and dubbed Boy Mayor of New York
+	- Brilliant and flame-like, unheeding of risk, a T.E. Lawrence, a man for whom nothing is written
+	- body found tangled in the tall grasses of marshland (like a crashed Brough Superior SS100 near Cloud Hills, his death living on in Carins' research on head injuries and the introduction of helmets)
+- The singer resurrects the dead, the written-over, writes their name again. _Lazarus exeunt!_
+- The event lives only in print, black and white and red all over. We have no record of Joanna, poring over newspaper headlines, except for the scraps that she salvaged and perdured. Imagine her like Kenner does Pound, reading and misreading captions "in the light of the archetypes with which [her] mind vibrated, never willing to concede a shift of dimension between crystalline myth and the polymorphous immediate."
+	- The event lives on as imprint, as Turin's Shroud and Veronica's Veil. "In glimpses as brief of these [Sappho's] presence lingers, like the afterimage of a face," her phrases rubbing off on other bit of writing "like bits of red dye."[^9]
+- An anonymous commenter known as George King IV points out the reference to 1917 Broadway's _Maytime_ in the lines "Do you love me? Will you remember?"; Christopher Laws, in his own text, incorporates the pointer, credit erased in the article body but present still in the discourse buried below.
+- In fragment and scraps (their original order decimated) still lie magical powers and sacred mysterium, the opportunity for new spells composed and combinated; for collage, for defragmentation, fragment multiplied ten-fold into some new whole. So Brahma needs Shiva, so does death's decay compost to life.
+- _New York Tribune_ recounts the crash: _Major Mitchel and his instructor, Lieutenant John McCaffery, went out on the grounds early this morning, and were laughing and talking about New York City politics. Lieutenant McCaffery jokingly remarked he was sorry he did not vote for Mr. Mitchel in the last election, and Major Mitchel, as he climbed into his seat, smilingly replied: “That’s all right; it’s all over now.”_ Fifty years later, Zimmerman (the buried identity, overwritten as Bob), boy mayor of new Greenwich sings "It's Alright (Ma)" and "It's All Over Now"
+	- Dylan'd been discovered by Joan Baez, who brought him along on tour, introducing audiences to an unknown opener, covering Dylan's "It's All Over Now (Baby Blue)" and "(Don't Think Twice) It's All Right" (vouched for as Newsom herself was vouched for by Prince Billy)
+		- "It's All Over Now": "We must leave, take what we need, what we think will last, but what we wish to keep we better grab it fast... Take what you have gathered from coincidence; the empty-handed painter from your streets is drawing crazy patterns on your sheets."
+		- "All your seasick sailors, they are rowing home. Your empty-handed armies are going home"
+		- "Leave your stepping stones behind you... Forget the debt/death you've left / They will not follow you... strike another match. Yeah, go start new, go start new"
+		- The saints marching through the Book of Revelation, under solar and lunar eclipses, a trumpet announcing the final judgment as the saints cross through the pearly gates.
+	- now eclipsed by her former lover
+	- See the cover of _Freewheelin'_, Dylan with Suze Rotolo down Jones Street, just fifty feet from West 4th in the West Village, a Volkswagon van in the backdrop. "He wore a very thin jacket," remembered Rotolo, "because image was all." Rotolo's strong influence on Dylan only recently acknowledged (an introduction to Rimbaud, to Brecht)
+	- Pynchon dedicated _Gravity's Rainbow_ to Richard Fariña, husband of Mimi, of Richard & Mimi; TP had been Richard's best man at their wedding. Richard had been a regular of the White Horse Tavern in Greenwich. Mimi Baez, sister of Joan, had been his second wife; his first Carolyn Hester, is all but forgotten (though she invited Dylan to his first studio session) in part because she took time off from music to raise her two daughters. Was she a rival with the Baez sisters, as Columbia University professor and journalist David Hajdu reports, and Hester contests? 
+	- Mimi & Richard, holed composing with an Appalachian dulcimer in a Carmel cabin, before Fariña was killed in an accident on his Harley largely suspected to be a CIA hit. A few months later, riding his Triumph T100 near Woodstock, Dylan suffered a similar accident; though he survived, he ceased touring for nearly a decade.
+- 20,000 bodies buried; 20,000 protestors marching; Verne's sub plunges 20,000 leagues below the sea; 20,000 pounds deposited at Barings by Phileas Fogg, who circumnavigated the world, now a debt for lost wagers
+- printed headlines of Gutenberg's galaxy
+- "when I’m improvising music with someone and sitting and listening really carefully and playing off what they’re doing and they’re playing off what I’m doing; it starts feeling like an organism in some way." (wormhole to fit)
+
+### Make Hay
+
+The rarest of all birds, read the press release: a timepiece, the missing minutes of recorded sessions, gifted to divers and delvers to divine.
 
 [^1]: Joanna Newsom
 [^2]: Michael Hicks
+[^3]: Hicks
+[^4]: Hicks
+[^5]: Wormhole to Days of Heaven as aquarium-tank ecological film
+[^6]: Birds, particularly the eagle, are commonly aligned with transcendence, verticality, higher consciousness and the Apollonian. In this, they are typically opposed to the snake, which slithers through the cthonic underbrush demonic. the Anahuac Águila of the Mexican flag—perched on a cactus, itself standing on a small isle of rock surrounded in water—who devours a snake in his mouth, plays out this mythic battle between lower impulse and higher aspiration, between the forces of heaven and the forces of hell. See Joni Mitchell (who lived a life dedicated to freedom, with its coordinate risks of homelessness) on "Don Juan's Reckless Daughter":  _Out on the vast and subtle plains of mystery / A split-tongue spirit talks / Noble as a nickel chief / Striking up an old jukebox / And he says, "snake along the railroad tracks" / He says, "eagles in jet trails" / He says, "coils around feathers / And talons on scales" / ...He says "big bird dragging its tail in the dust / Snake kite flying on a string" / ...He says, "Your serpent cannot be denied" / ...You're a coward against the altitude / You're a coward against the flesh... / Behind my bolt-locked door / The eagle and the serpent are at war in me / The serpent fighting for blind desire / The eagle for clarity / ...The spirit talks in spectrums / He talks to mother earth to father sky / Self-indulgence to self-denial / Man to woman, scales to feathers, you and I / Eagles in the sky, you and I / Snakes in the grass, you and I / Crawl and fly, you and I_
+[^7]: Kenner, *Pound Era*—itself an "x-ray moving picture"
+[^8]: Kenner, *Pound Era*
+[^9]: Kenner, *Pound Era*

@@ -154,55 +154,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/The Columbia Years.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "41cd97b420eeac42",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Biographies/Clinton Ignatov.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "c40c41cffcc8b324",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Biographies/Clinton Ignatov.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "60242bcabc5a8988",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pseudojournos/Pseudojourno (Pearl Street).md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "71998340c47b16ae",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
+                "file": "Book of Right-On/IV. Divers.md",
                 "mode": "source",
                 "source": false
               }
@@ -269,7 +221,7 @@
             }
           }
         ],
-        "currentTab": 16
+        "currentTab": 12
       },
       {
         "id": "7bf88982266a803c",
@@ -289,6 +241,18 @@
             }
           },
           {
+            "id": "71998340c47b16ae",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pseudojournos/Pseudojourno II (Greenwich).md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "5852d9fc63e145b2",
             "type": "leaf",
             "state": {
@@ -299,17 +263,9 @@
                 "source": false
               }
             }
-          },
-          {
-            "id": "1de03f3cfb5f4356",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {}
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -338,7 +294,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "mill",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -376,7 +332,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
+                "file": "Book of Right-On/IV. Divers.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -404,39 +360,40 @@
       "khoj:Khoj": false
     }
   },
-  "active": "71998340c47b16ae",
+  "active": "f8d0bbc942b38533",
   "lastOpenFiles": [
+    "Book of Right-On/III. Have One On Me.md",
+    "Assets/TooManyBirds.jpeg",
+    "Pasted image 20240115220027.png",
+    "Book of Right-On/IV. Divers.md",
+    "Book of Right-On/II. Ys.md",
+    "Pseudojournos/The Columbia Years.md",
+    "Book of Right-On/I. Kite Unspools.md",
+    "Book of Right-On/Z. Runoff & Notes.md",
+    "Stamps/Freewheelin Ellison.md",
     "Pseudojournos/Pseudojourno II (Greenwich).md",
+    "Biographies/Clinton Ignatov.md",
+    "Pseudojournos/NYC Pseudojourno Scraps.md",
+    "Pseudojournos/Pseudojourno (NYGSI).md",
+    "Meta.md",
+    "Pseudojournos/Pseudojourno (Pearl Street).md",
+    "Book of Pearls/Book of Pearls.md",
     "conflict-files-obsidian-git.md",
     "Book of Games/Pseudojourno I (Ridgewood).md",
     "Book of Games/Pseudojourno II (Greenwich).md",
-    "Book of Right-On/Z. Runoff & Notes.md",
     "Book of Right-On/V. Moorcrest.md",
-    "Book of Right-On/IV. Divers.md",
-    "Book of Right-On/III. Have One On Me.md",
-    "Book of Right-On/II. Ys.md",
-    "Book of Right-On/I. Kite Unspools.md",
     "Book of Right-On",
     "Book of Games/Pseudojourno III (SoHo).md",
     "Pseudojournos/Pseudojourno II (Reggio).md",
-    "Pseudojournos/NYC Pseudojourno Scraps.md",
-    "Pseudojournos/Pseudojourno (NYGSI).md",
     "Campaigns/On The Road.md",
     "Book of Provinces/Book of Provinces Intro — Worlds.md",
-    "Book of Pearls/Book of Pearls.md",
-    "Pseudojournos/Pseudojourno (Pearl Street).md",
-    "Pseudojournos/The Columbia Years.md",
     "Biographies",
     "Book of Pearls",
     "Book of Glass",
     "Pseudojournos",
     "Book of Glass/Book of Glass.md",
     "Book of Cycles/Ashes to Ashes.md",
-    "Biographies/Clinton Ignatov.md",
-    "Meta.md",
     "Book of Games/Pseudojourno I (Games).md",
-    "Book of Games/Book of Games — Sundry.md",
-    "Book of Gardens/Walls.md",
     "Book of Maps",
     "Book of Tunnels",
     "Book of Divination/Tarot",
