@@ -142,19 +142,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Glass/Book of Glass.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "f8d0bbc942b38533",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Book of Divination/1939 World's Fair.md",
                 "mode": "source",
                 "source": false
               }
@@ -221,7 +209,7 @@
             }
           }
         ],
-        "currentTab": 12
+        "currentTab": 11
       },
       {
         "id": "7bf88982266a803c",
@@ -332,7 +320,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Book of Divination/1939 World's Fair.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -360,11 +348,12 @@
       "khoj:Khoj": false
     }
   },
-  "active": "f8d0bbc942b38533",
+  "active": "2d5a5c36e72eb930",
   "lastOpenFiles": [
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
-    "Book of Games/Pseudojourno I (Ridgewood).md",
+    "Book of Glass/Book of Glass.md",
     "Book of Right-On/IV. Divers.md",
+    "Book of Games/Pseudojourno I (Ridgewood).md",
     "Book of Right-On/III. Have One On Me.md",
     "Assets/TooManyBirds.jpeg",
     "Pasted image 20240115220027.png",
@@ -391,7 +380,6 @@
     "Book of Pearls",
     "Book of Glass",
     "Pseudojournos",
-    "Book of Glass/Book of Glass.md",
     "Book of Cycles/Ashes to Ashes.md",
     "Book of Games/Pseudojourno I (Games).md",
     "Book of Maps",
