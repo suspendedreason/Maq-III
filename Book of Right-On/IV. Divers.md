@@ -121,6 +121,7 @@ Lucia: Some lines aimed at Joyce: “What happened to the man you were, / when y
 		- In that rich earth a richer dust concealed;
 		- The arch briefly electrified with thousands of bulbs for the 1909 Tricentennial of Hudson's arrival
 		- 1958 Last Car Thru Washington Square
+		- Lovecraft, in his twenties walks, had exhaustively surveyed Greenwich—a "living past" with "labyrinthine ways"—which he prized for its old stately architecture and public monuments (though Minetta he called "distinctly squalid" and Bleecker a "tortuous Italian slum").
 	- Colonel Viele's 1874 map of watery idyls still the engineers' authority, traces passed and perdured from the Zelig-like Egbert (see his pyramidal mauseoleum at West Point, guarded by sphinxes, and a buzzer installed in the coffin in case of animate burial.)
 	- A mile south, the County Courthouse constantly pumping out the old pond, ever on the verge of deluge 
 	- First farmland, then Little Africa, then Bohemian for Beats
