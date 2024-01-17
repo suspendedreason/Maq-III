@@ -234,7 +234,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Pseudojourno II (Groenwijck).md",
+                "file": "Book of Right-On/IV. Divers.md",
                 "mode": "source",
                 "source": false
               }
@@ -282,7 +282,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "film",
+                "query": "arch",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -320,7 +320,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Divination/1939 World's Fair.md",
+                "file": "Book of Right-On/IV. Divers.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -348,9 +348,10 @@
       "khoj:Khoj": false
     }
   },
-  "active": "2d5a5c36e72eb930",
+  "active": "71998340c47b16ae",
   "lastOpenFiles": [
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
+    "Book of Divination/1939 World's Fair.md",
     "Book of Glass/Book of Glass.md",
     "Book of Right-On/IV. Divers.md",
     "Book of Games/Pseudojourno I (Ridgewood).md",

@@ -119,6 +119,8 @@ Lucia: Some lines aimed at Joyce: “What happened to the man you were, / when y
 	- occasionally bubbling up through a glass tube installed at 2 5th Avenue? (Or is it mere publicity stunt, tap water diverted? The mineral deposits and soil stains accumulated in the wake of its anti-gravity travels doth attest a verisimilitude.) 
 	- babbling from Union through Washington Square, passing under arch's inscribed Tuckahoe marble and exiting downingstream and seaward. A drain diverting the stream round the new burial ground of 1808, a wooden culvert westward rerouting, water washing
 		- In that rich earth a richer dust concealed;
+		- The arch briefly electrified with thousands of bulbs for the 1909 Tricentennial of Hudson's arrival
+		- 1958 Last Car Thru Washington Square
 	- Colonel Viele's 1874 map of watery idyls still the engineers' authority, traces passed and perdured from the Zelig-like Egbert (see his pyramidal mauseoleum at West Point, guarded by sphinxes, and a buzzer installed in the coffin in case of animate burial.)
 	- A mile south, the County Courthouse constantly pumping out the old pond, ever on the verge of deluge 
 	- First farmland, then Little Africa, then Bohemian for Beats
