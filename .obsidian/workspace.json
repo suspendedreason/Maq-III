@@ -234,7 +234,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Stamps/The Invisibles.md",
+                "file": "Book of Streams/2. Intro.md",
                 "mode": "source",
                 "source": false
               }
@@ -282,7 +282,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "breath will",
+                "query": "christmas",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -299,7 +299,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -319,7 +320,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Stamps/The Invisibles.md",
+                "file": "Book of Streams/2. Intro.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -347,10 +348,10 @@
       "khoj:Khoj": false
     }
   },
-  "active": "71998340c47b16ae",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
-    "Stamps/The Pink Temple.md",
     "Stamps/The Invisibles.md",
+    "Stamps/The Pink Temple.md",
     "Book of Streams/Flow philosophy.md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Book of Provinces/Madison Pseudojournal.md",
