@@ -282,7 +282,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "arch",
+                "query": "egg",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -299,7 +299,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -347,7 +348,7 @@
       "khoj:Khoj": false
     }
   },
-  "active": "71998340c47b16ae",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
     "Book of Right-On/V. Moorcrest.md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
