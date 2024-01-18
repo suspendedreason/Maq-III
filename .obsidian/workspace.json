@@ -234,7 +234,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
+                "file": "Stamps/The Invisibles.md",
                 "mode": "source",
                 "source": false
               }
@@ -282,7 +282,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "egg",
+                "query": "breath will",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -299,13 +299,11 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "2fa415d0c22b7c07",
@@ -321,7 +319,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
+                "file": "Stamps/The Invisibles.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -351,13 +349,16 @@
   },
   "active": "71998340c47b16ae",
   "lastOpenFiles": [
+    "Stamps/The Pink Temple.md",
+    "Stamps/The Invisibles.md",
+    "Book of Streams/Flow philosophy.md",
+    "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Book of Provinces/Madison Pseudojournal.md",
     "Book of Gardens/Hybrids.md",
     "Stamps/Freewheelin Ellison.md",
     "Book of Divination/1939 World's Fair.md",
     "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/V. Moorcrest.md",
-    "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Pasted image 20240115220027.png",
     "Pseudojournos/The Columbia Years.md",
     "Book of Right-On/IV. Divers.md",
@@ -377,9 +378,6 @@
     "Book of Games/Pseudojourno II (Greenwich).md",
     "Book of Right-On",
     "Book of Games/Pseudojourno III (SoHo).md",
-    "Pseudojournos/Pseudojourno II (Reggio).md",
-    "Campaigns/On The Road.md",
-    "Book of Provinces/Book of Provinces Intro — Worlds.md",
     "Biographies",
     "Book of Pearls",
     "Book of Glass",
