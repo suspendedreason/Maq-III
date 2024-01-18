@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 32.93795620437956,
+        "dimension": 48.49570200573066,
         "children": [
           {
             "id": "445201578efb31dc",
@@ -142,7 +142,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Divination/1939 World's Fair.md",
+                "file": "Stamps/Freewheelin Ellison.md",
                 "mode": "source",
                 "source": false
               }
@@ -214,7 +214,7 @@
       {
         "id": "7bf88982266a803c",
         "type": "tabs",
-        "dimension": 67.06204379562044,
+        "dimension": 51.50429799426934,
         "children": [
           {
             "id": "de49f1a68cc9949a",
@@ -234,7 +234,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/III. Have One On Me.md",
+                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
                 "mode": "source",
                 "source": false
               }
@@ -304,7 +304,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "2fa415d0c22b7c07",
@@ -320,7 +321,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/III. Have One On Me.md",
+                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -348,23 +349,25 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "71998340c47b16ae",
   "lastOpenFiles": [
+    "Book of Provinces/Madison Pseudojournal.md",
+    "Book of Gardens/Hybrids.md",
+    "Stamps/Freewheelin Ellison.md",
+    "Book of Divination/1939 World's Fair.md",
+    "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/V. Moorcrest.md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Pasted image 20240115220027.png",
     "Pseudojournos/The Columbia Years.md",
     "Book of Right-On/IV. Divers.md",
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
-    "Book of Divination/1939 World's Fair.md",
     "Book of Glass/Book of Glass.md",
     "Book of Games/Pseudojourno I (Ridgewood).md",
-    "Book of Right-On/III. Have One On Me.md",
     "Assets/TooManyBirds.jpeg",
     "Book of Right-On/II. Ys.md",
     "Book of Right-On/I. Kite Unspools.md",
     "Book of Right-On/Z. Runoff & Notes.md",
-    "Stamps/Freewheelin Ellison.md",
     "Biographies/Clinton Ignatov.md",
     "Pseudojournos/Pseudojourno (NYGSI).md",
     "Meta.md",
@@ -381,7 +384,6 @@
     "Book of Pearls",
     "Book of Glass",
     "Pseudojournos",
-    "Book of Cycles/Ashes to Ashes.md",
     "Book of Maps",
     "Book of Tunnels",
     "Book of Divination/Tarot",

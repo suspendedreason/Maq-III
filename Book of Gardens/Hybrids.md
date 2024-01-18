@@ -1,3 +1,11 @@
+---
+Related entries:
+  - "[[Freewheelin Ellison]]"
+  - "[[Accumulation]]"
+---
+
+_The section begins about hybrids and develops into a paean to diversity that dovetails with accumulation, is fully metatextual (form=content), and bends back to Zach's UW._
+
 "In anything I have written, there have been lines in which the chief interest is borrowed, and I have not yet been able to outgrow this hybrid method of composition, acknowledgements seem only honest."[^6]
 
 ---
@@ -33,9 +41,18 @@ The Hero of the monomyth is often a hybrid—perhaps of a royal father and a pea
 
 ---
 
+![[Freewheelin Ellison]]
+
+---
+
+"Multiple construals present multiple local maxima in solutionspace" hence the virtue of a proliferation of frames, "communication just collective computation" dialectic the decomposition that allows recomposition, or hybrid vigor...  a freewheelin' vigor, a haughtiness, a majesty, and individuality... (But what is that pitfall by which cosmopolitanism becomes another genre, another provincial canon, instead of a broad and personal synthesis?) One model of the intellectual: as mediator and curator, capable of brokering new accords across tribal frameworks, of finding new and surprising alliances across aesthetics, philosophies, audiences.
+
+If communication was just collective computation, then wasn't cognition a tiered, dialectical system for neural circuits, what at higher levels we might call a dispute resolution between conflicting interpretations—in other words, judgment and lawyering? Judgment & decision-making, in the sense that each court resolution was also a sentence, a course of action & consequence? 
+
 > America is the country of the stolen sample and the conspiracy theory, a nation of ingenuity and creation like no other, while the “white ethno-states” or “Scandinavian social democracies” you adore have created, I think, Avicii[^2]
 
 An old thought, as old as the country perhaps, or at least Randolph Bourne's "Trans-national America," with its ode to hyphenated America.[^12] Charles Berger, in his analysis of the evolution of Marianne Moore's "Virginia Britannia" across versions—specifically regarding the lines "The live oak's darkening fila- / gree of undulating boughs, the etched / solidity of a cypress indivis- / ible from the now / agèd English hackberry, / become with lost identity, part of the ground"—writes:
+
 > The 1951 _Collected Poems_ restores "filagree" and "indivisible" to wholeness by eliminating the hyphens—a shame, in my opinion—and the 1967 *Complete Poems* restores normative orthography to "filigree," correcting the mock-feminized variant of "filagree" (more noticeable in the hyphenated version)—also a shame, I would argue. The major changes [between editions] to the stanza, clearly, come with the remarkable finding of "darkening filagree" as a replacement for "rounded / mass," and the decision to make the hy bridized loss of identity not issue in the unity of "one tree," but return to the undifferentiated ground. Moore constructs the sentence so that it be comes difficult to see precisely the point-what blends into the ground, since the ornamental filigree dissolves into the tree. Rather than standing up from the ground, as if vaunting its own strength, the hybridized entity strengthens the ground from which it emerges, as one possibility among others. So-called "lost identity" is now seen by Moore not in terms of ceno taphic, monumental splendor, but as the humbled ground, proving that "'Don't tread on / me'—tactless symbol of a new republic" misconstrued the true locus of the republic's vigor.
 
 But in hybridizing we risk creating a monoculture which replaces its influences. When the boundary that buffers world is broken, or the ocean that separates islands bridged, the heterosis—quickly, like fish—reeks of the stagnancy of monoculture. And as in genetics, monoculture is fundamentally _precarious_. In one rendition of the Hindu legends of the Tripurasura (three Asuras)
