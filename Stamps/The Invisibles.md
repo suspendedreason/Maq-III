@@ -1,4 +1,3 @@
-
 [Center]
 
 _The blue mould. The recipe now is 6g psilocybin + 30mg crystal MDMA which = the pastoral godhead._

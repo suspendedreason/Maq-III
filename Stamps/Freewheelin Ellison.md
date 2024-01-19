@@ -4,6 +4,8 @@ tags:
   - accumulation
   - collage
   - ralph-ellison
+  - hybridity
+  - cosmopolitanism
 ---
 > Clad in handsome black riding boots and fawn-colored riding breeches of English tailoring, he took the curb wielding-with an ultra pukka-sahib haughtiness-a leather riding crop. A dashy dashiki (as bright and as many-colored as the coat that initiated poor Joseph's troubles in biblical times) flowed from his broad shoulders down to the arrogant, military flare of his breeches-tops, while six feet, six inches or so above his heels, a black Homburg hat, tilted at a jaunty angle, floated majestically on the crest of his huge Afro-coiffed head.
 > 

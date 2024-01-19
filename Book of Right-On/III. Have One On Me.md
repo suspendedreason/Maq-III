@@ -12,6 +12,17 @@ So did Callahan complain of "too many birds," of too many words on a branching l
 
 ![[TooManyBirds.jpeg]]
 
+## Only Skin
+
+As a peasant gal was once concealed under Vincent's tall grass, so the firebreather lies beneath the clover, in cold clay forever.
+
+a toothless hound-dog choking on a feather.
+
+
+While the river was twisting and braiding, the bait bobbed
+and the string sobbed,
+as it cut through the hustling breeze.
+
 ---
 
 Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the dusty woods, wood smoke cabin, too much whiskey, hurt her voice, she was forced to take 2 moths off
