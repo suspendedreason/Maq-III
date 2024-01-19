@@ -158,6 +158,8 @@ Lucia: Some lines aimed at Joyce: “What happened to the man you were, / when y
 
 The rarest of all birds, read the press release: a timepiece, the missing minutes of recorded sessions, gifted to divers and delvers to divine.
 
+"make hay while the sun shines"
+
 [^1]: Joanna Newsom
 [^2]: Michael Hicks
 [^3]: Hicks
