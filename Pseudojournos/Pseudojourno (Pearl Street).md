@@ -3,7 +3,7 @@ Related entries:
   - "[[Book of Pearls]]"
   - "[[Pseudojourno (NYGSI)]]"
 ---
-Along Paerlstraat's irregular course, named for the indigenous shell middens lying underneath, the boundary of 18th century infill and shoreline expansion and birthplace of Herman Melville. Middens dating back almost ten thousand years, long before the arrival of the Lenape, some unknown and previous people replaced.  
+Ben Johnson's "Amazing Grace" in my headphones as I stride Paerlstraat's irregular course, named for the indigenous shell middens lying underneath, the boundary of 18th century infill and shoreline expansion and birthplace of Herman Melville. Middens dating back almost ten thousand years, long before the arrival of the Lenape, some unknown and previous people replaced.  
   
 Shells used to sweeten the soil, shells used to cultch for seed oysters, shells used to bury the dead, used for lime and mortar in Trinity Church, indeed used so often as building material that their stench caused citizen complaint. And a hundred ways to prep and serve its flesh: "Blue Points, Saddle Rocks, Rockaways, Lynnhavens, Cape Cods, Buzzard Bays, Cotuits, Shrewsburys—raw on the half shell. Fried oysters, oyster pie, oyster patties, oyster box stew, Oysters Pompadour, Oysters Algonquin, Oysters a la Netherland, a la Newberg, a la Poulette, oysters roasted on toast, broiled in shell, served with cocktail sauce, stewed in milk or cream, fried with bacon, escalloped, fricasseed, and pickled" (NYPL Blog).  Oysters were served alongside terrapins, aquatic turtles which fed on the same shellfish, served with wine sauce and roasted whole over open fires.
   

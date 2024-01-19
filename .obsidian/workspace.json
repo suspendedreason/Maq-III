@@ -137,18 +137,6 @@
             }
           },
           {
-            "id": "2d5a5c36e72eb930",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Stamps/Freewheelin Ellison.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "ae622b6c075d35c8",
             "type": "leaf",
             "state": {
@@ -209,7 +197,7 @@
             }
           }
         ],
-        "currentTab": 11
+        "currentTab": 10
       },
       {
         "id": "7bf88982266a803c",
@@ -282,7 +270,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "christmas",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -299,8 +287,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -320,7 +307,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Streams/2. Intro.md",
+                "file": "Book of Gardens/Walls.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -348,22 +335,26 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "e6069392523a2374",
   "lastOpenFiles": [
+    "Pseudojournos/Pseudojourno (Pearl Street).md",
+    "Pseudojournos/Pseudojourno II (Groenwijck).md",
+    "Pseudojournos/Pseudojourno (NYGSI).md",
+    "Pseudojournos/Pseudojourno (Christmas in the City).md",
+    "Stamps/Freewheelin Ellison.md",
+    "Book of Streams/2. Intro.md",
     "Stamps/The Invisibles.md",
     "Stamps/The Pink Temple.md",
     "Book of Streams/Flow philosophy.md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Book of Provinces/Madison Pseudojournal.md",
     "Book of Gardens/Hybrids.md",
-    "Stamps/Freewheelin Ellison.md",
     "Book of Divination/1939 World's Fair.md",
     "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/V. Moorcrest.md",
     "Pasted image 20240115220027.png",
     "Pseudojournos/The Columbia Years.md",
     "Book of Right-On/IV. Divers.md",
-    "Pseudojournos/Pseudojourno II (Groenwijck).md",
     "Book of Glass/Book of Glass.md",
     "Book of Games/Pseudojourno I (Ridgewood).md",
     "Assets/TooManyBirds.jpeg",
@@ -371,14 +362,10 @@
     "Book of Right-On/I. Kite Unspools.md",
     "Book of Right-On/Z. Runoff & Notes.md",
     "Biographies/Clinton Ignatov.md",
-    "Pseudojournos/Pseudojourno (NYGSI).md",
     "Meta.md",
-    "Pseudojournos/Pseudojourno (Pearl Street).md",
     "Book of Pearls/Book of Pearls.md",
     "conflict-files-obsidian-git.md",
-    "Book of Games/Pseudojourno II (Greenwich).md",
     "Book of Right-On",
-    "Book of Games/Pseudojourno III (SoHo).md",
     "Biographies",
     "Book of Pearls",
     "Book of Glass",
