@@ -14,11 +14,21 @@ So did Callahan complain of "too many birds," of too many words on a branching l
 
 ## Only Skin
 
-At the Bolinas Community Center, a blustering Bay Area January, did she looping, cycling sing "Blessing all the birds that died so I could live, be a woman, be a woman." Did she soliloquize all the blossoms broken from rain, the spiders washed down drains. Bolinas was one of the proper nouns she'd listed, in an interview, as a "love." It had managed stayed off maps for years, tearing down any highway sign that announced their offramp, an arcadian pull-off through a stand of cypress, coyote brush, and eucalyptus. Just a few streets really—Elm, Maple, Cherry, Mesa, Wharf. Fern Grove—lined with beach shacks, A-frames, Victorians, Western false-fronts, geodesic domes, rusted VWs. And two beaches, Brighton and Agate. Tidepools of starfish and anemones below the Point. It was part of a back-to-the-garden movement living, on the wetlands and Bolinas lagoon with its own miniature island, a haul-out hotspot for harbor seals and pups—all an hour's drive from the Haight and City Lights bookshop. A sort of half-secret Black Mountain, New York School, West Coast zen-hybrid retreat filled with poets and artists—Robert Creeley and Ted Berrigan Bill Berkson, Alice Notley; Joe Brainard; Frances McDormand and Joel Coen and Harmony Korine; Annie Leibovitz. Newsom'd play there several times over the years—not just at the community center but for the Quiet Quiet festivals hosted in the early 2000s at Smiley's Saloon,
+#### Bolinas break
+
+At the Bolinas Community Center, a blustering Bay Area January, did she looping, cycling sing "Blessing all the birds that died so I could live, be a woman, be a woman." Did she soliloquize all the blossoms broken from rain, the spiders washed down drains. Bolinas was one of the proper nouns she'd listed, in an interview, as a "love." It had managed stayed off maps for years, tearing down any highway sign that announced their offramp, an arcadian pull-off through a stand of cypress, coyote brush, and eucalyptus. Just a few streets really—Elm, Maple, Cherry, Mesa, Wharf. Fern Grove—lined with beach shacks, A-frames, Victorians, Western false-fronts, geodesic domes, rusted VWs. And two beaches, Brighton and Agate. Tidepools of starfish and anemones below the Point. It was part of a back-to-the-garden movement living, on the wetlands and Bolinas lagoon with its own miniature island, a haul-out hotspot for harbor seals and pups—all an hour's drive from the Haight and City Lights bookshop. A sort of half-secret Black Mountain, New York School, West Coast zen-hybrid retreat filled with poets and artists—Robert Creeley and Ted Berrigan Bill Berkson, Alice Notley ("so many poets it's hard to see the trees"[^5]); Joe Brainard; Frances McDormand and Joel Coen and Harmony Korine; Annie Leibovitz. Newsom'd play there several times over the years—not just at the community center but for the Quiet Quiet festivals hosted in the early 2000s at Smiley's Saloon,
 
 > Bolinas retains legendary status in American poetry, an unincorporated community where in the early 1970s it was just as common to hear a Diane di Prima poem read at a school board meeting as it was to cross paths with Lewis MacAdams on his way to interview local sustainable farmers. Mixing avant-garde aesthetics with a communal ethos, the writers who settled in and visited Bolinas carved out a radical new home for the afterlives of the New American Poetry[^3]
 
 > Actually the sign didn’t ‘’disappear’’, it was removed. This disappearing act was often attributed to the Bolinas Border Patrol, a shadowy ad hoc guerrilla organization which, depending on who you talk to, either does or doesn’t exist. Caltrans continued to replace the ‘’Bolinas 2 Miles’’ sign on a fairly regular basis into the 1980’s. The Bolinas Border Patrol dutifully removed the sign each time. Finally Caltrans just gave up.[^4]
+
+A typical day in Bolinasian life: "wandering about the mesa, dropping acid, meeting people, listening to music, writing poetry, drinking wine and smoking grass."
+
+Up on the mesa, at Mary Coleman's old house, local legend holds that Isadora Duncan had danced
+
+Human relations seeming to take on a great sweeping drama, a scale and grandeur against the coastal bluffs
+
+#### Back to Only Skin
 
 And there was a booming above you ("And then went down to the ship, Set keel to breakers, forth on the godly sea").
 
@@ -45,3 +55,4 @@ Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the du
 [^2]: Nabokov's "I’m reasonably sure that we survive"
 [^3]: Nick Sturm
 [^4]: _On the Mesa: An Anthology of Bolinas Writing_ introduction
+[^5]: Tom Clark, 1970 letter to Clark Coolidge
