@@ -118,18 +118,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Cycles/Ashes to Ashes.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "e6069392523a2374",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "Book of Right-On/III. Have One On Me.md",
                 "mode": "source",
                 "source": false
@@ -197,7 +185,7 @@
             }
           }
         ],
-        "currentTab": 10
+        "currentTab": 9
       },
       {
         "id": "7bf88982266a803c",
@@ -270,7 +258,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "bolinas",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -287,7 +275,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -335,13 +324,15 @@
       "khoj:Khoj": false
     }
   },
-  "active": "e6069392523a2374",
+  "active": "35f516dee27110a9",
   "lastOpenFiles": [
+    "Book of Cycles/Ashes to Ashes.md",
+    "Book of Right-On/Z. Runoff & Notes.md",
+    "Book of Right-On/III. Have One On Me.md",
     "Stamps/The Pink Temple.md",
     "Stamps/The Invisibles.md",
     "Stamps/Hinge Top 40.md",
     "Stamps/Freewheelin Ellison.md",
-    "Book of Right-On/III. Have One On Me.md",
     "Book of Gardens/Walls.md",
     "Pseudojournos/Pseudojourno (Pearl Street).md",
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
@@ -362,9 +353,7 @@
     "Assets/TooManyBirds.jpeg",
     "Book of Right-On/II. Ys.md",
     "Book of Right-On/I. Kite Unspools.md",
-    "Book of Right-On/Z. Runoff & Notes.md",
     "Biographies/Clinton Ignatov.md",
-    "Meta.md",
     "Book of Right-On",
     "Biographies",
     "Book of Pearls",

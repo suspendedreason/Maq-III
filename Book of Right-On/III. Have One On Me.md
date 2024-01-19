@@ -14,6 +14,18 @@ So did Callahan complain of "too many birds," of too many words on a branching l
 
 ## Only Skin
 
+At the Bolinas Community Center, a blustering Bay Area January, did she looping, cycling sing "Blessing all the birds that died so I could live, be a woman, be a woman." Did she soliloquize all the blossoms broken from rain, the spiders washed down drains. Bolinas was one of the proper nouns she'd listed, in an interview, as a "love." It had managed stayed off maps for years, tearing down any highway sign that announced their offramp, an arcadian pull-off through a stand of cypress and eucalyptus. Just a few streets really—Elm, Maple, Cherry, Mesa, Wharf. Fern Grove. And two beaches, Brighton and Agate. It was part of a back-to-the-garden movement living, on the wetlands and Bolinas lagoon with its own miniature island, a haul-out hotspot for harbor seals and pups—all an hour's drive from the Haight and City Lights bookshop. A sort of half-secret beat-bohemian retreat filled with poets and artists—Robert Creeley and Ted Berrigan Bill Berkson, Alice Notley; Joe Brainard; Frances McDormand and Joel Coen and Harmony Korine; Annie Leibovitz. 
+
+> Bolinas retains legendary status in American poetry, an unincorporated community where in the early 1970s it was just as common to hear a Diane di Prima poem read at a school board meeting as it was to cross paths with Lewis MacAdams on his way to interview local sustainable farmers. Mixing avant-garde aesthetics with a communal ethos, the writers who settled in and visited Bolinas carved out a radical new home for the afterlives of the New American Poetry[^3]
+
+And there was a booming above you ("And then went down to the ship, Set keel to breakers, forth on the godly sea").
+
+Beached whales, sea-dwelling creatures washed up in the tides on that shore atween land and sea, slowly collapsing under their own weight. 
+
+The planes naked and blind like mole rats tunneling through the earth, the sky not something high and transcendent but something cthonic and low
+
+Shelled snails, fleshy bodies lacking hard protective cover, coming under dropped munitions.
+
 As a peasant gal was once concealed under Vincent's tall grass, so the firebreather lies beneath the clover, in cold clay forever.
 
 a toothless hound-dog choking on a feather.
@@ -29,3 +41,4 @@ Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the du
 
 [^1]: "Sawdust & Diamonds"
 [^2]: Nabokov's "I’m reasonably sure that we survive"
+[^3]: Nick Sturm
