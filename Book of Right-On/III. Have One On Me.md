@@ -13,3 +13,7 @@ So did Callahan complain of "too many birds," of too many words on a branching l
 ![[TooManyBirds.jpeg]]
 
 In "HOOM" she's extend the Dancing Bear metaphor with Lola Montez, ta da, doing her famous dance for you. Here to "Lighten up your pockets"—coins, like bear, but also calling back to the pregnant pockets of Only Skin.
+
+### HOOM
+
+"The general form for that song is supposed to be located at one moment in time inside the mind of [Lola Montez], which is alternating between a fever and a breaking of the fever... so someone who is kind of ill, and narrating in that way, alternating between lucidity and then a more kind of scattered, hallucinatory narration."

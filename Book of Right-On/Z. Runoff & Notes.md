@@ -10,7 +10,7 @@ Nevada (Spanish "snow-covered"). Sandy loam atop granite
 
 contrapuntal magic, shimmering percussive
 
-
+Her father specialized in cancers of the blood; her mother in internal organs.
 
 Moorcrest: Mary/Marie/Married
 

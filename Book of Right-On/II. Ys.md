@@ -36,7 +36,7 @@ Ursula shedding her body, transcendent, transhuman.
 
 *
 
-*MEM* tour: A Subaru outback under the Western sky all pinks and bushes a'blur. Bare torsos shaking tambourines trembling double-headed thumping masseuse sliding long the skin, just "working some stuff out" on a half-naked body. "S'okay? Some body hurt?" in a series of crashes. Yes, the question was now answered—the harp could fit in a hatchback, but only an Outback, and only with all the seats down. A Georgia Hello (only skin it's only sweat)
+*MEM* tour: A Subaru outback under the Western sky all pinks and bushes a'blur. The magical tour of 2004, Anohni declared it. Red wine and _Rumours'_ "Dreams" in a living room. Bare torsos shaking tambourines trembling double-headed thumping masseuse sliding long the skin, just "working some stuff out" on a half-naked body. "S'okay? Some body hurt?" in a series of crashes. Yes, the question was now answered—the harp could fit in a hatchback, but only an Outback, and only with all the seats down. A Georgia Hello (only skin it's only sweat)
 
 *
 
