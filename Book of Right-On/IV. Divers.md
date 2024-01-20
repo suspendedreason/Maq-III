@@ -153,6 +153,7 @@ Lucia: Some lines aimed at Joyce: “What happened to the man you were, / when y
 - 20,000 bodies buried; 20,000 protestors marching; Verne's sub plunges 20,000 leagues below the sea; 20,000 pounds deposited at Barings by Phileas Fogg, who circumnavigated the world, now a debt for lost wagers
 - printed headlines of Gutenberg's galaxy
 - "when I’m improvising music with someone and sitting and listening really carefully and playing off what they’re doing and they’re playing off what I’m doing; it starts feeling like an organism in some way." (wormhole to fit)
+- Roger Babson: Predicted Great Depression with physics equations. Fought gravity. Grandson drowned, Stephen Hawking submitted to the essay contest, in New Statesman she wanted to ban Stephen Hawking for life (did she know about Epstein?). “Gradually, I found that ‘old man Gravity’ is not only directly responsible for millions of deaths each year but also for millions of accidents. Broken hips and other broken bones, as well as numerous circulatory, intestinal, and other internal troubles, are directly due to the people's inability to counteract gravity at a critical moment.”
 
 ### Make Hay
 
