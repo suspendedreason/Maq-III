@@ -106,19 +106,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Stamps/Hinge Top 40.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "35f516dee27110a9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Right-On/Z. Runoff & Notes.md",
+                "file": "Book of Right-On/III. Have One On Me.md",
                 "mode": "source",
                 "source": false
               }
@@ -185,7 +173,7 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 8
       },
       {
         "id": "7bf88982266a803c",
@@ -205,18 +193,6 @@
             }
           },
           {
-            "id": "71998340c47b16ae",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Right-On/IV. Divers.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "5852d9fc63e145b2",
             "type": "leaf",
             "state": {
@@ -228,8 +204,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -296,7 +271,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Book of Right-On/III. Have One On Me.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -324,16 +299,17 @@
       "khoj:Khoj": false
     }
   },
-  "active": "71998340c47b16ae",
+  "active": "33724f9b3bf3eed8",
   "lastOpenFiles": [
+    "Stamps/Hinge Top 40.md",
     "Book of Right-On/Z. Runoff & Notes.md",
-    "Book of Right-On/III. Have One On Me.md",
+    "Book of Cycles/1. Intro.md",
     "Book of Right-On/IV. Divers.md",
+    "Book of Right-On/III. Have One On Me.md",
     "Book of Streams/2. Intro.md",
     "Book of Cycles/Ashes to Ashes.md",
     "Stamps/The Pink Temple.md",
     "Stamps/The Invisibles.md",
-    "Stamps/Hinge Top 40.md",
     "Stamps/Freewheelin Ellison.md",
     "Book of Gardens/Walls.md",
     "Pseudojournos/Pseudojourno (Pearl Street).md",
@@ -353,7 +329,6 @@
     "Assets/TooManyBirds.jpeg",
     "Book of Right-On/II. Ys.md",
     "Book of Right-On/I. Kite Unspools.md",
-    "Biographies/Clinton Ignatov.md",
     "Book of Right-On",
     "Biographies",
     "Book of Pearls",

@@ -36,6 +36,8 @@ Darrel DeVore had played at the community center, with his wind-wand, circular v
 
 https://bigbridge.org/bol-03.htm
 
+The props team for Return of the Jedi tuned in to the Radio Free Bolinas, a pirate station founded by local butcher Michael Rafferty, which broadcast across the Mesa until it was shut down by the FCC in December 1975. Rafferty had also founded the Bolinas Hearsay news, with poets Joanne Kygerand and Lewis MacAdams among the editorial team; Opstedal described the paper as a mix of social commentary and gossip, "an ongoing biography of the town" and "diary of community consciousness." As a tribute, Radio Free Bolinas stickers were placed on the Rebels' Gray Squadron helmets, showing up—the text still legible—in the final cut of film.
+
 #### Back to Only Skin
 
 And there was a booming above you ("And then went down to the ship, Set keel to breakers, forth on the godly sea").
