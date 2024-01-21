@@ -18,7 +18,7 @@ See her posture immortalized: in egg and oil alternately layered, the technique 
 
 > In the portrait, Newsom sits stiffly in an old oak chair, wearing a plain brown maiden’s dress, a broad leather belt, and a wreath of wheat and flowers in her loosely braided hair. She is framed by a horse skull, a blackbird, and more flowers, some of which—like the poppy in her hair and the morning glories surrounding her chair—are visionary plants. The color of the morning glories, which are somehow growing out of the floorboards, echoes the hues of the sky. The outside is within, they seem to say, just as the ordered, formal composition is fringed with wildness. But the symbolic heart of the painting lies in Newsom’s hands. Like the skull on the wall, the nicked sickle in her left hand is a memento mori, a reminder of death, its lunar shape echoed by the airplane contrail in the sky, another image of impermanence. In her right hand, she holds a framed and mounted specimen of the order Lepidoptera. At first I took the critter to be a butterfly, which made sense, if for no other reason than the fact that Newsom loves Nabokov. The butterfly also represents the transformative emergence from a death-like state, and is a traditional symbol of the soul (the Greek word psyche, or soul, also means butterfly). But after a round of late-night Google searching, I finally discovered that the thing is actually a moth—a Cosmia moth, to be exact, pinned and framed and protected, after a fashion, from the ravages of time.
 
-The Ys cover: A crow with a cherry in its beak. A forested mountain with a winding path ascending. A crown of wildflowers and wheat. A skull—what sort of skull? A bear's? A horse's? A black vase with poppies. Morning glories wrapping her wooden armchair, its arms swirling into wooden faces (perhaps of monkeys?). A scythe. A pinned moth in a wooden frame. A leather belt and gold buckle with a heart-shaped tip. A great red velvet curtain, drawn back with a cord.
+The Ys cover: A crow with a cherry in its beak. A forested mountain with a winding path ascending. A crown of wildflowers (poppies, cornflowers) and wheat. A skull—what sort of skull? A bear's? A horse's? A black vase with poppies. Morning glories wrapping her wooden armchair, its arms swirling into wooden faces (perhaps of monkeys?). A scythe. A pinned moth in a wooden frame. A leather belt and gold buckle with a heart-shaped tip. A great red velvet curtain, drawn back with a cord.
 
 True to birth country she became a miner of memory, language. Underground as soon she'd go undersea. Meteorites overhead streaking like gold veins lit up like Chinese lanterns tracing parabolic; like nite-kites half-flying half-falling.
 
@@ -51,6 +51,19 @@ Now she takes a numbing bath, soaking fingers hard and calloused from plucking. 
 *
 
 Was Ys also a reference to Y-chromosomes, to the shape of an unbroken wishbone, to French and Anglo homonyms "ease" and "wise"?
+
+## Sawdust & Diamonds
+
+murthering=mothering+murderous
+
+From the top of the flight
+Of the wide, white stairs
+Through the rest of my life
+Do you wait for me there?
+
+somewhere, with your pliers and glue, you make your first incision
+
+taxidermy of the bird echoed in the glass-struck brown bird of Only Skin
 
 ## Only Skin
 
@@ -105,6 +118,14 @@ The planes naked and blind like mole rats tunneling through the earth, the sky n
 Shelled snails, fleshy bodies lacking hard protective cover, coming under dropped munitions.
 
 As a peasant gal was once concealed under Vincent's tall grass, so the firebreather lies beneath the clover, in cold clay forever.
+
+Sex:
+And I watched how the water was kneading so neatly
+Gone treacly
+Nearly slowed to a stop in this heat;
+In a frenzy coiling flush along the mussels/muscles beneath
+Press on me
+We are restless things
 
 a toothless hound-dog choking on a feather.
 
