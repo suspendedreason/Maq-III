@@ -106,7 +106,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/II. Ys.md",
+                "file": "Pseudojournos/Pseudojourno (Flight).md",
                 "mode": "source",
                 "source": false
               }
@@ -233,7 +233,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "baby's breath",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -250,8 +250,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -271,7 +270,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/II. Ys.md",
+                "file": "Pseudojournos/Pseudojourno (Flight).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -299,11 +298,12 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "33724f9b3bf3eed8",
   "lastOpenFiles": [
+    "Book of Right-On/II. Ys.md",
+    "Pseudojournos/Pseudojourno (Flight).md",
     "Book of Right-On/Z. Runoff & Notes.md",
     "Book of Right-On/III. Have One On Me.md",
-    "Book of Right-On/II. Ys.md",
     "Stamps/Hinge Top 40.md",
     "Book of Cycles/1. Intro.md",
     "Book of Right-On/IV. Divers.md",
@@ -328,7 +328,6 @@
     "Book of Glass/Book of Glass.md",
     "Book of Games/Pseudojourno I (Ridgewood).md",
     "Assets/TooManyBirds.jpeg",
-    "Book of Right-On/I. Kite Unspools.md",
     "Book of Right-On",
     "Biographies",
     "Book of Pearls",
