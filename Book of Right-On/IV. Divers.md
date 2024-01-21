@@ -88,6 +88,8 @@ Lucia: Some lines aimed at Joyce: “What happened to the man you were, / when y
 
 # Sapokanikan
 
+https://ictnews.org/archive/scalping-in-america
+
 "An indelibly American song"[^3]; a "ragtimey encomium to the forces of remembrance, forgetting, accretion, concealment, amendment, erasure, distortion, canonization, obsolescence and immortality,"[^1] a flâneuse round the park, pathway tracings, new steps compacting dirt and dust a'layering, on the pavement's blank canvas, boundless and bare (wintry frozen, life's Gray December) beckoning the hand, the crayon-scribble, sleigh-ruts in the snow-covered Wisconsin Ice Sheet, which reveals millennia-young mammoth-flesh, consumed at Natural History banquet—the ice revealed not as tabula rasa but as palimpsest, erasure an approached and impossible asymptote.[^2]
 
 
