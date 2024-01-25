@@ -149,6 +149,18 @@
             }
           },
           {
+            "id": "67751e24d932c5d5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Games/Racing.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "ae622b6c075d35c8",
             "type": "leaf",
             "state": {
@@ -209,7 +221,7 @@
             }
           }
         ],
-        "currentTab": 11
+        "currentTab": 12
       },
       {
         "id": "7bf88982266a803c",
@@ -269,7 +281,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Anecdotes cannot say what time may do",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -306,7 +318,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/(Insert) Jenny Diver.md",
+                "file": "Book of Games/Racing.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -334,11 +346,12 @@
       "khoj:Khoj": false
     }
   },
-  "active": "79ba78185cefeba5",
+  "active": "84c0e3ed05beb94d",
   "lastOpenFiles": [
-    "Pseudojournos/Pseudojourno (Airport & Flight).md",
     "Book of Right-On/(Insert) Jenny Diver.md",
+    "Book of Games/Racing.md",
     "Book of Right-On/IV. Divers.md",
+    "Pseudojournos/Pseudojourno (Airport & Flight).md",
     "Book of Right-On/II. Ys.md",
     "Book of Right-On/(Insert) Lemurian Time War.md",
     "Book of Right-On/(Insert) Bill Callahan.md",
@@ -362,7 +375,6 @@
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
     "Pseudojournos/Pseudojourno (NYGSI).md",
     "Pseudojournos/Pseudojourno (Christmas in the City).md",
-    "Book of Streams/Flow philosophy.md",
     "Pasted image 20240115220027.png",
     "Assets/TooManyBirds.jpeg",
     "Book of Right-On",

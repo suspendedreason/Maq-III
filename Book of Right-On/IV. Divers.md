@@ -29,7 +29,7 @@ Like Whitman: “I find I incorporate gneiss, coal, long-threaded moss, fruits, 
 
 ### Anecdotes
 
-"But what is this sample proving? / Anecdotes cannot say what time may do"
+"But what is this sample proving? / Anecdotes cannot say what time may do"—that line delivered so that the final notes rise, rather than fall, the way the previous verse fell, so that we anticipate improperly. We listeners have sampled the song from a single verse and projected forward, but there is no perfect prediction; no induction nor deduction, only abduction.
 
 "Anecdotes can't tell..."; the bleed between divination and magic, prophecy and spell-casting, in that one word told; Cassandra an approached asymptote, her mute lack of consequence a horrible fantasy, an impossible freedom from the anxiety of influence. "If a tree falls in a forest..." (the forest hears). Some ripples, amplified by resonance, echo, can last a thousand years without absorption in the mainstream, the maelstrom, still reverberating; sound waves causing shifts in bodies of water.
 ### Pin-Light Bent
