@@ -125,6 +125,18 @@
             }
           },
           {
+            "id": "7b6dc4e197a87e7f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Big Now (Dystopian).md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "ae622b6c075d35c8",
             "type": "leaf",
             "state": {
@@ -185,7 +197,7 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 10
       },
       {
         "id": "7bf88982266a803c",
@@ -283,7 +295,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Big Now (Dystopian).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -311,8 +323,10 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "7b6dc4e197a87e7f",
   "lastOpenFiles": [
+    "Book of Right-On/IV. Divers.md",
+    "Big Now (Dystopian).md",
     "Pseudojourno (Detroit).md",
     "Pseudojournos/Pseudojourno (Flight).md",
     "Book of Right-On/II. Ys.md",
@@ -320,7 +334,6 @@
     "Book of Right-On/III. Have One On Me.md",
     "Stamps/Hinge Top 40.md",
     "Book of Cycles/1. Intro.md",
-    "Book of Right-On/IV. Divers.md",
     "Book of Streams/2. Intro.md",
     "Book of Cycles/Ashes to Ashes.md",
     "Stamps/The Pink Temple.md",
@@ -339,7 +352,6 @@
     "Book of Right-On/V. Moorcrest.md",
     "Pasted image 20240115220027.png",
     "Pseudojournos/The Columbia Years.md",
-    "Book of Glass/Book of Glass.md",
     "Assets/TooManyBirds.jpeg",
     "Book of Right-On",
     "Biographies",
