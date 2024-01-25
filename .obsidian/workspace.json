@@ -106,7 +106,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Flight).md",
+                "file": "Pseudojournos/Pseudojourno (Airport & Flight).md",
                 "mode": "source",
                 "source": false
               }
@@ -142,7 +142,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Pseudojournos/Pseudojourno (Airport & Flight).md",
                 "mode": "source",
                 "source": false
               }
@@ -306,7 +306,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Pseudojournos/Pseudojourno (Airport & Flight).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -336,6 +336,7 @@
   },
   "active": "79ba78185cefeba5",
   "lastOpenFiles": [
+    "Book of Right-On/IV. Divers.md",
     "Book of Right-On/II. Ys.md",
     "Book of Right-On/(Insert) Lemurian Time War.md",
     "Book of Right-On/(Insert) Bill Callahan.md",
@@ -345,10 +346,9 @@
     "Book of Glass/Big Now/Big Now (Utopian).md",
     "Book of Glass/Big Now/Big Now (Dystopian).md",
     "Book of Glass/Big Now",
-    "Book of Right-On/IV. Divers.md",
     "Book of Right-On/Z. Runoff & Notes.md",
     "Pseudojournos/Pseudojourno (Detroit).md",
-    "Pseudojournos/Pseudojourno (Flight).md",
+    "Pseudojournos/Pseudojourno (Airport & Flight).md",
     "Stamps/Hinge Top 40.md",
     "Book of Cycles/1. Intro.md",
     "Book of Streams/2. Intro.md",
