@@ -69,47 +69,8 @@ taxidermy of the bird echoed in the glass-struck brown bird of Only Skin
 
 Sawdust & Diamons was functionally complete by November 4th 2004, when she performed it at London's Institute of Contemporary Arts. “Only Skin” emerged as a set of fragments throughout 2005 and assembled in complete form by July 2005. (shoutout Alex Tsang)
 
-### Bill Callahan cross-influence
-
-Callahan's parents worked for the NSA together, his father as a language specialist and his mother as a code-breaker. His music has "been described as 'sparse,' 'Western Gothic,' and a 'listening puzzle'... [creating] the feeling that you're living within myth."[^12]
-
-Was there, during these years, a lasting exchange not just of DNA but of images, archetypes, symbols? Callahan’s “The Wheel,” released in 2007, spesks of churning cycles, wagon wheels like “an old mill stone.” His “A River Ain’t Too Much To Love,” recorded in the second year of their relationship, opens with a track named “Palimpsest,” the word like a missing key to Divers.[^9] On 1995's _Wild Love_, Bill had sung about the bathysphere, a two-man spherical deep-sea submersible now housed in front of the Brooklyn Aquarium; it had been built in 1929 and used in exploratory dives off Bermuda throughout the 30s by naturalist Beebe and engineer Barton. The track had the same motifs of sea as freedom, as lost home, whose reunion is prevented by authority which could later be found on "Colleen" and _Divers_. "When I was seven / I wanted to live in a bathysphere / Between coral / Silent eel / Silver swordfish... And if the water should cut my line / Set me free, I don't mind / I'll be the lost sailor, my home is the sea... My father said to me / 'But you can't swim' / And I've never dreamed of the sea again." Like Newsom's "Colleen," Callahan's Bathysphere track is about the land (which is associated with Callahan's parents, who he has described as distant, guarded, and career-oriented: "I didn’t ever feel like [my mother] was being honest or expressing her feelings my whole life") as censorious, closeted—Colleen, a selfie, is washed ashore and they clothe her, put shoes on her feet, teach her her prayers, put her in a corset, and she forgets her own name. Land as authoritative structure. And it ends with her returning to her home the sea. Which is also very Melville—the unmarked sea, free from all property lines and authorities except nature, unbounded, open
-
-And then there was “Rock Bottom Maker,” which centers around a diving metaphor (“I am a rock bottom riser / And I owe it all to you”), wedding symbols (I saw a gold ring / At the bottom of the river / Glinting at my foolish heart / So my foolish heart / Had to go diving / Diving, diving, diving / Into the murk”) and on which Newsom herself contributed keys.
-
-Was it convergent evolution and mutual attraction (“Birds of a feather flock together”) or a cross-pollination? On _Ys_ and _Have One on Me,_ recorded during and after their relationships, respectively, the mutual influence and imagistic dialogue is perhaps stronger. 
-
-For Callahan, horses are a central motif, like the eagle an image of freedom. On _Ys_, they retain that meaning, but as an object of critique: they get loose and get grass-sick, the overfed dead, sick on their freedom, a negative example.[^10] (Then Monkey convinces Bear to follow them out the gate, which ends in Bear dying.) Hay—foodstuff of the horse—in both the songwriters’ work is used to symbolize both endings and new beginnings: the Nativity-scene livestock stall, but also hay as dust, “That’ll last a day before it turns to hay”—including in the regenerative water+dust=clay sense? But also “Make hay while the sun still shines” proverb?
-
-[Bird motifs, city/country dialectic]
-
-Was the “bitter herb / that grows but one day a year” (“Only Skin”) the baby’s breath alluded to on Callahan’s 2011 _Apocalypse_?[^11] Did Newsom's 2010 "Baby Birch" allude to the same event? ("I wish we could take every path 'cause you know / I hated to close the door on you"[^13])
-
-Was it coincidence that after 15 years recording under the moniker Smog, Callahan switches in 2007 to releasing under his legal name?
-
-### Bolinas break
-
-At the Bolinas Community Center, a blustering Bay Area January, did she looping, cycling sing "Blessing all the birds that died so I could live, be a woman, be a woman." Did she soliloquize all the blossoms broken from rain, the spiders washed down drains. Bolinas was one of the proper nouns she'd listed, in an interview, as a "love." It had managed stayed off maps for years, tearing down any highway sign that announced their offramp, an arcadian pull-off through a stand of cypress, coyote brush, and eucalyptus. Just a few streets really—Elm, Maple, Cherry, Nymph, Mesa, Wharf, Fern Grove—lined with beach shacks, A-frames, Victorians, Western false-fronts, geodesic domes[^8], rusted VWs. And two beaches, Brighton and Agate. Tidepools of starfish and anemones below the Point. It was part of a back-to-the-garden movement living, on the wetlands and Bolinas lagoon with its own miniature island, a haul-out hotspot for harbor seals and pups—all an hour's drive from the Haight and City Lights bookshop. A sort of half-secret Black Mountain, New York School, West Coast zen-hybrid retreat filled with poets and artists (Bolinas was an "unpaved crossroads" for these schools, against a Western sky and the rhythms of the beach.)—Robert Creeley and Ted Berrigan Bill Berkson, Alice Notley ("so many poets it's hard to see the trees"[^5]); Joe Brainard; Frances McDormand and Joel Coen and Harmony Korine; Annie Leibovitz. Newsom'd play there several times over the years—not just at the community center but for the Quiet Quiet festivals hosted in the early 2000s at Smiley's Saloon,
-
-> Bolinas retains legendary status in American poetry, an unincorporated community where in the early 1970s it was just as common to hear a Diane di Prima poem read at a school board meeting as it was to cross paths with Lewis MacAdams on his way to interview local sustainable farmers. Mixing avant-garde aesthetics with a communal ethos, the writers who settled in and visited Bolinas carved out a radical new home for the afterlives of the New American Poetry[^3]
-
-> Actually the sign didn’t ‘’disappear’’, it was removed. This disappearing act was often attributed to the Bolinas Border Patrol, a shadowy ad hoc guerrilla organization which, depending on who you talk to, either does or doesn’t exist. Caltrans continued to replace the ‘’Bolinas 2 Miles’’ sign on a fairly regular basis into the 1980’s. The Bolinas Border Patrol dutifully removed the sign each time. Finally Caltrans just gave up.[^4]
-
-> Perched upon the southernmost tip of the Point Reyes Peninsula, with the Pacific Ocean to the west and Bolinas lagoon to the east, the town of Bolinas seems like an island, just offshore. One day it may be just that. Bolinas sits on the western side of the San Andreas Fault, the Pacific Plate, which is slowly pulling away from the continent. This geological fact is oddly in synch with the nature of the Bolinas citizenry who have worked so hard for so many years to keep the rest of the world at a distance.[^6]
-
-Gold Rush port city in the 19th century, lumber ferried across the lagoon into San Fran, until this bustling trade was ended by an accumulation of silt in the lagoon, making the waters too shallow to navigate. Starting in the 60s, the poetry scene had initially centered around publications like Coyote's Journal, or Tom Clark's editorship at Paris Review. Hal Chase, a Columbia friend of Kerouac's from Denver CO had lived there working as boat-builder and visionary.
-
-A typical day in 70s Bolinasian life: "wandering about the mesa, dropping acid, meeting people, listening to music, writing poetry, drinking wine and smoking grass."[^7]
-
-Up on the mesa, at Mary Coleman's old house, local legend holds that Isadora Duncan had danced
-
-Human relations seeming to take on a great sweeping drama, a scale and grandeur against the coastal bluffs
-
-Darrel DeVore had played at the community center, with his wind-wand, circular violin, and bamboo xylophone, a Universal Music synthesized from world cultures, "Aboriginal spirit," and modern technology, played by a Poet's Orchestra. The announcement poster alludes to a "summer trip to pan for gold"; a post-performance report by Tom Clark called it a sea of cacophony without any underlying structure.
-
-https://bigbridge.org/bol-03.htm
-
-The props team for Return of the Jedi tuned in to the Radio Free Bolinas, a pirate station founded by local butcher Michael Rafferty, which broadcast across the Mesa until it was shut down by the FCC in December 1975. Rafferty had also founded the Bolinas Hearsay news, with poets Joanne Kygerand and Lewis MacAdams among the editorial team; Opstedal described the paper as a mix of social commentary and gossip, "an ongoing biography of the town" and "diary of community consciousness." As a tribute, Radio Free Bolinas stickers were placed on the Rebels' Gray Squadron helmets, showing up—the text still legible—in the final cut of film.
+- "You call upon the dusk of the / Musk of a squid: / Shot full of ink, until you sink into your crib"
+	- a squidself, ink produced by the body and written on the world
 
 #### Back to Only Skin
 

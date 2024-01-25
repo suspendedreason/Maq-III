@@ -48,7 +48,7 @@ She was the diver, searching for pearls, always submerged, punctured by fresh-ai
 
 To dive, to die and roll the die, a dire fate gainst diorama.
 
-
+“one continuous present tense” so ancient history is current-borne, so Fall eternally recurs and reason infinitely regresses
 
 Twinning, gender, the boundary (“cross the border of my heart”) between men and women, ocean and shore. These some of the themes of the new record, whose harps plunge and surface (_Dalloway_), seeming to fall and rise and yet stay in the same place, like a Shepard scale. 
 
@@ -108,6 +108,7 @@ In Paul's video she sits on a bench in front of Alexander Lyman Holley's bronze 
 - the colossus wreck
 - A pentimento, penance
 - (A flock of sheep, raised and slaughtered and skinned for a single book.)
+	- "And the first till last alshemist wrote over every square inch of the only foolscap available, his own body, till by its corrosive sublimation one continuous present tense integument slowly unfolded all marryvoising moodmoulded cyclewheeling history."
 - The muse in tatters, the Sapphic fragments patiently "restored"
 - a milk or lemon juice wash, the new text layered at a right angle perpendicular
 	- "What Sappho conceived on one occasion on Mitylene is gone beyond reconstitution; the sole proof that she ever conceived it is a scrap from a parchment copy made thirteen centuries later; on an upper left-hand corner learning assisted by chemicals makes out a few letters."[^7]
@@ -157,6 +158,17 @@ In Paul's video she sits on a bench in front of Alexander Lyman Holley's bronze 
 - printed headlines of Gutenberg's galaxy
 - "when I’m improvising music with someone and sitting and listening really carefully and playing off what they’re doing and they’re playing off what I’m doing; it starts feeling like an organism in some way." (wormhole to fit)
 - Roger Babson: Predicted Great Depression with physics equations. Fought gravity. Grandson drowned, Stephen Hawking submitted to the essay contest, in New Statesman she wanted to ban Stephen Hawking for life (did she know about Epstein?). “Gradually, I found that ‘old man Gravity’ is not only directly responsible for millions of deaths each year but also for millions of accidents. Broken hips and other broken bones, as well as numerous circulatory, intestinal, and other internal troubles, are directly due to the people's inability to counteract gravity at a critical moment.”
+
+### The Things I Say
+
+Lucia Joyce in Paris, France (as opposed to Paris, Texas...)
+
+### Same Old Man
+
+Our nature does not change by will
+In the winter, 'round the ruined mill
+The creek is lying, flat and still
+It is water, though it's frozen
 
 ### Make Hay
 

@@ -130,7 +130,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Big Now (Dystopian).md",
+                "file": "Book of Right-On/II. Ys.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "79ba78185cefeba5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Right-On/IV. Divers.md",
                 "mode": "source",
                 "source": false
               }
@@ -197,7 +209,7 @@
             }
           }
         ],
-        "currentTab": 10
+        "currentTab": 11
       },
       {
         "id": "7bf88982266a803c",
@@ -257,7 +269,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "laurie anderson",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -274,8 +286,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -295,7 +306,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Big Now (Dystopian).md",
+                "file": "Book of Right-On/IV. Divers.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -323,15 +334,21 @@
       "khoj:Khoj": false
     }
   },
-  "active": "7b6dc4e197a87e7f",
+  "active": "79ba78185cefeba5",
   "lastOpenFiles": [
-    "Book of Right-On/IV. Divers.md",
-    "Big Now (Dystopian).md",
-    "Pseudojourno (Detroit).md",
-    "Pseudojournos/Pseudojourno (Flight).md",
     "Book of Right-On/II. Ys.md",
-    "Book of Right-On/Z. Runoff & Notes.md",
+    "Book of Right-On/(Insert) Lemurian Time War.md",
+    "Book of Right-On/(Insert) Bill Callahan.md",
+    "Book of Right-On/(Insert) Bolinas.md",
+    "Book of Right-On/I. Kite Unspools.md",
     "Book of Right-On/III. Have One On Me.md",
+    "Book of Glass/Big Now/Big Now (Utopian).md",
+    "Book of Glass/Big Now/Big Now (Dystopian).md",
+    "Book of Glass/Big Now",
+    "Book of Right-On/IV. Divers.md",
+    "Book of Right-On/Z. Runoff & Notes.md",
+    "Pseudojournos/Pseudojourno (Detroit).md",
+    "Pseudojournos/Pseudojourno (Flight).md",
     "Stamps/Hinge Top 40.md",
     "Book of Cycles/1. Intro.md",
     "Book of Streams/2. Intro.md",
@@ -346,12 +363,7 @@
     "Pseudojournos/Pseudojourno (Christmas in the City).md",
     "Book of Streams/Flow philosophy.md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
-    "Book of Provinces/Madison Pseudojournal.md",
-    "Book of Gardens/Hybrids.md",
-    "Book of Divination/1939 World's Fair.md",
-    "Book of Right-On/V. Moorcrest.md",
     "Pasted image 20240115220027.png",
-    "Pseudojournos/The Columbia Years.md",
     "Assets/TooManyBirds.jpeg",
     "Book of Right-On",
     "Biographies",
