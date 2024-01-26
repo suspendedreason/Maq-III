@@ -8,10 +8,11 @@ poiesis of loss
 
 _En promenade_ across West Village tobacco fields. A brief crack of light between two symmetric eternities of darkness. A slim margin between sea and sky and the land at shore. Winter had come to the Noreast. Icarus, we must remember, was first trapped in a tower (an Oedipa Maas, in a glass city).
 
+She'd sung of divers before, but always glancingly: "I dreamed you were skipping little stones across the surface of the water  / Frowning at the angle where they were lost, and slipped under forever / In a mud-cloud, mica-spangled, like the sky'd been breathing on a mirror"
+
 On the pavement-covered scrapyards she'd become “a mistress of structure and time" (Nico Muhly)
 
-the album art a photograph of of sky-dyes suspended in an aquarium tank[^5 ]
-(The artist encountered walking around New York)
+the album art a photograph of of sky-dyes suspended in an aquarium tank[^5 ] (The artist encountered flaneuring round New Yark), blue green orange yellow scarlet billows spreading
 
 There are cycles to this thing. A mighty sun; a rosy-fingered moon; a golden-sandalled dawn. “A cave, a grave, a day: arise, ascend.” Brother Lazarus entombed is raised; the mother is the daughter of the mother. "The first aorist of the verb *to raise*"—or was it _springtime_? How did we get here? Milk-Eyed Mender Newsom's short-story Dubliners; Ys a 5-chaptered Portrait; Have One an 18-chapter trilogy; Divers a ring composition a la Wake.
 
