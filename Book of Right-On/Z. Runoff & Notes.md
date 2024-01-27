@@ -1,4 +1,5 @@
 
+https://en.wikipedia.org/wiki/Chiastic_structure
 
 https://medium.com/@hexagn/the-text-will-not-yield-6872a6894ab3
 
