@@ -1,8 +1,10 @@
 *Los Angeles, 2019. The light of the fires and the headbeams of the shuttles and the illuminations of the skyscrapers against the darkness of night, all participate in the same light. Moving pixels of propaganda entice you to adventure on the off-world colonies, a new life, a chance to start over. This world is a world of subcreations and servitude. The police audit whether you adequately perform empathy.[^1] 
 
-"Relinquish your earth suit; we're dematerializing."[^2]
+"Relinquish your earth suit; we're dematerializing."[^2] 
 
 *As a mode of consciousness, self-reflexivity, self-analysis, and self-narrativization is infectious, and comes to crowd out more silent forms of being. We fall into, and are synchronized into, a way of thinking by proximate frames.*
+
+Death-drives & life-worlds of the post-agrarian elites.
 
 People writing songs, painting digital pictures, pretending for TikTok audiences that it was written by an AI trained on Taylor Swift or Vincent van Gogh to increase engagement.  
   
