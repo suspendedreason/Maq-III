@@ -142,19 +142,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/(Insert) Jenny Diver.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "67751e24d932c5d5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Glass/Big Now/Big Now (Utopian).md",
+                "file": "Book of Glass/Big Now/Big Now (Pandemic Journal).md",
                 "mode": "source",
                 "source": false
               }
@@ -166,7 +154,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Glass/Big Now/Big Now (Intro).md",
+                "file": "Book of Glass/Big Now/(Insert) I, Pencil.md",
                 "mode": "source",
                 "source": false
               }
@@ -233,7 +221,7 @@
             }
           }
         ],
-        "currentTab": 13
+        "currentTab": 11
       },
       {
         "id": "7bf88982266a803c",
@@ -253,6 +241,18 @@
             }
           },
           {
+            "id": "cbce753da60a726e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Big Now (Le'Sleaze).md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "5852d9fc63e145b2",
             "type": "leaf",
             "state": {
@@ -264,7 +264,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -293,7 +294,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Anecdotes cannot say what time may do",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -330,7 +331,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Glass/Big Now/Big Now (Intro).md",
+                "file": "Book of Glass/Big Now/Big Now (Pandemic Journal).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -358,15 +359,20 @@
       "khoj:Khoj": false
     }
   },
-  "active": "75f75446a543692a",
+  "active": "79ba78185cefeba5",
   "lastOpenFiles": [
-    "Book of Glass/Big Now/Big Now (Dystopian).md",
     "Book of Glass/Big Now/Big Now (Intro).md",
-    "Book of Glass/Big Now/Big Now (Utopian).md",
+    "Book of Glass/Big Now/Big Now (Pandemic Journal).md",
+    "Book of Glass/Big Now/Big Now (Dystopia).md",
+    "Book of Glass/Big Now/Big Now (Medievalism).md",
+    "Book of Glass/Big Now/Big Now (State of Literature).md",
+    "Book of Right-On/(Insert) Jenny Diver.md",
+    "Big Now (Le'Sleaze).md",
     "Book of Right-On/Z. Runoff & Notes.md",
+    "Book of Glass/Big Now/(Insert) I, Pencil.md",
+    "Book of Glass/Big Now/Big Now (Utopian).md",
     "Book of Right-On/IV. Divers.md",
     "Book of Games/Racing.md",
-    "Book of Right-On/(Insert) Jenny Diver.md",
     "Pseudojournos/Pseudojourno (Airport & Flight).md",
     "Book of Right-On/II. Ys.md",
     "Book of Right-On/(Insert) Lemurian Time War.md",
@@ -382,11 +388,6 @@
     "Book of Cycles/Ashes to Ashes.md",
     "Stamps/The Pink Temple.md",
     "Stamps/The Invisibles.md",
-    "Stamps/Freewheelin Ellison.md",
-    "Book of Gardens/Walls.md",
-    "Pseudojournos/Pseudojourno (Pearl Street).md",
-    "Pseudojournos/Pseudojourno II (Groenwijck).md",
-    "Pseudojournos/Pseudojourno (NYGSI).md",
     "Pasted image 20240115220027.png",
     "Assets/TooManyBirds.jpeg",
     "Book of Right-On",
