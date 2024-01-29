@@ -4,8 +4,7 @@ _For liberties taken, my apologies to Messrs. Kenner, Pound, M. Hicks, C. Law, E
 
 "...A dawn, unmarked, undone, undarked, a god... White star, white ship, Nightjar, transmit, transending the first scouts over. Back from the place beyond the dawn..."
 
-poiesis of loss
-kids wiht tags round they necks, that parents'd index they bodies with if bombed, families out with they kids on the lawns wiht the radios on, listenin to dodgers pla
+Poiesis of loss, sorta midcentury mournin; kids wiht tags round they necks, that parents'd index they bodies with if bombed, families out on the lawns in sittin chays with they kids, radios on, listenin ta dodgers playin ball. 
 
 _En promenade_ across West Village tobacco fields. A brief crack of light between two symmetric eternities of darkness. A slim margin between sea and sky and the land at shore. Winter had come to the Noreast. Icarus, we must remember, was first trapped in a tower (an Oedipa Maas, in a glass city).
 
