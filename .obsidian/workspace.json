@@ -142,7 +142,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Inwood Hill Park).md",
+                "file": "Book of Cycles/Vico, to Dansereau.md",
                 "mode": "source",
                 "source": false
               }
@@ -294,7 +294,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "daedalus",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -311,7 +311,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -331,7 +332,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Inwood Hill Park).md",
+                "file": "Book of Cycles/Vico, to Dansereau.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -361,8 +362,8 @@
   },
   "active": "79ba78185cefeba5",
   "lastOpenFiles": [
-    "Book of Right-On/IV. Divers.md",
     "Pseudojournos/Pseudojourno (Inwood Hill Park).md",
+    "Book of Right-On/IV. Divers.md",
     "Book of Glass/Big Now/Big Now (Pandemic Journal).md",
     "Book of Glass/Big Now/Big Now (Intro).md",
     "Book of Glass/Big Now/Big Now (Dystopia).md",
