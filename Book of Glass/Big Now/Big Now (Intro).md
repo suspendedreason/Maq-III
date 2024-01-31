@@ -22,7 +22,11 @@ Millennia of longing not giving itself up easy. Limey lassies take the limelite 
 
 A popular parable: jumping fleas placed in a jar, the lid sealed a week, the fleas adjusting the height of their hopping; then the lid removed, and hop-height staying equal all their lifetimes, and passed to the kiddie fleas too. Body keeps the score, poets praising epigenes, baring skinny wrist scars, examining bias.
 
+The process of domestication: Weakened or reduced adrenal glands are selected, as they contribute to lessened stress and by extension, aggression. Snouts shorten, cartilage weakens, ears flop, teeth shrink, sexual dimorphism reduces. Pairbonding and agreeability, cognitive plasticity, playfulness increase. Neoteny: the domesticated adult mammal comes to resemble more and more its juvenile state in stasis. And what's true of dogs is true of men, having domesticated themselves.
+
 The designers' office takes in pups slid from service days of yore, become support-givers for the yoga pants'd lonely. The engineering office becomes a t-shirted RPG, the org accumulating "lore" and "lexicon," adopting Tolkienesque fantasy elements, building a story of self from symbol and totem, from hagiography and reliquary, from origin myths and memes.
+
+If an ecosystem is a balanced game, then man has found a degenerate strategy. 
 
 A robo-dog does dance moves a the African Artificial Intelligence Expo in Johannesburg, to a band on marimba, maraca, and hand drums. Dance of the algorithm; a Yawanawá Amazonian priestess purifies an economic panel on climate change, a pagan forest rite for the suit-and-tie armchair types; short blasts of wind (rapé?) on their foreheads, "what spirit governs Davos?" In the tall grasses of Xilingol, Mongolian horse games swap sheep anklebones and Starbuck polythenes in plush brocaded caps and brilliant silken deels.
 
