@@ -306,7 +306,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "subway",
+                "query": "flatbush",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -323,7 +323,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -371,7 +372,7 @@
       "khoj:Khoj": false
     }
   },
-  "active": "60fa87319421a860",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
     "Book of Glass/Big Now/Big Now (Dystopia).md",
     "Big Now (Fashion).md",
