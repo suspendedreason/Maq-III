@@ -1,3 +1,10 @@
+---
+tags:
+  - correspondence
+  - james-joyce
+  - vico
+  - columbia
+---
 Suspended Reason <@suspendedreason@gmail.com>
 Wed, Oct 25, 1:41 PM
 to coreyd

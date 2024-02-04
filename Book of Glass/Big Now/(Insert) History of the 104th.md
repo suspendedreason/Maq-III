@@ -4,6 +4,7 @@ Book candidates:
   - Glass
 Related entries:
   - "[[(Insert) Shuttering of Daraku Rome Laboratory]]"
+  - "[[(Insert) House of Yes]]"
 ---
 [12:48 PM] MCDR Sinker CT-0600:
 
