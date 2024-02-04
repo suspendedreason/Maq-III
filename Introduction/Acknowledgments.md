@@ -1,0 +1,15 @@
+Alec Griffith, for Runescape and Beatles CDs and so many hours. Michael D’Acri for Rachmaninoff and growth through opposition. Keiran Hansen, for “Car Talk,” and Nico MacDougall for band.
+
+Susan Fassiotto, for keeping an eye out. Will Wittman—for Steinbeck’s “The Snake”; Mark Bindner—for the Bible and Gilgamesh and the bells at the Mission; Eldra Avery—for Emerson’s “Self-Reliance,” and the 40-minute in-class essay; James Bruce—for Dubus’s “On Charon’s Wharf” and Hoagland’s “Color of the Sky.” Zach Roberts for Randolph Bourne, and Ellison’s freewheelin man. Valerio Amoretti for Random Cloud and a defense of reader-response. Jenny Davidson for _Emma_ and _Clueless_ and Andrew Marvell. Edward Mendelson who taught Woolf to the pupil-dilated.
+
+Sarah Perry, who some have called the greatest living philosopher. Gabriel Duquette, for caring enough to argue. Adam & Allison Strandberg, for Annie Baker and Lion’s Club waltzes. Kevin Simler who Zooming mentored. Jennifer Rodriguez-Mueller, for being a node and not a gate. Allison Jonjak, for fief & field & friendship & open skies.
+
+Thomas Rutten, lost summer-brother and steelman of SoCal. Samantha Williger, for OBX and advocating our era’s artforms. Canada Choate, for being an older sister to a nowhere, & despite all difference. Adina Glickstein for her friendship and revelation of character. Paul Banks for aristocratic tutelage and tennis.
+
+Ari Holzman, cofounder and dreamer, for ACiC and Game A support. Jake Naviasky, for Karen Horney and REBUS and Fristonian astrology. Hazard Spence, for his irreverent and free morality. Neil Fitzgerald, for _Philosophical Investigations_ but more importantly, character & characters. Stephen Holzman, for McLuhan and Nguyen. Christopher Goes, for Berlin spliffs and Heideggerian feedback. Collin Lysford, rhizome sidekick and clear mind and developer of a new information theory. Frances Kafka for Feyerabend and postrat inquiries. Gianni de Falco, mensch and gambler and hawkeyed strategist. Cristobal Sciutto, for Midtown Manhattan and the Amazon. Galen Cuth, for showing me the continent. Ulkar Aghayeva, for her music and her living room’s.
+
+Titans of the Midwest: Ian “Mvuent Aloysius”—who returned serves with gusto and skill, and helped worldbuild—and Wes “Linebaugh” Thurman for the Garfield Park Conservatory (the beginning of an obsession). Luke Heronbone, for natural-world metaphors and initiation into banter. Version the Archivist, IdleRich for Lisbon, and continental megamind Spencer Saar “Clinamenic” Cavanaugh for reports from the Embassy.
+
+Peli Grietzer, for _Amerikkkka_. Mycelium Mage for catsitting. Jake Orthwein, for psychedelic Buddhism. Miguel Gallego, one of the greatest artists I know, who turned me onto new sensibilities (sophistipop). Bodega Ben, for _Our Brand Could Be Your Life_. Jeffrey Weinstein, for his wisdom, and his feet in many worlds. Brianna di Monda, for her herbal cigarettes and taking of chances.
+
+For Graye Wizard Caliban for more than words can express. And Anteros, for always being game & grounding.

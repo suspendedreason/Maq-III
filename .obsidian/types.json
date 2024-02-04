@@ -3,6 +3,7 @@
     "aliases": "aliases",
     "cssclasses": "multitext",
     "tags": "tags",
-    "Related entries": "multitext"
+    "Related entries": "multitext",
+    "Book candidates": "multitext"
   }
 }
