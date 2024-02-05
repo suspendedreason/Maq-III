@@ -154,7 +154,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Reggio Transcript.md",
+                "file": "Book of Glass/Book of Glass.md",
                 "mode": "source",
                 "source": false
               }
@@ -338,7 +338,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "deviation",
+                "query": "goffman",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -376,7 +376,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/Reggio Transcript.md",
+                "file": "Book of Glass/Book of Glass.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -404,9 +404,10 @@
       "khoj:Khoj": false
     }
   },
-  "active": "60fa87319421a860",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
     "Book of Cycles/1. Intro.md",
+    "Pseudojournos/Reggio Transcript.md",
     "Book of Glass/Big Now/Big Now (Intro).md",
     "Book of Divination/Magic.md",
     "Book of Divination/Intro.md",
@@ -429,7 +430,6 @@
     "Book of Glass/Big Now/Big Now (Everyday Bathroom Products).md",
     "Pseudojournos/Pseudojourno - Ragafest.md",
     "Book of Right-On/(Insert) Jenny Diver.md",
-    "Pseudojournos/Reggio Transcript.md",
     "Introduction/Acknowledgments.md",
     "Book of Right-On/V. Moorcrest.md",
     "Introduction",
