@@ -154,7 +154,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Pseudojournos/Pseudojourno II (Groenwijck).md",
                 "mode": "source",
                 "source": false
               }
@@ -338,7 +338,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "stoned immaculate",
+                "query": "shower",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -355,7 +355,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -375,7 +376,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Pseudojournos/Pseudojourno II (Groenwijck).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -403,8 +404,9 @@
       "khoj:Khoj": false
     }
   },
-  "active": "60fa87319421a860",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
+    "Book of Right-On/IV. Divers.md",
     "Sundry Stamps/James Cameron, LSD Trip.md",
     "Book of Streams/Twitter Stream.md",
     "Book of Cycles/Vico, to Dansereau.md",
@@ -418,7 +420,6 @@
     "Pseudojournos/Ditmas Halloween.md",
     "Book of Glass/Big Now/Big Now (Everyday Bathroom Products).md",
     "Pseudojournos/Pseudojourno - Ragafest.md",
-    "Book of Right-On/IV. Divers.md",
     "Book of Right-On/(Insert) Jenny Diver.md",
     "Pseudojournos/Reggio Transcript.md",
     "Book of Glass/Book of Glass.md",
