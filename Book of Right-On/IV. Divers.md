@@ -10,6 +10,8 @@ _En promenade_ across West Village tobacco fields. A brief crack of light betwee
 
 She'd sung of divers before, but always glancingly: "I dreamed you were skipping little stones across the surface of the water  / Frowning at the angle where they were lost, and slipped under forever / In a mud-cloud, mica-spangled, like the sky'd been breathing on a mirror"
 
+Her personal "aesthetic," her "vibe" had always been medieval, mythological, connected to nature & pastoral without the idealization of nostalgia—but now it felt modern too, myth bridging scientifiction. (As if she were a time traveler, or outside of time; as if she were a Swintonian vamp-thru-the0ages, leveling up, bridging time through perdurance.)
+
 On the pavement-covered scrapyards she'd become “a mistress of structure and time" (Nico Muhly)
 
 the album art a photograph of of sky-dyes suspended in an aquarium tank[^5 ] (The artist encountered flaneuring round New Yark), blue green orange yellow scarlet billows spreading

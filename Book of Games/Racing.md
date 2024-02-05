@@ -1,18 +1,14 @@
+Racing begins informal—just kids messing around on bikes, swimming pier to pier—and only becomes professionalized, institutionalized, streamed and spectated and fully mediated.
+
 Half of the job is tuning the gear, keeping the horses healthy. At elite levels, specialization sets in, and the jockey is no longer a mechanic. Before that point, he’s always both. And among real pros, there is always expertise in both—the perfectionist supervision of work. He tests the finished product, which is only ever a first draft: gives feedback, the engine hums wrong; the whinny and nicker sound stressed; the seat is too high; the wheels are too slick. 
 
 Grease and oil keep the cogs and teeth running smooth, prevents sticking, minimizes friction. Racing is always about reducing friction: wind, water, bone on bone, metal on metal. Legs and arms are shaved. Caps and compression fabrics to keep a haired body tucked in. Aerodynamic aluminum bodies. Everywhere friction reduced—except on the mechanism that propels you, that pulls you along—wheel, foot, propeller. That part needs traction, needs to grip.
 
 There are a spate of diagnostic tests, administered by competitors and their teams: blood pressure, heart rate, revved engine, a finger feeling the inflation of the inner-tube. Legs palpated and flexed; trots scrutinized. And there are a spate of anti-cheating tests, administered by neutral referees: blood tests, urine tests, total carbon dioxide content, engines scrutinized, weights measured, fabrics examined.
 
-There is the exchange of gossip within teams, concerning rivals. How have they done in recent races? What equipment are they sporting? What have they said to the press? Boasts are used as motivational materials. 
+A final meal is taken. Often these meals take on the quality of ritual or superstitious sacrament. Carbohydrates are loaded like gasoline. A final fueling of body and machine. There is the exchange of gossip within teams, concerning rivals. How have they done in recent races? What equipment are they sporting? What have they said to the press? Boasts are used as motivational materials. Tactical conferences are held. The race course is scrutinized. A tentative rhythm, a narrative premonition, is sketched. Will they break away early, try to keep the lead? Will they draft, conserving energy for a final push?
 
-Tactical conferences are held. The race course is scrutinized. A tentative rhythm, a narrative premonition, is sketched. Will they break away early, try to keep the lead? Will they draft, conserving energy for a final push?
-
-A final meal is taken. Often these meals take on the quality of ritual or superstitious sacrament. Carbohydrates are loaded like gasoline. A final fueling of body and machine.
-
-Then the warm-up. Cold bodies, engines, oil, and gears make for poor performance. Muscles are stretched. Internal temperature is raised through light exercise. Long-trotting and loping works up to a few full-speed bursts.
-
-Equipment is fiddled with until the last minute, partly practical, partly an outlet for nerves. 
+Then the warm-up. Cold bodies, engines, oil, and gears make for poor performance. Muscles are stretched. Internal temperature is raised through light exercise. Long-trotting and loping works up to a few full-speed bursts. Equipment is fiddled with until the last minute, partly practical, partly an outlet for nerves. 
 
 A crowd gathers along the course but concentrates at its start and finish, watching racers off and waiting for the racers to arrive. If there are particularly difficult sections to the course, allies—friends, families, teammates, lovers—may position themselves there, to provide morale as their favorite passes. Commentators broadcast the narrative of the event, both to assembled spectators and the distributed masses who tune in by radio and television. Some spectators become financially invested, placing bets from sports bars or stadium seats; indeed for some spectators, betting is the primary appeal of spectatorship.
 

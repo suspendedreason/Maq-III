@@ -37,7 +37,21 @@ After the Exhibition, the Palace was relocated, seventeen men losing their lives
 
 "Multi-national colossus"—the Octopus, they called United Fruit.[^7] It was United Fruit's Santa Marta massacre—right at the peak of the banana craze—that inspired Márquez to write the tragedy into literature. He called the fictionalized scene of the crime a "city of mirrors (or mirages)," the company's rule maintained through "a huge confidence trick as practised by a collection of chancers and charlatans, philanthropists and fakirs." Back in the states (between mahjong games) they were donning the tutti-frutti hats popularized by Carmen Miranda,[^4] "in love with the trance of her dances"; were singing along to Silver & Cohn's "Yes! We Have No Bananas," Al Jolson in blackface. ("Bananas" was taken by songwriters and commentators as a marker of American decline, a moral and aesthetic degeneration. And musicologist Sigmund Spaeth would claim that the hit's virality came from its frankenhybrid assembly of existing melodies: Handel's Hallelujah chorus, Scottish folk tune "My Bonnie Lies Over the Ocean," and 1843's Bohemian Girl operetta "I Dreamt I Dwelt in Marble Halls").
 
+*
+
 But perhaps the fruit had first entered consciousness in the glass and steel hothouse of the Centennial Exhibition's horticultural hall. The Centennial, like the Columbian Exposition, was a precursor to the coming [[1939 World's Fair|World's Fairs]]; one young visitor, Frederick Upham Adams, described the "scrubby banana tree" displayed in that hall as "the most romantic of all the innumerable things I had seen in any of the (Centennial's) vast buildings"; a guard was positioned in front of the tree to prevent crowds from picking its fingers from its hands
+
+Boston writer and inventor Frederick Upham Adams—who despite his anti-trust views came to bad conclusions on the basis of bad information, and romanticized United Fruit with his 1914 Garden City pub "Conquest of the Tropics”—visited the Hall, with an idea of tCentral America as a land of  “fortunate natives who had nothing to do but roam flowery glades and live on them” (Chapman).
+
+Great Centennial Exhibition of 1876: “The American invents as the Greeks sculpted and the Italians painted,” wrote London’s Times.
+
+In June, Little Big Horn massacre news came from South Dakota Territory
+
+The glass and steel and tiled arcades of the Moorish Horticultural Hall, inspired by the Great Exhibition's Crystal Palace, overlooking Fountain Avenue, full of tropical plants from the Americas until its wrecking by 1954's Hurricane Hazel, the same year as Guatemala's coup d'etat against Jacobo Árbenz.
+
+Demolition: https://blog.phillyhistory.org/index.php/2017/11/the-demise-and-demolition-of-horticultural-hall/
+
+*
 
 The Captains of Industry were also, at this time, suspected of smoke-and-mirror tricks. Were they true Paters, or mere manipulators of image?[^6] With income inequality high, and the Western frontier beginning to close, the Southern continent began gaining awareness in national consciousness.
 
@@ -61,6 +75,38 @@ Now the Cavendish, too, is threatened—its spread temporarily contained, but in
 - "With phallic symbolism in mind, manuals on etiquette at the turn of the nineteenth and twentieth centuries taught well-bred American ladies the correct way to eat bananas."
 - East Germans constructed altars and shrines for their bananas, a symbol of Western capital's incredible supply chains; when the wall fell they marched through its ruins singing "Take me to Banana Land."
 - Big Mike was the epitome of generic fit, lowering its ceiling in order to raise its floor, preferring lack of controversy over the pinnacles of aesthetic experience. "It was not too big or too small, too yellow, or too sweet. In fact, it was a little bland. After a while no one really knew any different, incapable as they were of remembering any other kind."
+
+*
+
+Chapman: “Sigatoka is named after a verdant valley in Fiji, where it was first identified”; it is “a spore that sweeps in on the wind and rain.”
+
+So did Minor Keith—Green Pope in the making, a one-day jungle colossus and “uncrowned king of Central America, but now just “apple-headed little man with the eyes of a fanatic”—steam to Crescent City, recruiting from flophouses and city jails, pulling Graybacks ‘n Johnny Rebs down South for a taste of their own medicine, malaria and yellow fever taking four thousand lives in the building of that first Costa Rican railroad. Eventually the jailbirds wised up, declining future invitations down south (preferring concrete and steel to palm fronds)—but the Costa Rican government was in no better position, offering more land and control. Keith married into Costa Rican royalty, Cristina Castro Fernández, “whose father was twice president of Costa Rica and whose mother had designed the national flag” (Chapman). 
+
+(Several decades before, William Walker’d gone and declared himself King of Nicaragua, but the support of the US Gov was no match for Cornelius Vanderbilt, newly PO’d at Walker’s collaborations with Morgan to undermine his business... Walker would end up against a wall, facing a firing squad.)
+
+Keith merged his holding with Andrew Preston’s Boston Fruit Company into the new United Fruit, controlling land in six countries from the old pirate haunts of Mosquito Coast, to Santo Domingo, “in whose cathedral Drake slung his hammock while his men sacked the city in 1587.” Seventy-five percent of the market had they cornered, by the thirties owning land the size of Connecticut, an “un-starred state on the US flag” (Chapman). Keith took an active role in Central America, “rarely happier than when alone in the tropical forest”; the social-striving Preston stayed in Boston, trying to work his way into the Old Money Brahmins’ Codfish Aristocracy, many of them merchants and importers (some ex-slavers). Revolutionary War vet Samuel Shaw had led America's first commercial contacts with _Empress Of China_, shuttling ginseng to Guanghzou & bringing back gunpowder 
+
+Building and taking control of Central American railroads became Minor’s calling card, a way of controlling and setting rates on the main through-stream of the country’s trade. Laying these lines required clearing the jungles:
+
+> Jungle clearance work was the hardest and most likely to cause discontent among the workforce. The risks from snakes were at their highest. At two and [a] half metres long, the barba amarilla, or fer-de-lance, was easily recognizable with its yellow throat markings, but would you see it? Venomously allied to the rattlesnake, it had no rattle to announce its presence.
+
+> In 1912 the company had cleared the jungle to reveal the Mayan ruins of Quiriguá in eastern Guatemala. Magnificent stone monoliths spoke of an ancient civilization… 
+
+Up close, United’s true colors were clear. Worker discontent was high, disturbances broke out regularly, and the company kept laborers in perpetual poverty by issuing not cash but vouchers for the company store (whose prices constantly rose while wages stagnated). From afar, a different impression flourished under PR efforts. When Woodrow Wilson went after the company on antitrust grounds, believing public mood was on his side, he found a minor media campaigned waged in UF’s favor, the New York Times opining that the company was a friend of workers, providing them with “little luxuries.” "Cheap starch and sugar in finer combination are hardly to be found in the vegetable kingdom, and the wonderful extension of the banana trade that has marked recent years has been nothing less than a national blessing” (New York Times 12 July 1913). The tax, the paper wrote, would bring hardship upon the poorer classes; later that month, it published a letter to the editor praising the banana's high nutritive value as assured by medical authorities. Public rallies were held, the Housewives' League and Reform Club standing behind United Fruit. When Wilson’s campaign collapsed, the New York Sun’s headline ran “Joy Message From Washington: The Tax Is Off.” 
+
+A decade later, facing worker strikes (seeking six-day work weeks and payment in cash instead of coupons), United Fruit—having seen its request for US warship presence denied by Frank Kellogg, Secretary of State for the Scion of Silence—called on the Colombian Army, which took up machine-gun positions on roofs around the public plaza during a Sunday mass demonstration, gunning down some two thousand, an event memorialized in fiction by Gabriel García Márquez in One Hundred Years of Solitude.
+
+> From humble fruit importer on Boston’s Long Wharf, who had brought in the first full shipload of “Yellows” in 1871, [Andrew] Preston had rise and “made it.” He had had a number of fine houses built or remodelled that were the grandest around. Yet Swampscott wasn’t quite Marblehead, the nearby home of old money. As much as Preston hobnobbed with the best families, the Cabots, Lodges and the rest, in the Algonquin and their other sombre clubs, the invisible inner sanctum of Brahmins was full. United Fruit’s president had died in eminence but without his family quite becoming “the Prestons.”
+
+Meanwhile, Coca-Cola is introduced to the subcontinent by United Fruit, bottled in Guatemala and sold in company stores as relief from the “draining humidity of the plantations” (Chapman).
+
+> Both Dulles brothers had sat on the board of United Fruit's partner in the banana monopoly, the Schroder Banking Corp. The assistant secretary of state for inter-American affairs, John Moors Cabot, owned stock in United Fruit. (His brother Thomas had served as president of the company until 1948.) U.N. Ambassador Henry Cabot Lodge was a stockholder, and had been a strong defender of United Fruit while a U.S. senator. Ann Whitman, Eisenhower's personal secretary, was the wife of Edmund Whitman, United Fruit's PR director. Walter Bedell Smith, the undersecretary of state, was actively seeking a job with United Fruit and later sat on the company's board.
+
+Brigadier General Smedley D. Butler, who spent thirty-three years in the banananations, would describe his service (in a book titled War is a Racket, natch) as helping in “the rape of half a dozen Central American republics.”
+
+https://en.wikipedia.org/wiki/Business_Plot
+
+After the Second World War, Edward Bernays, nephew of Freud, was brought in to handle the company’s PR. “Bernays breathed on reality, changed it, and yet somehow it was still ‘real’.” From now on, Central America would be referred to as “Middle America,” to purge old connotations and introduce new ones, of Heartland values. Philanthropy was encouraged: a Harvard professorship for women, a million dollars to Crescent City’s Tulane, for “Middle American” research. A Mayan Ballgame court was restored and a commemorative postage stamp issued. A cartoon mascot, Señorita Chiquita Banana, was introduced dressed in “ruffled Latin dress” and fruit-strewn, Carmen Miranda-style hat, with ad jingles written, sheet music sent to schools, US radio stations payola’d into airtime ubiquity. 
 
 *
 

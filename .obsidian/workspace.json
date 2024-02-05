@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 40.87591240875913,
+        "dimension": 63.503649635036496,
         "children": [
           {
             "id": "445201578efb31dc",
@@ -154,7 +154,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Pseudojourno II (Groenwijck).md",
+                "file": "Pseudojournos/Reggio Transcript.md",
                 "mode": "source",
                 "source": false
               }
@@ -238,7 +238,7 @@
       {
         "id": "3690d91128b5a59d",
         "type": "tabs",
-        "dimension": 40.87591240875913,
+        "dimension": 18.248175182481752,
         "children": [
           {
             "id": "2ffecf428dbf27d1",
@@ -338,7 +338,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "shower",
+                "query": "deviation",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -376,7 +376,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/Pseudojourno II (Groenwijck).md",
+                "file": "Pseudojournos/Reggio Transcript.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -404,9 +404,17 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "60fa87319421a860",
   "lastOpenFiles": [
+    "Book of Cycles/1. Intro.md",
+    "Book of Glass/Big Now/Big Now (Intro).md",
+    "Book of Divination/Magic.md",
+    "Book of Divination/Intro.md",
     "Book of Right-On/IV. Divers.md",
+    "Book of Games/Racing.md",
+    "Book of Glass/Book of Glass.md",
+    "Book of Gardens/Pasadena.md",
+    "Pseudojournos/Pseudojourno II (Groenwijck).md",
     "Sundry Stamps/James Cameron, LSD Trip.md",
     "Book of Streams/Twitter Stream.md",
     "Book of Cycles/Vico, to Dansereau.md",
@@ -422,18 +430,10 @@
     "Pseudojournos/Pseudojourno - Ragafest.md",
     "Book of Right-On/(Insert) Jenny Diver.md",
     "Pseudojournos/Reggio Transcript.md",
-    "Book of Glass/Book of Glass.md",
     "Introduction/Acknowledgments.md",
     "Book of Right-On/V. Moorcrest.md",
     "Introduction",
     "Assets/Krotana.jpeg",
-    "Book of Right-On/I. Kite Unspools.md",
-    "Book of Glass/Big Now/Big Now (Intro).md",
-    "Book of Glass/Big Now/Big Now (Fashion).md",
-    "Book of Glass/Big Now/Big Now (Pandemic Journal).md",
-    "Book of Glass/Big Now/Big Now (Le'Sleaze).md",
-    "Book of Gardens/City Pseudojourno.md",
-    "Book of Cycles/Ashes to Ashes.md",
     "Book of Glass/Big Now",
     "Pasted image 20240115220027.png",
     "Assets/TooManyBirds.jpeg",
