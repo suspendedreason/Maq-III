@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 63.503649635036496,
+        "dimension": 63.5036496350365,
         "children": [
           {
             "id": "445201578efb31dc",
@@ -154,7 +154,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Glass/Book of Glass.md",
+                "file": "Book of Right-On/I. Kite Unspools.md",
                 "mode": "source",
                 "source": false
               }
@@ -376,7 +376,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Glass/Book of Glass.md",
+                "file": "Book of Right-On/I. Kite Unspools.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -406,6 +406,7 @@
   },
   "active": "60fa87319421a860",
   "lastOpenFiles": [
+    "Book of Glass/Book of Glass.md",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",
     "Book of Cycles/1. Intro.md",
     "Pseudojournos/Reggio Transcript.md",
@@ -414,7 +415,6 @@
     "Book of Divination/Intro.md",
     "Book of Right-On/IV. Divers.md",
     "Book of Games/Racing.md",
-    "Book of Glass/Book of Glass.md",
     "Book of Gardens/Pasadena.md",
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
     "Sundry Stamps/James Cameron, LSD Trip.md",
@@ -444,7 +444,6 @@
     "Pseudojournos",
     "Book of Maps",
     "Book of Tunnels",
-    "Book of Divination/Tarot",
     "Assets/Labyrinth.png",
     "Assets/Postrat vs artworld.png"
   ]
