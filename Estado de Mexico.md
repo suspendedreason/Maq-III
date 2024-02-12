@@ -1,0 +1,26 @@
+### Valle de Bravo
+
+The Woodstock of Mesoamerica, “Avándaro,” held nearby in Tenantongo—with the ’68 Olympiad and the ’70 World Cup, an entree to the world stage—and just months after the terror of the falcons, “El Halconazo,” where a paramilitary org impaled protestors with bamboo spears
+
+post-68 La Onda jipitecas, Mexihippies—“Wave” literature (like many movements, a pejorative name first fought, then accepted, and finally embraced)
+
+(The Tlatelolco Massacre downstream of state attempts at that very international legitimacy, in the lead-up to the Olympics—a secret Olimpia Batallion marching on the square)
+
+the original idea to combine race cars and rock, on the old Avándaro race circuit, canned on account of overwhelming attendance
+
+broadcast live by Coca-Cola 
+
+kicked off by Carlos Baca’s yoga & ecology sesh, then an experimental theater group
+
+### Malinalco
+
+Home of the goddess Malinalxóchitl, and a visitation of Black Christ in Oxtoteotl’s cave
+
+A sanctuary for Aztec samurai, Eagle Knights (*cuāuhmeh*, whose image adorned the Aeromexico avion we flew in on, and who ascended in rank by capturing prisoners for blood-sacrifice) and Jaguar Knights (wielding obsidian-studded clubs, *macuahuitl*). 
+
+The Eagles & Jaguars routing Cortez’s army as they exited Tenochtitlan, soldiers drowned or slowed and caught on account of the heavy gold they tried to lug out
+
+The Pimply One and the Lord of Snails gave themselves up, to animate the sun, and re-emerged phoenix like as eagle and jaguar
+
+iguana and axolotls, soursop and *tzapotl* local faire
+
