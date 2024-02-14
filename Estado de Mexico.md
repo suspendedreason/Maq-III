@@ -26,3 +26,4 @@ The Pimply One and the Lord of Snails gave themselves up, to animate the sun, an
 
 iguana and axolotls, soursop and *tzapotl* local faire
 
+The Cerro de los Idolos location was chosen for its commanding over the heights, as the Malinalco valley itself was chosen for command-and-control by the Mexica for its ability to control trade routes, its natural route for flowing communication and commerce, and the province's resources like salt and cotton.
