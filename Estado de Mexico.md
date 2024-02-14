@@ -14,6 +14,8 @@ kicked off by Carlos Baca’s yoga & ecology sesh, then an experimental theater 
 
 ### Malinalco
 
+_See 240212 and 240213 entries in gridded Maq paper-journals._
+
 Home of the goddess Malinalxóchitl, and a visitation of Black Christ in Oxtoteotl’s cave
 
 A sanctuary for Aztec samurai, Eagle Knights (*cuāuhmeh*, whose image adorned the Aeromexico avion we flew in on, and who ascended in rank by capturing prisoners for blood-sacrifice) and Jaguar Knights (wielding obsidian-studded clubs, *macuahuitl*). 
