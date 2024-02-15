@@ -27,3 +27,7 @@ The Pimply One and the Lord of Snails gave themselves up, to animate the sun, an
 iguana and axolotls, soursop and *tzapotl* local faire
 
 The Cerro de los Idolos location was chosen for its commanding over the heights, as the Malinalco valley itself was chosen for command-and-control by the Mexica for its ability to control trade routes, its natural route for flowing communication and commerce, and the province's resources like salt and cotton.
+
+### Chalma & Cuernavaca
+
+Sitting in on a Rabelais reading group call (talking Ozu, Henry IV, holistic medicine, good teeth and good feet, totalizing codes, dentists' hierarchical harem structures of young female assistants) in Chalma near a pilgrimage site for Black Christ... It's Ash Wednesday as well as Valentine's Day; ash cruces drawn on foreheads intermingling with heart-shaped balloons and giant stuffed teddy bears. A teenage girl opposite me in the plaza holds a sign announcing que "se regalan abrazos" (free hugs); elsewhere, a full-size photo cutout of a young man, with a sign "Quiere ser mi novix?" and two young women, ostensibly his friends, collecting phone numbers for him to get a Valentine's Day date.
