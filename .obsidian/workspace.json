@@ -166,7 +166,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Divination/1939 World's Fair.md",
+                "file": "Estado de Mexico.md",
                 "mode": "source",
                 "source": false
               }
@@ -350,7 +350,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "goffman",
+                "query": "lucia",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -367,7 +367,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -387,7 +388,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Divination/1939 World's Fair.md",
+                "file": "Estado de Mexico.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -417,11 +418,12 @@
   },
   "active": "4c01849cd0f8dbab",
   "lastOpenFiles": [
-    "Book of Divination/Tarot/Marvel Parsons, Strange Angel.md",
+    "Book of Right-On/I. Kite Unspools.md",
     "Book of Right-On/IV. Divers.md",
     "Estado de Mexico.md",
+    "Book of Divination/1939 World's Fair.md",
+    "Book of Divination/Tarot/Marvel Parsons, Strange Angel.md",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
-    "Book of Right-On/I. Kite Unspools.md",
     "Book of Glass/Book of Glass.md",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",
     "Book of Cycles/1. Intro.md",
@@ -444,7 +446,6 @@
     "Book of Glass/Big Now/(Insert) House of Yes.md",
     "Pseudojournos/Ditmas Halloween.md",
     "Book of Glass/Big Now/Big Now (Everyday Bathroom Products).md",
-    "Pseudojournos/Pseudojourno - Ragafest.md",
     "Introduction",
     "Assets/Krotana.jpeg",
     "Book of Glass/Big Now",

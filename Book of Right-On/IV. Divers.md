@@ -165,7 +165,7 @@ In Paul's video she sits on a bench in front of Alexander Lyman Holley's bronze 
 
 ### The Things I Say
 
-Lucia Joyce in Paris, France (as opposed to Paris, Texas...)
+Lucia Joyce in Paris, France (as opposed to Paris, Texas...). Lucia, like Newsom, maybe have lost a child; in neither case do we know; all we have are hints. (All we ever have are hints, but some are more conclusive.)
 
 ### Same Old Man
 

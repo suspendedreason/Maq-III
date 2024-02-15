@@ -1,3 +1,5 @@
+"Outta towners dunno jack"; the rental reversed, driving back, exiting the tollbooth for want of funds, or card on which funds are stored on. All these intricate systems, non-obvious, slowly learned. Do we tip the valet, our bagger, the man who helps us navigate the parking system, itself so intricate? (A receipt from the grocery store, taken to a validation kiosk, )
+
 ### Valle de Bravo
 
 The Woodstock of Mesoamerica, “Avándaro,” held nearby in Tenantongo—with the ’68 Olympiad and the ’70 World Cup, an entree to the world stage—and just months after the terror of the falcons, “El Halconazo,” where a paramilitary org impaled protestors with bamboo spears
@@ -28,6 +30,10 @@ iguana and axolotls, soursop and *tzapotl* local faire
 
 The Cerro de los Idolos location was chosen for its commanding over the heights, as the Malinalco valley itself was chosen for command-and-control by the Mexica for its ability to control trade routes, its natural route for flowing communication and commerce, and the province's resources like salt and cotton.
 
-### Chalma & Cuernavaca
+### Chalma
 
 Sitting in on a Rabelais reading group call (talking Ozu, Henry IV, holistic medicine, good teeth and good feet, totalizing codes, dentists' hierarchical harem structures of young female assistants) in Chalma near a pilgrimage site for Black Christ... It's Ash Wednesday as well as Valentine's Day; ash cruces drawn on foreheads intermingling with heart-shaped balloons and giant stuffed teddy bears. A teenage girl opposite me in the plaza holds a sign announcing que "se regalan abrazos" (free hugs); elsewhere, a full-size photo cutout of a young man, with a sign "Quiere ser mi novix?" and two young women, ostensibly his friends, collecting phone numbers for him to get a Valentine's Day date.
+
+### Cuernavaca
+
+This mammothland of buried mammoth femurs and sleeping volcanoes. Morelos, Catholic priest turned guerrero de independencia, towers over the Plaza de Armas, carved from volcanic rock.
