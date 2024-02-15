@@ -112,10 +112,6 @@ He is cremated and scattered in the Mojave, at the junction of “two massive, w
 And the JPL-manufactured _Voyagers 1_ and_ 2_ continue their one-way path from home, out of the solar system and into the stars. On the far side of the moon—the dark side of the moon—a forty-kilometer crater is named “Parsons.”
 
 
-
-The 1939 New York World’s Fair in Flushing Meadows-Corona was attended by fifty million people, its slogan Dawn of a New Day. On display were some of the first televisions, FM radios, fax machines, and 3D films; audiences were introduced to the novel concepts of interstate highways and “suburbs.” The Westinghouse Electric Corporation of Mansfield Ohio builds a seven-foot robot from aluminum and steel, with a 700-word vocabulary encoded on a 78 RPM player, plus a penchant for smoking cigarettes and blowing balloons. Enthusiasm is somewhat dampened when Poland is invaded and war breaks out. Among sci-fi fans, a different sort of battlefront emerges between Futurians, who argued for fiction envisioning “a greater world, a greater future,” to aid the world’s development, and the New Fandoms, who “insisted that science fiction be read purely as entertainment.”
-
-
 <!-- Footnotes themselves at the bottom. -->
 ## Notes
 
