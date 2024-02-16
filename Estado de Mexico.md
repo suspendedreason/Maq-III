@@ -1,4 +1,4 @@
-"Outta towners dunno jack"; the rental reversed, driving back, exiting the tollbooth for want of funds, or card on which funds are stored on. All these intricate systems, non-obvious, slowly learned. Do we tip the valet, our bagger, the man who helps us navigate the parking system, itself so intricate? (A receipt from the grocery store, taken to a validation kiosk, )
+"Outta towners dunno jack"; the rental reversed, driving back, exiting the tollbooth for want of funds, or card on which funds are stored on. All these intricate systems, non-obvious, slowly learned. Do we tip the valet, our bagger, the man who helps us navigate the parking system, itself so intricate? (A receipt from the grocery store, taken to a validation kiosk, upon payment receiving a second receipt, presented upon exit to a slot machine.)
 
 ### Valle de Bravo
 
