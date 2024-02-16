@@ -36,7 +36,7 @@ Sitting in on a Rabelais reading group call (talking Ozu, Henry IV, holistic med
 
 ### Cuernavaca
 
-This mammothland of buried mammoth femurs and sleeping volcanoes. Morelos, Catholic priest turned guerrero de independencia, towers over the Plaza de Armas, carved from volcanic rock.
+This mammothland of buried mammoth femurs and sleeping volcanoes. Morelos, Catholic priest turned guerrero de independencia, towers over the Plaza de Armas, carved from volcanic rock. An ancestor of Cortés, Morelos had been classified as a Spaniard in the official Catholic registers but with creole blood concealed perhaps certain sympathies; trained as a cleric, inspired into action by Hidalgo y Costilla's Grito de Dolores, bronze bells tolling to the congregation—each year re-enaced by the present President—: to war, to war, to libertad; and having heard by distant dispatch of the Grito, Morelos put together a band of brothers and captured Acapulco, vital Pacific port for Phillipine commerce.
 
 
 ### Columbian Exchange
