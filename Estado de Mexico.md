@@ -37,3 +37,14 @@ Sitting in on a Rabelais reading group call (talking Ozu, Henry IV, holistic med
 ### Cuernavaca
 
 This mammothland of buried mammoth femurs and sleeping volcanoes. Morelos, Catholic priest turned guerrero de independencia, towers over the Plaza de Armas, carved from volcanic rock.
+
+
+### Columbian Exchange
+
+tea & iranges that came all the way from china
+
+Rice from the Yangtze River Basin to Africa by Austronesian settlers, via the Moors to the Iberian Peninsula, and independently domesticated in the Amazon but other strains brought over by the Spanish and Portuguese 
+
+mangos from India to Palestine and East Africa by way of Persian traders, and on to Mesoamerica and the Phillipines via the Portuguese and Spanish;
+
+Syphilis spread from the Caribbean Islands (a subject of controversy) back to Europe and then re-distributed by voyages of exploration across the South Pacific; in return those Carib isles regifted with influenzas, smallpox so terrible it literally decimated ("made a tenth of")
