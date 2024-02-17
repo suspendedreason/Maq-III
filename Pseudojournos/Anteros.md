@@ -1,0 +1,1 @@
+Anteros is reading some terrible book about faeries. She looks to books for virtual reality, and I look to them for the augmentation of my reality. Sometimes I sip from a water glass and spit it into her face, or pour a glass of water onto her while she is in bed, or bite her stomach, or gnaw on her fingers.

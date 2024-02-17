@@ -166,7 +166,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Estado de Mexico.md",
+                "file": "Pseudojournos/Anteros.md",
                 "mode": "source",
                 "source": false
               }
@@ -350,7 +350,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "lucia",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -367,8 +367,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -388,7 +387,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Estado de Mexico.md",
+                "file": "Pseudojournos/Anteros.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -418,9 +417,10 @@
   },
   "active": "4c01849cd0f8dbab",
   "lastOpenFiles": [
+    "Estado de Mexico.md",
+    "Pseudojournos/Anteros.md",
     "Book of Right-On/I. Kite Unspools.md",
     "Book of Right-On/IV. Divers.md",
-    "Estado de Mexico.md",
     "Book of Divination/1939 World's Fair.md",
     "Book of Divination/Tarot/Marvel Parsons, Strange Angel.md",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
@@ -445,7 +445,6 @@
     "Book of Glass/Big Now/(Insert) Shuttering of Daraku Rome Laboratory.md",
     "Book of Glass/Big Now/(Insert) House of Yes.md",
     "Pseudojournos/Ditmas Halloween.md",
-    "Book of Glass/Big Now/Big Now (Everyday Bathroom Products).md",
     "Introduction",
     "Assets/Krotana.jpeg",
     "Book of Glass/Big Now",
