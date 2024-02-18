@@ -106,43 +106,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Airport & Flight).md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "884d63708d147fc4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Right-On/IV. Divers.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "7b6dc4e197a87e7f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Right-On/II. Ys.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "79ba78185cefeba5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Cycles/1. Intro.md",
+                "file": "Book of Games/00. Meta structure.md",
                 "mode": "source",
                 "source": false
               }
@@ -221,7 +185,7 @@
             }
           }
         ],
-        "currentTab": 11
+        "currentTab": 8
       },
       {
         "id": "8614bc5fa604b0c6",
@@ -306,7 +270,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Cycles/1. Intro.md",
+                "file": "Book of Games/00. Meta structure.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -334,8 +298,20 @@
       "khoj:Khoj": false
     }
   },
-  "active": "79ba78185cefeba5",
+  "active": "33724f9b3bf3eed8",
   "lastOpenFiles": [
+    "Book of Cycles/1. Intro.md",
+    "Pseudojournos/Pseudojourno (Airport & Flight).md",
+    "Book of Cycles/Charisma, Formalization, Collapse.md",
+    "Book of Right-On/IV. Divers.md",
+    "Book of Cycles/Oscillation/4. Manic-Depressive.md",
+    "Book of Right-On/II. Ys.md",
+    "Book of Cycles/(Insert) Caillois, Book of Stones.md",
+    "Book of Cycles/(Insert) Decadence & Ovid.md",
+    "Big Now/Big Now (State of Literature).md",
+    "Book of Games/8. Pseudojourno III (SoHo).md",
+    "Book of Gardens/Labyrinths.md",
+    "Book of Cycles/(Insert) Eliot, Four Quartets.md",
     "Book of Glass/(Transcript) Coney Aquarium.md",
     "Book of Games/00. Meta structure.md",
     "Big Now/(Insert) Drug Megalist.md",
@@ -347,21 +323,9 @@
     "Book of Games/(Insert) Art Bollocks.md",
     "Book of Games/(Insert) Brangelina.md",
     "Book of Games/(Insert) M. Ghorbani.md",
-    "Book of Games/8. Pseudojourno III (SoHo).md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Pseudojournos/Anteros.md",
     "Big Now/Big Now (Dystopia).md",
-    "Pseudojournos/Pseudojourno (Prospect pt 2).md",
-    "Book of Games/11. Pseudojourno I (Ridgewood).md",
-    "Book of Games/7. Contradictory Platitudes (Tactical Indexicality).md",
-    "Book of Games/6. Builds.md",
-    "Book of Games/5. Racing.md",
-    "Book of Games/4. Aqueduct Racetrack.md",
-    "Book of Games/2. A History of Games.md",
-    "Book of Games/3. A Frame to a Game.md",
-    "Book of Games/1. Intro.md",
-    "Book of Games/0. Preface.md",
-    "Book of Cycles/Oscillation/1. Intro.md",
     "Book of Cycles/Oscillation",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",

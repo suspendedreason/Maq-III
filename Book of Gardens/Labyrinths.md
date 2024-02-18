@@ -18,7 +18,13 @@ Into the rose-garden. My words echo
 Thus, in your mind.  
 But to what purpose  
 Disturbing the dust on a bowl of rose-leaves  
-I do not know._
+I do not know.
+Other echoes
+Inhabit the garden. Shall we follow?
+Quick, said the bird, find them, find them,
+Round the corner. Through the first gate,
+Into our first world, shall we follow
+The deception of the thrush? Into our first world._
 
 Chokepoints:
 -   Researcher degrees of freedom
