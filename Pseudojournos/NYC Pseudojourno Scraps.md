@@ -12,6 +12,8 @@ Warren & Wetmore's 230 Park, built '27-29, squatting aside Park Ave, its honeyco
 
 Washing up like water on rocks at Saks Fifth Avenue.
 
+Standing in front of the Rockefeller Plaza, still in the footsteps of Holly White, thinking: The sun is just a local star, the dream we really have, all our dreams come true and our dreams domesticated. To be fed and nourished by starlight… Thinking about Atlas, holding up the heavens with his brawn, versus Iluvatar, creating the world through imagination, hyperstition… Nine allegorical figures standing for the industries of the British Empire: coal, fish, and the marine who unites the empire; for the provinces, India’s salt, tobacco, sugar; Australia’s wool; Canada’s wheat; Africa’s cotton. The fisher has a net, the coal miner a lantern and pick. The shepherd has his crook and sheep, the reaper a scythe and stalks. The sun never sets on the British Empire, except it does and has—the Isle become a province of its child, America.
+
 ## Canal & SoHo
 
 the old Dutch Canal

@@ -1,1 +1,0 @@
-A model on the street of SoHo standing in the bitter cold cobblestones posed in Thom Browne's double-breasted Melville coat, with its geometric ships and the sea and the clouds and the white whale in foreground.
