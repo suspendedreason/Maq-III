@@ -6,7 +6,7 @@ tags:
   - celebrity
   - big-now
 ---
-_Excerpted from Angelica Jade Bastién for VULTURE, 2022._
+_Excerpted from Angelica Jade Bastién for VULTURE, 2022. NB: Use as a way to start talking about byproduct, zero-sumness_
 
 At the June 2005 premiere of Mr. & Mrs. Smith, it didn’t matter that Brad Pitt was casually rocking a shock of peroxide-blond hair, distressed jeans, and a deep-brown leather jacket, all working hard to distract from his ecstasy of a smile. He was a vision, and so was Angelina Jolie. When she charged from the back of a limo in a black gown (also leather), tits hiked to the heavens, chestnut-brown hair slicked back off her face, it’s no wonder the crowd swelled in volume. Pitt and Jolie never actually got that close to each other at the event; in most of the pictures taken of them, others fill the frame. But one photographer did manage to capture them together. Physically they remain apart, his body facing the opposite direction and awkwardly blocking half the shot. But her eyes, beaming his way, tell a story of closeness. Here are two heavenly bodies, each outshining everyone in their path, poised to become the greatest couple of the modern age.  
   

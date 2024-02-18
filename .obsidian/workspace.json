@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 72.71897810218978,
+        "dimension": 81.75182481751825,
         "children": [
           {
             "id": "445201578efb31dc",
@@ -142,7 +142,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
+                "file": "Book of Cycles/1. Intro.md",
                 "mode": "source",
                 "source": false
               }
@@ -154,7 +154,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Glass/Big Now/(Insert) I, Pencil.md",
+                "file": "Big Now/(Insert) I, Pencil.md",
                 "mode": "source",
                 "source": false
               }
@@ -226,7 +226,7 @@
       {
         "id": "8614bc5fa604b0c6",
         "type": "tabs",
-        "dimension": 27.28102189781022,
+        "dimension": 18.248175182481752,
         "children": [
           {
             "id": "01ff6c42ead03c4d",
@@ -234,7 +234,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Gardens/Greenacre & Paley.md",
+                "file": "Big Now/(Insert) Drug Megalist.md",
                 "mode": "source",
                 "source": false
               }
@@ -269,7 +269,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "midtown",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -286,8 +286,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -307,7 +306,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
+                "file": "Book of Cycles/1. Intro.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -337,16 +336,23 @@
   },
   "active": "79ba78185cefeba5",
   "lastOpenFiles": [
-    "Book of Games/8. Pseudojourno III (SoHo).md",
+    "Book of Glass/(Transcript) Coney Aquarium.md",
+    "Book of Games/00. Meta structure.md",
+    "Big Now/(Insert) Drug Megalist.md",
     "Book of Gardens/Greenacre & Paley.md",
-    "Pseudojournos/Anteros.md",
-    "Book of Glass/Big Now/Big Now (Dystopia).md",
-    "Pseudojournos/Pseudojourno (Prospect pt 2).md",
-    "Book of Games/12. Literary Credentials.md",
-    "Book of Games/13. Art Bollocks.md",
-    "Book of Games/11. Pseudojourno I (Ridgewood).md",
+    "Book of Games/(Insert) Rules of Thumb.md",
+    "Book of Divination/Stormcrow Fallacy.md",
     "Book of Games/10. Book of Games — Sundry.md",
-    "Book of Games/9. Brangelina.md",
+    "Book of Games/(Insert) Literary Credentials.md",
+    "Book of Games/(Insert) Art Bollocks.md",
+    "Book of Games/(Insert) Brangelina.md",
+    "Book of Games/(Insert) M. Ghorbani.md",
+    "Book of Games/8. Pseudojourno III (SoHo).md",
+    "Pseudojournos/NYC Pseudojourno Scraps.md",
+    "Pseudojournos/Anteros.md",
+    "Big Now/Big Now (Dystopia).md",
+    "Pseudojournos/Pseudojourno (Prospect pt 2).md",
+    "Book of Games/11. Pseudojourno I (Ridgewood).md",
     "Book of Games/7. Contradictory Platitudes (Tactical Indexicality).md",
     "Book of Games/6. Builds.md",
     "Book of Games/5. Racing.md",
@@ -356,19 +362,12 @@
     "Book of Games/1. Intro.md",
     "Book of Games/0. Preface.md",
     "Book of Cycles/Oscillation/1. Intro.md",
-    "Book of Cycles/Pseudojourno (Cycles).md",
-    "Book of Cycles/Nostalgia.md",
-    "Book of Cycles/1. Intro.md",
-    "Book of Cycles/Oscillation/6. Integration, Destruction, Churn.md",
-    "Book of Cycles/Oscillation/5. Ashes to Ashes.md",
-    "Book of Cycles/Oscillation/4. Manic-Depressive.md",
-    "Book of Cycles/Oscillation/3. Crash-Only Thinking.md",
     "Book of Cycles/Oscillation",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",
     "Introduction",
     "Assets/Krotana.jpeg",
-    "Book of Glass/Big Now",
+    "Big Now",
     "Pasted image 20240115220027.png",
     "Assets/TooManyBirds.jpeg",
     "Book of Right-On",
