@@ -94,18 +94,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Gardens/Walls.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "33724f9b3bf3eed8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "Book of Games/00. Meta structure.md",
                 "mode": "source",
                 "source": false
@@ -185,7 +173,7 @@
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 7
       },
       {
         "id": "8614bc5fa604b0c6",
@@ -298,8 +286,11 @@
       "khoj:Khoj": false
     }
   },
-  "active": "33724f9b3bf3eed8",
+  "active": "68650a41ffea6186",
   "lastOpenFiles": [
+    "Book of Gardens/Walls.md",
+    "Book of Games/(Insert) End Poem.md",
+    "Book of Games/00. Meta structure.md",
     "Book of Cycles/1. Intro.md",
     "Pseudojournos/Pseudojourno (Airport & Flight).md",
     "Book of Cycles/Charisma, Formalization, Collapse.md",
@@ -313,7 +304,6 @@
     "Book of Gardens/Labyrinths.md",
     "Book of Cycles/(Insert) Eliot, Four Quartets.md",
     "Book of Glass/(Transcript) Coney Aquarium.md",
-    "Book of Games/00. Meta structure.md",
     "Big Now/(Insert) Drug Megalist.md",
     "Book of Gardens/Greenacre & Paley.md",
     "Book of Games/(Insert) Rules of Thumb.md",
@@ -324,8 +314,6 @@
     "Book of Games/(Insert) Brangelina.md",
     "Book of Games/(Insert) M. Ghorbani.md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
-    "Pseudojournos/Anteros.md",
-    "Big Now/Big Now (Dystopia).md",
     "Book of Cycles/Oscillation",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",
