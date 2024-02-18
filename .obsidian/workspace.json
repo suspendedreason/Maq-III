@@ -94,7 +94,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Games/00. Meta structure.md",
+                "file": "Book of Games/3. A Frame to a Game.md",
                 "mode": "source",
                 "source": false
               }
@@ -258,7 +258,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Games/00. Meta structure.md",
+                "file": "Book of Games/3. A Frame to a Game.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -288,9 +288,9 @@
   },
   "active": "68650a41ffea6186",
   "lastOpenFiles": [
+    "Book of Games/00. Meta structure.md",
     "Book of Gardens/Walls.md",
     "Book of Games/(Insert) End Poem.md",
-    "Book of Games/00. Meta structure.md",
     "Book of Cycles/1. Intro.md",
     "Pseudojournos/Pseudojourno (Airport & Flight).md",
     "Book of Cycles/Charisma, Formalization, Collapse.md",
