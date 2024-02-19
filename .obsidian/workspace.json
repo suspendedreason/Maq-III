@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 81.75182481751825,
+        "dimension": 49.64183381088825,
         "children": [
           {
             "id": "445201578efb31dc",
@@ -26,7 +26,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Streams/1. TOC.md",
+                "file": "Book of Streams/0. TOC.md",
                 "mode": "source",
                 "source": false
               }
@@ -82,19 +82,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Gardens/Labyrinths.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "68650a41ffea6186",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Streams/Accumulation.md",
+                "file": "Book of Streams/2a. Accumulation I.md",
                 "mode": "source",
                 "source": false
               }
@@ -173,12 +161,12 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 6
       },
       {
         "id": "8614bc5fa604b0c6",
         "type": "tabs",
-        "dimension": 18.248175182481752,
+        "dimension": 50.358166189111756,
         "children": [
           {
             "id": "01ff6c42ead03c4d",
@@ -186,7 +174,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Big Now/(Insert) Drug Megalist.md",
+                "file": "Book of Streams/2b. Accumulation II.md",
                 "mode": "source",
                 "source": false
               }
@@ -221,7 +209,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "amoeb",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -258,7 +246,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Streams/Accumulation.md",
+                "file": "Book of Streams/2b. Accumulation II.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -286,16 +274,20 @@
       "khoj:Khoj": false
     }
   },
-  "active": "68650a41ffea6186",
+  "active": "01ff6c42ead03c4d",
   "lastOpenFiles": [
+    "Book of Streams/2a. Accumulation I.md",
+    "Book of Streams/2b. Accumulation II.md",
+    "Book of Streams/Bridges.md",
+    "Book of Streams/0. TOC.md",
+    "Book of Streams/1. Intro.md",
+    "Big Now/(Insert) Drug Megalist.md",
+    "Book of Streams/Newtown Creek.md",
+    "Book of Gardens/Labyrinths.md",
+    "Big Now/Big Now (Met).md",
     "Book of Streams/Flow philosophy.md",
     "Book of Streams/Twitter Stream.md",
-    "Book of Streams/Newtown Creek.md",
-    "Book of Streams/Accumulation.md",
-    "Book of Streams/Bridges.md",
     "Book of Glass/Book of Glass.md",
-    "Book of Streams/2. Intro.md",
-    "Book of Streams/1. TOC.md",
     "Book of Streams/Memes, chain letters, boilerplate.md",
     "Book of Games/3. A Frame to a Game.md",
     "Book of Games/00. Meta structure.md",
@@ -310,10 +302,6 @@
     "Book of Cycles/(Insert) Caillois, Book of Stones.md",
     "Book of Cycles/(Insert) Decadence & Ovid.md",
     "Big Now/Big Now (State of Literature).md",
-    "Book of Games/8. Pseudojourno III (SoHo).md",
-    "Book of Gardens/Labyrinths.md",
-    "Book of Cycles/(Insert) Eliot, Four Quartets.md",
-    "Book of Glass/(Transcript) Coney Aquarium.md",
     "Book of Cycles/Oscillation",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",

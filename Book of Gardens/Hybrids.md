@@ -1,7 +1,7 @@
 ---
 Related entries:
   - "[[Freewheelin Ellison]]"
-  - "[[Accumulation]]"
+  - "[[2a. Accumulation I]]"
 ---
 
 _The section begins about hybrids and develops into a paean to diversity that dovetails with accumulation, is fully metatextual (form=content), and bends back to Zach's UW._
