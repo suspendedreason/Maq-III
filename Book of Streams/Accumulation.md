@@ -1,8 +1,18 @@
-Sediment accumulates in the wake of riparian flows. 
+Sediment accumulates in the wake of riparian flows. Where the stream slows and the slope levels, silt particles precipitate—sands and clays, quartz and feldspar, star-spangled mica—detritus deposited, sinks sleepy to its beds. 
+
+Busy beavers building dams, blocking drainage, bending banking bifurcating downstream directives. Little ponds behind them, slow percolation through the boscage, storing what might have been swept away, openwater through the dry season.
+
+And sedimend erodes in the flow of riparian wakes.  Where the river rouses into rapids, crashes and cascades, it animates the sleeping silt, spiraling up 
+
+Coarser particles are more resistant, smaller finer silts more likely to be whisked away in the waters—surface area scaling at a diminishing rate, proportionate to mass, so that the smaller particles experience more drag and less gravitation. No different than the wind as it blows across the landscape—taking all that which is light and unfastened, leaving the tied-down and heavy—and when the wind dies down, losing speed and energy, so the wind-borne wind-carrieds settle.
 
 A bog-standard account of learning, spritzed up as Theory: bodies take on information from the environment, past payouts determining future strategies, habits and associations accreting, organs emerging from a million years of trial & error, particles accumulating in the flow until slowly a bedrock forms, all that dust compacted and lithifying. The steady coincidence of sticky particles form more durable bonds of association, clumping and clustering in the stream. The amassing sediment is shaped by the flow and shapes the flow in turn; and what is true of bodies is true of culture—“structure that perseveres” just one more way to say “good regulator.” 
 
-And always en media res. <<
+And always we are *en media res*. «Since you can never unplug and reboot into a clean, known state, something is accumulating, somewhere. That’s practically what it means to have a life or a business: an accumulation. When nothing accumulates anywhere, you get a stateless (in the computing sense) system with very limited capabilities, because it remembers nothing, learns nothing and can get better at nothing. Long-term memories are of course the most obvious part of what is accumulating, but there are also layers and layers of ingrained habits.»[^1]
+
+
+
+Vegetative roots gripping the soil, holding it firm, preventing erosion. Cropping up in mudded banks and sandbars, fastening the soil, expanding the soil, growing the bank and bar, attracting further vegetation. 
 
 *
 
@@ -16,17 +26,17 @@ Perec, in _Species of Spaces_: “To write: to try meticulously to retain somet
 
 Not just sedimenting but complexifying—culture splitting and speciating, coordinating and equilibrating. A literature of accumulation forms to handle this steady accumulation of interconnected culture practice and fact. We are long past Ewing’s Milton Point, John the Last Man alleged to have read his world’s texts en toto. Whether the story is true, it compels our adolescent Poptimist into Musing:
 
-> When was the Milton Point for pop music, before which it was possible to have heard every commercially released recording? […] I’d guess it must have been very early, before the shellac era. Milton spent his youth reading the classics: The Milton of pop—whoever he was—would have listened to recordings known now to a bare handful, listened to for pleasure by even fewer. But after this Milton Point everyone's listening history is necessarily an act of curation, a haphazard tour through an ever-expanding universe of music.[^3]
+> When was the Milton Point for pop music, before which it was possible to have heard every commercially released recording? […] I’d guess it must have been very early, before the shellac era. Milton spent his youth reading the classics: The Milton of pop—whoever he was—would have listened to recordings known now to a bare handful, listened to for pleasure by even fewer. But after this Milton Point everyone's listening history is necessarily an act of curation, a haphazard tour through an ever-expanding universe of music.[^2]
 
 *
 
-Authors and artists become creators of miniature worlds, built from the disassembled, compiled, and reassembled materials of their vast, spawning cultures. Every oeuvre is an array of exhibits sedimented, dredged, and collected from the River, packed into le Guin’s carrier bags of fiction. The Lynchian, the Kafkaesque—the Freudian and Lovecraftian and Proustian and Dickensian—describe patterns of this dredging and sedimenting. Novels become encyclopedias[^4]; a century later, encyclopedias are crowd-sourced to map novels’ fictional worlds: _Tolkien Gateway,_ _Memory Alpha_, _Wookiepeedia_.
+Authors and artists become creators of miniature worlds, built from the disassembled, compiled, and reassembled materials of their vast, spawning cultures. Every oeuvre is an array of exhibits sedimented, dredged, and collected from the River, packed into le Guin’s carrier bags of fiction. The Lynchian, the Kafkaesque—the Freudian and Lovecraftian and Proustian and Dickensian—describe patterns of this dredging and sedimenting. Novels become encyclopedias[^3]; a century later, encyclopedias are crowd-sourced to map novels’ fictional worlds: _Tolkien Gateway,_ _Memory Alpha_, _Wookiepeedia_.
 
 *
 
 Not a manshin, a cassle. Not a book, a themepark museum. The hill? Too steep to climb. A Pavement exhibition in SoHo, co-piloted w/ RIP DCB, sporting manufactured history: twenty-year-old mud-splattered jeans ("as real as Turin"); a playbill for a non-existent Pavement Musical; a Steve Jobs x Malky Malk slashfic with Stephe strumming a broom, captioned "Think Different."  
   
-Down the block a philatelist offers you a peek into his collection, "thousands of little colored windows into deep vistas of space and time: savannahs teeming with elands and gazelles, galleons sailing west into the void, hitler heads, sunsets, cedars of Lebanon, allegorical faces that never were."[^6]
+Down the block a philatelist offers you a peek into his collection, "thousands of little colored windows into deep vistas of space and time: savannahs teeming with elands and gazelles, galleons sailing west into the void, hitler heads, sunsets, cedars of Lebanon, allegorical faces that never were."[^4]
 
 *
 
@@ -74,11 +84,11 @@ SIDEBAR SECTION: Kathryn Scanlan in conversation with Crow Jonah Norlander, *BOM
 > 
 > KS: I try to put what scraps I can collect into my writing!
 
-vvnm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,v*[^1]
+vvnm,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,v*[^6]
 
 *
 
-Peering at the Flemish 16th C tapestry "Emperor Vespasian Cured by Veronica's Veil," Y. speculates that the whole "cloth wiped with Christ's perspiration, his image and power transferred to the cloth" thing was a metaphor about textuality, the printing press, the woodcut—the word in the age of mechanical reproduction. *The event lives only in print.[^2]
+Peering at the Flemish 16th C tapestry "Emperor Vespasian Cured by Veronica's Veil," Y. speculates that the whole "cloth wiped with Christ's perspiration, his image and power transferred to the cloth" thing was a metaphor about textuality, the printing press, the woodcut—the word in the age of mechanical reproduction. *The event lives only in print.[^7]
 
 The museum's Eatery featured supremely burnt and stale plant-based burgers, plus an exhibition-inspired menu—twerk'n'jerk chicken and maroon shrooms (inspired by Hear Me Now: The Black Potters of old Edgefield, South Carolina); King Jaffe Jollof rice (inspired by Ghetto Gastro's book Black Power Kitchen); an "ancestral grains wavy waffle" with sorghum butter and berry compote (influence unclear); and a soy sauce tuna tartare with cold soba noodles, cucumber, radish, and sesame (inspired by Kimono Style: the John C. Webber Collection).
 
@@ -116,13 +126,13 @@ Accumulate a storehouse of grain, and the rats will show, claiming 25 million to
 > 
 > Our finding of a positive effect of cereal cultivation on hierarchy is consistent with these various conflict theories since stored cereals attract predation by outsiders, generating a need for organized protection. Our thesis is arguably a variant of a conflict theory with an important addition. We distinguish between appropriable cereals and other less appropriable crops, and we identify that reliance on appropriable crops increases the tax capacity of the elite, independently of predation by outsiders and the functional demand for security. 
 > 
-> Another functional theory focuses on the demand for law and order to facilitate trade. Based on African evidence, Bates (1983) argues that ecologically diverse environments increase the re turns from commercial trade and generate demand for hierarchy. Fenske (2014) and Litina (2014) provide empirical support for this theory. Trade also increases the return to the construction and maintenance of roads, ports, and marketplaces. Thus, similar to our claim that the cultivation of appropriable cereals generates demand for protection and facilitates the taxation to provide such protection, we note that trade too creates demand for a state and simultaneously enhances the state's opportunity to tax economic activity.[^7]  
+> Another functional theory focuses on the demand for law and order to facilitate trade. Based on African evidence, Bates (1983) argues that ecologically diverse environments increase the re turns from commercial trade and generate demand for hierarchy. Fenske (2014) and Litina (2014) provide empirical support for this theory. Trade also increases the return to the construction and maintenance of roads, ports, and marketplaces. Thus, similar to our claim that the cultivation of appropriable cereals generates demand for protection and facilitates the taxation to provide such protection, we note that trade too creates demand for a state and simultaneously enhances the state's opportunity to tax economic activity.[^8]  
 
 And:
 
 > According to the appropriability theory, cereal-based agriculture led to more complex hierarchies... According to our thesis, states develop where cereals are farmed, and cereals are farmed where cereals are available and roots and tubers are not... We further document that cereal cultivation leads to a more burdensome tax system and to the formation of an elite that does not derive its livelihood from subsistence activities." Only with sufficient surplus accumulation of grains could specialization begin and a sizeable class of non-farmers emerge.
 
-The state, then, begins as banditry, begins as the "transition from random crime to organized crime,"[^8] from a cat-and-mouse roving nomadic extraction and evasion to the stuckness of an agricultural society and the settling of bandits as rent-extractors. These rent-extractors use their funds to produce propaganda which facilitates their rule. Brad DeLong:  
+The state, then, begins as banditry, begins as the "transition from random crime to organized crime,"[^9] from a cat-and-mouse roving nomadic extraction and evasion to the stuckness of an agricultural society and the settling of bandits as rent-extractors. These rent-extractors use their funds to produce propaganda which facilitates their rule. Brad DeLong:  
   
 > Back before 1870, there’s no possibility at all that humanity is going to be able to bake the economic pie sufficiently large that everyone can have enough. Which means that, principally, politics and governance are going to be some elite constituting itself and elbowing other elites out of the way, and then finding a way to run a force-and-fraud domination and exploitation scheme on society so that they at least can have enough. When Proudhon wrote in 1840s that property is theft, it was not metaphor. It was really fact. What does this elite consist of? Well, it’s a bunch of thugs with spears, the people who have convinced the thugs with spears that they’re their bosses, and their tame accountants, bureaucrats, and propagandists. Which means, most of the time, when you have a powerfully-moving-forward set of people thinking about ideas, whether the idea is true is likely to be secondary to whether the idea is useful to helping me keep my place as a tame propagandist in the force-and-fraud domination and exploitation elite machine.
 
@@ -148,7 +158,7 @@ The words and thoughts accrete, accumulate, binding to the starter seed. Like ro
 
 *
 
-In other words: "Particles of organic matter act as hotspots of biological activity & community assembly scaffolds."[^9] Walking the beaches of Corvo Island, a remote cattle community in the Azores, I see dozens of Portuguese Man'o'Wars washed up; next to them, a massive, safety-orange buoy, covered in barnacles. They have lashed themselves to solid ground, so as not to be strewn by the tides, which served instead to bring them food and wash away their waste. But when the buoy washes up, the colony goes with it; the limpets hang open, their long muscled tongues sagging and rotting, surrounded by swarms of flies.
+In other words: "Particles of organic matter act as hotspots of biological activity & community assembly scaffolds."[^10] Walking the beaches of Corvo Island, a remote cattle community in the Azores, I see dozens of Portuguese Man'o'Wars washed up; next to them, a massive, safety-orange buoy, covered in barnacles. They have lashed themselves to solid ground, so as not to be strewn by the tides, which served instead to bring them food and wash away their waste. But when the buoy washes up, the colony goes with it; the limpets hang open, their long muscled tongues sagging and rotting, surrounded by swarms of flies.
 
 *
 
@@ -163,12 +173,13 @@ In other words:
 ---
 ## Notes
 
-[^1]: Ripple, Oct 11 2022
-[^2]: Newsom, Sapokanikan
-[^3]: _Pitchfork_, 2011.
-[^4]: _Recognitions_, _Ulysses_, _G.R._
+[^1]: Venkatesh Rao, *Ribbonfarm*
+[^2]: *Pitchfork*, 2011.
+[^3]: _Recognitions_, _Ulysses_, _G.R._
+[^4]: Crying of Lot 49
 [^5]: Grietzer, _Amerikkkkka_: ~~And I said, I said, ‘kill me now: the reason the humanities are so bad is it’s so hard to find out who’s genuinely good at the humanities that only people who are genuinely good at the humanities can do that, but there’s not enough of them for demographic power.’~~
-[^6]: Crying of Lot 49
-[^7]: Mayshar, Moav, and Pascali 2021. "The Origin of the State: Land Productivity or Appropriability?"
-[^8]: Omer Moav, EconTalk.
-[^9]: Otto X Cordero
+[^6]: Ripple, Oct 11 2022
+[^7]: Newsom, Sapokanikan
+[^8]: Mayshar, Moav, and Pascali 2021. "The Origin of the State: Land Productivity or Appropriability?"
+[^9]: Omer Moav, EconTalk.
+[^10]: Otto X Cordero
