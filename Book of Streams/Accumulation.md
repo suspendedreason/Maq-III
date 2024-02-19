@@ -2,6 +2,8 @@ Sediment accumulates in the wake of riparian flows.
 
 A bog-standard account of learning, spritzed up as Theory: bodies take on information from the environment, past payouts determining future strategies, habits and associations accreting, organs emerging from a million years of trial & error, particles accumulating in the flow until slowly a bedrock forms, all that dust compacted and lithifying. The steady coincidence of sticky particles form more durable bonds of association, clumping and clustering in the stream. The amassing sediment is shaped by the flow and shapes the flow in turn; and what is true of bodies is true of culture—“structure that perseveres” just one more way to say “good regulator.” 
 
+And always en media res. <<
+
 *
 
 Discourse running to and fro, flowing through its channeled course, on rare occasion finding new erosions in the banks, new paths to follow.
