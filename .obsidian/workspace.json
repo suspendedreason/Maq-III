@@ -82,7 +82,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Streams/2a. Accumulation I.md",
+                "file": "Book of Cycles/Oscillation/1. Intro.md",
                 "mode": "source",
                 "source": false
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Streams/2b. Accumulation II.md",
+                "file": "Book of Games/00. Meta structure.md",
                 "mode": "source",
                 "source": false
               }
@@ -209,7 +209,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "amoeb",
+                "query": "lightning bolt",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -226,7 +226,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -246,7 +247,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Streams/2b. Accumulation II.md",
+                "file": "Book of Cycles/Oscillation/1. Intro.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -274,34 +275,34 @@
       "khoj:Khoj": false
     }
   },
-  "active": "01ff6c42ead03c4d",
+  "active": "b7d984172148e94d",
   "lastOpenFiles": [
-    "Book of Streams/2a. Accumulation I.md",
-    "Book of Streams/2b. Accumulation II.md",
-    "Book of Streams/Bridges.md",
-    "Book of Streams/0. TOC.md",
     "Book of Streams/1. Intro.md",
+    "Book of Cycles/Oscillation/2. Vico, to Dansereau.md",
+    "Book of Streams/4a. Accumulation I.md",
+    "Book of Games/00. Meta structure.md",
+    "Book of Streams/3. Bridges.md",
+    "Book of Streams/2. Source, Spring, Delta.md",
+    "Book of Streams/4b. Accumulation II.md",
+    "Book of Streams/(Insert) Ulysses.md",
+    "Book of Streams/Flow philosophy.md",
+    "Book of Streams/Linguistic Drift.md",
+    "Book of Streams/Graceland.md",
+    "Book of Streams/Copypasta repository.md",
+    "Book of Streams/Memes, chain letters, boilerplate.md",
+    "Book of Streams/Twitter Stream.md",
+    "Book of Journeys/Saj' for Suspended Reason.md",
+    "Book of Streams/0. TOC.md",
     "Big Now/(Insert) Drug Megalist.md",
     "Book of Streams/Newtown Creek.md",
     "Book of Gardens/Labyrinths.md",
     "Big Now/Big Now (Met).md",
-    "Book of Streams/Flow philosophy.md",
-    "Book of Streams/Twitter Stream.md",
     "Book of Glass/Book of Glass.md",
-    "Book of Streams/Memes, chain letters, boilerplate.md",
     "Book of Games/3. A Frame to a Game.md",
-    "Book of Games/00. Meta structure.md",
     "Book of Gardens/Walls.md",
     "Book of Games/(Insert) End Poem.md",
     "Book of Cycles/1. Intro.md",
     "Pseudojournos/Pseudojourno (Airport & Flight).md",
-    "Book of Cycles/Charisma, Formalization, Collapse.md",
-    "Book of Right-On/IV. Divers.md",
-    "Book of Cycles/Oscillation/4. Manic-Depressive.md",
-    "Book of Right-On/II. Ys.md",
-    "Book of Cycles/(Insert) Caillois, Book of Stones.md",
-    "Book of Cycles/(Insert) Decadence & Ovid.md",
-    "Big Now/Big Now (State of Literature).md",
     "Book of Cycles/Oscillation",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",

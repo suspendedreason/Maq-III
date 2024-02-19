@@ -87,7 +87,7 @@ There are two main modes of representing clusterspace. One method defines the ce
 *
 
 Keith Critchlow, _Islamic Patterns_:
-> Ultimate Reality is at once Absolute and Infinite, the source of all being, of all consciousness and of all life. Itself beyond form, it speaks to mankind and through revealed forms which, while externally bound and limited, open up inwardly toward the Boundless. Through revelations of this Word or Logos come into being the sacred traditions which although outwardly different are inwardly united into a Centre which transcends all forms. They are, however, the [[bridges|bridge]] from the periphery to the Centre, from the relative to the Absolute, from the finite to the Infinite, from multiplicity to unity.
+> Ultimate Reality is at once Absolute and Infinite, the source of all being, of all consciousness and of all life. Itself beyond form, it speaks to mankind and through revealed forms which, while externally bound and limited, open up inwardly toward the Boundless. Through revelations of this Word or Logos come into being the sacred traditions which although outwardly different are inwardly united into a Centre which transcends all forms. They are, however, the [[3. Bridges|bridge]] from the periphery to the Centre, from the relative to the Absolute, from the finite to the Infinite, from multiplicity to unity.
 
 *
 

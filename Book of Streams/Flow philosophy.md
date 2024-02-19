@@ -13,7 +13,6 @@ Tao: There is a direction of flow to the world, the social world, the natural wo
 Plant a tree near water, and set thy farmland near a flooding Nile, for the streams of the world are like the arteries of a great body, and where there is no circulation, there is only death. "For the first hundred years, as far as I could tell, all that happened in America was that various people named Nathaniel had purchased land near rivers" (Jon Ronson). Steinbeck, _The Pearl_ (**joined words intentional**):
 > High in the gray stone mountains, under a frowning peak, a little springbubbled out of a rupture in the stone. It was fed by shade-preserved snow in the summer, and now and then it diedcompletely and barerocks and dry algae were on its bottom. But nearlyalways it gushed out, coldandclean and lovely. In the times when the quickrains fell, it might become a freshet and send its column of whitewater crashing down the mountain cleft, but nearly always it wasa lean littlespring. It bubbled out into a pool and then fell ahundred feet to another pool, and this one, overflowing, droppedagain, so that it continued, down and down, until it came to the rubble of the upland, and there it disappeared altogether. Therewasn't much left of it then anyway, for every time it fell over an escarpment the thirstyHair drank it, and it splashed from the pools to the dry vegetation. The animals from miles around came to drink from the littlepools, and the wildsheep and the deer, the pumas and raccoons, and the mice—all came to drink. And the birds which spent theday in the brushland came at night to the little pools that werelike steps in the mountaincleft. Beside this tiny stream, whereverenough earth collected for root-hold, colonies of plantsgrew, wildgrape and little palms, maidenhair fern, hibiscus, and tall pampas grass with feathery rods raised above the spike leaves. And in the pool lived frogs and waterskaters, and waterworms crawled on the bottom of the pool. Everything that loved water came to these fewshallow places. The cats took their prey there, and strewed feathers and lapped water through their bloodyteeth. The little pools were places of life because of the water, and places of killing becauseof the water, too.
 
-
 *
 
 māyā: the magic show of the apparent, phenomenal world, constantly changing and spiritually unreal, in contrast with a fixed absolute underlying all apparent expressions
@@ -29,3 +28,11 @@ Auden: "The Poet has always to assume that the history of the language is at an 
 
 Wormhole to theory of sci-fi defamiliarization, theory of accumulated connotation/reputation baggage in abridged "surrogates" entry, fashion treadmill:  
 > In this universe there is one great energy, and we have no name for it. People have tried various names for it, like "God," like "Brahma," like "tao," but in the West the word "God" has got so many funny associations attached to it that most of us are bored with it; when people say "God the father almighty" most people feel funny inside. So we like to hear new words, we like to hear about "tao," about "Brahma," about "shingyo" and such strange names from the Far East because they don't carry the same associations of mawkish sanctimony and funny meanings from the past.
+
+---
+
+We think of processes as objects when their rate of change is slower than we care about, or irrelevant enough to our purposes.
+
+«The writing i am interested in describes, evokes and maps the experience of experience, of being - with its continuities and ruptures, its flows and blockages and containments, (and correspondingly its pressures and releases, its different speeds and its stillness) its spectrums and its states, its unity and difference, its concentration and its diffusion.»[^1]  
+
+[^1]: Luke Heronbone, Dissensus
