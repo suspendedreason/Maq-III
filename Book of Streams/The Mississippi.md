@@ -68,3 +68,4 @@ Spring-borne Lincoln takes the flatboat down from backwater New Salem—just a g
 *
 
 Wedding cake steamboats burnt a dozen winters' worth of New England firewood in a day, their boilers prone to explosions which would send a body like cannonballs a hundred yards clear.
+
