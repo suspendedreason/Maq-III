@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 28.649635036496353,
+        "dimension": 64.05109489051095,
         "children": [
           {
             "id": "445201578efb31dc",
@@ -38,7 +38,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Streams/The Mississippi.md",
+                "file": "Book of Streams/3. Bridges.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
       {
         "id": "8614bc5fa604b0c6",
         "type": "tabs",
-        "dimension": 71.35036496350365,
+        "dimension": 35.94890510948905,
         "children": [
           {
             "id": "01ff6c42ead03c4d",
@@ -130,7 +130,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Games/00. Meta structure.md",
+                "file": "Book of Games/Opticracy.md",
                 "mode": "source",
                 "source": false
               }
@@ -182,8 +182,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -203,7 +202,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Games/00. Meta structure.md",
+                "file": "Book of Streams/3. Bridges.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -231,11 +230,12 @@
       "khoj:Khoj": false
     }
   },
-  "active": "01ff6c42ead03c4d",
+  "active": "4fac6c59a5c07ac0",
   "lastOpenFiles": [
     "Book of Streams/The Mississippi.md",
-    "Book of Cycles/1. Intro.md",
     "Book of Games/Opticracy.md",
+    "Book of Games/00. Meta structure.md",
+    "Book of Cycles/1. Intro.md",
     "Book of Streams/1. Intro.md",
     "Book of Gardens/2. Intro.md",
     "Book of Streams/4b. Accumulation II.md",
@@ -247,7 +247,6 @@
     "Book of Divination/Book of Divination — Sundry.md",
     "Book of Cycles/Oscillation/1. Intro.md",
     "Book of Cycles/Oscillation/2. Vico, to Dansereau.md",
-    "Book of Games/00. Meta structure.md",
     "Book of Streams/3. Bridges.md",
     "Book of Streams/(Insert) Ulysses.md",
     "Book of Streams/Linguistic Drift.md",

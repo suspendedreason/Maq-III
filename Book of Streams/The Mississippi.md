@@ -4,12 +4,16 @@
 - Siege of Vicksburg
 - Shifting river boundaries
 - Graceland & metacriticism
+
+Required reading:
 - McPhee, _The Control of Nature_
 - Twain, _Life on the Mississippi_
 - Twain, _Adventures of Huckleberry Finn_
+- Pauketat, _Cahokia: Ancient America's Great City on the Mississippi_
 
-Further reading:
+Additional optional reading:
 - John Barry, _Rising Tide_
+- Anfinson, _River We Have Wrought_
 
 ## Text
 
@@ -57,3 +61,9 @@ Yeerk writes:
 *
 
 At the mercy of the shifting of the river; no engineering can alter the Mississippi's course; thirteen years after Grant's troops futilely tried to divert the river across the Desoto Peninsula, leaving Vicksburg high & dry, the river shifted of its own accord, abandoning the city. Twenty-five years of work by the Army Corp of Engineers, now serving a united country, in order to divert even some of the great river's waters back to the city.
+
+*
+
+Spring-borne Lincoln takes the flatboat down from backwater New Salem—just a gristmill on the tributary Sangamon—along the Mississippi, swollen to unprecedented heights and traveling fast. The great river carried the rail-splitter, for the first time, to a big city, and its fleshmarkets. (Did they follow that cycle of working the river, along the way, selling goods as they went, rather than wait for final port to offload? _Pole in, drop anchor, tie-up, haggle, sell, loose cable, float downstream, pole in, drop anchor..._) Perhaps they carried a copy of Zadok Cramer's _The Navigator_, a much-used guide to Western rivers, making decisions about which banks to hew to, river-forks, dangerous currents, logjams of accumulated detritus. 
+
+*
