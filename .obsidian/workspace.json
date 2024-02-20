@@ -45,30 +45,6 @@
             }
           },
           {
-            "id": "e557af47713195bf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Cycles/Oscillation/6. Integration, Destruction, Churn.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "c6a0d87e8905bb61",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Streams/2. Source, Spring, Delta.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "75f75446a543692a",
             "type": "leaf",
             "state": {
@@ -141,7 +117,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       },
       {
         "id": "8614bc5fa604b0c6",
@@ -226,7 +202,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Streams/2. Source, Spring, Delta.md",
+                "file": "Book of Gardens/Spaceship Earth, Silent Running.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -254,19 +230,20 @@
       "khoj:Khoj": false
     }
   },
-  "active": "c6a0d87e8905bb61",
+  "active": "4fac6c59a5c07ac0",
   "lastOpenFiles": [
+    "Book of Streams/4a. Accumulation I.md",
+    "Book of Streams/2. Source, Spring, Delta.md",
+    "Book of Cycles/Oscillation/6. Integration, Destruction, Churn.md",
+    "Book of Streams/Flow philosophy.md",
     "Book of Divination/Book of Divination — Sundry.md",
     "Book of Cycles/Oscillation/1. Intro.md",
     "Book of Streams/1. Intro.md",
     "Book of Cycles/Oscillation/2. Vico, to Dansereau.md",
-    "Book of Streams/4a. Accumulation I.md",
     "Book of Games/00. Meta structure.md",
     "Book of Streams/3. Bridges.md",
-    "Book of Streams/2. Source, Spring, Delta.md",
     "Book of Streams/4b. Accumulation II.md",
     "Book of Streams/(Insert) Ulysses.md",
-    "Book of Streams/Flow philosophy.md",
     "Book of Streams/Linguistic Drift.md",
     "Book of Streams/Graceland.md",
     "Book of Streams/Copypasta repository.md",
@@ -281,7 +258,6 @@
     "Book of Glass/Book of Glass.md",
     "Book of Games/3. A Frame to a Game.md",
     "Book of Gardens/Walls.md",
-    "Book of Games/(Insert) End Poem.md",
     "Book of Cycles/Oscillation",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",

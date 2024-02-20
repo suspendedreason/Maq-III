@@ -5,6 +5,8 @@ From "The Tower":
 
 He _discerns_; he builds boundaries and [[walls]], determines inclusion and exclusion. What do you save in your time capsule? What do you place in your museum? What works do you curate in your gallery show, and foods do you stock in your larder?
 
+From the nebulosity of clouds, to the crystals of ice, and all the flowing flux between.
+
 [2:20 PM]suspended reason: Speaking of good memes and bad memes and contagion theories of memes and stopping vs passing them on, what do you think of the Infinite Jest/The Ring theory of media?
 [2:21 PM]suspended reason: I was chatting with Chris Beiser about the mental health crises around Leverage Research/Vassarite crew/EA and he said, "there seem to be numerous examples of ideas so cursed that to merely contemplate them drives people to insanity" 
 
