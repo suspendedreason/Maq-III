@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 49.64183381088825,
+        "dimension": 77.82846715328468,
         "children": [
           {
             "id": "445201578efb31dc",
@@ -62,27 +62,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Divination/Book of Divination — Sundry.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "3e5318cea3ad0dde",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {}
-            }
-          },
-          {
-            "id": "b7d984172148e94d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Cycles/Oscillation/1. Intro.md",
+                "file": "Book of Streams/2. Source, Spring, Delta.md",
                 "mode": "source",
                 "source": false
               }
@@ -161,12 +141,12 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 4
       },
       {
         "id": "8614bc5fa604b0c6",
         "type": "tabs",
-        "dimension": 50.358166189111756,
+        "dimension": 22.171532846715326,
         "children": [
           {
             "id": "01ff6c42ead03c4d",
@@ -226,8 +206,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -247,7 +226,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Cycles/Oscillation/1. Intro.md",
+                "file": "Book of Streams/2. Source, Spring, Delta.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -275,8 +254,10 @@
       "khoj:Khoj": false
     }
   },
-  "active": "b7d984172148e94d",
+  "active": "c6a0d87e8905bb61",
   "lastOpenFiles": [
+    "Book of Divination/Book of Divination — Sundry.md",
+    "Book of Cycles/Oscillation/1. Intro.md",
     "Book of Streams/1. Intro.md",
     "Book of Cycles/Oscillation/2. Vico, to Dansereau.md",
     "Book of Streams/4a. Accumulation I.md",
@@ -301,8 +282,6 @@
     "Book of Games/3. A Frame to a Game.md",
     "Book of Gardens/Walls.md",
     "Book of Games/(Insert) End Poem.md",
-    "Book of Cycles/1. Intro.md",
-    "Pseudojournos/Pseudojourno (Airport & Flight).md",
     "Book of Cycles/Oscillation",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",
