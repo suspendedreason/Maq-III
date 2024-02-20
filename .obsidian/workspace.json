@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 77.82846715328468,
+        "dimension": 28.649635036496353,
         "children": [
           {
             "id": "445201578efb31dc",
@@ -38,7 +38,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Gardens/Spaceship Earth, Silent Running.md",
+                "file": "Book of Streams/The Mississippi.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
       {
         "id": "8614bc5fa604b0c6",
         "type": "tabs",
-        "dimension": 22.171532846715326,
+        "dimension": 71.35036496350365,
         "children": [
           {
             "id": "01ff6c42ead03c4d",
@@ -165,7 +165,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "lightning bolt",
+                "query": "mississ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -182,7 +182,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -202,7 +203,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Gardens/Spaceship Earth, Silent Running.md",
+                "file": "Book of Games/00. Meta structure.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -230,22 +231,26 @@
       "khoj:Khoj": false
     }
   },
-  "active": "4fac6c59a5c07ac0",
+  "active": "01ff6c42ead03c4d",
   "lastOpenFiles": [
+    "Book of Streams/The Mississippi.md",
+    "Book of Cycles/1. Intro.md",
+    "Book of Games/Opticracy.md",
+    "Book of Streams/1. Intro.md",
+    "Book of Gardens/2. Intro.md",
+    "Book of Streams/4b. Accumulation II.md",
     "Book of Streams/4a. Accumulation I.md",
     "Book of Streams/2. Source, Spring, Delta.md",
+    "Book of Gardens/Spaceship Earth, Silent Running.md",
     "Book of Cycles/Oscillation/6. Integration, Destruction, Churn.md",
     "Book of Streams/Flow philosophy.md",
     "Book of Divination/Book of Divination — Sundry.md",
     "Book of Cycles/Oscillation/1. Intro.md",
-    "Book of Streams/1. Intro.md",
     "Book of Cycles/Oscillation/2. Vico, to Dansereau.md",
     "Book of Games/00. Meta structure.md",
     "Book of Streams/3. Bridges.md",
-    "Book of Streams/4b. Accumulation II.md",
     "Book of Streams/(Insert) Ulysses.md",
     "Book of Streams/Linguistic Drift.md",
-    "Book of Streams/Graceland.md",
     "Book of Streams/Copypasta repository.md",
     "Book of Streams/Memes, chain letters, boilerplate.md",
     "Book of Streams/Twitter Stream.md",
@@ -254,10 +259,6 @@
     "Big Now/(Insert) Drug Megalist.md",
     "Book of Streams/Newtown Creek.md",
     "Book of Gardens/Labyrinths.md",
-    "Big Now/Big Now (Met).md",
-    "Book of Glass/Book of Glass.md",
-    "Book of Games/3. A Frame to a Game.md",
-    "Book of Gardens/Walls.md",
     "Book of Cycles/Oscillation",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",
