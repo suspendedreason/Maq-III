@@ -1,6 +1,5 @@
 ## Meta & plan
 
-- Abe Lincoln cutting logs
 - Siege of Vicksburg
 - Shifting river boundaries
 - Graceland & metacriticism
@@ -67,3 +66,5 @@ At the mercy of the shifting of the river; no engineering can alter the Mississi
 Spring-borne Lincoln takes the flatboat down from backwater New Salem—just a gristmill on the tributary Sangamon—along the Mississippi, swollen to unprecedented heights and traveling fast. The great river carried the rail-splitter, for the first time, to a big city, and its fleshmarkets. (Did they follow that cycle of working the river, along the way, selling goods as they went, rather than wait for final port to offload? _Pole in, drop anchor, tie-up, haggle, sell, loose cable, float downstream, pole in, drop anchor..._) Perhaps they carried a copy of Zadok Cramer's _The Navigator_, a much-used guide to Western rivers, making decisions about which banks to hew to, river-forks, dangerous currents, logjams of accumulated detritus. 
 
 *
+
+Wedding cake steamboats burnt a dozen winters' worth of New England firewood in a day, their boilers prone to explosions which would send a body like cannonballs a hundred yards clear.
