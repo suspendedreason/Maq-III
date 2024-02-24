@@ -38,7 +38,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Journeys/Mexico.md",
+                "file": "Book of Streams/2. Source, Spring, Delta.md",
                 "mode": "source",
                 "source": false
               }
@@ -130,7 +130,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Games/10. Book of Games — Sundry.md",
+                "file": "Book of Streams/4b. Accumulation II.md",
                 "mode": "source",
                 "source": false
               }
@@ -165,7 +165,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ace cups",
+                "query": "cuy",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -182,7 +182,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -202,7 +203,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Journeys/Mexico.md",
+                "file": "Book of Streams/4b. Accumulation II.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -230,20 +231,20 @@
       "khoj:Khoj": false
     }
   },
-  "active": "4fac6c59a5c07ac0",
+  "active": "01ff6c42ead03c4d",
   "lastOpenFiles": [
+    "Book of Streams/4a. Accumulation I.md",
     "Book of Games/10. Book of Games — Sundry.md",
+    "Book of Streams/2. Source, Spring, Delta.md",
+    "Book of Journeys/Mexico.md",
     "Book of Gardens/Walls.md",
     "Book of Cycles/(Insert) Poem for the Old.md",
     "Book of Streams/7. Gone Fishing.md",
     "Book of Streams/The Mississippi.md",
-    "Book of Journeys/Mexico.md",
     "Book of Streams/5. Turbulence along the Channel.md",
-    "Book of Streams/2. Source, Spring, Delta.md",
     "Book of Streams/1. Intro.md",
     "Book of Streams/6. Process Philosophy.md",
     "Book of Streams/0. TOC.md",
-    "Book of Streams/4a. Accumulation I.md",
     "Book of Streams/4b. Accumulation II.md",
     "Book of Streams/3. Bridges.md",
     "Book of Games/Opticracy.md",
