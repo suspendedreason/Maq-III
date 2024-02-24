@@ -1,1 +1,0 @@
-I stand on the corner and watch a man, passing me on the sidewalk, flick a match into the trash can in front of me. A wispy smoke signal rose from the plastic bags and old newspaper and suddenly the whole thing burst into flame, the wastebaskets' wire-mesh design letting oxygen flow through.
