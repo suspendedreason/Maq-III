@@ -175,6 +175,10 @@ And there will always be individuals whose interest lie both contra the presence
 
 ---
 
+Flight passes above, over, beyond borders—turns them to two-dimensional artifacts in a three-dimensional world. Ants in flatland, says the eagle, says the dove. (Crossing as predation, crossing as peacemaking.)
+
+---
+
 ### Footnotes
 
 [^1]: From which derives the expression "Good fences make good neighbors"

@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 64.05109489051095,
+        "dimension": 45.62043795620438,
         "children": [
           {
             "id": "445201578efb31dc",
@@ -122,7 +122,7 @@
       {
         "id": "8614bc5fa604b0c6",
         "type": "tabs",
-        "dimension": 35.94890510948905,
+        "dimension": 54.379562043795616,
         "children": [
           {
             "id": "01ff6c42ead03c4d",
@@ -130,7 +130,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Streams/7. Gone Fishing.md",
+                "file": "Book of Games/10. Book of Games — Sundry.md",
                 "mode": "source",
                 "source": false
               }
@@ -202,7 +202,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Streams/7. Gone Fishing.md",
+                "file": "Book of Journeys/Mexico.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -230,10 +230,13 @@
       "khoj:Khoj": false
     }
   },
-  "active": "01ff6c42ead03c4d",
+  "active": "4fac6c59a5c07ac0",
   "lastOpenFiles": [
-    "Book of Streams/The Mississippi.md",
+    "Book of Games/10. Book of Games — Sundry.md",
+    "Book of Gardens/Walls.md",
+    "Book of Cycles/(Insert) Poem for the Old.md",
     "Book of Streams/7. Gone Fishing.md",
+    "Book of Streams/The Mississippi.md",
     "Book of Journeys/Mexico.md",
     "Book of Streams/5. Turbulence along the Channel.md",
     "Book of Streams/2. Source, Spring, Delta.md",
@@ -255,9 +258,6 @@
     "Book of Streams/(Insert) Ulysses.md",
     "Book of Streams/Linguistic Drift.md",
     "Book of Streams/Copypasta repository.md",
-    "Book of Streams/Memes, chain letters, boilerplate.md",
-    "Book of Streams/Twitter Stream.md",
-    "Book of Journeys/Saj' for Suspended Reason.md",
     "Book of Cycles/Oscillation",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",
