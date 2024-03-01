@@ -18,3 +18,12 @@ Instrumentation: Hammond and pump organs, harpsichords and accordions, Bulgarian
 ### HOOM
 
 "The general form for that song is supposed to be located at one moment in time inside the mind of [Lola Montez], which is alternating between a fever and a breaking of the fever... so someone who is kind of ill, and narrating in that way, alternating between lucidity and then a more kind of scattered, hallucinatory narration."
+
+## Baby Birch
+
+“Told her wherever you go little runaway bunny I will find you” (Baby Birch)
+
+> The plot of [The Runaway Rabbit] deals with a small rabbit, who wants to run away. His mother, however, tells him that "if you run away, I will run after you."
+
+"I saw a rabbit as slick as a knife and as pale as a candlestick /
+And I had thought it'd be harder to do but I caught her and skinned her quick"
