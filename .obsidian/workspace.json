@@ -26,7 +26,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sundry Stamps/20s Chronologies.md",
+                "file": "Book of Journeys/Saj' for Suspended Reason.md",
                 "mode": "source",
                 "source": false
               }
@@ -103,9 +103,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "0a83e04b5e84a6ad",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Journeys/Saj' for Suspended Reason.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 8
       },
       {
         "id": "8614bc5fa604b0c6",
@@ -190,7 +202,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Sundry Stamps/20s Chronologies.md",
+                "file": "Book of Journeys/Saj' for Suspended Reason.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -218,10 +230,13 @@
       "khoj:Khoj": false
     }
   },
-  "active": "c47b735d0e6ece0b",
+  "active": "0a83e04b5e84a6ad",
   "lastOpenFiles": [
-    "Book of Right-On/I. Kite Unspools.md",
+    "Book of Journeys/Saj' for Suspended Reason.md",
+    "Book of Journeys/Propp Fairytale Morphology.md",
+    "Book of Journeys/The Grail.md",
     "Sundry Stamps/20s Chronologies.md",
+    "Book of Right-On/I. Kite Unspools.md",
     "Book of Streams/1. Intro.md",
     "Book of Right-On/II. Ys.md",
     "Book of Streams/(Insert) Song Poems.md",
@@ -243,9 +258,6 @@
     "Book of Gardens/City Pseudojourno.md",
     "Book of Gardens/00. Scraps.md",
     "Biographies/(Insert) Earl McGrath’s scene.md",
-    "Book of Streams/0. TOC.md",
-    "Book of Gardens/9. Trellis (Structure).md",
-    "Book of Pearls/Detectorists.md",
     "Book of Cycles/Oscillation",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",
