@@ -1,0 +1,1 @@
+*Deceptive alignment*: see also [[dramaturgical loyalty]].
