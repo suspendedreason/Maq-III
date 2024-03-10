@@ -153,7 +153,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "\"yes man\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -170,7 +170,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -218,7 +219,7 @@
       "khoj:Khoj": false
     }
   },
-  "active": "2877744bcaaae7d5",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
     "Book of Games/Encyclopedia/associative tainting.md",
     "Book of Games/12. Opticracy.md",
