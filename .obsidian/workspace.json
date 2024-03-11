@@ -98,7 +98,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Games/12. Opticracy.md",
+                "file": "Book of Games/8. Pseudojourno III (SoHo).md",
                 "mode": "source",
                 "source": false
               }
@@ -191,7 +191,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Games/12. Opticracy.md",
+                "file": "Book of Games/8. Pseudojourno III (SoHo).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -219,10 +219,10 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "2877744bcaaae7d5",
   "lastOpenFiles": [
-    "Book of Games/Encyclopedia/associative tainting.md",
     "Book of Games/12. Opticracy.md",
+    "Book of Games/Encyclopedia/associative tainting.md",
     "Book of Games/Encyclopedia/capital.md",
     "Book of Games/Encyclopedia/status.md",
     "Book of Games/Encyclopedia/preference falsification.md",
