@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 78.28467153284672,
+        "dimension": 50.09124087591241,
         "children": [
           {
             "id": "445201578efb31dc",
@@ -98,7 +98,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Book of Streams/7. Gone Fishing.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
       {
         "id": "8614bc5fa604b0c6",
         "type": "tabs",
-        "dimension": 21.715328467153284,
+        "dimension": 49.908759124087595,
         "children": [
           {
             "id": "0e6565465091a493",
@@ -118,7 +118,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Streams/4b. Accumulation II.md",
+                "file": "Book of Streams/5. Turbulence along the Channel.md",
                 "mode": "source",
                 "source": false
               }
@@ -153,7 +153,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ripple path:\"Book of Right-On\"  ",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -191,7 +191,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Book of Streams/5. Turbulence along the Channel.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -219,8 +219,11 @@
       "khoj:Khoj": false
     }
   },
-  "active": "2877744bcaaae7d5",
+  "active": "0e6565465091a493",
   "lastOpenFiles": [
+    "Book of Streams/4b. Accumulation II.md",
+    "Book of Streams/7. Gone Fishing.md",
+    "Book of Right-On/IV. Divers.md",
     "Book of Right-On/II. Ys.md",
     "Book of Right-On/I. Kite Unspools.md",
     "Book of Divination/Tarot/Marvel Parsons, Strange Angel.md",
@@ -235,7 +238,6 @@
     "Book of Games/Encyclopedia/sticky heuristic.md",
     "Book of Games/Untitled.md",
     "Book of Games/Encyclopedia/strategic ignorance.md",
-    "Book of Streams/4b. Accumulation II.md",
     "Book of Games/Encyclopedia/space of possibles.md",
     "Book of Games/Encyclopedia/self-deception.md",
     "Book of Games/Encyclopedia/gamification.md",
@@ -246,8 +248,6 @@
     "Book of Games/Encyclopedia/lemon market.md",
     "Book of Games/Encyclopedia/naturalization.md",
     "Book of Games/Encyclopedia/reification.md",
-    "Book of Games/Encyclopedia/niche construction.md",
-    "Book of Games/Encyclopedia/value capture.md",
     "Book of Games/Encyclopedia/fingertraps",
     "Book of Games/Encyclopedia",
     "Book of Games/Inserts",
