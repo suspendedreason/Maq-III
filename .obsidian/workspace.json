@@ -98,7 +98,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Streams/7. Gone Fishing.md",
+                "file": "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
                 "mode": "source",
                 "source": false
               }
@@ -153,7 +153,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "psychedelic",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -191,7 +191,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Streams/5. Turbulence along the Channel.md",
+                "file": "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -219,10 +219,21 @@
       "khoj:Khoj": false
     }
   },
-  "active": "0e6565465091a493",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
-    "Book of Streams/4b. Accumulation II.md",
+    "Book of Cycles/Oscillation/7. Faith & Infidelity.md",
+    "Book of Cycles/Inserts",
+    "Book of Cycles/Inserts.md",
+    "Book of Cycles/Oscillation/6. Integration, Destruction, Churn.md",
+    "Book of Cycles/Oscillation/5. Ashes to Ashes.md",
+    "Book of Cycles/Oscillation/4. Manic-Depressive.md",
+    "Book of Cycles/Oscillation/3. Crash-Only Thinking.md",
+    "Book of Cycles/Oscillation/2. Vico, to Dansereau.md",
+    "Book of Cycles/Oscillation/1. Intro.md",
+    "Book of Journeys/Saj' for Suspended Reason.md",
     "Book of Streams/7. Gone Fishing.md",
+    "Book of Streams/5. Turbulence along the Channel.md",
+    "Book of Streams/4b. Accumulation II.md",
     "Book of Right-On/IV. Divers.md",
     "Book of Right-On/II. Ys.md",
     "Book of Right-On/I. Kite Unspools.md",
@@ -236,18 +247,7 @@
     "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Book of Games/Encyclopedia/mimesis.md",
     "Book of Games/Encyclopedia/sticky heuristic.md",
-    "Book of Games/Untitled.md",
-    "Book of Games/Encyclopedia/strategic ignorance.md",
-    "Book of Games/Encyclopedia/space of possibles.md",
-    "Book of Games/Encyclopedia/self-deception.md",
-    "Book of Games/Encyclopedia/gamification.md",
-    "Book of Games/Encyclopedia/indeterminacy (species of).md",
     "Book of Games/Encyclopedia/gamification",
-    "Book of Games/Encyclopedia/automaticity.md",
-    "Book of Games/Encyclopedia/fashion.md",
-    "Book of Games/Encyclopedia/lemon market.md",
-    "Book of Games/Encyclopedia/naturalization.md",
-    "Book of Games/Encyclopedia/reification.md",
     "Book of Games/Encyclopedia/fingertraps",
     "Book of Games/Encyclopedia",
     "Book of Games/Inserts",
@@ -259,7 +259,6 @@
     "Big Now",
     "Pasted image 20240115220027.png",
     "Assets/TooManyBirds.jpeg",
-    "Book of Right-On",
     "Assets/Labyrinth.png",
     "Assets/Postrat vs artworld.png"
   ]

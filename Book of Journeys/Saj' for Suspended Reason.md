@@ -32,7 +32,7 @@ Once, said he, I journeyed through wires and mires of sea. I shot myself across 
 
 *
 
-At cliff’s edge there I stopped to scout, and searched horizon with a shout: here at last, after days of doubt, sat nestled below a rest on my route—the city of Serania I’d heard so much about. 
+So I wandered to and fro over these deserts, only mirage to recompense my efforts, across a land of great plateaus, my reason with my packhorse goes—til at last, at a cliff’s edge, I stopped to scout, and searched horizon with a shout: here at last, after days of doubt, sat nestled below a rest on my route—the city of Serania I’d heard so much about. 
 
 In the center of town sits the legendary theaters; “dark” they are in name, if in practice, judge my readers. A panopticon of private booths—the lowest steeper, upper cheaper—most admiting just one goer, though some parties travel deeper. Visits usually quite brief, a break from work, a short repreive, but sometimes lasting all the day, the viewer showing stamina which starts to trespass on belief. (Always the visitors in cloak, and mask which hide the face.) A constant-changing cast and troupe, to different managers each yoked, race to the stage and play out themes, sexual acts in shifting teams, their legs passim, and gleam of sweat, air thick with steam, the viewers staying til they cream. 
 
