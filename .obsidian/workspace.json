@@ -98,7 +98,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Journeys/Explore-exploit.md",
+                "file": "Book of Cycles/1. Intro.md",
                 "mode": "source",
                 "source": false
               }
@@ -153,7 +153,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"there is a time\"",
+                "query": "\"a time to\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -191,7 +191,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Journeys/Explore-exploit.md",
+                "file": "Book of Cycles/1. Intro.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -221,8 +221,8 @@
   },
   "active": "2877744bcaaae7d5",
   "lastOpenFiles": [
-    "Book of Cycles/1. Intro.md",
     "Book of Journeys/Explore-exploit.md",
+    "Book of Cycles/1. Intro.md",
     "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
     "Book of Cycles/Oscillation/7. Faith & Infidelity.md",
     "Book of Cycles/Inserts",
