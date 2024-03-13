@@ -98,7 +98,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Cycles/1. Intro.md",
+                "file": "Book of Journeys/Explore-exploit.md",
                 "mode": "source",
                 "source": false
               }
@@ -191,7 +191,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Cycles/1. Intro.md",
+                "file": "Book of Journeys/Explore-exploit.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -221,6 +221,7 @@
   },
   "active": "2877744bcaaae7d5",
   "lastOpenFiles": [
+    "Book of Cycles/1. Intro.md",
     "Book of Journeys/Explore-exploit.md",
     "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
     "Book of Cycles/Oscillation/7. Faith & Infidelity.md",
@@ -247,7 +248,6 @@
     "Book of Games/Encyclopedia/status.md",
     "Book of Games/Encyclopedia/preference falsification.md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
-    "Book of Games/Encyclopedia/mimesis.md",
     "Book of Games/Encyclopedia/gamification",
     "Book of Games/Encyclopedia/fingertraps",
     "Book of Games/Encyclopedia",
