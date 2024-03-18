@@ -18,6 +18,8 @@ The structures she left behind, upon spirit’s ascent?[^9] “Leaded stained-gl
 
 Now Joanna sits under the eaves where veggie ‘phists compared a day’s keynotes—Methods for Discerning Human Aura, and After-Death Experiences of Soldiers Killed in Battle. She’s just a California girl—raised in gold-rush country NorCal[^11] sure but planted now in Sur—but her penchant for layers (does Paul’s sirened short film attest) is decidedly Eastern in orient. Raise a Peach Melba and clink your grails in toast, King Fisher, “dear Mr. Smith,” for the mill churns eternal return on the waterway, bound to the wheel, round and round, again and again—a sense of cycles from the tomb of the womb to the womb of the tomb, amidst cypress trees and sun-bleached stone and chaliced poppies flamed to red—O Great Mother of Eternal Sleep. A lightning bolt flashes on a stormed horizon as our Pocahontas watches. _O Mother, has he sent this ship for me?_ Two no more: one. And the water rushes down the rapids as Vorspiel sings. _O Mother, why did you not tell me more?_[^10]
 
+https://californiafreemason.org/2022/03/20/the-infinite-lodge/
+
 ---
 
 
