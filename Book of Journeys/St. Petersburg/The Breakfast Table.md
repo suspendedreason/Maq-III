@@ -1,0 +1,3 @@
+We spend our early morning sunworshipping, as Lala calls it. Sitting or laying out on the dock, or in the pool. That’s how you know who’s new to the neighborhood, she says around the breakfast table. The first month everyone’s a sun worshipper, and the second month they’re in long-sleeve t-shirts, retreating to the shade, saving their energy, shielding the UV rays. Ingo has fair German skin; he’s had several operations to remove cancerous skin tags.
+
+There are crested caracara falcons in the trees, and jumping mullets in the water—“rocketfish,” we called them, because they seemed to shoot straight up one or two yards into the air. Apparently no one knows why they leap—to communicate? to cutaneously respire? for the fun of it?

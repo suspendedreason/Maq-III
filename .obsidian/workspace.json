@@ -98,7 +98,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/V. Moorcrest.md",
+                "file": "Book of Journeys/St. Petersburg/The Mangroves.md",
                 "mode": "source",
                 "source": false
               }
@@ -170,8 +170,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -191,7 +190,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/V. Moorcrest.md",
+                "file": "Book of Journeys/St. Petersburg/The Mangroves.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -221,6 +220,13 @@
   },
   "active": "2877744bcaaae7d5",
   "lastOpenFiles": [
+    "Book of Journeys/St. Petersburg/(Insert) Ingo's Reading List.md",
+    "Book of Journeys/St. Petersburg/The Breakfast Table.md",
+    "Book of Journeys/St. Petersburg/The Dinner Table.md",
+    "Book of Journeys/St. Petersburg/_Meta.md",
+    "Book of Journeys/St. Petersburg/The Mangroves.md",
+    "Book of Right-On/V. Moorcrest.md",
+    "Book of Journeys/St. Petersburg",
     "Book of Cycles/1. Intro.md",
     "Book of Journeys/Explore-exploit.md",
     "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
@@ -242,12 +248,6 @@
     "Book of Right-On/I. Kite Unspools.md",
     "Book of Divination/Tarot/Marvel Parsons, Strange Angel.md",
     "Book of Games/8. Pseudojourno III (SoHo).md",
-    "Book of Games/12. Opticracy.md",
-    "Book of Games/Encyclopedia/associative tainting.md",
-    "Book of Games/Encyclopedia/capital.md",
-    "Book of Games/Encyclopedia/status.md",
-    "Book of Games/Encyclopedia/preference falsification.md",
-    "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Book of Games/Encyclopedia/gamification",
     "Book of Games/Encyclopedia/fingertraps",
     "Book of Games/Encyclopedia",
@@ -257,7 +257,6 @@
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",
     "Introduction",
     "Assets/Krotana.jpeg",
-    "Big Now",
     "Pasted image 20240115220027.png",
     "Assets/TooManyBirds.jpeg",
     "Assets/Labyrinth.png",
