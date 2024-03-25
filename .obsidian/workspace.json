@@ -133,7 +133,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "patented",
+                "query": "malinalco",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -199,7 +199,7 @@
       "khoj:Khoj": false
     }
   },
-  "active": "2877744bcaaae7d5",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
     "Book of Journeys/St. Petersburg/The Mangroves.md",
     "Book of Games/To Make Oneself A Rock.md",
