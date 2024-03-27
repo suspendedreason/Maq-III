@@ -14,7 +14,7 @@ broadcast live by Coca-Cola
 
 kicked off by Carlos Baca’s yoga & ecology sesh, then an experimental theater group
 
-The first night we watch Malick: "We climbed the steps to the wonder," up the steps of the Mont-Saint-Michel castle—a tidal island in its own right, the ocean as its moat. A couple creates their own world, a two-person reality, a buffering from outside judgment.
+The first night we watch Malick: "We climbed the steps to the wonder," up the steps of the Mont-Saint-Michel castle—a tidal island in its own right, the ocean as its moat. A couple creates their own world, a two-person reality, a buffering from outside judgment. (Mont-Saint-Michel: was first an abbey, then a fort, finally a prison.)
 
 The second night we watch Luhrmann, Romeo and Juliet plunging together into the pool, drowning, sinking lost & slipped under forever... Forever dreint, and in drowning, floating, rising up into heavens, the camera angle ambiguous—floating rising ascending forever...[^3]
 

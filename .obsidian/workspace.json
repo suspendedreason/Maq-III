@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Cycles/1. Intro.md",
+                "file": "Book of Journeys/Mexico/Mexico.md",
                 "mode": "source",
                 "source": false
               }
@@ -133,7 +133,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "shit ",
+                "query": "malick",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -171,7 +171,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Cycles/1. Intro.md",
+                "file": "Book of Journeys/Mexico/Mexico.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -201,6 +201,7 @@
   },
   "active": "4160a9f81eb068e3",
   "lastOpenFiles": [
+    "Book of Cycles/1. Intro.md",
     "Book of Journeys/Mexico/Mercado Sonora.md",
     "Book of Journeys/Mexico/Mexico.md",
     "Book of Journeys/Untitled.md",
@@ -216,7 +217,6 @@
     "Book of Cycles/Inserts/(Insert) Eliot, Four Quartets.md",
     "Book of Cycles/Inserts/(Insert) Decadence & Ovid.md",
     "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
-    "Book of Cycles/1. Intro.md",
     "Book of Journeys/St. Petersburg/The Mangroves.md",
     "Book of Games/To Make Oneself A Rock.md",
     "Book of Streams/5. Turbulence along the Channel.md",
