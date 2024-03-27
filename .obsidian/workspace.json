@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Journeys/Mexico.md",
+                "file": "Book of Cycles/1. Intro.md",
                 "mode": "source",
                 "source": false
               }
@@ -133,7 +133,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "brass",
+                "query": "shit ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -171,7 +171,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Journeys/Mexico.md",
+                "file": "Book of Cycles/1. Intro.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -201,11 +201,14 @@
   },
   "active": "4160a9f81eb068e3",
   "lastOpenFiles": [
+    "Book of Journeys/Mexico/Mercado Sonora.md",
+    "Book of Journeys/Mexico/Mexico.md",
+    "Book of Journeys/Untitled.md",
+    "Book of Journeys/Mexico",
+    "Book of Streams/7. Gone Fishing.md",
     "Campaigns/California Dreamin'.md",
     "Book of Games/10. Book of Games — Sundry.md",
-    "Book of Journeys/Mexico.md",
     "Book of Cycles/Inserts/(Insert) Poem for the Old.md",
-    "Book of Streams/7. Gone Fishing.md",
     "Book of Games/12. Opticracy.md",
     "Pseudojournos/Pseudojourno (Prospect pt 2).md",
     "Book of Games/6. Builds.md",
@@ -227,8 +230,6 @@
     "Book of Cycles/Oscillation/7. Faith & Infidelity.md",
     "Book of Cycles/Inserts",
     "Book of Cycles/Inserts.md",
-    "Book of Cycles/Oscillation/6. Integration, Destruction, Churn.md",
-    "Book of Cycles/Oscillation/5. Ashes to Ashes.md",
     "Book of Games/Encyclopedia/gamification",
     "Book of Games/Encyclopedia/fingertraps",
     "Book of Games/Encyclopedia",
@@ -236,7 +237,6 @@
     "Book of Cycles/Oscillation",
     "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
     "Assets/Preliminary Materials for a Theory of Gossip Girl.pdf",
-    "Introduction",
     "Assets/Krotana.jpeg",
     "Pasted image 20240115220027.png",
     "Assets/TooManyBirds.jpeg",
