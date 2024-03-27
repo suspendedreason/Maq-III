@@ -65,9 +65,13 @@ A Young Fuss & Feathers led the advance from sea to city, port to pueblo. Chapul
 
 So many centuries of warfare: decades of conquest, decades of rebellion, decades of internal division and strife. Failed political gambits leading to assassination, leading to show trials and execution. 
 
-## CDMX
+## Coyoacan
 
 Guilt, entitlement's opposite, makes one a better citizen, not worse—and here I was, guilty as hell, paying tips on all my taxis, polite and deferent and respectful, giving money to beggars, picking up trash on the street.
+
+In the center of Coyoteocan, "sitting on a park bench." A church for solemnity, a square for festivity, and for dancing. A hall to bow our heads, and open airs to raise them. And a ring of homes to repair to afterward, out of the public eye.
+
+The Capulet Mansion is at Chapultepec Castle, as Verona is Zona Rosa, and the beachfront of Boca del Río.
 
 [^1]: Raghallaigh had learned the craft of war upon being impressed into the ranks of lobsterback artillerymen, and came west across the Atlantic in the years of the Great Famine. In a film adaptation of of Raghallaigh's story, Tom Berenger played the lead—six years after appearing in _Gettysburg_ as General Longstreet—who in the Mexican-American war, fifteen years before Gettysburg, had commanded two companies in combat with mounted lancers in the Battle of Monterey, partaking in the amphibious assault of Veracruz, and the Battle of Chapultepec where he was badly wounded.
 [^2]: U.S. Grant, who served in the war, would later remark: “I do not think there was ever a more wicked war than that waged by the United States on Mexico. I thought so at the time, yet I lacked the moral courage to resign.”
