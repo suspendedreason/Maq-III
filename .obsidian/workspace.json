@@ -85,26 +85,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaigns/California Dreamin'.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "2877744bcaaae7d5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Games/12. Opticracy.md",
+                "file": "Book of Journeys/Mexico.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -145,7 +133,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "wehr",
+                "query": "brass",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -183,7 +171,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Games/12. Opticracy.md",
+                "file": "Book of Journeys/Mexico.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -211,12 +199,16 @@
       "khoj:Khoj": false
     }
   },
-  "active": "2877744bcaaae7d5",
+  "active": "4160a9f81eb068e3",
   "lastOpenFiles": [
+    "Campaigns/California Dreamin'.md",
+    "Book of Games/10. Book of Games — Sundry.md",
     "Book of Journeys/Mexico.md",
+    "Book of Cycles/Inserts/(Insert) Poem for the Old.md",
+    "Book of Streams/7. Gone Fishing.md",
+    "Book of Games/12. Opticracy.md",
     "Pseudojournos/Pseudojourno (Prospect pt 2).md",
     "Book of Games/6. Builds.md",
-    "Book of Cycles/Inserts/(Insert) Poem for the Old.md",
     "Book of Cycles/Inserts/(Insert) Flying & Crashing.md",
     "Book of Cycles/Inserts/(Insert) Eliot, Four Quartets.md",
     "Book of Cycles/Inserts/(Insert) Decadence & Ovid.md",
@@ -237,10 +229,6 @@
     "Book of Cycles/Inserts.md",
     "Book of Cycles/Oscillation/6. Integration, Destruction, Churn.md",
     "Book of Cycles/Oscillation/5. Ashes to Ashes.md",
-    "Book of Cycles/Oscillation/4. Manic-Depressive.md",
-    "Book of Cycles/Oscillation/3. Crash-Only Thinking.md",
-    "Book of Cycles/Oscillation/2. Vico, to Dansereau.md",
-    "Book of Cycles/Oscillation/1. Intro.md",
     "Book of Games/Encyclopedia/gamification",
     "Book of Games/Encyclopedia/fingertraps",
     "Book of Games/Encyclopedia",

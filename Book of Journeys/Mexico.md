@@ -42,7 +42,9 @@ Sitting in on a Rabelais reading group call (talking Ozu, Henry IV, holistic med
 
 ### Cuernavaca
 
-This mammothland of buried mammoth femurs and sleeping volcanoes. Morelos, "gone native," a Catholic priest turned guerrero de independencia, towers over the Plaza de Armas, carved from volcanic rock. An ancestor of Cortés, Morelos had been classified as a Spaniard in the official Catholic registers but with creole blood concealed perhaps certain sympathies; trained as a cleric, inspired into action by Hidalgo y Costilla's Grito de Dolores, bronze bells tolling to the congregation—each year re-enaced by the present President—: to war, to war, to libertad; and having heard by distant dispatch of the Grito, Morelos put together a band of brothers and captured Acapulco, vital Pacific port for Phillipine commerce.
+This mammothland of buried mammoth femurs and sleeping volcanoes. Morelos, "gone native," a Catholic priest turned guerrero de independencia, towers over the Plaza de Armas, carved from volcanic rock. An ancestor of Cortés, Morelos had been classified as a Spaniard in the official Catholic registers but with creole blood concealed perhaps certain sympathies; trained as a cleric, inspired into action by Hidalgo y Costilla's Grito de Dolores, bronze bells tolling to the congregation—each year re-enaced by the present President—: to war, to war, to libertad; and having heard by distant dispatch of the Grito, Morelos put together a band of brothers and captured Acapulco, vital Pacific port for Phillipine commerce. 
+
+The revolution spearheaded not by "supporters of worlds" but by a tripod of world-remakers: the priest, the general, the lawyer. Charisma, religion, strategy, logistics, rhetoric, law. [Wormhole to Builds]
 
 
 ### Columbian Exchange
@@ -61,9 +63,19 @@ In the park, vendors selling clay pipes that growl like jaguars, selling bottles
 
 A Young Fuss & Feathers led the advance from sea to city, port to pueblo. Chapultepec Castle, now a tourist hub in the city centre, was then a cadet academy on the distant periphery, connected by aqueduct some miles from the Ciudad walls, and flanked by the Countess's hacienda, where Scott sent guns to shell the hilltop. Ninety minutes that now live on in military memory. “Hill of the Grasshopper,” the Mexica called it—Chapultepec—memorialized in marine hymn as the halls of Montezuma.[^2] And from this hill did six child soldiers leaping plunge from the ramparts, preferring suicide to retreat, wrapping the national flag around their bodies to prevent its capture. Now, the streets of La Condesa bear the names of the six Niños Héroes, bodies cast in bronze on the heights where they leapt, and great marble pillars on the ground below where they fell, and a holiday held each 13th of September to honor their self-sacrifice. (As the blood stripe of American Marine Corp trousers honor the officers killed in the castle assault, and the NCOs who led in their place.) And as the American flag rose in victory, several dozen captured members of Saint Patrick’s Battallion—Irish Catholics and abolitionists sympathetic with Catholic Mexican cause, turn-coating from the American to Mexican army—were hung for treason, the largest mass execution in American history and in violation of the Articles of War. Others received a branded "D" for deserter on their cheeks. (And on that same 12th of September, each years are ceremonies held across Mexico honoring the battallion, at battle sites and in front of busts of Seán Pádraig Ó Raghallaigh—Anglicized John Patrick O'Riley—who formed and let the battallion.)[^1]
 
-## Mexican political history
+In the city square a young woman in mascara, and a pixie haircut died purple, paces the pavement with an automatic weapon in her arms, and a *Seguridad* lapel on her sleeve.
 
-So many centuries of warfare: decades of conquest, decades of rebellion, decades of internal division and strife. Failed political gambits leading to assassination, leading to show trials and execution. 
+## Mexican political history & museum
+
+The founding event of the city, myth as much as fact, is reproduced endlessly in brass and cloth, on the fountains and flagpoles, in museums' clay miniatures and the gallery oils.
+
+Walking through the museums, all these failed gambits for power, leading to trial, execution, assassination. All the long decades of successive warfare: of conquest, rebellion, division, partisanship. Is this what it means to be man? What is the peasant's part in all this, the historian's, the author's?
+
+And the boys who preferred to plunge from the ramparts rather than capitulate are canonized. As the movies laud the stupid sacrifices, the risking of so many lives for so few. All these hopeless ideals, all these pointless deaths. 
+
+Why did the Spanish the Cōātlīcue, with her skirt of writhing snakes, and her choker of human hearts? And what horrors were wrought by its reemergence? And why was it reburied, at the orders of the clergy? And why was it again disinterred for Alexander von Humboldt himself to take sketches of it, and then again interred, and then again disinterred?
+
+And now around the corner the fine art: Here is Goitia's Old Man on a Midden, white beard and walking stick, resting atop a pile of seashells, trash, debris accumulated. ("The Indian blends with the landscape..." —Paz) Here are the campesinos in sombreros, repairing for almuerzo under a tree's sombra; the women bring cloth-covered baskets with bread. Here a woman, sitting perched, reads on a hill above the landscape, the valley which sits below her as gridded fields and subdivisions. Pastel impressionism transposed on a cabbage patch.  
 
 ## Coyoacan
 
@@ -72,6 +84,10 @@ Guilt, entitlement's opposite, makes one a better citizen, not worse—and here 
 In the center of Coyoteocan, "sitting on a park bench." A church for solemnity, a square for festivity, and for dancing. A hall to bow our heads, and open airs to raise them. And a ring of homes to repair to afterward, out of the public eye.
 
 The Capulet Mansion is at Chapultepec Castle, as Verona is Zona Rosa, and the beachfront of Boca del Río.
+
+And where is that refrain carried by the wind across the suburbs, "Se compran colchones, tambores, refrigeradores, lavadoras, microondas o algo de fierro viejo que venda." Past coins tossed on a fountain's floor, if wishes were fishes... 
+
+We take a break for portable ammahjong in the open air, and the waxed-paper cards quiver in the breeze like flags, are blown over, spreading the news, sharing their hidden faces.
 
 [^1]: Raghallaigh had learned the craft of war upon being impressed into the ranks of lobsterback artillerymen, and came west across the Atlantic in the years of the Great Famine. In a film adaptation of of Raghallaigh's story, Tom Berenger played the lead—six years after appearing in _Gettysburg_ as General Longstreet—who in the Mexican-American war, fifteen years before Gettysburg, had commanded two companies in combat with mounted lancers in the Battle of Monterey, partaking in the amphibious assault of Veracruz, and the Battle of Chapultepec where he was badly wounded.
 [^2]: U.S. Grant, who served in the war, would later remark: “I do not think there was ever a more wicked war than that waged by the United States on Mexico. I thought so at the time, yet I lacked the moral courage to resign.”
