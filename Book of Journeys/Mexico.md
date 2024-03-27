@@ -14,6 +14,12 @@ broadcast live by Coca-Cola
 
 kicked off by Carlos Baca’s yoga & ecology sesh, then an experimental theater group
 
+The first night we watch Malick: "We climbed the steps to the wonder," up the steps of the Mont-Saint-Michel castle—a tidal island in its own right, the ocean as its moat. A couple creates their own world, a two-person reality, a buffering from outside judgment.
+
+The second night we watch Luhrmann, Romeo and Juliet plunging together into the pool, drowning, sinking lost & slipped under forever... Forever dreint, and in drowning, floating, rising up into heavens, the camera angle ambiguous—floating rising ascending forever...[^3]
+
+The third night we watch Kurosawa, rolling green hillsides, and four riders stock-still, poised and pointed in different directions. On their legs are chaps from the skin of fauns; in their eyes the promise of a boar. Watch Lear's sons, branching paths of the father, three from one, fall into conflict... Only one path may persevere. 
+
 ### Malinalco
 
 _See 240212 and 240213 entries in gridded Maq paper-journals._
@@ -36,7 +42,7 @@ Sitting in on a Rabelais reading group call (talking Ozu, Henry IV, holistic med
 
 ### Cuernavaca
 
-This mammothland of buried mammoth femurs and sleeping volcanoes. Morelos, Catholic priest turned guerrero de independencia, towers over the Plaza de Armas, carved from volcanic rock. An ancestor of Cortés, Morelos had been classified as a Spaniard in the official Catholic registers but with creole blood concealed perhaps certain sympathies; trained as a cleric, inspired into action by Hidalgo y Costilla's Grito de Dolores, bronze bells tolling to the congregation—each year re-enaced by the present President—: to war, to war, to libertad; and having heard by distant dispatch of the Grito, Morelos put together a band of brothers and captured Acapulco, vital Pacific port for Phillipine commerce.
+This mammothland of buried mammoth femurs and sleeping volcanoes. Morelos, "gone native," a Catholic priest turned guerrero de independencia, towers over the Plaza de Armas, carved from volcanic rock. An ancestor of Cortés, Morelos had been classified as a Spaniard in the official Catholic registers but with creole blood concealed perhaps certain sympathies; trained as a cleric, inspired into action by Hidalgo y Costilla's Grito de Dolores, bronze bells tolling to the congregation—each year re-enaced by the present President—: to war, to war, to libertad; and having heard by distant dispatch of the Grito, Morelos put together a band of brothers and captured Acapulco, vital Pacific port for Phillipine commerce.
 
 
 ### Columbian Exchange
@@ -59,5 +65,10 @@ A Young Fuss & Feathers led the advance from sea to city, port to pueblo. Chapul
 
 So many centuries of warfare: decades of conquest, decades of rebellion, decades of internal division and strife. Failed political gambits leading to assassination, leading to show trials and execution. 
 
+## CDMX
+
+Guilt, entitlement's opposite, makes one a better citizen, not worse—and here I was, guilty as hell, paying tips on all my taxis, polite and deferent and respectful, giving money to beggars, picking up trash on the street.
+
 [^1]: Raghallaigh had learned the craft of war upon being impressed into the ranks of lobsterback artillerymen, and came west across the Atlantic in the years of the Great Famine. In a film adaptation of of Raghallaigh's story, Tom Berenger played the lead—six years after appearing in _Gettysburg_ as General Longstreet—who in the Mexican-American war, fifteen years before Gettysburg, had commanded two companies in combat with mounted lancers in the Battle of Monterey, partaking in the amphibious assault of Veracruz, and the Battle of Chapultepec where he was badly wounded.
 [^2]: U.S. Grant, who served in the war, would later remark: “I do not think there was ever a more wicked war than that waged by the United States on Mexico. I thought so at the time, yet I lacked the moral courage to resign.”
+[^3]: Wormhole to Book of Cycles
