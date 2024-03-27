@@ -97,7 +97,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Cycles/1. Intro.md",
+                "file": "Book of Games/6. Builds.md",
                 "mode": "source",
                 "source": false
               }
@@ -128,6 +128,18 @@
             }
           },
           {
+            "id": "a67c10e83cee6367",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Cycles/Inserts/(Insert) Flying & Crashing.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "092c36f858c48bcd",
             "type": "leaf",
             "state": {
@@ -150,8 +162,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -171,7 +182,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Cycles/1. Intro.md",
+                "file": "Book of Games/6. Builds.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,8 +210,14 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "2877744bcaaae7d5",
   "lastOpenFiles": [
+    "Book of Cycles/Inserts/(Insert) Poem for the Old.md",
+    "Book of Cycles/Inserts/(Insert) Flying & Crashing.md",
+    "Book of Cycles/Inserts/(Insert) Eliot, Four Quartets.md",
+    "Book of Cycles/Inserts/(Insert) Decadence & Ovid.md",
+    "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
+    "Book of Cycles/1. Intro.md",
     "Book of Journeys/St. Petersburg/The Mangroves.md",
     "Book of Games/To Make Oneself A Rock.md",
     "Book of Streams/5. Turbulence along the Channel.md",
@@ -210,9 +227,7 @@
     "Book of Journeys/St. Petersburg/_Meta.md",
     "Book of Right-On/V. Moorcrest.md",
     "Book of Journeys/St. Petersburg",
-    "Book of Cycles/1. Intro.md",
     "Book of Journeys/Explore-exploit.md",
-    "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
     "Book of Cycles/Oscillation/7. Faith & Infidelity.md",
     "Book of Cycles/Inserts",
     "Book of Cycles/Inserts.md",
@@ -225,10 +240,6 @@
     "Book of Journeys/Saj' for Suspended Reason.md",
     "Book of Streams/7. Gone Fishing.md",
     "Book of Streams/4b. Accumulation II.md",
-    "Book of Right-On/IV. Divers.md",
-    "Book of Right-On/II. Ys.md",
-    "Book of Right-On/I. Kite Unspools.md",
-    "Book of Divination/Tarot/Marvel Parsons, Strange Angel.md",
     "Book of Games/Encyclopedia/gamification",
     "Book of Games/Encyclopedia/fingertraps",
     "Book of Games/Encyclopedia",

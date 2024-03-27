@@ -1,8 +1,8 @@
 Passing the time, distraction.
 Threadbare concentration lent to accumulation of 
 passing gems, lotto-chime ephemera, 
-the search for a pattern, a series of flat
-two-dimensional fruit.
+the search for a pattern, a series 
+of two-dimensional fruit.
 
 Always returning to the
 palace of memory, to
