@@ -208,6 +208,16 @@
             }
           },
           {
+            "id": "6cdfbeaef8f5c523",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.5.11"
+              }
+            }
+          },
+          {
             "id": "ae622b6c075d35c8",
             "type": "leaf",
             "state": {
@@ -280,7 +290,7 @@
             }
           }
         ],
-        "currentTab": 16
+        "currentTab": 17
       }
     ],
     "direction": "vertical"
@@ -374,7 +384,7 @@
       "khoj:Khoj": false
     }
   },
-  "active": "c1e9131fc7f33f5b",
+  "active": "6cdfbeaef8f5c523",
   "lastOpenFiles": [
     "Book of Right-On/Z. Runoff & Notes.md",
     "Book of Games/Pseudojourno I (Ridgewood).md",
