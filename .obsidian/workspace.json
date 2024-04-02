@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Cycles/Inserts/(Insert) Poem for the Old.md",
+                "file": "Book of Provinces/Subcultural histories/Post-rationality.md",
                 "mode": "source",
                 "source": false
               }
@@ -133,7 +133,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "malick",
+                "query": "\"visual art\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -171,7 +171,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Cycles/Inserts/(Insert) Poem for the Old.md",
+                "file": "Book of Provinces/Subcultural histories/Post-rationality.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -201,6 +201,8 @@
   },
   "active": "4160a9f81eb068e3",
   "lastOpenFiles": [
+    "Book of Gardens/City Pseudojourno.md",
+    "Book of Cycles/Inserts/(Insert) Poem for the Old.md",
     "Book of Games/10. Book of Games — Encyclopedia.md",
     "Book of Journeys/Mexico/Mexico.md",
     "Book of Cycles/1. Intro.md",
@@ -209,7 +211,6 @@
     "Book of Journeys/Mexico",
     "Book of Streams/7. Gone Fishing.md",
     "Campaigns/California Dreamin'.md",
-    "Book of Cycles/Inserts/(Insert) Poem for the Old.md",
     "Book of Games/12. Opticracy.md",
     "Pseudojournos/Pseudojourno (Prospect pt 2).md",
     "Book of Games/6. Builds.md",
@@ -229,7 +230,6 @@
     "Book of Journeys/Explore-exploit.md",
     "Book of Cycles/Oscillation/7. Faith & Infidelity.md",
     "Book of Cycles/Inserts",
-    "Book of Cycles/Inserts.md",
     "Book of Games/Encyclopedia/gamification",
     "Book of Games/Encyclopedia/fingertraps",
     "Book of Games/Encyclopedia",
