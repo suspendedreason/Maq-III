@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Biographies/Clinton Ignatov.md",
+                "file": "Criticism of Suspended Reason.md",
                 "mode": "source",
                 "source": false
               }
@@ -133,7 +133,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"united fruit\"",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -171,7 +171,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Biographies/Clinton Ignatov.md",
+                "file": "Criticism of Suspended Reason.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,8 +199,10 @@
       "khoj:Khoj": false
     }
   },
-  "active": "4160a9f81eb068e3",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
+    "Meta.md",
+    "Biographies/Clinton Ignatov.md",
     "Book of Games/To Make Oneself A Rock.md",
     "Book of Glass/Book of Glass.md",
     "Book of Games/10. Book of Games — Encyclopedia.md",
@@ -226,8 +228,6 @@
     "Book of Journeys/St. Petersburg/The Breakfast Table.md",
     "Book of Journeys/St. Petersburg/The Dinner Table.md",
     "Book of Journeys/St. Petersburg/(Insert) Ingo's Reading List.md",
-    "Book of Journeys/St. Petersburg/_Meta.md",
-    "Book of Right-On/V. Moorcrest.md",
     "Book of Journeys/St. Petersburg",
     "Book of Cycles/Inserts",
     "Book of Games/Encyclopedia/gamification",
