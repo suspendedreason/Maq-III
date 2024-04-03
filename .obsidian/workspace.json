@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Divination/Virality & Reproduction.md",
+                "file": "Book of Cycles/Oscillation/6. Integration, Destruction, Churn.md",
                 "mode": "source",
                 "source": false
               }
@@ -150,8 +150,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -171,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Divination/Virality & Reproduction.md",
+                "file": "Book of Cycles/Oscillation/6. Integration, Destruction, Churn.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,10 +198,18 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "4160a9f81eb068e3",
   "lastOpenFiles": [
-    "Book of Cycles/Waste.md",
+    "Book of Cycles/Oscillation/3. Crash Early Crash Often.md",
+    "Book of Cycles/Oscillation/2. Vico, to Dansereau.md",
+    "Book of Cycles/Oscillation/7. Faith & Infidelity.md",
+    "Book of Cycles/Oscillation/6. Integration, Destruction, Churn.md",
+    "Book of Cycles/Oscillation/5. Ashes to Ashes.md",
+    "Book of Cycles/Oscillation/4. Manic-Depressive.md",
+    "Book of Cycles/Oscillation/1. Intro.md",
+    "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
     "Book of Divination/Virality & Reproduction.md",
+    "Book of Cycles/Waste.md",
     "Book of Cycles/1. Intro.md",
     "Criticism of Suspended Reason.md",
     "Meta.md",
@@ -220,14 +227,6 @@
     "Book of Streams/7. Gone Fishing.md",
     "Campaigns/California Dreamin'.md",
     "Book of Games/12. Opticracy.md",
-    "Pseudojournos/Pseudojourno (Prospect pt 2).md",
-    "Book of Games/6. Builds.md",
-    "Book of Cycles/Inserts/(Insert) Flying & Crashing.md",
-    "Book of Cycles/Inserts/(Insert) Eliot, Four Quartets.md",
-    "Book of Cycles/Inserts/(Insert) Decadence & Ovid.md",
-    "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
-    "Book of Journeys/St. Petersburg/The Mangroves.md",
-    "Book of Streams/5. Turbulence along the Channel.md",
     "Book of Journeys/St. Petersburg",
     "Book of Cycles/Inserts",
     "Book of Games/Encyclopedia/gamification",
