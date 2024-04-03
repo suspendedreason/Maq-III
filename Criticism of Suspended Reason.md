@@ -1,5 +1,42 @@
-__
+---
+tags:
+  - meta
+---
+_Anonymous comment, RareCandy.org 2016_
+
+> Wreaks of analysis paralysis: hypothetical listmaking, the word 'aesthetic' adorning every sentence, an unnecessary correction altogether lacking concision, cohesion, and hook.
+
+---
+
+_Nathan Goldman, Fullstop Mag 2018_
+
+> I found the writing strong and the analysis intriguing, but as a whole it didn't quite hang together for me. Though I appreciated the boldness of the declarative, manifesto style, I just wasn't convinced by the account of contemporary fiction, which I think elides too many distinctions in the effort to be comprehensive yet unified (and brief).
+
+---
+
 _Cryptophoric Deconstruction Studies (Secret DRL Reboot) Discord_
+
+[4:49 AM]恐ろしい🧚♀ 天使: part of me really wants to try engaging Spendy on my own terms but like
+[4:49 AM]恐ろしい🧚♀ 天使: sometimes it feels like he's at the farthest possible opposite theoretical end from me
+[4:50 AM]恐ろしい🧚♀ 天使: hehe can I ping him
+[4:50 AM]francis kafka: he was a pragmatist, she was a marrano messianist...
+[4:51 AM]恐ろしい🧚♀ 天使: I wonder what Spendy would think of Harold Bloom
+[4:51 AM]恐ろしい🧚♀ 天使: given the extent to which he's influenced by American pragmatism
+[4:54 AM]francis kafka: He's probably read him or heard I think, and probably thinks it's a partial narrative
+[4:56 AM]恐ろしい🧚♀ 天使: the Bloomian response would be: yes, of course, partial narratives are actually much fuller than total ones after all :kaguyasmug:
+[4:57 AM]恐ろしい🧚♀ 天使: I wonder to what extent this is a difference between a more Deweyan versus a more Jamesian pragmatism
+[4:57 AM]francis kafka: Yeah probably
+[5:02 AM]恐ろしい🧚♀ 天使: I'm trying to think of positions intermediate between me and Spendy
+[5:03 AM]恐ろしい🧚♀ 天使: I think if I engage with him
+[5:03 AM]恐ろしい🧚♀ 天使: I will simply become an evil Hegelian
+
+[5:04 AM]恐ろしい🧚♀ 天使: ok so I'm thinking about Spendy's Latour symptom
+[5:04 AM]恐ろしい🧚♀ 天使: now Latour likes Deleuze but what's the big difference? Latour wants an anthropology, not a metaphysics
+[5:05 AM]恐ろしい🧚♀ 天使: well who combined anthropology and metaphysics better than anybody else? Hegel. of course we have to admit it was Hegel
+[5:05 AM]恐ろしい🧚♀ 天使: I think the best way to hystericize Spendy's project
+[5:05 AM]恐ろしい🧚♀ 天使: is to try to show just how Hegelian it really is, i.e. its own immanent dialectical consequences
+[5:07 AM]恐ろしい🧚♀ 天使: in a sense the big difficulty with the structuralist revision of Hegel was that it was trying really hard to avoid doing anthropology. this was doubly the case because of its anxiety of influence emanating not just from Hegel but from the anthropologist who essentially founded the relevant mode of inquiry, Levi-Strauss.
+[5:07 AM]francis kafka: Funnily he likes Bourdieu more iirc
 
 [5:47 AM]francis kafka: @恐ろしい🧚♀ 天使 i realised what's the biggest diff between you and spendy. for spendy theory is how people cooperate on achieveing particular goals. for you theory is how people process interpersonal relationships
 [5:48 AM]恐ろしい🧚♀ 天使: it goes back to the controversy over "all communication is manipulation"

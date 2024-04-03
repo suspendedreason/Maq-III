@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Criticism of Suspended Reason.md",
+                "file": "Book of Divination/Virality & Reproduction.md",
                 "mode": "source",
                 "source": false
               }
@@ -133,7 +133,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "adam curtis b-roll",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -171,7 +171,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Criticism of Suspended Reason.md",
+                "file": "Book of Divination/Virality & Reproduction.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -201,6 +201,10 @@
   },
   "active": "092c36f858c48bcd",
   "lastOpenFiles": [
+    "Book of Cycles/Waste.md",
+    "Book of Divination/Virality & Reproduction.md",
+    "Book of Cycles/1. Intro.md",
+    "Criticism of Suspended Reason.md",
     "Meta.md",
     "Biographies/Clinton Ignatov.md",
     "Book of Games/To Make Oneself A Rock.md",
@@ -210,7 +214,6 @@
     "Book of Gardens/City Pseudojourno.md",
     "Book of Cycles/Inserts/(Insert) Poem for the Old.md",
     "Book of Journeys/Mexico/Mexico.md",
-    "Book of Cycles/1. Intro.md",
     "Book of Journeys/Mexico/Mercado Sonora.md",
     "Book of Journeys/Untitled.md",
     "Book of Journeys/Mexico",
@@ -225,9 +228,6 @@
     "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
     "Book of Journeys/St. Petersburg/The Mangroves.md",
     "Book of Streams/5. Turbulence along the Channel.md",
-    "Book of Journeys/St. Petersburg/The Breakfast Table.md",
-    "Book of Journeys/St. Petersburg/The Dinner Table.md",
-    "Book of Journeys/St. Petersburg/(Insert) Ingo's Reading List.md",
     "Book of Journeys/St. Petersburg",
     "Book of Cycles/Inserts",
     "Book of Games/Encyclopedia/gamification",
