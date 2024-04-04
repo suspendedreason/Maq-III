@@ -37,12 +37,15 @@ Like Whitman: “I find I incorporate gneiss, coal, long-threaded moss, fruits, 
 "Anecdotes can't tell..."; the bleed between divination and magic, prophecy and spell-casting, in that one word told; Cassandra an approached asymptote, her mute lack of consequence a horrible fantasy, an impossible freedom from the anxiety of influence. "If a tree falls in a forest..." (the forest hears). _She watched the water ripple ripple ripple ripple light._ Some ripples, amplified by resonance, echo, can last a thousand years without absorption in the mainstream, the maelstrom, still reverberating; sound waves causing shifts in bodies of water.
 ### Pin-Light Bent
 
+My life came and went / Short flight, free descent
+
 In our lives is a common sense
 That relies on the common fence
 That divides, and attends
 But provides scant defense
 From the Great Light that shines through a pin-hole
-When the pin-light calls itself Selfhood
+(cf Melville, polytheism, White Whale)
+
 ### Divers
 
 June 25, 2012 at San Fran’s Warfield—how easily I might have been there in the flesh!—and Joanna takes to the stage with Phil Glass, playing together to save the old Henry Miller Library, where I’d see Owen Pallett just nine months later. Phil playing _Glassworks_ on piano (how it sounds like rushing water; how loops in its glinting polyrhythmic time, ode to the Glass Age). They do Glass and Suso’s “Orchard” together, and “France”—before rotating individual, Joanna on “Sawdust” and “Sadie” before debuting a new song from _Divers_—erroneously called, in press coverage and leaks, “The Diver’s Wife,” to the consternation of Joanna (“it shifts the meaning entirely”). 
