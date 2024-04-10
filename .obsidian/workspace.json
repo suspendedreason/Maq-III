@@ -97,18 +97,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Builds/The Prophet.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "a4318c86a0d2c2ab",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "Eclipse.md",
                 "mode": "source",
                 "source": false
@@ -116,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -222,10 +210,13 @@
       "khoj:Khoj": false
     }
   },
-  "active": "a4318c86a0d2c2ab",
+  "active": "cec7a92572bf7b32",
   "lastOpenFiles": [
-    "Book of Builds/The Prophet.md",
     "Eclipse.md",
+    "Book of Builds/The Prophet.md",
+    "Book of Cycles/Oscillation/Inserts/(Insert) The Pit, to Dillard.md",
+    "Book of Cycles/Oscillation/Inserts/(Insert) The Pit, to Fisher.md",
+    "Book of Cycles/Oscillation/Inserts",
     "Book of Builds/The Wizard.md",
     "Keywords.md",
     "Book of Builds",
@@ -249,8 +240,6 @@
     "Book of Games/To Make Oneself A Rock.md",
     "Book of Glass/Book of Glass.md",
     "Book of Games/10. Book of Games — Encyclopedia.md",
-    "Book of Provinces/Subcultural histories/Post-rationality.md",
-    "Book of Gardens/City Pseudojourno.md",
     "Book of Journeys/Mexico",
     "Book of Journeys/St. Petersburg",
     "Book of Cycles/Inserts",
@@ -259,7 +248,6 @@
     "Book of Games/Encyclopedia",
     "Book of Games/Inserts",
     "Book of Cycles/Oscillation",
-    "Assets/Against _Against 'Against Automaticity'_ - Drafts - The Inexact Sciences.pdf",
     "Assets/Krotana.jpeg",
     "Pasted image 20240115220027.png",
     "Assets/TooManyBirds.jpeg",
