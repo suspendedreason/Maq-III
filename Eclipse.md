@@ -10,11 +10,11 @@ Now we are driving across the state in an attempt at totality, spurred by Annie 
 
 We stay outside Middleburgh, in the Schoharie Valley, in a small glass-and-playwood cabin next to a 170' waterfall, which the West calls Bouck's Falls after the ole gubbanor, though the Mohawk (*Kanien'kehá:ka*: People of the Flint, Keepers of the Eastern Door) called it *Kahonrakén:ra* ("white spout"). Across the street a traditional Haudenosaunee Longhouse was under construction by the Waterfall Unity Alliance, to which Peter Yarrow and his wife had given six thousand dollars in a GoFundMe supporting a Mohawk return to Schoharie, a women-led indigenous rematriation of the land.[^1] "The prophecies all say that to survive, we must return to the old ways... There is a way to live in balance. It is time to plant the seeds of return" (Kawenniiosta Jock). Skywoman's Forever Farm they call it, *Iotsi'tsíson*.
 
-Down by the riverbed, I am thinking of the way that raindrops and snowflakes fall down in a noisy, even spread across the landscape, and each trickling finds the others into this great roaring stream and out into the sea. This is an old image, a common metaphor for death, and fate, and loneliness, and dissolution. The water cycle as a process philosophy. But it's never struck me viscerally before, the poetics of a drainage basin. 
+Down by the riverbed, I am thinking of the way that raindrops and snowflakes fall down in a noisy, even spread across the landscape, and each trickling finds the others into this great roaring stream and out into the sea. This is an old image, a common metaphor for death, and fate, and loneliness, and dissolution. The water cycle as a process philosophy. But it's never struck me viscerally before, the poetics of a drainage basin. "See you in Valhalla, boys," Anteros jokes, imitating a drop of water as, condensing, it plunges from its cloud amnesiac. 
 
 You can watch up-river, to see what's coming. Or you can watch down-river, at where it's going. I had read a line by Dillard, that there is something the matter with a person who looks either upstream or downstream, but I can't remember which direction is the object of her censor.[^4]
 
-As I grow to know the world, I grow more fond of it. I can see myself already wanting to protect the way the world is, something I never felt before, when I barely knew what it was the world was.
+As I grow to know the world, I grow more fond of it. I can see myself already wanting to protect the way the world is, something I never felt before, when I barely knew what it was the world was. We find a fossil-studden rock, covered in lichen. Pocketing the fossils would mean killing the lichen. I feel as if I am stealing a cemetery. And it leaves the bank poorer for those who follow, denies them the joy of discovery. I went searching for such a stone, for presences of the past in the present, and yet now I am loathe to leave with my prize. Is it because of the site's indigenous import? Do I feel like Indie, carrying off artifacts for Western museums? I remember the sumac we gathered in Wisconsin, the insects that dwelled within the sumac's fruit which we baked alive in an oven, to extract the spice.
 
 *
 
@@ -25,6 +25,12 @@ We traced the path of the River Sytx, saw the jagged angular rock—recently dis
 Some of the limestone formations were like pipe organs designed by H.R. Giger. I thought about how the rushing water produced white noise. We were struggling to hear our guide, or one another. The more noise, the more projection. Confirmation bias, neurosis, anxiety, all the self-reinforcement loops that end in ever-more maladjustment. 
 
 *
+
+On we drive. There are Text Stop Rest Areas every so often, where you can send your text messages or make calls. We drive through the valley on a road which runs parallel to the railroad which runs parallel to the river, three shortest paths through the mountains. Or structure providing affordances for further structure.
+
+Then we met up with the Eisenhower Interstate System, the great country's great arterials, and passed over the Eerie Canal, once active and now quiet. 
+
+Here across the Adirondacks, Verplanck Colvin built signal towers to survey the land. The towers had sheets of sun-reflecting tin atop them, to be easily sited from a distance. The Adirondack wilderness, Colvin once wrote, "is a mystery even to those who have crossed and recrossed it" over the course of their lifetimes, and he should know, having spent three decades traversing and mapping out the mountain range, in the course of which he would discover Lake Tear of the Clouds as the source of the Hudson. His towers were used for this surveying and mapping, through triangulation—using the angles of observation between the towers to calculate distance and elevation.
 
 *
 
