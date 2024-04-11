@@ -3,6 +3,8 @@ tags:
   - Big-Now
   - materials
 ---
+https://en.wikipedia.org/wiki/New_York_Crystal_Palace
+
 BQ Convenience, 1508 Newkirk. Awning text: "Cigarettes, tobaccos, candy, soda, Juul, lotto, coffee, ice cream, snack, EBT." The window displays are lined with giant glassware bongs, and a poster of Mona Lisa ripping from a RAW reefer adorns the push-cart entrance.  
   
 Me, a pedestrian, looking away at an ambiguous intersection so the car will go, feigning obliviousness so it won't accommodate me in its calculus.  
