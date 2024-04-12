@@ -45,3 +45,19 @@ A couple, occasionally, must sit side-by-side, a thin teak shade their sole divi
 *
 
 Death is different here, we learned: no interest in the soul-fled body we discerned. The dead are cremated and then collected, stored and scattered en masse in the desert. No eyelids shut, no cover-cloth, no ambulance called in to rush to hide the signs of final flush and silent shush. Here, the dead leave behind only a set of black books, encyclopedic as a series, given to them at fifteen to be filled over the course of their lifetimes. The books of the deceased are incorporated into enormous protected libraries, which are perused and used as learning materials for later generations. There is no jail or prison structure; instead, corporal punishment for heinous crime consists the confiscation and burning of the “body” of one’s writing, of their diaristic corpus. Those who later were discovered to be in the wrong—the abusers of children, those whose local politics aged poorly—suffered similar fates. This was deterrent enough; from what you can tell, crime is low. You also learn the town’s with ashes is generally unfamiliar. From its adolescents to its elders, residents imbibed their alcohol with the ashy remnants of their cigarettes, as a means they claimed of fine-tuning and amplifying their intoxication. Their metaphors for death are also different. Instead of destruction, or night, or nothingness, it’s a kind of stasis. Like Han Solo in carbonite, or Joe Chip suspended in Ubik’s half-life bubble. The books sit on a shelf for eternity. Influenced by the journals of a respected recorder, the recent generation of loggers has begun increasingly incorporating physiological information such as heart rates and body temperatures to their journals. 
+
+*
+
+A group of men awaited  desert elders. 
+
+ 
+ If a man settles in a certain place and does not bring forth the fruit of that place, the place itself casts him out, as one who has not borne its fruit.
+
+LVIII THERE was a certain brother who was praised by all the others in the presence of Abbot Anthony, but when the elder tested him he found that he could not bear to be insulted. Then Abbot Anthony said: You, brother, are like a house with a big strong gate, that is freely entered by robbers through all the windows. 
+
+LIX A CERTAIN brother came to Abbot Poemen and said: What ought I to do, Father? I am in great sadness. The elder said to him: Never despise anybody, never condemn anybody, never speak evil of anyone, and the Lord will give you peace.
+
+LXI
+ONE of the elders used to say: In the beginning when we got together we used to talk about something that was good for our souls, and we went up and up, and ascended even to heaven. But now we get together and spend our time in criticizing everything, and we drag one another down into the abyss.
+
+*
