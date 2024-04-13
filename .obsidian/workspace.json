@@ -104,6 +104,18 @@
             }
           },
           {
+            "id": "019548141c1365e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Force & Communication/(Insert) Paglia, biography of Lucas.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "ca3a691bb1b130a0",
             "type": "leaf",
             "state": {
@@ -116,7 +128,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -194,7 +206,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Journeys/Saj' for Suspended Reason.md",
+                "file": "Force & Communication/(Insert) Paglia, biography of Lucas.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -222,10 +234,13 @@
       "khoj:Khoj": false
     }
   },
-  "active": "cec7a92572bf7b32",
+  "active": "019548141c1365e6",
   "lastOpenFiles": [
-    "Book of the Wilderness/Desert Father Sayings.md",
+    "Lucky Dragon 5.md",
+    "Force & Communication/(Insert) Paglia, biography of Lucas.md",
     "Book of Journeys/Saj' for Suspended Reason.md",
+    "Force & Communication",
+    "Book of the Wilderness/Desert Father Sayings.md",
     "Book of Glass/Book of Glass.md",
     "Eclipse.md",
     "Book of Builds/The Prophet.md",
@@ -250,8 +265,6 @@
     "Book of Cycles/1. Intro.md",
     "Criticism of Suspended Reason.md",
     "Meta.md",
-    "Biographies/Clinton Ignatov.md",
-    "Book of Games/To Make Oneself A Rock.md",
     "Book of Journeys/Mexico",
     "Book of Journeys/St. Petersburg",
     "Book of Cycles/Inserts",
@@ -259,7 +272,6 @@
     "Book of Games/Encyclopedia/fingertraps",
     "Book of Games/Encyclopedia",
     "Book of Games/Inserts",
-    "Book of Cycles/Oscillation",
     "Assets/Krotana.jpeg",
     "Pasted image 20240115220027.png",
     "Assets/TooManyBirds.jpeg",
