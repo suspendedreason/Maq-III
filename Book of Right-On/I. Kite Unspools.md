@@ -34,6 +34,7 @@ It was an interplay, a waltz with the sea. On _Divers_, the sea would in some se
 
 And always the sea was present, in every song—the great blue sea, which she did not yet know how to reach, to dissolve and absolve herself in; but which knew its way to her, came to her in tears and salty blood, possessed her, took her over.[^3] On this side of the blue—on the land-locked, shorn from heaven and sea—there is cheap artifice and social construction, signified and signifiers palaces and laws of property—but all humbled by the strength of stormclouds, against which all forged structures struggle to stay poised. "And the signifieds butt heads / With the signifiers / And we all fall down slack-jawed / To marvel at words / When across the sky sheet the / Impossible birds, in a steady / Illiterate movement homewards.")
 
+- Catenaries: https://www.youtube.com/watch?v=JlL6ZHChhQE
 
 ## Notes
 
