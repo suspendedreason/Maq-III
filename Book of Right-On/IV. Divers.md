@@ -10,6 +10,8 @@ _En promenade_ across West Village tobacco fields. A brief crack of light betwee
 
 She'd sung of divers before, but always glancingly: "I dreamed you were skipping little stones across the surface of the water  / Frowning at the angle where they were lost, and slipped under forever / In a mud-cloud, mica-spangled, like the sky'd been breathing on a mirror"
 
+Carl Wilson: "They plunge into the sea, plummet out of airplanes, dig into the dirt (or the archives), fall in and out of love, slip from the womb, belly-flop on battlefields, swoop down as myriad species of birds... and rise again as quantum particles flitting through dimensions—all of them, all of us, helplessly tumbling in the backdraft of ungovernable time, in who-can-say-which direction, leaving who-can-say-what trails?"
+
 Her personal "aesthetic," her "vibe" had always been medieval, mythological, connected to nature & pastoral without the idealization of nostalgia—but now it felt modern too, myth bridging scientifiction. (As if she were a time traveler, or outside of time; as if she were a Swintonian vamp-thru-the0ages, leveling up, bridging time through perdurance.)
 
 On the pavement-covered scrapyards she'd become “a mistress of structure and time" (Nico Muhly)
@@ -17,6 +19,8 @@ On the pavement-covered scrapyards she'd become “a mistress of structure and t
 the album art a photograph of of sky-dyes suspended in an aquarium tank[^5 ] (The artist encountered flaneuring round New Yark), blue green orange yellow scarlet billows spreading
 
 There are cycles to this thing. A mighty sun; a rosy-fingered moon; a golden-sandalled dawn. “A cave, a grave, a day: arise, ascend.” Brother Lazarus entombed is raised; the mother is the daughter of the mother. "The first aorist of the verb *to raise*"—or was it _springtime_? How did we get here? Milk-Eyed Mender Newsom's short-story Dubliners; Ys a 5-chaptered Portrait; Have One an 18-chapter trilogy; Divers a ring composition a la Wake.
+
+As an infant, she had a dream—perhaps her earliest memory; the record does not reflect—in which she looked up a staircase and saw eternity. "I think every song I write is an attempt to bring back this moment," she'd reflect. "Pulling the perspective out to the cosmic scale—to the vanishing point," a scale at which human intuition fails, a cold and impersonal scale, "eternity," about which we are not prepared to reason. Do we find liberation or doom there, where the light won't bend, nor end, or is warped at the event horizon of a spacetime vortex? "Rivers of dazzling contrapuntal harp runs...," folk polyphony, secular prayer to "the nullifying, defeating, negating, repeating / joy of life."[^17] 
 
 She'd come to write music as if from a bomb shelter in some post-apocalyptic future, a scratchy radio and canned vegetables, pepper staples. (“And no one’s listening anyhow”—that in regards to expressed shame, remorse over “half the things I say,” but it “don’t make no difference, now”—the imagined situation, a self-isolation with no eventual presentation, allowing her to speak openly.)
 
@@ -49,6 +53,14 @@ Marxophone, Neupert clavichord, Fender Rhodes, Baldwin Discoverer portable organ
 "[Albini] records things the way I would like to remember them, with this warm nostalgia suffused throughout."
 
 *
+
+#### Cover
+
+The landscape is built out of small plastic flowers, collected over the course of two years and built into a composite scene over two weeks. Keevers on the origins of his project: "I had seen a nature special which talked about how flowering plants originated in China and did not migrate easily to the other continents because, at the time, some millions of years ago, the continents were splitting apart. A botanist had stopped his car along a country road in China and pointed out about 150 species of flowering plants that only found their way to England and America through trade with China in the nineteenth century. I found the idea very poetic and inspiring. I think of the Wildflower series as that point in time, millions of years ago."
+
+*
+
+# Tracks
 
 ### Anecdotes
 
@@ -222,3 +234,4 @@ The rarest of all birds, read the press release: a timepiece, the missing minute
 [^14]: Activistic scene leaders The Fugs, famed for "CIA Man" (Who can plan a riot in Vietnam? / Who can have the troops restore the calm? / Who can squash republics like bananas? Simply if they do not like their social manners? / CIA Man) called "the most vulgar thing the human mind could possibly conceive" in an FBI file on The Doors, played Cafe Wha? in 1966, two years before Manny sold it off. Tuli Kupferberg, who started the band, plunged from Manhattan Bridge in 1944 and survived, appearing in Ginsberg's _Howl_ as having "walked away unknown and forgotten into the ghostly daze of Chinatown soup alleyways and firetrucks".
 [^15]: Tom Taylor, *Far Out Mag*. Wormhole from "maelstrom" to "whirlpools" sections
 [^16]: Dylan in interview, 2000s
+[^17]: All graf quotes from Carl Wilson
