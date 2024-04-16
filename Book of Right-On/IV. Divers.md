@@ -30,6 +30,26 @@ Producer Noah Georgeson: "Nothing was to a click or a grid, and the edits were n
 
 Like Whitman: “I find I incorporate gneiss, coal, long-threaded moss, fruits, grains, esculent roots,/ And am stucco’d with quadrupeds and birds all over,/ And have distanced what is behind me for good reasons,/ But call any thing back again when I desire it.” Diverse as in "diverse"; as in French *divers*, as in various and sundry.
 
+*
+
+### Production
+
+A break from touring—all her clothing "smelled like bus"—coinciding with children.
+
+A large diverse group of musicians & arrangers was brought in, a new mixture for each track. "I wanted each song to inhabit its own specific world. I wanted the air to smell different. I wanted the quality of the light to be different. I wanted the ground to feel different underfoot."
+
+She was strongly opinionated about the drum and guitar sounds, the piano pedal and sustain, the punch and "corona" of the harp
+
+Eighteen months of overdubbling. Six months mixing. Eleven times mastered and remastered. Birdsong mixes with Newsom's vocals, layered and multiplied chorally. Newsom, for the first time, is absent from her album art. 
+
+Newsom had no way of listening to digital music in her home.
+
+Marxophone, Neupert clavichord, Fender Rhodes, Baldwin Discoverer portable organm, Estey Field Organ, Minimoog synth, Roland Juno-106 analog
+
+"[Albini] records things the way I would like to remember them, with this warm nostalgia suffused throughout."
+
+*
+
 ### Anecdotes
 
 "But what is this sample proving? / Anecdotes cannot say what time may do"—that line delivered so that the final notes rise, rather than fall, the way the previous verse fell, so that we anticipate improperly. We listeners have sampled the song from a single verse and projected forward, but there is no perfect prediction; no induction nor deduction, only abduction.
