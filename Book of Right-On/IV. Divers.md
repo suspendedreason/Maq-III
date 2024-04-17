@@ -56,7 +56,7 @@ Marxophone, Neupert clavichord, Fender Rhodes, Baldwin Discoverer portable organ
 
 #### Cover
 
-The landscape is built out of small plastic flowers, collected over the course of two years and built into a composite scene over two weeks. Keevers on the origins of his project: "I had seen a nature special which talked about how flowering plants originated in China and did not migrate easily to the other continents because, at the time, some millions of years ago, the continents were splitting apart. A botanist had stopped his car along a country road in China and pointed out about 150 species of flowering plants that only found their way to England and America through trade with China in the nineteenth century. I found the idea very poetic and inspiring. I think of the Wildflower series as that point in time, millions of years ago."
+The landscape is built out of small plastic flowers, collected over the course of two years and built into a composite scene over two weeks. Keevers on the origins of his project: "I had seen a nature special which talked about how flowering plants originated in China and did not migrate easily to the other continents because, at the time, some millions of years ago, the continents were splitting apart. A botanist had stopped his car along a country road in China and pointed out about 150 species of flowering plants that only found their way to England and America through trade with China in the nineteenth century. I found the idea very poetic and inspiring. I think of the Wildflower series as that point in time, millions of years ago."[^18]
 
 *
 
@@ -235,3 +235,4 @@ The rarest of all birds, read the press release: a timepiece, the missing minute
 [^15]: Tom Taylor, *Far Out Mag*. Wormhole from "maelstrom" to "whirlpools" sections
 [^16]: Dylan in interview, 2000s
 [^17]: All graf quotes from Carl Wilson
+[^18]: The 405 interview, 2015.
