@@ -118,9 +118,13 @@ Lucia: Some lines aimed at Joyce: “What happened to the man you were, / when y
 
 "creek is lying flat & still" / in "winter round the ruined mill" / "it is water though it's frozen" ("On A Good Day")
 
+So she puts out clothes to dry in the downpour. _Wring out the cloths! Wring in the dew! Godavari, vert the showers! And grant thaya grace! Aman._ (Joyce, FW)
 
-
-
+from "On A Good Day":
+> Our nature does not change by will
+In the winter, 'round the ruined mill
+The creek is lying, flat and still
+It is water, though it's frozen
 
 
 
@@ -204,14 +208,6 @@ In Paul's video she sits on a bench in front of Alexander Lyman Holley's bronze 
 ### The Things I Say
 
 Lucia Joyce in Paris, France (as opposed to Paris, Texas...). Lucia, like Newsom, maybe have lost a child; in neither case do we know; all we have are hints. (All we ever have are hints, but some are more conclusive.)
-
-### Same Old Man
-
-Our nature does not change by will
-In the winter, 'round the ruined mill
-The creek is lying, flat and still
-It is water, though it's frozen
-
 ### Make Hay
 
 The rarest of all birds, read the press release: a timepiece, the missing minutes of recorded sessions, gifted to divers and delvers to divine.

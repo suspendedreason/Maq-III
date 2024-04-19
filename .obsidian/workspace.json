@@ -109,7 +109,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Cycles/Waste.md",
+                "file": "Book of Right-On/IV. Divers.md",
                 "mode": "source",
                 "source": false
               }
@@ -169,7 +169,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "fertiliz",
+                "query": "\"same old man\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -186,7 +186,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -206,7 +207,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Cycles/Waste.md",
+                "file": "Book of Right-On/IV. Divers.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -236,6 +237,8 @@
   },
   "active": "019548141c1365e6",
   "lastOpenFiles": [
+    "Book of Games/12. Opticracy.md",
+    "Book of Cycles/Waste.md",
     "Book of Right-On/IV. Divers.md",
     "Book of Right-On/I. Kite Unspools.md",
     "Force & Communication/(Insert) Paglia, biography of Lucas.md",
@@ -262,9 +265,7 @@
     "Book of Cycles/Oscillation/1. Intro.md",
     "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
     "Book of Divination/Virality & Reproduction.md",
-    "Book of Cycles/Waste.md",
     "Book of Cycles/1. Intro.md",
-    "Criticism of Suspended Reason.md",
     "Book of Journeys/Mexico",
     "Book of Journeys/St. Petersburg",
     "Book of Cycles/Inserts",
