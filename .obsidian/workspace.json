@@ -169,7 +169,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"same old man\"",
+                "query": "dramatur",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -235,7 +235,7 @@
       "khoj:Khoj": false
     }
   },
-  "active": "019548141c1365e6",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
     "Book of Games/12. Opticracy.md",
     "Book of Cycles/Waste.md",
