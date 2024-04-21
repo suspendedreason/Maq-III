@@ -1,5 +1,11 @@
-Garden city. Excerpted from George Pendle, _Strange Angel_:
-
+---
+Related entries:
+  - "[[Marvel Parsons, Strange Angel]]"
+Campaigns: "[[California Dreamin']]"
+Notes: Excerpted from George Pendle, "Strange Angel"
+tags:
+  - los-angeles
+---
 > Pasadena looked like a sea of green trees through which numerous white church spires protruded...  
   
 > "It is the land of the afternoon," wrote resident Charles Frederick Holder. "People live out of doors and have an inherent love of flowers." While the rest of the country froze, Pasadena gloated over its natural abundance at the New Year's Day Festival, better known as the Tournament of the Roses. Since 1890 the city had honored its floral glut in a truly Arcadian communal boast. Foot races were run, games were played, and chariots were raced. There was even a jousting match in which horsemen with lances tried to spear three rings hanging at thirty-foot distances. But the day's centerpiece was the parade of flower-bedecked carriages that wove through the city's streets, ridden by Pasadena's beaming beauties who threw flowers as they went... 
