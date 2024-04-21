@@ -3,7 +3,7 @@ tags:
   - eclipse
   - death
 Related entries:
-  - "[[Eclipse]]"
+  - "[[(Pseudojourno) Eclipse]]"
 ---
 > Now the sky to the west deepened to indigo, a color never seen. A dark sky usually loses color. This was a saturated, deep indigo, up in the air. Stuck up into that unworldly sky was the cone of Mount Adams, and the alpenglow was upon it. The alpenglow is that red light of sunset which holds out on snowy mountain tops long after the valleys and tablelands are dimmed. “Look at Mount Adams,” I said, and that was the last sane moment I remember.  
 >   

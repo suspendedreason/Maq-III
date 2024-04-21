@@ -73,43 +73,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaigns/Couch Potato.md",
+                "file": "Book of Gardens/7. Florigelium (Burbank).md",
                 "mode": "source",
                 "source": false
               }
             }
           },
           {
-            "id": "4160a9f81eb068e3",
+            "id": "fb80fef17bcd51d1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "cec7a92572bf7b32",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Journeys/Saj' for Suspended Reason.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "019548141c1365e6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+                "file": "Lucky Dragon 5.md",
                 "mode": "source",
                 "source": false
               }
@@ -128,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -169,7 +145,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "dramatur",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -206,7 +182,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+                "file": "Book of Gardens/7. Florigelium (Burbank).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -234,37 +210,37 @@
       "khoj:Khoj": false
     }
   },
-  "active": "019548141c1365e6",
+  "active": "53ed48732687aef6",
   "lastOpenFiles": [
-    "Pseudojournos/Pseudojourno (Inwood Hill Park).md",
-    "Pseudojournos/Pseudojourno (The Columbia Years).md",
-    "Pseudojournos/Pseudojourno (Ditmas Spring).md",
-    "Pseudojournos/Pseudojourno (Reggio Transcript).md",
-    "Pseudojournos/Pseudojourno (Anteros).md",
-    "Book of Games/10. Book of Games — Encyclopedia.md",
-    "Book of Games/12. Opticracy.md",
-    "Eclipse.md",
-    "Book of Right-On/IV. Divers.md",
-    "Book of Cycles/Waste.md",
-    "Book of Right-On/I. Kite Unspools.md",
-    "Force & Communication/(Insert) Paglia, biography of Lucas.md",
-    "Lucky Dragon 5.md",
-    "Book of Journeys/Saj' for Suspended Reason.md",
-    "Force & Communication",
-    "Book of the Wilderness/Desert Father Sayings.md",
-    "Book of Glass/Book of Glass.md",
-    "Book of Builds/The Prophet.md",
-    "Book of Cycles/Oscillation/Inserts/(Insert) The Pit, to Dillard.md",
-    "Book of Cycles/Oscillation/Inserts/(Insert) The Pit, to Fisher.md",
-    "Book of Cycles/Oscillation/Inserts",
-    "Book of Builds/The Wizard.md",
+    "Book of Gardens/6. Hybrids.md",
+    "Book of Gardens/7. Florigelium (Burbank).md",
+    "Book of Gardens/5. Ramification (Wilderness).md",
+    "Pseudojournos/(Pseudojourno) Conceptual Blending & MXE.md",
+    "Pseudojournos/(Pseudojourno) Eclipse.md",
     "Keywords.md",
+    "Lucky Dragon 5.md",
+    "Campaigns/Parks Department.md",
+    "Pseudojournos/Pseudojourno (Greenacre & Paley).md",
+    "Pseudojournos/(Pseudojourno) Chicagogo and a New New York.md",
+    "Book of Gardens/(Insert) Freewheelin Ellison.md",
+    "Book of Gardens/8. Foreign & Familiar (Sundry).md",
+    "Book of Gardens/11. Fit.md",
+    "Book of Gardens/10. Trellis (Structure).md",
+    "Book of Gardens/9. Return of the 60s (All You Need Is Love).md",
+    "Book of Games/4. Aqueduct Racetrack.md",
+    "Pseudojournos/Pseudojourno (Prospect Park Fall).md",
+    "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
+    "Campaigns/Neighborhood Walks.md",
+    "Campaigns/Couch Potato.md",
+    "Pseudojournos/Pseudojourno (Columbia Years).md",
+    "Book of Right-On/IV. Divers.md",
+    "Book of Journeys/Saj' for Suspended Reason.md",
+    "Meta.md",
+    "Pseudojournos/Pseudojourno (Inwood Hill Park).md",
+    "Force & Communication",
+    "Book of Cycles/Oscillation/Inserts",
     "Book of Builds",
-    "Book of Cycles/Oscillation/5. Ashes to Ashes.md",
-    "Book of Cycles/Oscillation/8. The Whirlpool.md",
-    "Book of Cycles/Oscillation/6. Integration, Destruction, Churn.md",
-    "Book of Cycles/Oscillation/3. Crash Early Crash Often.md",
-    "Book of Cycles/Oscillation/2. Vico, to Dansereau.md",
     "Book of Journeys/Mexico",
     "Book of Journeys/St. Petersburg",
     "Book of Cycles/Inserts",

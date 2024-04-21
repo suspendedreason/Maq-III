@@ -1,3 +1,8 @@
+---
+Book candidates:
+  - Gardens
+---
+
 Greenacre and Paley Park today, plus Seagram BLDG Plaza and the NYPL. 
 
 Paley: Everyone is sitting and talking. Except the lovers, who occasionally talk, but mainly lean against and look at each other and touch each others hair. There is a girl sitting and writing in a black dress covered in flowers. The tree trunks are dark and almost burnt-looking, wet from the falls mist. The people look at each other while they talk, and nod, and raise their eyebrows, and gesture the language that hands know. They talk in turns, but their turns overlap. 

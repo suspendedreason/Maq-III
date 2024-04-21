@@ -24,8 +24,6 @@ Bright winter-blue skies over endless snowy tundra, occasional clouds to mimic t
 
 I pack a mixture of life and death, symbol and chemical:
 
-
-
 * a tarot deck
 * tramadol
 * plastic poker chips (RYBW)
