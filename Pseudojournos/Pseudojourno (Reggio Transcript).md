@@ -10,7 +10,7 @@ Yeah, Zorro wants water and a walk, Zorro isn’t a Beatnik, he can’t be sitti
 
 Like, there’s no second-order, there’s not, they just read its direct symbolic valence and not the second-order one, which is like, “Oh, he’s wearing loafers because he wants to be like the Dimes Square…”
 
-No, he _is_ the Dimes Square
+No, he _is_ Dimes Square.
 
 He _is_ the Dimes Square one because he’s wearing loafers, there’s none of that second-order, you know, I’m sure there’s tertiary ways to describe it, and so somehow for me this kind of, I don’t want
 
