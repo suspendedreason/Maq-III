@@ -109,7 +109,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Eclipse.md",
                 "mode": "source",
                 "source": false
               }
@@ -207,7 +207,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Eclipse.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -235,11 +235,11 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "019548141c1365e6",
   "lastOpenFiles": [
+    "Book of Right-On/IV. Divers.md",
     "Book of Games/12. Opticracy.md",
     "Book of Cycles/Waste.md",
-    "Book of Right-On/IV. Divers.md",
     "Book of Right-On/I. Kite Unspools.md",
     "Force & Communication/(Insert) Paglia, biography of Lucas.md",
     "Lucky Dragon 5.md",

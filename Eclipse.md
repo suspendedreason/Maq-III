@@ -28,7 +28,7 @@ Some of the limestone formations were like pipe organs designed by H.R. Giger. I
 
 On we drive. There are Text Stop Rest Areas every so often, where you can send your text messages or make calls. We drive through the valley on a road which runs parallel to the railroad which runs parallel to the river, three shortest paths through the mountains. Or structure providing affordances for further structure.
 
-Then we met up with the Eisenhower Interstate System, the great country's great arterials, and passed over the Eerie Canal, once active and now quiet. 
+Then we met up with the Eisenhower Interstate System, the great country's great arterials, and passed over the Eerie Canal, once active and now quiet. The sheriffs department of Vermont is pulling cars over left and right, I'd never seen so many speeding tickets given out, perhaps it was because these pilgrims were out-of-towners, temporary migrants, a conscienceless prey for the jingoist predators. Or perhaps because, in their rush to the zone of totality, the cars were causing genuine accidents. Several crashes block roads and increase congestion. We see some drivers try to skirt jams by driving along the shoulder. Others take offramps, drive a few miles of country roads, then return to the highway; their merging into the highway via onramps exacerbates—perhaps even creates—the very traffic jam they navigated around to begin with, an ouroboros. Stressed people are soulless people, weaving and threading in traffic. Put some smooth tunes on the radio, kick back and relax, enjoy the drama of the jam, and the presence of your fellow neighbors. We in the car decide that the only ethical shortcuts are those which are not, in this way, zero-sum. 
 
 Here across the Adirondacks, Verplanck Colvin built signal towers to survey the land. The towers had sheets of sun-reflecting tin atop them, to be easily sited from a distance. The Adirondack wilderness, Colvin once wrote, "is a mystery even to those who have crossed and recrossed it" over the course of their lifetimes, and he should know, having spent three decades traversing and mapping out the mountain range, in the course of which he would discover Lake Tear of the Clouds as the source of the Hudson. His towers were used for this surveying and mapping, through triangulation—using the angles of observation between the towers to calculate distance and elevation.
 
@@ -41,7 +41,9 @@ Morris's _Artifact_ with lashed tusk; Toots Zinsky and Dan Dailey's *Café*; Pto
 
 *
 
-It was a sort of pilgrimage. You could see the cars all converging onto the arterials and dispersing around the zone. It was like snowmelt becoming rivers becoming sea. It was like a zombie apocalypse, all these clogged highways, everyone a little stressednervousexcited watching the clock all headed to the same place. The 2017 eclipse was apparently the biggest mass migration in human history, depending how you measure/define it. All here to see this tiny apocalypse.
+It was a sort of pilgrimage. You could see the cars all converging onto the arterials and dispersing around the zone. It was like a drainage basin; it was like snowmelt becoming rivers becoming sea, the traffic slowing at bends along the basin. "Lonely rivers flow, to the sea, to the sea..."
+
+It was like a zombie apocalypse, all these clogged highways, everyone a little stressednervousexcited watching the clock all headed to the same place. The 2017 eclipse was apparently the biggest mass migration in human history, depending how you measure/define it. All here to see this tiny apocalypse.
 
 _As we lost altitude, the snows disappeared; our ears popped; the trees changed, and in the trees were strange birds. I watched the landscape innocently, like a fool, like a diver in the rapture of the deep who plays on the bottom while his air runs out._[^2]
 
@@ -55,7 +57,7 @@ What had Dillard written? "It had been like dying," she'd said.
 And as Paglia writes:  
 > Human life began in flight and fear. Religion rose from rituals of propitiation, spells to lull the punishing elements. To this day, communities are few in regions scorched by heat or shackled by ice. Civilized man conceals from himself the extent of his subordination to nature. The grandeur of culture, the consolation of religion absorb his attention and win his faith. But let nature shrug, and all is in ruin. Fire, flood, lightning, tornado, hurricane, volcano, earthquake—anywhere at any time. Disaster falls upon the good and bad. Civilized life requires a state of illusion. The idea of the ultimate benevolence of nature and God is the most potent of man’s survival mechanisms.
 
-*
+Ditmas, a few days after: White and pinkish petals from the crabapples are coming down—it's the prettiest part of spring, and all I can see is eclipse.
 
 [^1]: Nearby a Mean's Healing & Rites of Passage Camp is under construction. "We need to stand our men up again. They need a dedicated place in nature to heal emotionally and spiritually from trauma and come back to themselves."
 [^2]: Dillard, "Total Eclipse"
