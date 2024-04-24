@@ -52,6 +52,14 @@ Now she takes a numbing bath, soaking fingers hard and calloused from plucking. 
 
 Was Ys also a reference to Y-chromosomes, to the shape of an unbroken wishbone, to French and Anglo homonyms "ease" and "wise"?
 
+## Emily
+
+"Jo" to a brother
+
+Remember: Sister Emily not yet saint-snatched stands near riverbank forever—the image never lost, the memory unsnatchable—skipping stones across stream-surface, frowning at the angle where they're lost and slip under forever (raising mud-clouds, mica-spangled, like the sky breathing on a mirror). And amidst the hidden layers, a secret feminine history, the lines of a face in the dotter of a dotter of a dotter. 
+
+Golden Girl Lotta was born here in nearby Grass Valley, her father Crabtree a New York bookseller two tardy with behind the Niners, finding gold not in the rivers but in the streams of miners in need of food and board, Lotta its dancing bear. Lola Montez, courtesan and mistress of King Ludwig, forced to flee stateside in the wake of '48's revolution, passed through Grass Valley in Lotta’s youth, providing lessons, a model of European court manners, a telegram from a larger world—before leaving for another gold rush, this time in Victoria, to perform her "erotic" spider dance to public outcry, her career waning and her manager fallen overboard, lost at sea, dying from syphilis in the last days of antebellum and buried at Greenwood Cemetery in Brooklyn. Lotta continued dancing, began plucking the banjo and touring, earning her parents fortune and fame like the Astor of Moorcrest, her mother amassing gold hauled about first in purse then in steamer trunk, until Lotta—now a woman—retired in the wake of an on-stage fall, returning for final encore in the 1915 Panama-Pacific Exposition. (See her vested in black boots with a cigar from her mouth like a young Sally Seton.)
+
 ## Sawdust & Diamonds
 
 murthering=mothering+murderous
