@@ -36,6 +36,17 @@ Like Whitman: “I find I incorporate gneiss, coal, long-threaded moss, fruits, 
 
 *
 
+
+Back came Mary Oliver, with that oscillation between rapture at nature, and thoughts of mortality. Had she ever gone away? "The ripe, floating caps / of the fly amanita / glow in the pinewoods. / I don't even think of the eventual corruption of my body." That's amanita muscaria, famously hallucinatory, beloved of the Vikings, perhaps even taken by Christ.
+
+[Include Inherent Vice narration stitched in]
+
+[Read Sound & Fury before you wrap the book]
+
+https://web.archive.org/web/20110615123238/http://entertainment.timesonline.co.uk/tol/arts_and_entertainment/music/article7032768.ece
+
+*
+
 ### Production
 
 A break from touring—all her clothing "smelled like bus"—coinciding with children.

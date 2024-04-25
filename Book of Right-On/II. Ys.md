@@ -4,6 +4,18 @@ _Never get so attached to a poem you / Forget a truth that lacks lyricism._
 
 Opening antediluvian setlists with Yarn and Glue
 
+## On twee
+
+Running from the inevitable "twee" pejorative—
+> Newsom was called an “elfin princess,” a “faerie queen,” a “weird waif,” an “innocent flower,” a “childlike chanteuse.”
+
+" I was fresh out of women’s college and I was bummed at everyone saying that my songs were innocent and nursery-rhyme-like,“ she told the Times. "When people would put me and Devendra Banhart in the same sentence, they were coding his eccentricities as world-weary and ‘witchy’ and coding my eccentricities as childlike and naïve. I felt like it minimized my intelligence. But I think in my defensiveness I disavowed some realities that I should not have disavowed. I think that there’s always going to be an element of my experience of the world — as much as I feel this as a deficiency — that is unprotected, unbuffered.” That word—unbuffered—we've seen it before, along the creekside.
+
+This part of a general and understable—probably universal, although artists (living out their myths, for the consumers and collectors) vary in their covering-up—concern with her "presentation" to the world:
+> For her part, Newsom refused to discuss Samberg — or, rather, she talked about him without talking about him. She admitted that she’s spending much of her time these days in New York, where Samberg lives, and is struggling with homesickness. “I understand why it’s noteworthy,” she continued, leaving the “it” ambiguous. “It somehow impacts the overall picture in a way that nothing I was involved in before did. It changes the portrait somehow.”
+
+*
+
 A voice “eight and eighty, dawn and dusk”[^1] over a Lyon & Healy pedal harp
 
 Egghead writers half fallen for her

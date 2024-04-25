@@ -15,9 +15,28 @@ So did Callahan complain of "too many birds," of too many words on a branching l
 In "HOOM" she's extend the Dancing Bear metaphor with Lola Montez, ta da, doing her famous dance for you. Here to "Lighten up your pockets"—coins, like bear, but also calling back to the pregnant pockets of Only Skin.
 
 Instrumentation: Hammond and pump organs, harpsichords and accordions, Bulgarian tamburas, Balkan kavals, bass clarinets, banjos and mandolins, the medieval vielle and rebec, koras and recorders, gamba, a tarhu (a 1980s invention of Australian craftsman Peter Biffin), a Mediterranean lyra, 
+
+## Cover
+
+> She is a lifelong insomniac — she says that she goes to bed “somewhere in the 4 a.m. to 8 a.m. window” — and often spends the wee hours looking for antiques online. Her taste leans toward Victoriana and Deco and taxidermy; she has a particular fondness for the opulent Orientalism of the interiors at Hearst Castle, William Randolph Hearst’s estate in San Simeon, Calif.
+> 
+> For the cover photo of “Have One on Me,” Newsom dragged many of her belongings into her living room — a stuffed peacock, a leopard-print ottoman, tchotchkes and clothes and rugs and partitions — and arranged them on and around her couch, which sits in front of a wall-hung 18th-century tapestry. It’s a cabinet of curiosities, with Newsom mounted in the middle: stretched out on the sofa wearing a strapless dress and a flapper headband, peering back at the viewer, sphinxlike, with mascara-ringed eyes.
+
+## Easy
+
+_Easy, my man & me—could rest & remain here, easily._ That—in part—was what the online antiqueing was about. "I really would have preferred if everything I need to do in this life would just come to my front door." Home a little plot of land in a Garden of Eden, so did she discover the world through books, and (it is as if anathema!) the Net. All the world at an arm's reach, a finger's press—it is as if magic.
+
+But the record will end with her cast out of a paradise that can no longer be hers, is no longer paradise. (Fall as exile, like a selkie from the sea.)
+
 ### HOOM
 
 "The general form for that song is supposed to be located at one moment in time inside the mind of [Lola Montez], which is alternating between a fever and a breaking of the fever... so someone who is kind of ill, and narrating in that way, alternating between lucidity and then a more kind of scattered, hallucinatory narration."
+
+> moves from dreamy harp arpeggios to Old West saloon-song stylings to jaunty tarantellalike passages and beyond, through 11 minutes of whiplashing tempo and time-signature changes
+
+Montez a lover of Franz Liszt
+
+> She performed her famous “spider dance”— a burlesque in which she shook rubber tarantulas out of her raised skirts — at the Nevada Theater. Today her portrait hangs in the lobby of the National Hotel. The highest point in Nevada County, rearing up on the horizon northeast of the house where Newsom grew up, is named for Montez: Mount Lola.
 
 ## Baby Birch
 
