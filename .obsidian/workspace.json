@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/III. Have One On Me.md",
+                "file": "Book of Names/Lucia.md",
                 "mode": "source",
                 "source": false
               }
@@ -133,7 +133,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/III. Have One On Me.md",
+                "file": "Book of Names/Lucia.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -163,8 +163,10 @@
   },
   "active": "445201578efb31dc",
   "lastOpenFiles": [
-    "Book of Right-On/II. Ys.md",
     "Book of Right-On/III. Have One On Me.md",
+    "Book of Names/Lucia.md",
+    "Book of Names",
+    "Book of Right-On/II. Ys.md",
     "Book of Right-On/IV. Divers.md",
     "Book of Right-On/I. A Kite Unspools.md",
     "Book of Gardens/7. Florigelium (Burbank).md",
@@ -188,7 +190,6 @@
     "Book of Gardens/8. Foreign & Familiar (Sundry).md",
     "Big Now/(Insert) I, Pencil.md",
     "Campaigns/Museum Mile.md",
-    "Campaigns/Petting Zoo.md",
     "Force & Communication",
     "Book of Cycles/Oscillation/Inserts",
     "Book of Builds",
@@ -198,7 +199,6 @@
     "Book of Games/Encyclopedia/gamification",
     "Book of Games/Encyclopedia/fingertraps",
     "Book of Games/Encyclopedia",
-    "Book of Games/Inserts",
     "Assets/Krotana.jpeg",
     "Pasted image 20240115220027.png",
     "Assets/TooManyBirds.jpeg",
