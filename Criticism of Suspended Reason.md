@@ -14,6 +14,16 @@ _Nathan Goldman, Fullstop Mag 2018_
 
 ---
 
+_Dan James, peer review of "Notes on the Inexact Sciences" 2022_
+
+> as I read through it I began to long for a conventional paper... has little in the way of structure and fails to develop persuasive arguments... an unashamed romp through myriad quotations and references, with varying degrees of relevance
+
+_Anonymous peer review of "Notes on the Inexact Sciences" 2022_:
+
+> poetic and metaphorical language... tended to obscure the main points being presented.
+
+---
+
 _Cryptophoric Deconstruction Studies (Secret DRL Reboot) Discord_
 
 [4:49 AM]恐ろしい🧚♀ 天使: part of me really wants to try engaging Spendy on my own terms but like
