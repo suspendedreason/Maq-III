@@ -73,6 +73,10 @@ The landscape is built out of small plastic flowers, collected over the course o
 
 # Tracks
 
+## Divers
+
+an infinite regress: a mise en abîme, into the abyss... an infinite recursion, a la Las Meninas, or van Eyck's Arnolfini, or a fractal, or the Hagia Sophia inside the Hagia Sophia
+
 ### Anecdotes
 
 "But what is this sample proving? / Anecdotes cannot say what time may do"—that line delivered so that the final notes rise, rather than fall, the way the previous verse fell, so that we anticipate improperly. We listeners have sampled the song from a single verse and projected forward, but there is no perfect prediction; no induction nor deduction, only abduction.
@@ -120,7 +124,15 @@ Humpty Dumpty's eggshells scatter; break a work into parts and reassemble them, 
 
 ### The Things You Say
 
-Lucia: Some lines aimed at Joyce: “What happened to the man you were, / when you loved somebody before her?”
+Lucia in : Some lines aimed at Joyce: “What happened to the man you were, / when you loved somebody before her?”
+
+Michael Hicks:
+> My mind goes in a few directions as to why this little bar trick would console. First, the sheer topsy-turviness of it all reminds me of reversal. Streams flowing backwards and all that. Second, I’m drawn to the physics of the match, the heating of air like that in hot air balloons. The last direction, though, is to reflect on what draws the wine in. While already an old idea, vacuum technology developed during the age of industrialization, particularly in conjunction with steam engines to keep miners from drowning. Thomas Edison’s incandescent light bulb also relied on vacuum technology to protect its fragile filament. Others then began to explore how vacuum tubes could amplify sound. In a work so immersed in water, light, and sound waves as Divers, the vacuum clearly plays its part. And we shouldn’t forget another critical wave connected to vacuums: gravity.
+
+## Leaving the City
+
+Re: "splintered light" Michael Hicks directs us to which brings us to Melville's polytheism (Book of Waters):
+> Whatever world of meanings and significances we apprehend around us is therefore already in part a product of prior poetic responses to what is divinely given from beyond ourselves a 'refracted light' which has been splintered from its pure white into a glorious array of colours only by being passed first through the prism of our humanity. We experience the world in accordance with the capacities invested in our nature, and far from being essentially passive and receptive, those capacities turn out to involve us necessarily in acts of construction, interpretation and 'sense making' from the very first. (Trevor Hart, "Theology and the Future of Creativity")
 
 
 ### Same Old Man
