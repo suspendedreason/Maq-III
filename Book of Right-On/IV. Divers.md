@@ -137,9 +137,13 @@ In the winter, 'round the ruined mill
 The creek is lying, flat and still
 It is water, though it's frozen
 
-## Waltz
+## Waltz of the 
 
 "They have raged drunk over their old grandmothers. They have stumbled on the ghosts of the children. After that, all their nerves click like frozen leaves." (Mary Oliver)
+
+## Time as a Symptom
+
+Joyce: “Joy! Again, around–a pause, a sound–a song: a way a lone a last a loved a long“.
 
 
 # Sapokanikan
@@ -220,6 +224,10 @@ In Paul's video she sits on a bench in front of Alexander Lyman Holley's bronze 
 - Roger Babson: Predicted Great Depression with physics equations. Fought gravity. Grandson drowned, Stephen Hawking submitted to the essay contest, in New Statesman she wanted to ban Stephen Hawking for life (did she know about Epstein?). “Gradually, I found that ‘old man Gravity’ is not only directly responsible for millions of deaths each year but also for millions of accidents. Broken hips and other broken bones, as well as numerous circulatory, intestinal, and other internal troubles, are directly due to the people's inability to counteract gravity at a critical moment.”
 - Lucia: for a black swan best flush featherquill down lettrines
 - The songs not so much performed as drawn like nets dredging sea— heavy with kelp and flotsam and minnows that flashed before darting again to the deep. The troughs of the waves paw like dogs. Which traces back to creekside sitting and all the lines, the borders fading in her little kingdom, beatific, like a vision of the Tree With Lights In It—come undone, skinless, unbuffered and at the mercy of environ. A wild spot, a circle of stones: three days fasting, lonely nights, doing nought but watch the rivers. “I was a completely different person before I went to the river, and a completely different person after… None of the calluses or borders or walls we put up to protect ourselves from going absolutely insane while experiencing life—none of those stood anymore. They had been worn completely away. I was infantile and dysfunctional, a weepy, drunken mess.” Those who've returned have not returned, for the woman who steps back across the threshold is not the woman who crossed it.
+- On Joyce connections:
+	- Close friend Pecknold had taken a sabbatical from Fleet Foxes to study Joyce under Kitchner, and Josephine Foster (who Newsom described as recording "the most incredible, knowing, brilliant songwriting, and always backed by interesting instrumentation and fueled by a true, genuine spirit: uncompromising and not influenced by trends or whatever" for *Stopsmiling Mag*) included an arrangement of Joyce poem "My Dove, My Darling" on 2016's _No More Lamps In The Morning_..  
+		- (This in a steady stream of influences on popular song: Car Seat Head Rest's "The Drum," Tangerine Dream's _Finnegans Wake_, Japandroids _Near to the Wild Heart_, Crystal Castles' "Air War," Wilco's proto-Yankee Hotel Foxtrot _Here Comes Everybody_. John Lennon, patron saint of pop music, half a century prior, called his discovery of Joyce "like finding Daddy.") 
+		- And John Cage was a fan, with '85's _ASLSP_ and “Nowth upon Nacht“
 
 ### The Things I Say
 
