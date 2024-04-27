@@ -77,6 +77,8 @@ The landscape is built out of small plastic flowers, collected over the course o
 
 an infinite regress: a mise en abîme, into the abyss... an infinite recursion, a la Las Meninas, or van Eyck's Arnolfini, or a fractal, or the Hagia Sophia inside the Hagia Sophia
 
+An endless knot, an Escher painting, a lemniscate, an ouroboros.
+
 ### Anecdotes
 
 "But what is this sample proving? / Anecdotes cannot say what time may do"—that line delivered so that the final notes rise, rather than fall, the way the previous verse fell, so that we anticipate improperly. We listeners have sampled the song from a single verse and projected forward, but there is no perfect prediction; no induction nor deduction, only abduction.
@@ -153,9 +155,36 @@ It is water, though it's frozen
 
 "They have raged drunk over their old grandmothers. They have stumbled on the ghosts of the children. After that, all their nerves click like frozen leaves." (Mary Oliver)
 
+Waltz: a circular dance form
+
+The bodily contact of the waltz form ("her arms half round the loins of a huge hussar-looking gentleman I never set eyes on before") horrified Lord Byron, father of Ada Lovelace, the woman behind the man, Charles Babbage.
+
+A kind of clockwork in 3/4. (The clock of the clocktower, synchronizing us all to its ticking.) Hicks:
+> Rather than wait for Congress, the railroad companies decreed 4 national time zones in 1883, causing some to decry it as an “attempt to change the immutable laws of God Almighty.” Two decades later, the schoolteacher who first proposed the idea was killed by a train. Fate? The hand of God?
+
+Today "its teutonic orderliness leaves us feeling automatic and mechanical" (Hicks).
+
+Half a league, half a league onward... into the valley of Death, the jaws of Hell (from such great heights). "Someone had blundered. / Theirs not to make reply, / Theirs not to reason why, / Theirs but to do and die." Homeric, thus, we ask: When can their glory fade? Honour, remember—already they are forgot.
+
+Columbus's "amphibious assault on the Arawaks" (Michael Hicks)
+
+simulacreage portmanteau: a sory of illusory space
+
+Railroad: a way to travel through space. Photography, cinema, recording technology: a way of traveling through time. Of course, each is bound up in the other, hence timetables and timezones, hence the cultural transportation of imported wax.
+
+American 101st Airborne
+
+## A Pin-Light Bent
+
+> Although Artistotle was the first to talk about inverted images through pinholes, back in 400bc, the idea of the Camera Obscura as an invention, an object, was first mentioned in the ‘Book of Optics’, written by the Persian scientist Ibn al-Haytham in the 9thCentury. His invention was simple. It was a tiny hole that led into a dark room, where by he lit candles outside, documenting the light that passed through the pin hole. This experiment has alone powered centuries of scientific thought. The pinhole process became a standard method for generations of physicists after Haytham. Isaac Newton, for example, used it to conduct his famous prism experiment in which he analysed white light into basic colours.[^19]
+
+(From the pinhole came the pinhole camera, an early form of photography—a means of fixing a moment in time for posterity.)
+
 ## Time as a Symptom
 
 Joyce: “Joy! Again, around–a pause, a sound–a song: a way a lone a last a loved a long“.
+
+(The last seconds of the song played backwards: "Somewhere far away / Making friends"
 
 
 # Sapokanikan
@@ -244,6 +273,8 @@ In Paul's video she sits on a bench in front of Alexander Lyman Holley's bronze 
 ### The Things I Say
 
 Lucia Joyce in Paris, France (as opposed to Paris, Texas...). Lucia, like Newsom, maybe have lost a child; in neither case do we know; all we have are hints. (All we ever have are hints, but some are more conclusive.)
+
+Mastering the art of loss: first place, and person, then passion and pride.
 ### Make Hay
 
 The rarest of all birds, read the press release: a timepiece, the missing minutes of recorded sessions, gifted to divers and delvers to divine.
@@ -268,3 +299,4 @@ The rarest of all birds, read the press release: a timepiece, the missing minute
 [^16]: Dylan in interview, 2000s
 [^17]: All graf quotes from Carl Wilson
 [^18]: The 405 interview, 2015.
+[^19]: Open Eye Gallery, Liverpool. "History of Pinhole."
