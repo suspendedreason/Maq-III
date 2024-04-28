@@ -67,7 +67,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -146,7 +147,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Book of Right-On/I. A Kite Unspools.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,10 +175,10 @@
       "khoj:Khoj": false
     }
   },
-  "active": "445201578efb31dc",
+  "active": "2b23aa5239adc9b5",
   "lastOpenFiles": [
-    "Book of Right-On/I. A Kite Unspools.md",
     "Book of Right-On/IV. Divers.md",
+    "Book of Right-On/I. A Kite Unspools.md",
     "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/II. Ys.md",
     "Book of Cycles/Oscillation/Inserts/(Insert) The Fallen Tower.md",
