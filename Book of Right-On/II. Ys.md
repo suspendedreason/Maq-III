@@ -76,6 +76,11 @@ Remember: Sister Emily not yet saint-snatched stands near riverbank forever—th
 
 Golden Girl Lotta was born here in nearby Grass Valley, her father Crabtree a New York bookseller two tardy with behind the Niners, finding gold not in the rivers but in the streams of miners in need of food and board, Lotta its dancing bear. Lola Montez, courtesan and mistress of King Ludwig, forced to flee stateside in the wake of '48's revolution, passed through Grass Valley in Lotta’s youth, providing lessons, a model of European court manners, a telegram from a larger world—before leaving for another gold rush, this time in Victoria, to perform her "erotic" spider dance to public outcry, her career waning and her manager fallen overboard, lost at sea, dying from syphilis in the last days of antebellum and buried at Greenwood Cemetery in Brooklyn. Lotta continued dancing, began plucking the banjo and touring, earning her parents fortune and fame like the Astor of Moorcrest, her mother amassing gold hauled about first in purse then in steamer trunk, until Lotta—now a woman—retired in the wake of an on-stage fall, returning for final encore in the 1915 Panama-Pacific Exposition. (See her vested in black boots with a cigar from her mouth like a young Sally Seton.)
 
+## Monkey and Bear
+
+Early on, mining income had supported entertainment in Nevada City. A Dramatic Hall opened in 1850 with several weeks of sold-out shows ("the miners being too hungry for excitement to be very attention to the quality of the performances"[^3]). A man named Tench S. Fairchild—former law student and temperance activist—was one of the hall's principal attractions, a "master of a fervid eloquence, and the slave of his senses."[^14] Amidst such a dearth of options, bear fights became popular.  "The arena for this display... was on Broad street, back of the present site of Hendrickson's brick building, and"
+
+
 ## Sawdust & Diamonds
 
 murthering=mothering+murderous
@@ -144,3 +149,4 @@ Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the du
 [^1]:   Currituck Co.’s Kevin Barker
 [^12]: David Meir Grossman, Tablet Mag 2022
 [^13]: Wormhole to GoFP
+[^14]: Ibid

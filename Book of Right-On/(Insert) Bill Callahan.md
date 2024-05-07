@@ -12,6 +12,6 @@ For Callahan, horses are a central motif, like the eagle an image of freedom. On
 
 [Bird motifs, city/country dialectic]
 
-Was the “bitter herb / that grows but one day a year” (“Only Skin”) the baby’s breath alluded to on Callahan’s 2011 _Apocalypse_?[^11] Did Newsom's 2010 "Baby Birch" allude to the same event? ("I wish we could take every path 'cause you know / I hated to close the door on you"[^13])
+Was the “bitter herb / that grows but one day a year” (“Only Skin”) the baby’s breath alluded to on Callahan’s 2011 _Apocalypse_?[^11] (The song that opens with an inhalation, a gasp, a preparation.) Did Newsom's 2010 "Baby Birch" allude to the same event? ("I wish we could take every path 'cause you know / I hated to close the door on you"[^13])
 
 Was it coincidence that after 15 years recording under the moniker Smog, Callahan switches in 2007 to releasing under his legal name?

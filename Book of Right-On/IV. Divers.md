@@ -272,6 +272,7 @@ Snowfall'n, the snomelt reflex & glints the sunlite. She and Paul were fresh off
 		- (This in a steady stream of influences on popular song: Car Seat Head Rest's "The Drum," Tangerine Dream's _Finnegans Wake_, Japandroids _Near to the Wild Heart_, Crystal Castles' "Air War," Wilco's proto-Yankee Hotel Foxtrot _Here Comes Everybody_. John Lennon, patron saint of pop music, half a century prior, called his discovery of Joyce "like finding Daddy.") 
 		- And John Cage was a fan, with '85's _ASLSP_ and “Nowth upon Nacht“
 - Wake: the traces and ripples of a passing object. Wake: a funereal vigil. Wake: the entrance of consciousness, a new beginning. A watchful consciousness in circular motion: springing forward, falling back. A shockwave behind motion that inhibits passage. A clearing cut through obstacle, by motion, that enables passage.
+- [Emma Nevada](https://noehill.com/nevada_county_california/cal0628.asp) 
 ### The Things I Say
 
 Lucia Joyce in Paris, France (as opposed to Paris, Texas...). Lucia, like Newsom, maybe have lost a child; in neither case do we know; all we have are hints. (All we ever have are hints, but some are more conclusive.)
