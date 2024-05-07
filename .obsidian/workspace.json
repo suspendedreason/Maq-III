@@ -13,19 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "2b23aa5239adc9b5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Right-On/V. Moorcrest.md",
+                "file": "Book of Right-On/I. A Kite Unspools.md",
                 "mode": "source",
                 "source": false
               }
@@ -67,8 +55,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -146,7 +133,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/V. Moorcrest.md",
+                "file": "Book of Right-On/I. A Kite Unspools.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,19 +161,19 @@
       "khoj:Khoj": false
     }
   },
-  "active": "2b23aa5239adc9b5",
+  "active": "445201578efb31dc",
   "lastOpenFiles": [
-    "Book of Right-On/I. A Kite Unspools.md",
-    "Book of Right-On/_Meta.md",
-    "Book of Right-On/V. Moorcrest.md",
+    "Book of Right-On/IV. Divers.md",
     "Book of Right-On/(Insert) The Other Newsoms.md",
+    "Book of Right-On/I. A Kite Unspools.md",
+    "Book of Right-On/V. Moorcrest.md",
+    "Book of Right-On/_Meta.md",
     "Book of Right-On/(Insert) Jenny Diver.md",
     "Book of Right-On/(Insert) Lemurian Time War.md",
     "Book of Right-On/(Insert) Bill Callahan.md",
     "Book of Right-On/(Insert) Bolinas.md",
     "Book of Names/Lucia.md",
     "Book of Journeys/Saj' for Suspended Reason.md",
-    "Book of Right-On/IV. Divers.md",
     "Book of Gardens/8. Foreign & Familiar (Sundry).md",
     "Book of Provinces/James Rebanks on the Shepherd's Life.md",
     "Book of Right-On/III. Have One On Me.md",
