@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/I. A Kite Unspools.md",
+                "file": "Book of Right-On/V. Moorcrest.md",
                 "mode": "source",
                 "source": false
               }
@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "emily",
+                "query": "theosoph",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -126,8 +126,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -147,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/I. A Kite Unspools.md",
+                "file": "Book of Right-On/V. Moorcrest.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -175,10 +174,12 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "2b23aa5239adc9b5",
   "lastOpenFiles": [
-    "Book of Right-On/(Insert) The Other Newsoms.md",
     "Book of Right-On/I. A Kite Unspools.md",
+    "Book of Right-On/_Meta.md",
+    "Book of Right-On/V. Moorcrest.md",
+    "Book of Right-On/(Insert) The Other Newsoms.md",
     "Book of Right-On/(Insert) Jenny Diver.md",
     "Book of Right-On/(Insert) Lemurian Time War.md",
     "Book of Right-On/(Insert) Bill Callahan.md",
@@ -202,8 +203,6 @@
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
     "Book of Cycles/Inserts/(Insert) Poem for the Old.md",
     "Book of Cycles/Inserts/(Insert) Eliot, Four Quartets.md",
-    "Book of Cycles/Inserts/(Insert) Decadence & Ovid.md",
-    "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
     "Force & Communication",
     "Book of Cycles/Oscillation/Inserts",
     "Book of Builds",

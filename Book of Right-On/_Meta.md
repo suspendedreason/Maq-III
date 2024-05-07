@@ -1,0 +1,1 @@
+Ring cycle composition: end feeds into beginning

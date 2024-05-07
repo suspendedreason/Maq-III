@@ -12,7 +12,9 @@ But wait—there are cycles to this thing. Lark in the morning. First snowfall i
 
 Childhood spent down by the swimming pools, keeping out of boredom's velvet rut, and stagnant waters—a pastoralism made holistic with rot and rancor, chemical drowse and hydrocephalitic listlessness. Under the looming lordship of distant peeks, in a town settled by Wobbly missionaries and old Beats and minimalist composers, near a Maidu burial ground and a network of underground tunnels uniting the town's underworld—tavern, cardtable, brothel. But all these buried histories not yet registering, signifiers without a signified. In September a Constitution Day parade with the Less-Famous First Ladies, a storytelling fest at the schoolhouse, and a Victorian yuletide with carriage rides, streets closed to motorized traffic.
 
-When darkness fell, and the cycle entered its southern loop, they sat with Pater: listening, loving him, moving within his borders. Internalize the schemas of his stars' set order. A family united by the locating of patterns in noise, a transmitting of asterisms and classifications half-remembered, in a dirt-red bullet of a setting Arcturus. 
+When darkness fell, and the cycle entered its southern loop, they sat with Pater: listening, loving him, moving within his borders. Internalize the schemas of his stars' set order. A family united by the locating of patterns in noise, a transmitting of asterisms and classifications half-remembered, in a dirt-red bullet of a setting Arcturus. Em would go on to study astrophysics, writing papers on X-ray emissions in the night sky. She would come to her older sister in a dream, a decade later. _You taught me the names of the stars overhead, that I wrote down in my ledger— Though all I knew of the rote universe were those Pleiades, loosed in December /
+I promised you I'd set them to verse so I'd always remember._
+
 
 *
 
@@ -20,7 +22,7 @@ When darkness fell, and the cycle entered its southern loop, they sat with Pater
 
 The site they chose was next to a trail where one of the old mining ditches had been dug, off Cement Hill. Across the street, a burial site for the Nisenan Indians. The Yuba, lined by Oracle Oaks, with its old Miners Tunnel cave, and Hoyt's Crossing, was a ten minute drive. Amphibious Sierra newts migrated in the spring between their terrestrial and aquatic habitats, gathering in pools. Moses Hoyt, first mayor of Nevada City, had manned a toll bridge here, connecting the city with northern gold fields. There were salmon here once, before the gold boom led to the construction of massive, hundred-yard-tall dams. Now the river is inhabited by carps and sunfish, bass and bullheads, Sacramento suckers and pike minnows and rainbow trout.
 
-They named their  Dylan's Johanna. Her father was a casual guitarrist; her mother a serious pianist who dabbled with dulcimer and autoharp, and met weekly with an African drum circle in their garage. There was a family band with Emily that performed folk music for holiday fairs.
+ William was a casual guitarrist; Christine a more serious pianist who dabbled with dulcimer and autoharp, and met weekly with an African drum circle in their garage. They named their eldest daughter after Dylan's Johanna. There was a family band that performed folk music for holiday fairs.
 
 *
 
