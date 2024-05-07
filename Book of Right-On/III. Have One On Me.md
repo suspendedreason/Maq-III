@@ -20,7 +20,7 @@ Instrumentation: Hammond and pump organs, harpsichords and accordions, Bulgarian
 
 > She is a lifelong insomniac — she says that she goes to bed “somewhere in the 4 a.m. to 8 a.m. window” — and often spends the wee hours looking for antiques online. Her taste leans toward Victoriana and Deco and taxidermy; she has a particular fondness for the opulent Orientalism of the interiors at Hearst Castle, William Randolph Hearst’s estate in San Simeon, Calif.
 > 
-> For the cover photo of “Have One on Me,” Newsom dragged many of her belongings into her living room — a stuffed peacock, a leopard-print ottoman, tchotchkes and clothes and rugs and partitions — and arranged them on and around her couch, which sits in front of a wall-hung 18th-century tapestry. It’s a cabinet of curiosities, with Newsom mounted in the middle: stretched out on the sofa wearing a strapless dress and a flapper headband, peering back at the viewer, sphinxlike, with mascara-ringed eyes.
+> For the cover photo of “Have One on Me,” Newsom dragged many of her belongings into her living room — a stuffed peacock,[^4] a leopard-print ottoman, tchotchkes and clothes and rugs and partitions — and arranged them on and around her couch, which sits in front of a wall-hung 18th-century tapestry. It’s a cabinet of curiosities, with Newsom mounted in the middle: stretched out on the sofa wearing a strapless dress and a flapper headband, peering back at the viewer, sphinxlike, with mascara-ringed eyes.
 
 But insomniac isn't quite right—more like a constant postponement of the little death. She slept fine once she got there. It was the acceptance of getting there, putting oneself down, that was the problem.
 ## Easy
@@ -55,4 +55,8 @@ And I had thought it'd be harder to do but I caught her and skinned her quick"
 In "The Kingfisher," Mary Oliver had written: "I think this is / the prettiest world—so long as you don't mind / a little dying, how could there be a day in your whole life / that doesn't have its splash of happiness?" Well yes and—dying, there's the rub.
 
 The Kingfisher, so Rousseau tells us, does not think of these things: "When the wave snaps shut over his blue head, the water / remains water." This, of course, only & always a possibility in a world of speculation—we have no way of knowing—but neither do we, after all, know what happens after death. Nor whether laws formulated twenty centuries After Prophecy (a primitive time, we'll agree), and on a provincial backwater of the universe, will hold up across the spaceages. So the Heat Death of the Universe, the cold-iron (or really ) conclusion following naturally from premises is itself mere possibility, in a world of speculation, that has correlated with the whims of nature for but geologic instant. But we are getting ahead of ourselves. That is yet to come. The year is 2010. The album is _Have One On Me_. 
+
+[^1]: Sawdust & Diamonds
+[^2]: Nabokov's "I’m reasonably sure that we survive"
 [^3]: Sargent
+[^4]: Newsom a collector of taxidermied birds

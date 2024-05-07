@@ -24,6 +24,8 @@ Theosophy had always been with her in some form or another. She'd grown up in a 
 
 https://californiafreemason.org/2022/03/20/the-infinite-lodge/
 
+In addition to its Odd Fellow's Lodge, Sons of Temperance group, and Order of Templars, Nevada City had two Masonic Lodges by the mid-1850s; one of them still stands prominent in the town's historic downtown.
+
 Krishnamurti's Journals: "He always had this strange lack of distance between himself and the trees, rivers, mountains."
 > In 1911 the Theosophical Society established the Order of the Star in the East (OSE) to prepare the world for the expected appearance of the World Teacher. Krishnamurti was named as its head, with senior Theosophists assigned various other positions.
 

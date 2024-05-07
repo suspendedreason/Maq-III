@@ -153,24 +153,38 @@ It is water, though it's frozen
 
 ## Waltz of the 
 
+1849: A company of men, headed by Captain A. A. Townsend and a Reverend Pope, crosses the great plains and then the Sierras. They call themselves the Rough & Ready Company, in honor of their captain's service in the Winebago war under General Taylor. 
+
+Like many caravans that head west in search of fortune, theirs is a company half in the military, half in the business sense of operation. To claim a digging on a map, in a Sacramento office, was not equivalent to claiming it in the territory. Thousands of Nisenan Indians still lived in the nearby valleys of Nevada County; they could be held off only at the end of a musket. 
+
+The early mills and waterwheels, preceeding the towns of Nevada and Grass Valley proper, were sites of disputations with the local Amerindians. Holt's water mill, in May of 1850, was raided, Holt Sr. killed and Jr. escaping, severely injured, to the musket-armed camp of a Judge Walsh.[^11] A company of U.S. soldiers, and several hundred Deer Creek miners, soon arrived to defend the camp, and had soon "killed and run off all the Indians." [Look into: Are they Nisenan indians run off?]
+
+The companies of men that came west were emissaries of the future. They carried the future's armaments and custom's, and spoke the future's language. Like Columbus's "amphibious assault on the Arawaks,"[^20] they were here to obliterate the past, to wipe out the historical people's who lived there.
+
+*
+
+[In 19XX, Old Man Bill Burroughs became obsessed with lemurs...]
+
+*
+
 "They have raged drunk over their old grandmothers. They have stumbled on the ghosts of the children. After that, all their nerves click like frozen leaves." (Mary Oliver)
 
-Waltz: a circular dance form
+Reciprocity of perspectives: To walk through a museum, noticing one's relation as viewing subject to viewed object (history), and establishing an analogous perspective on oneself as object, viewed by some future subject. To see one's own time as historical, instead of "modern"; to see one's own living buildings as proto-ruins; to see oneself, and one's loved ones, as already dead. _This too shall pass._
 
-The bodily contact of the waltz form ("her arms half round the loins of a huge hussar-looking gentleman I never set eyes on before") horrified Lord Byron, father of Ada Lovelace, the woman behind the man, Charles Babbage.
+The waltz—a circular dance form. Its requisite bodily contact ("her arms half round the loins of a huge hussar-looking gentleman I never set eyes on before") horrified Lord Byron, father of Ada Lovelace, the woman behind the man, Charles Babbage—parents of computation. Can we imagine them as they imagined themselves—as modern? Does Byron's response evoke a contemporary recognition, the waltz analogous to the 21st century's grind and twerk? 
 
-A kind of clockwork in 3/4. (The clock of the clocktower, synchronizing us all to its ticking.) Hicks:
-> Rather than wait for Congress, the railroad companies decreed 4 national time zones in 1883, causing some to decry it as an “attempt to change the immutable laws of God Almighty.” Two decades later, the schoolteacher who first proposed the idea was killed by a train. Fate? The hand of God?
+Today, the waltz's "teutonic orderliness leaves us feeling automatic and mechanical" (Hicks). Then—perhaps—it was intoxicating, drunken.
 
-Today "its teutonic orderliness leaves us feeling automatic and mechanical" (Hicks).
+Half a league, half a league onward... into the valley of Death, the jaws of Hell (from such great heights). "Someone had blundered. / Theirs not to make reply, / Theirs not to reason why, / Theirs but to do and die." (The horror of a conscious billiard ball.) Homeric, thus, we ask: When can their glory fade? Honour, remember—already they are forgot.
 
-Half a league, half a league onward... into the valley of Death, the jaws of Hell (from such great heights). "Someone had blundered. / Theirs not to make reply, / Theirs not to reason why, / Theirs but to do and die." Homeric, thus, we ask: When can their glory fade? Honour, remember—already they are forgot.
-
-Columbus's "amphibious assault on the Arawaks" (Michael Hicks)
-
-simulacreage portmanteau: a sory of illusory space
+*
 
 Railroad: a way to travel through space. Photography, cinema, recording technology: a way of traveling through time. Of course, each is bound up in the other, hence timetables and timezones, hence the cultural transportation of imported wax.
+
+The waltz a kind of clockwork in 3/4. (The clock of the clocktower, synchronizing us all to its ticking.) Hicks:
+> Rather than wait for Congress, the railroad companies decreed 4 national time zones in 1883, causing some to decry it as an “attempt to change the immutable laws of God Almighty.” Two decades later, the schoolteacher who first proposed the idea was killed by a train. Fate? The hand of God?
+
+simulacreage portmanteau: a sory of illusory space
 
 American 101st Airborne
 
@@ -193,7 +207,7 @@ https://ictnews.org/archive/scalping-in-america
 
 "An indelibly American song"[^3]; a "ragtimey encomium to the forces of remembrance, forgetting, accretion, concealment, amendment, erasure, distortion, canonization, obsolescence and immortality,"[^1] a flâneuse round the park, pathway tracings, new steps compacting dirt and dust a'layering, on the pavement's blank canvas, boundless and bare (wintry frozen, life's Gray December) beckoning the hand, the crayon-scribble, sleigh-ruts in the snow-covered Wisconsin Ice Sheet, which reveals millennia-young mammoth-flesh, consumed at Natural History banquet—the ice revealed not as tabula rasa but as palimpsest, erasure an approached and impossible asymptote.[^2]
 
-In Paul's video she sits on a bench in front of Alexander Lyman Holley's bronze bust atop Indiana limestone—Holley a 19th C engineer who adapted the Bessemer steel-making process to America, allowing the New World to participate in the mass production of steel, bringing it fully into the industrial age.[^10] Stands (fur-collared caped & upright) at Jefferson Market Garden plus Courthouse with its clocktower and fire lookout platform, then past historied Reggio[^13], teased in an upper-hand corner of the screen before cutting to the IFC marquis and Cafe Wha?, "Greenwich's Swingest Coffee House," where Dylan once played with Fred Neil and Karen Dalton (the venue, in recall, a "subterranean cavern, liquorless, ill lit, low ceiling"), the venue opened by actor and WW2 vet Manny Roth[^14]—swerves down Minetta Lane and past the bend of Minetta Street along where the brook once ran and the city's oldest manholes rest. Now strolls through Papaya Dog at the base of the Arts & Crafts Varitype lofts on 6th and Cornelia, Eberling's flatiron-style tower from 1907—the space once occupied by Le Petit Dejeuner, or "Little Lunch"—where painter John French Sloan once rented studio space, surfaced in Sloan's dusky _The City from Greenwich Village_ 1922 featuring the old El train, steel collonades torn down. (Newsom's rapid in-and-out recalling Anderson's video for Radiohead's "Daydreaming," Yorke continually passing through a series of doors and passageways, never quite arriving until the snow-blanketed mountainside of the song's final seconds.[^12]) Now skipping sunlit down positively 4th Street; now (night fallen) backing toward an ambulance, sirens lit and flashing, bouncing and reflecting off storefront windows and aluminum car bodies, as the song reaches its highest pitch on Jones and 4th Street, the exact spot where the album cover for _Freewheelin' Bob Dylan_, arm'n'arm with now-forgotten Suze Rotolo, was shot. Striding towards the Christopher Park subway entrance, Stonewall Inn and the historic Village Cigars[^11] just across the street, and descending down its steps into the underworld below.
+In Paul's video she sits on a bench in front of Alexander Lyman Holley's bronze bust atop Indiana limestone—Holley a 19th C engineer who adapted the Bessemer steel-making process to America, allowing the New World to participate in the mass production of steel, bringing it fully into the industrial age.[^10] Stands (fur-collared caped & upright) at Jefferson Market Garden plus Courthouse with its clocktower and fire lookout platform, then past historied Reggio[^13], teased in an upper-hand corner of the screen before cutting to the IFC marquis and Cafe Wha?, "Greenwich's Swingest Coffee House," where Dylan once played with Fred Neil and Karen Dalton (the venue, in recall, a "subterranean cavern, liquorless, ill lit, low ceiling"), the venue opened by actor and WW2 vet Manny Roth[^14]—swerves down Minetta Lane and past the bend of Minetta Street along where the brook once ran and the city's oldest manholes rest. Now strolls through Papaya Dog at the base of the Arts & Crafts Varitype lofts on 6th and Cornelia, Eberling's flatiron-style tower from 1907—the space once occupied by Le Petit Dejeuner, or "Little Lunch," ie breakfast—where painter John French Sloan once rented studio space, surfaced in Sloan's dusky _The City from Greenwich Village_ 1922 featuring the old El train, steel collonades torn down. (Newsom's rapid in-and-out recalling Anderson's video for Radiohead's "Daydreaming," Yorke continually passing through a series of doors and passageways, never quite arriving until the snow-blanketed mountainside of the song's final seconds.[^12]) Now skipping sunlit down positively 4th Street; now (night fallen) backing toward an ambulance, sirens lit and flashing, bouncing and reflecting off storefront windows and aluminum car bodies, as the song reaches its highest pitch on Jones and 4th Street, the exact spot where the album cover for _Freewheelin' Bob Dylan_, arm'n'arm with now-forgotten Suze Rotolo, was shot. Striding towards the Christopher Park subway entrance, Stonewall Inn and the historic Village Cigars[^11] just across the street, and descending down its steps into the underworld below.
 
 Snowfall'n, the snomelt reflex & glints the sunlite. She and Paul were fresh off Kim Keevers' laboratory, near Tompkins, where they'd shot "Divers." This was a two-for-one: one indoors, an artificial world of natural simulacra; another outdoors, an artificial world of urbanity.
 
@@ -303,3 +317,4 @@ The rarest of all birds, read the press release: a timepiece, the missing minute
 [^17]: All graf quotes from Carl Wilson
 [^18]: The 405 interview, 2015.
 [^19]: Open Eye Gallery, Liverpool. "History of Pinhole."
+[^20]: Michael Hicks

@@ -78,7 +78,7 @@ Golden Girl Lotta was born here in nearby Grass Valley, her father Crabtree a Ne
 
 ## Monkey and Bear
 
-Early on, mining income had supported entertainment in Nevada City. A Dramatic Hall opened in 1850 with several weeks of sold-out shows ("the miners being too hungry for excitement to be very attention to the quality of the performances"[^3]). A man named Tench S. Fairchild—former law student and temperance activist—was one of the hall's principal attractions, a "master of a fervid eloquence, and the slave of his senses."[^14] Amidst such a dearth of options, bear fights became popular.  "The arena for this display... was on Broad street, back of the present site of Hendrickson's brick building, and"
+Early on, mining income had supported entertainment in Nevada City. A Dramatic Hall opened in 1850 with several weeks of sold-out shows ("the miners being too hungry for excitement to be very attention to the quality of the performances"[^2]). A man named Tench S. Fairchild—former law student and temperance activist—was one of the hall's principal attractions, a "master of a fervid eloquence, and the slave of his senses."[^3] Amidst such a dearth of options, bear fights became popular.  "The arena for this display... was on Broad street, back of the present site of Hendrickson's brick building, and large crowds used to assemble to go away disappointed because the harrassed animals would not fight... In one of the earlier scenes of this kind, a large bear got loose from his bonds and scattered his keepers, who retreated at the outlets, closely pursued by the bear, but the doors were shut quick enough to imprison the animal in the arena. He then tried to scale the plank walls of the amphitheatre, and the crowded seats were at once vacated, except by C.F. Wood and Dr. Kendall, who beat the bear back with a shovel and a heavy cane as often as he got his paws within reach. They kept the bear at bay till he was lassoed by the Spaniards."[^4]
 
 
 ## Sawdust & Diamonds
@@ -134,19 +134,7 @@ https://allthebirds.tumblr.com/post/4515331470/thats-an-awfully-real-gun-only-sk
 
 Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the dusty woods, wood smoke cabin, too much whiskey, hurt her voice, she was forced to take 2 moths off
 
-[^1]: "Sawdust & Diamonds"
-[^2]: Nabokov's "I’m reasonably sure that we survive"
-[^3]: Nick Sturm
-[^4]: _On the Mesa: An Anthology of Bolinas Writing_ introduction
-[^5]: Tom Clark, 1970 letter to Clark Coolidge
-[^6]: Kevin Opstedal
-[^7]: Kevin Opstedal
-[^8]: Philo T. Farnsworth III, son of the American inventor Farnsworth II, built the town's first dome on the Mesa.
-[^9]: In “Palimpsest and Pentimenti,” Newsom close-reader Michael Hicks—alluding to the tabula rasa and historical sedimentation themes of Divers, wrote: “Back in 2015, I was willing to bet that Joanna Newsom has at least been tempted to write a song with the word ‘palimpsest’ in it. The bet still stands!”
-[^10]: Also from "Only Skin": “Life is thundering blissful towards death / In a stampede / Of his fumbling green gentleness”
-[^11]: From “Baby’s Breath”: “There grows a weed looks like a flower / Looks like baby's breath on a mirror”—“The sacrifice was made / It was not an easy undertaking / The root’s grip sucked like a living grave”
-
-[^1]:   Currituck Co.’s Kevin Barker
-[^12]: David Meir Grossman, Tablet Mag 2022
-[^13]: Wormhole to GoFP
-[^14]: Ibid
+[^1]: Currituck Co.’s Kevin Barker
+[^2]: Sargent
+[^3]: Sargent
+[^4]: Sargent

@@ -6,26 +6,15 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
+        "dimension": 21.44160583941606,
         "children": [
-          {
-            "id": "445201578efb31dc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Right-On/II. Ys.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
           {
             "id": "2e020e43913d0372",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Gardens/7. Florigelium (Burbank).md",
+                "file": "Book of Right-On/(Insert) Wind engines, water engines.md",
                 "mode": "source",
                 "source": false
               }
@@ -50,6 +39,25 @@
               "type": "markdown",
               "state": {
                 "file": "Book of the Wilderness/Desert Father Sayings.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "bf538f03c305464a",
+        "type": "tabs",
+        "dimension": 78.55839416058394,
+        "children": [
+          {
+            "id": "d61b318c4c06f0e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Right-On/I. A Kite Unspools.md",
                 "mode": "source",
                 "source": false
               }
@@ -96,7 +104,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "palimpsest",
+                "query": "ittle lunch\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -134,7 +142,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/II. Ys.md",
+                "file": "Book of Right-On/I. A Kite Unspools.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -162,19 +170,24 @@
       "khoj:Khoj": false
     }
   },
-  "active": "445201578efb31dc",
+  "active": "d61b318c4c06f0e9",
   "lastOpenFiles": [
+    "Book of Right-On/(Insert) Wind engines, water engines.md",
+    "Book of Gardens/7. Florigelium (Burbank).md",
+    "Book of Right-On/IV. Divers.md",
     "Book of Right-On/III. Have One On Me.md",
+    "Book of Right-On/I. A Kite Unspools.md",
+    "Book of Right-On/V. Moorcrest.md",
     "Book of Right-On/II. Ys.md",
     "Book of Right-On/(Insert) Bill Callahan.md",
-    "Book of Right-On/IV. Divers.md",
-    "Book of Right-On/I. A Kite Unspools.md",
+    "Book of Right-On/(Insert) Bolinas.md",
+    "Book of Cycles/Oscillation/5. Ashes to Ashes.md",
+    "bolinas.md",
+    "Pseudojournos/(Pseudojourno) Eclipse.md",
     "Book of Right-On/(Insert) The Other Newsoms.md",
-    "Book of Right-On/V. Moorcrest.md",
     "Book of Right-On/_Meta.md",
     "Book of Right-On/(Insert) Jenny Diver.md",
     "Book of Right-On/(Insert) Lemurian Time War.md",
-    "Book of Right-On/(Insert) Bolinas.md",
     "Book of Names/Lucia.md",
     "Book of Journeys/Saj' for Suspended Reason.md",
     "Book of Gardens/8. Foreign & Familiar (Sundry).md",
@@ -186,11 +199,6 @@
     "Book of Cycles/1. Intro.md",
     "Criticism of Suspended Reason.md",
     "Book of Names",
-    "Book of Gardens/7. Florigelium (Burbank).md",
-    "Book of the Wilderness/Desert Father Sayings.md",
-    "Pseudojournos/Pseudojourno II (Groenwijck).md",
-    "Book of Cycles/Inserts/(Insert) Poem for the Old.md",
-    "Book of Cycles/Inserts/(Insert) Eliot, Four Quartets.md",
     "Force & Communication",
     "Book of Cycles/Oscillation/Inserts",
     "Book of Builds",
