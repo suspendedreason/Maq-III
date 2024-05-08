@@ -153,7 +153,7 @@ It is water, though it's frozen
 
 ## Waltz of the 
 
-1849: A company of men, headed by Captain A. A. Townsend and a Reverend Pope, crosses the great plains and then the Sierras. They call themselves the Rough & Ready Company, in honor of their captain's service in the Winebago war under General Taylor. 
+1849: A company of men, headed by Captain A. A. Townsend and a Reverend Pope, crosses the great plains and then the Sierras. They call themselves the Rough & Ready Company, in honor of their captain's service fighting Injuns under Zachary Taylor ("Ole Rough'n'Ready").
 
 Like many caravans that head west in search of fortune, theirs is a company half in the military, half in the business sense of operation. To claim a digging on a map, in a Sacramento office, was not equivalent to claiming it in the territory. Thousands of Nisenan Indians still lived in the nearby valleys of Nevada County; they could be held off only at the end of a musket. 
 
