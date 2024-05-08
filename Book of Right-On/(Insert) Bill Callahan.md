@@ -10,11 +10,48 @@ Was it convergent evolution and mutual attraction (“Birds of a feather flock t
 
 For Callahan, horses are a central motif, like the eagle an image of freedom. On _Ys_, they retain that meaning, but as an object of critique: they get loose and get grass-sick, the overfed dead, sick on their freedom, a negative example.[^3] (Then Monkey convinces Bear to follow them out the gate, which ends in Bear dying.) Hay—foodstuff of the horse—in both the songwriters’ work is used to symbolize both endings and new beginnings: the Nativity-scene livestock stall, but also hay as dust, “That’ll last a day before it turns to hay”—including in the regenerative water+dust=clay sense? But also “Make hay while the sun still shines” proverb?
 
+Albini had recorded Callahan's "I Break Horses" half a decade prior. It was written "to help a friend try to understand how a guy she had a one-night stand with could possibly not return her phone calls the next day or ever again."
+
+Well, I rode out to the ocean
+And the water looked like tarnished gold
+I rode out on a broken horse
+Who told me she'd never felt so old
+She asked me if I'd feed her
+And ride her now and then
+No no no, no no no, no no no
+I break horses
+I don't tend to them
+I break horses
+They seem to come to me
+Asking to be broken
+They seem to run to me
+I break horses
+Doesn't take me long
+Just a few well-placed words
+And their wandering hearts are gone
+At first her warmth felt good between my legs
+Living breathing heart-beating flesh
+But soon that warmth turned to an itch
+Turned to a scratch
+Turned to a gash
+I break, I break horses
+I don't tend to them
+Tonight I'm swimming to my favorite island
+And I don't want to see you swimming behind
+Tonight I'm swimming to my favorite island
+And I don't want to see you swimming behind
+No, I break horses
+I don't tend to them
+
 [Bird motifs, city/country dialectic]
 
 Was the “bitter herb / that grows but one day a year” (“Only Skin”) the baby’s breath alluded to on Callahan’s 2011 _Apocalypse_?[^4] (The song that opens with an inhalation, a gasp, a preparation.) Did Newsom's 2010 "Baby Birch" allude to the same event? ("I wish we could take every path 'cause you know / I hated to close the door on you"[^5])
 
+>  "The Wheel" is equally concerned with stability, contentment, and natural cycles: Callahan longs to make his home "in a stable spoke inside a turning wheel."
+
 Was it coincidence that after 15 years recording under the moniker Smog, Callahan switches in 2007 to releasing under his legal name?
+
+July 2, 2007 for Pitchfork: "There has definitely been a transition of some sort, an upheaval, which started three or so years ago. You've come at an unfortunate time in that I am still trying to sort it all out. I cannot tell you exactly what is going on now. I look at my hands and I don't know what they wrought in the past. Are they the hands of a bad man? I used to be an artist. I don't think I am right now. I don't know if I ever will be again. I am something else. I was a student of personal strife. I ran with the wrong crowd early on. I tortured myself for a song. I thought it was the way. These things changed many years ago, but those stubborn barnacles remained buttoned to my cape. In shrugging off the cape of Smog and running-- I am still in the giddy and running stage, where you can't believe how easy it was to shrug off." The label had discouraged the name change. And: "I noticed the other day that the first song on A River Ain't Too Much to Love ends with a bird migrating south for the winter and the last song on the record ends with a phoenix flying out of whatever it is a phoenix flies out of. The living death of fire. I think I went through all that when I left Chicago. I had been living in a stasis there. After having moved around the country on a yearly basis, I ended up there like a beached whale. No one knew what to do with me. I just lay there waiting for the tide to come in and float me home while people stood around and poked me with a driftwood stick or threw handfuls of sand at me. I realize now that there was something big birthing in me and I had to find a suitable place to birth it."
 
 [^1]: David Meir Grossman, Tablet Mag 2022
 [^2]: In “Palimpsest and Pentimenti,” Newsom close-reader Michael Hicks—alluding to the tabula rasa and historical sedimentation themes of Divers, wrote: “Back in 2015, I was willing to bet that Joanna Newsom has at least been tempted to write a song with the word ‘palimpsest’ in it. The bet still stands!”
