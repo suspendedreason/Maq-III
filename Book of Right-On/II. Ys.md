@@ -4,6 +4,8 @@ _Never get so attached to a poem you / Forget a truth that lacks lyricism._
 
 Opening antediluvian setlists with Yarn and Glue
 
+“I had written most of the songs but I refined them after I heard Stormcock."
+
 ## On twee
 
 Running from the inevitable "twee" pejorative—
