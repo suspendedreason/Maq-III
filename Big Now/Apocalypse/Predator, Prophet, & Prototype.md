@@ -73,6 +73,10 @@ Sometimes, the Predator develops a conscience with regard to his work, which acc
 
 *
 
+His first prey of the morning nearly gets to him first. The Predator's adrenal gland throbs. 
+
+*
+
 The Corporation creates, but creates with a coldness. The androids, which slowly replace humanity, critically lack empathy. They are the sociopaths of their world, hiding among us. Humanity is faced with a paradox of tolerance: they must destroy those who would destroy, so as to preserve life. This paradox of tolerance lies at the heart of all liberal humanism.
 
 *
@@ -195,6 +199,8 @@ He feels he has become unnatural to himself. He walks up a long sloping hillside
 
 Rolling upward, he thinks, like the stones, just doing what the stones do, rolling without volition, without it meaning anything. Against entropy, that famous life force just a self-perpetuating pattern. As gravitational force pulls life into the Pit, lifeforce pulls itself out of pit.
 
+The Predator is all alone, and he feels his all-aloneness in that great expanse. The all-aloneness and the meaningless are connected.
+
 He sees a shadow, which he thinks is the Prophet's shadow, and then he realizes it's his own. He is on the pilgrimage, except in material presence this time—not in simulation. And not in the company of humanity this time—alone. He sprints and tumbles and falls and rolls back down the hill, through clouds of dust and over loose gravel.
 
 *
@@ -203,14 +209,41 @@ As switches on the vehicle's ignition, to head for home, he thinks, if I'd kille
 
 *
 
+At home, Iran wonders whether he'll ever return, and she feels the bones within her shrink with age
+
+*
+
 From the cockpit, just before taking off, he sees a movement from a bulge in the ground, among the stones. An animal, he thinks with wonderment. A toad, long believed extinct. The animal most precious to the Prophet, according to lore. It blends in with the texture and shade of the ever-present dust, perhaps having evolved to dis-appear into the new climate. Life carefully buried up to its forehead in the carcass of a dead world, he thinks. The Prophet, he thinks, no doubt perceives inconspicuous life everywhere in the universe, and now, having seen through the Prophets eyes, so will I.
 
 *
 
-The Predator's thoughts drift from childlike wonder and awe to imaginings of trophies: a star of honor from the UN for the discovery an extinct species. A million-dollar stipend. Celebrity. We can see it already: he will lose the toad, because he is preying on the toad. He almost can't believe the extent of his good fortune. He wonders whether the dust is messing with his head. 
+Life in the desert. That's what he's found. Soon the Predator's thoughts drift from childlike wonder and awe to imaginings of trophies: a star of honor from the UN for the discovery an extinct species. A million-dollar stipend. Celebrity. We can see it already: he will lose the toad, because he is preying on the toad. He almost can't believe the extent of his good fortune. He wonders whether the dust is messing with his head. 
 
 *
 
 The toad is stock-still, its metabolism slowed almost to a halt, in a trancelike state. The Predator is reminded of his wife, dissolved into her empathy box. In horror he thinks, It is already dead. 
 
-But trusting that memory of movement, he brushes the dust off the toad, carefully lifts its dry and cold and wrinkled body, and it squirms in his hand as he places it into a box, ties the box shut repeatedly. Encloses it in its prison. Isidore of Seville set his spider free, when he could have sold it. The Predator had watched him in the garden 
+But trusting that memory of movement, he brushes the dust off the toad, carefully lifts its dry and cold and wrinkled body, and it squirms in his hand as he places it into a box, ties the box shut repeatedly. Encloses it in its prison. Isidore of Seville set his spider free, when he could have sold it. The Predator had watched him in the garden, hadn't understood why Isidore had let it go.
+
+*
+
+When she opens the door, Iran thinks—I don't need to dial, now. When she opens the door, she sees his eyes round with awe, like that of a little boy, as if he's been playing and now it's time to give up and come home. To rest and wash and tell about the miracles of the day.  
+
+*
+
+She makes him a cup of coffee and he drinks it. Others expectations enslave us, and our enslavement is the source of our meaning. 
+
+*
+
+He tells her about the toad. She flips it over, and with her fingernail, locates a small control panel on its abdomen. 
+
+*
+
+His face falls. She feels guilty.
+
+*
+
+She offers him use of the mood organ, to dial a setting. He waves her off. "It's really over, isn't it?" he says. All this hunting and being hunted in turn. Several of those androids nearly got to him first. 
+
+*
+
