@@ -1,3 +1,16 @@
+---
+tags:
+  - philip-k-dick
+  - apocalypse
+  - science-fiction
+  - entropy
+  - hillclimbing
+Related entries:
+  - "[[Book of Cycles/Oscillation/1. Intro|1. Intro]]"
+Book candidates:
+  - Cycles
+  - Journeys
+---
 Apocalypse. A population huddled around the ruins of Rand Corp, in Northern California, slowly buried by dust. The owls go first. 
 
 *
@@ -80,7 +93,7 @@ When the prey understands, finally, that the Predator has caught her, that she c
 
 *
 
-With the earnings from his hunt, the Predator buys a genuine goat. He buys it to ward off against his own depression, and perhaps make a dent in his wife's. The ride the elevator together, ascending to the roof where the animal is waiting, moving nearer to god. 
+With the earnings from his hunt, the Predator buys a living Animal. He buys it to ward off against his own depression, and perhaps make a dent in his wife's. The ride the elevator together, ascending to the roof where the animal is waiting, moving nearer to god. 
 
 "Now we have nothing to hide," his wife says. "What we've always wanted has come true. It's a dream!" She wants to share her ecstasy with others, transmit her mood through the empathy box. But the Predator holds back. "They'll have our joy," he says, "but we'll lose. We'll exchange what we feel for what they feel." He watches her crouch, her consciousness disappearing in the box. His hand rests on her breasts, feels it rise and fall, rise and fall, the life in her. She is gone, cannot feel his hand, so absorbed in her drug-like religion.
 
@@ -110,9 +123,9 @@ The Corporation reasons that if the Predator is emotionally attached to one repr
 
 *
 
-The Predator and the Representative have sex, and luxuriate in bed, drinking coffee and real whiskey from before the war. 
+The Predator and the Prototype have sex, and luxuriate in bed, drinking coffee and real whiskey from before the war. 
 
-The Corporation has never figured out cell replacement, the Ship of Theseus problem. Metabolism kills the androids within a few years. The Representative talks about this, saddened, and the Predator feels saddened in turn. 
+The Corporation has never figured out cell replacement, the Ship of Theseus problem. Metabolism kills the androids within a few years. The Prototype talks about this, saddened, and the Predator feels saddened in turn. 
 
 *
 
@@ -122,14 +135,82 @@ The False Prophet uses him for manual labor, lugging objects between flats while
 
 *
 
-When the Predator learns that his seduction was a corporate ploy, employed on many other predators over the years—when he learns that the seduction was a form of predation—he feels numb, then furious. He feels as if he is simply a type. As if it is simple to play him, to beat him, because he is just a type, and can be strategized against in a generic way. He tries to kill her but fails. "You've gone the way of the others," the Representative says. "Each time they get furious and talk wildly about killing me, but when the time comes they can't do it." She lights a cigarette, tells him his future. In the darkness, the coal of her cigarette glows like the rump of a lightning bug, a steady and unwavering index of her victory over him.
+When the Predator learns that his seduction was a corporate ploy, employed on many other predators over the years—when he learns that the seduction was a form of predation—he feels numb, then furious. He feels as if he is simply a type. As if it is simple to play him, to beat him, because he is just a type, and can be strategized against in a generic way. He tries to kill her but fails. "You've gone the way of the others," the Prototype says. "Each time they get furious and talk wildly about killing me, but when the time comes they can't do it." She lights a cigarette, tells him his future. In the darkness, the coal of her cigarette glows like the rump of a lightning bug, a steady and unwavering index of her victory over him.
 
 *
 
-The Predator is defeated by the Representative because of his empathy.
+The Predator is defeated by the Prototype because of his empathy.
 
 *
 
-
+Isidore falls into the Pit. In the Pit is depression, sagging and rotting floorboards, mummified animal parts. Flesh withers to expose bone; bone crumbles into dust.  
+  
+In the Pit, one thinks: "Again... It's happening to me again. I will be down here a long time... As before. It's always long, because nothing here ever changes; a point comes when it does not even decay."  
+  
+A dry wind rustles the scraps and fragments. Everything is so fragile that the dust is enough to break them apart, turn them to dust. Just before time ceases.  
+  
+In the Pit one thinks: "I wish I could remember how to climb up from here..." But one sees nothing to grasp.  
 
 *
+
+In the shadows, the Prophet awaits the Predator. What you are doing has to be done, he says. Look out behind you he says. He speaks in an ancient, rustling voice filled with fervor. This is the hardest part.
+
+*
+
+Isidore finds a spider in his hand. "The bones," he realizes, "have reversed themselves." The Prophet is near. It is the hour of resurrection. 
+
+Across the landscape weeds advance, corkscrew their way into walls, planting new spores which expand and split and burst within the corrupted steel and shards of concrete that had formerly been walls. And the concrete slowly erodes, and crumbles, and becomes soil. And the weeds fix nutrients from the atmosphere into the soil, laying the ground for further plants to come. 
+
+*
+
+The Predator slays the Thing that Looks Like his lover, but is not his lover. Slays the representative of the Type, the Prototype used by the Corporation to protect the others. With near-humans, judging by appearance is the only useful standard. Until it isn't, until that too breaks.
+
+*
+
+Isidore steps out into what was once a terraced path through a garden; the garden perished in the war, and the path ruptured in a thousand places. He sets the spider down on a weed. The paradox of tolerance: the spider a predator. If it survives, it will survive at others' expense.
+
+*
+
+When the Predator kills the False Prophet's lover, the False Prophet cries out in anguish. The cry lets the Predator know his hiding spot. He shoots the False Prophet. 
+
+*
+
+What a job to have to do, the Predator thinks. Like a famine or a plague. Where I go, the ancient curse follows. Like heroes before him, he just wants to go home. Where his woman waits. Where his Animal waits, ready to be fed and brushed.
+
+*
+
+When he gets home, his wife Iran has tears in her eyes. The Predator already, somehow, knows what has happened. She wore a long, fish-scale coat, Iran says. She had a mail-pouch purse. The Prototype has pushed his Animal off the building's roof. Off the edge of the world. "Everything is true," the Predator says. "Everything anybody has ever thought."
+
+*
+
+The Predator sets out in his hovercraft through the night. Once, he thinks, I would have seen the stars. But now it's only the dust. Maybe I'll go to where I can see the stars, he thinks. He heads north, toward the empty lands. To the place where no living thing would go, unless it felt that the end had come.
+
+*
+
+The land below him is refuse-littered. Covered in gray stone. Once crops had grown there. Once animals had grazed. Why did I succeed, he wonders. It's because I moved so fast. Because I brought winter in a day.
+
+The air gets colder. The wind cuts through his clothes. Perhaps if I talked to someone, someone who would understand what I've done, why I had to do it. But when he tries the phones, there's nobody to talk to. 
+
+He feels he has become unnatural to himself. He walks up a long sloping hillside, and with each step the weight on him, the exhaustion, grows. Up and up, searching for a way out of the pit and up to the spring, the fountain, the Source. A hallucinatory pall hazes over his mind as he plods across dead stones, dust-stricken drying and dying weeds. 
+
+Rolling upward, he thinks, like the stones, just doing what the stones do, rolling without volition, without it meaning anything. Against entropy, that famous life force just a self-perpetuating pattern. As gravitational force pulls life into the Pit, lifeforce pulls itself out of pit.
+
+He sees a shadow, which he thinks is the Prophet's shadow, and then he realizes it's his own. He is on the pilgrimage, except in material presence this time—not in simulation. And not in the company of humanity this time—alone. He sprints and tumbles and falls and rolls back down the hill, through clouds of dust and over loose gravel.
+
+*
+
+As switches on the vehicle's ignition, to head for home, he thinks, if I'd killed the Prototype, my Animal would still be alive. And he wonders what would have happened next, if he'd kept climbing the hill, if he'd reached the top. That's where the Prophet's triumph manifests itself, at the end of the great sidereal cycle. That's where the Prophet appears to die. But perhaps appearance can be deceptive. 
+
+*
+
+From the cockpit, just before taking off, he sees a movement from a bulge in the ground, among the stones. An animal, he thinks with wonderment. A toad, long believed extinct. The animal most precious to the Prophet, according to lore. It blends in with the texture and shade of the ever-present dust, perhaps having evolved to dis-appear into the new climate. Life carefully buried up to its forehead in the carcass of a dead world, he thinks. The Prophet, he thinks, no doubt perceives inconspicuous life everywhere in the universe, and now, having seen through the Prophets eyes, so will I.
+
+*
+
+The Predator's thoughts drift from childlike wonder and awe to imaginings of trophies: a star of honor from the UN for the discovery an extinct species. A million-dollar stipend. Celebrity. We can see it already: he will lose the toad, because he is preying on the toad. He almost can't believe the extent of his good fortune. He wonders whether the dust is messing with his head. 
+
+*
+
+The toad is stock-still, its metabolism slowed almost to a halt, in a trancelike state. The Predator is reminded of his wife, dissolved into her empathy box. In horror he thinks, It is already dead. 
+
+But trusting that memory of movement, he brushes the dust off the toad, carefully lifts its dry and cold and wrinkled body, and it squirms in his hand as he places it into a box, ties the box shut repeatedly. Encloses it in its prison. Isidore of Seville set his spider free, when he could have sold it. The Predator had watched him in the garden 
