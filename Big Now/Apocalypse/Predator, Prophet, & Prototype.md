@@ -73,7 +73,7 @@ Sometimes, the Predator develops a conscience with regard to his work, which acc
 
 *
 
-His first prey of the morning nearly gets to him first. The Predator's adrenal gland throbs. 
+His first prey of the morning nearly gets to him first. The Predator's adrenal gland throbs, pumps, secretes. 
 
 *
 
@@ -245,5 +245,20 @@ His face falls. She feels guilty.
 
 She offers him use of the mood organ, to dial a setting. He waves her off. "It's really over, isn't it?" he says. All this hunting and being hunted in turn. Several of those androids nearly got to him first. 
 
+He's asking her because his words won't be real, not til she hears them, not til she agrees. He asks her if she thinks he did wrong. She says no. She says, If you can't reverse time and bring things back to life, then all you can do is move along with life, going where it leads, towards death. 
+
 *
 
+The direction of time's arrow is defined by an increase in entropy.
+
+*
+
+He allows her to set his settings. Mood organ to 670, a long deserved peace, she proposes. Stretches out on the sheets. Dust settles around him as daylight disappears. She goes to punch in the numbers but there's no need—the Predator sleeps.
+
+*
+
+She calls the electric animal service. Perhaps one day Isidore will stop by, to take the toad in for maintenance.
+
+*
+
+She orders, for the toad, their perpetually renewing puddle.
