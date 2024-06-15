@@ -39,7 +39,7 @@ Montez a lover of Franz Liszt
 
 > She performed her famous “spider dance”— a burlesque in which she shook rubber tarantulas out of her raised skirts — at the Nevada Theater. Today her portrait hangs in the lobby of the National Hotel. The highest point in Nevada County, rearing up on the horizon northeast of the house where Newsom grew up, is named for Montez: Mount Lola.
 
-Montez spent a year in Grass Valley before her departure for Australia. Sargent: "Here she displayed her many excentricities to the amusement of some, and disgust of more of the inhabitants. She lived in a pretty little cottage on Mill street, surrounded by pet bears, dogs, birds and flowers; and produced, out of the hard mountain soil, a perfect little paradise. Since her departure, the flowers have missed her tener care, and the spot looks dreary 'where once a garden smiled.'"
+Montez spent a year in Grass Valley before her departure for Australia. Sargent: "Here she displayed her many excentricities to the amusement of some, and disgust of more of the inhabitants. She lived in a pretty little cottage on Mill Street, surrounded by pet bears, dogs, birds and flowers; and produced, out of the hard mountain soil, a perfect little paradise. Since her departure, the flowers have missed her tener care, and the spot looks dreary 'where once a garden smiled.'"
 
 ## Baby Birch
 

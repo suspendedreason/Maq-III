@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Big Now/Apocalypse/Predator, Prophet, & Prototype.md",
+                "file": "Book of Right-On/IV. Divers.md",
                 "mode": "source",
                 "source": false
               }
@@ -104,7 +104,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "dunw",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -121,7 +121,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -141,7 +142,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Big Now/Apocalypse/Predator, Prophet, & Prototype.md",
+                "file": "Book of Right-On/IV. Divers.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -169,11 +170,13 @@
       "khoj:Khoj": false
     }
   },
-  "active": "2e020e43913d0372",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
-    "Book of Right-On/II. Ys.md",
-    "Big Now/Apocalypse/Predator, Prophet, & Prototype.md",
+    "Book of Right-On/III. Have One On Me.md",
+    "Book of Right-On/I. A Kite Unspools.md",
     "Book of Right-On/(Insert) Wind engines, water engines.md",
+    "Big Now/Apocalypse/Predator, Prophet, & Prototype.md",
+    "Book of Right-On/II. Ys.md",
     "Big Now/Apocalypse",
     "Book of Right-On/(Insert) Bill Callahan.md",
     "Book of Cycles/Oscillation/1. Intro.md",
@@ -187,9 +190,7 @@
     "Book of Cycles/Oscillation/Inserts/(Insert) The Pit, to Dillard.md",
     "Book of Cycles/Oscillation/Inserts/(Insert) The Fallen Tower.md",
     "Book of Right-On/IV. Divers.md",
-    "Book of Right-On/I. A Kite Unspools.md",
     "Book of Gardens/7. Florigelium (Burbank).md",
-    "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/V. Moorcrest.md",
     "Book of Right-On/(Insert) Bolinas.md",
     "bolinas.md",

@@ -141,6 +141,8 @@ Re: "splintered light" Michael Hicks directs us to which brings us to Melville's
 
 “Same ole man, sittin at the mill; mill turns round of its own free will. Yes I’m certainly glad to be home; New York City will keep turnin on its own.” The mill in question built in 1746 off the coast of Nantucket in the Dutch Style, one Nathaniel Wilbur—sailor, off-islander—claiming to have visited Holland and gained a knowledge of the methods by which they employed wind power for grinding grain. “Like fools” did locals contract and pool funds, our Wilbur disappearing upon touching mainland (death perhaps faked). Was the Mill built from oak beams washed ashore from wrecked vessels? Or with timber grown across Dead Horse Valley? The record is unclear. Either way, Eliakim Swain appears to be our same ole miller, keeping at his post for decades until (deceased) the mill was sold to one Jared Gardner as firewood, such bad shape was it in, but Gardner (a carpenter by actual trade) restored it to working condition before its sale again in the post-bellum to Azorean miller John Francis Sylvia. 
 
+The millwheel cyclically turns, but in its repetitions, a product accumulates: flour, lumber, energy. The wagon wheel, in its circling, advances the wagon linearly across ground. The spinning wheel makes thread and yarn. And so forth.
+
 "creek is lying flat & still" / in "winter round the ruined mill" / "it is water though it's frozen" ("On A Good Day")
 
 So she puts out clothes to dry in the downpour. _Wring out the cloths! Wring in the dew! Godavari, vert the showers! And grant thaya grace! Aman._ (Joyce, FW)
