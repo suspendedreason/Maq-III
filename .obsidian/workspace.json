@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Book of Games/6. Builds.md",
                 "mode": "source",
                 "source": false
               }
@@ -44,7 +44,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 2
       },
       {
         "id": "bf538f03c305464a",
@@ -104,7 +105,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "dunw",
+                "query": "gimli",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -142,7 +143,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Book of the Wilderness/Desert Father Sayings.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -170,8 +171,10 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "ca3a691bb1b130a0",
   "lastOpenFiles": [
+    "Book of Games/6. Builds.md",
+    "Book of Right-On/IV. Divers.md",
     "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/I. A Kite Unspools.md",
     "Book of Right-On/(Insert) Wind engines, water engines.md",
@@ -189,7 +192,6 @@
     "Book of Cycles/Oscillation/Inserts/(Insert) The Pit, to Fisher.md",
     "Book of Cycles/Oscillation/Inserts/(Insert) The Pit, to Dillard.md",
     "Book of Cycles/Oscillation/Inserts/(Insert) The Fallen Tower.md",
-    "Book of Right-On/IV. Divers.md",
     "Book of Gardens/7. Florigelium (Burbank).md",
     "Book of Right-On/V. Moorcrest.md",
     "Book of Right-On/(Insert) Bolinas.md",
@@ -198,7 +200,6 @@
     "Book of Right-On/(Insert) The Other Newsoms.md",
     "Book of Right-On/_Meta.md",
     "Book of Right-On/(Insert) Jenny Diver.md",
-    "Book of Right-On/(Insert) Lemurian Time War.md",
     "Book of Names",
     "Force & Communication",
     "Book of Cycles/Oscillation/Inserts",
