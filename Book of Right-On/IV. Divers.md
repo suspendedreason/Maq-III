@@ -153,6 +153,8 @@ In the winter, 'round the ruined mill
 The creek is lying, flat and still
 It is water, though it's frozen
 
+
+The mill converts circular, cyclical motion into vertical motion of the saw, as it cuts through timber, which is converted into planks and sawdust.
 ## Waltz of the 
 
 1849: A company of men, headed by Captain A. A. Townsend and a Reverend Pope, crosses the great plains and then the Sierras. They call themselves the Rough & Ready Company, in honor of their captain's service fighting Injuns under Zachary Taylor ("Ole Rough'n'Ready").
