@@ -56,7 +56,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "bf538f03c305464a",
@@ -153,7 +154,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/I. A Kite Unspools.md",
+                "file": "Book of Right-On/II. Ys.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -181,10 +182,10 @@
       "khoj:Khoj": false
     }
   },
-  "active": "2e020e43913d0372",
+  "active": "9b7d4375aab136bb",
   "lastOpenFiles": [
-    "Book of Right-On/II. Ys.md",
     "Book of Right-On/I. A Kite Unspools.md",
+    "Book of Right-On/II. Ys.md",
     "Pseudojournos/Pseudojourno (Met Cloisters).md",
     "Pseudojournos/Pseudojourno (Airport & Flight).md",
     "Pseudojournos/Pseudojourno (London).md",

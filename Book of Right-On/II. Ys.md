@@ -8,6 +8,8 @@ Opening antediluvian setlists with Yarn and Glue
 
 https://www.youtube.com/watch?v=osSPitXrXzw&list=PLoQaIms-NdJO1Th_nPCQSYJ8bxwez179H
 
+Images, objects, and symbols regularly return across the record: the notion of crossing, for one; the town-and-country dialectic. Light and the Lord, night and cold, fire and rivers and streams. Water and stone, songs and sights and sounds. Rope and strings, dogs and feathers, birds and bones, bodies and breezes and the windchimes they sound. Gates and mouths, hearts and eyes, borders and the horses which cross them. Little things and drunk things and quiet things. Easy things and hard things; time and timelessness. Fertile fields and prairies and meadows; the wheat and bread of harvest; and the fires which burn across the fields, and the mountains which hem the fields in, and the endless sea which waits across the landscape.
+
 ## On twee
 
 Running from the inevitable "twee" pejorative—
