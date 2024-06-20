@@ -14,6 +14,18 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "Book of Right-On/I. A Kite Unspools.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "9b7d4375aab136bb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "Book of Right-On/II. Ys.md",
                 "mode": "source",
                 "source": false
@@ -44,7 +56,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "bf538f03c305464a",
@@ -169,12 +182,13 @@
       "khoj:Khoj": false
     }
   },
-  "active": "2e020e43913d0372",
+  "active": "9b7d4375aab136bb",
   "lastOpenFiles": [
+    "Book of Right-On/I. A Kite Unspools.md",
+    "Book of Right-On/II. Ys.md",
     "Pseudojournos/Pseudojourno (Met Cloisters).md",
     "Pseudojournos/Pseudojourno (Airport & Flight).md",
     "Pseudojournos/Pseudojourno (London).md",
-    "Book of Right-On/I. A Kite Unspools.md",
     "Book of Games/6. Builds.md",
     "Pseudojournos/Pseudojourno (Earth & Easterspring).md",
     "Pseudojournos/Pseudojourno (Conceptual Blending & MXE).md",
@@ -185,7 +199,6 @@
     "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/(Insert) Wind engines, water engines.md",
     "Big Now/Apocalypse/Predator, Prophet, & Prototype.md",
-    "Book of Right-On/II. Ys.md",
     "Big Now/Apocalypse",
     "Book of Right-On/(Insert) Bill Callahan.md",
     "Book of Cycles/Oscillation/1. Intro.md",

@@ -6,6 +6,8 @@ Opening antediluvian setlists with Yarn and Glue
 
 “I had written most of the songs but I refined them after I heard Stormcock."
 
+https://www.youtube.com/watch?v=osSPitXrXzw&list=PLoQaIms-NdJO1Th_nPCQSYJ8bxwez179H
+
 ## On twee
 
 Running from the inevitable "twee" pejorative—
@@ -109,6 +111,13 @@ Do you wait for me there?
 somewhere, with your pliers and glue, you make your first incision
 
 taxidermy of the bird echoed in the glass-struck brown bird of Only Skin
+
+In the 2004 version, alternate lyrics:
+> It was not my mistake, it was not your mistake
+> There is a bell beneath the lake
+> And there, I believe the spell begins to break
+
+re: "horns and thorns"—She drew horns on her ninth-grade yearbook photo.
 
 ## Only Skin
 
