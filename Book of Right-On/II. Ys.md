@@ -119,6 +119,7 @@ In the 2004 version, alternate lyrics:
 
 re: "horns and thorns"—She drew horns on her ninth-grade yearbook photo.
 
+
 ## Only Skin
 
 Sawdust & Diamons was functionally complete by November 4th 2004, when she performed it at London's Institute of Contemporary Arts. “Only Skin” emerged as a set of fragments throughout 2005 and assembled in complete form by July 2005. (shoutout Alex Tsang)
