@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Met Cloisters).md",
+                "file": "Book of Right-On/II. Ys.md",
                 "mode": "source",
                 "source": false
               }
@@ -104,7 +104,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "airline",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -141,7 +141,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Met Cloisters).md",
+                "file": "Book of Right-On/II. Ys.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,8 +171,8 @@
   },
   "active": "2e020e43913d0372",
   "lastOpenFiles": [
-    "Pseudojournos/Pseudojourno (Airport & Flight).md",
     "Pseudojournos/Pseudojourno (Met Cloisters).md",
+    "Pseudojournos/Pseudojourno (Airport & Flight).md",
     "Pseudojournos/Pseudojourno (London).md",
     "Book of Right-On/I. A Kite Unspools.md",
     "Book of Games/6. Builds.md",
