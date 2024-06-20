@@ -16,6 +16,8 @@ In "HOOM" she's extend the Dancing Bear metaphor with Lola Montez, ta da, doing 
 
 Instrumentation: Hammond and pump organs, harpsichords and accordions, Bulgarian tamburas, Balkan kavals, bass clarinets, banjos and mandolins, the medieval vielle and rebec, koras and recorders, gamba, a tarhu (a 1980s invention of Australian craftsman Peter Biffin), a Mediterranean lyra, 
 
+Where Ys was airy, watery, filled with fire, Newsom described Have One On Me as a grounded record of earth.
+
 ## Cover
 
 > She is a lifelong insomniac — she says that she goes to bed “somewhere in the 4 a.m. to 8 a.m. window” — and often spends the wee hours looking for antiques online. Her taste leans toward Victoriana and Deco and taxidermy; she has a particular fondness for the opulent Orientalism of the interiors at Hearst Castle, William Randolph Hearst’s estate in San Simeon, Calif.

@@ -16,6 +16,8 @@ https://www.youtube.com/watch?v=osSPitXrXzw&list=PLoQaIms-NdJO1Th_nPCQSYJ8bxwez1
 
 Images, objects, and symbols regularly return across the record: the notion of crossing, for one; the town-and-country dialectic. Light and the Lord, night and cold, fire and rivers and streams. Water and stone, songs and sights and sounds. Rope and strings, dogs and feathers, birds and bones, bodies and breezes and the windchimes they sound. Gates and mouths, hearts and eyes, borders and the horses which cross them. Little things and drunk things and quiet things. Easy things and hard things; time and timelessness. Fertile fields and prairies and meadows; the wheat and bread of harvest; and the fires which burn across the fields, and the mountains which hem the fields in, and the endless sea which waits across the landscape.
 
+"[The harp's] a living creature when you play against it, it's not dead; it doesn't just lie there; it's not a mechanical thing like a piano... It moves... The soundboard rests against your collarbone, so there's a balloon of vibrations around your head." A living thing like a dove, or a long-faced; like a system of strings, echoing ripples, a shifting field of vibrations, trails of resonance like swallows (gliding, glissando...). _La harpe des mers_ (Ashbery, _Flowchart_).
+
 ## On twee
 
 Running from the inevitable "twee" pejorative—

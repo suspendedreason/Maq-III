@@ -13,12 +13,6 @@ contrapuntal magic, shimmering percussive
 
 At some point in her life, she tried to write a novel, and still holds out a hope that oneday she might.
 
-Her father specialized in cancers of the blood; her mother in internal organs.
-
-Her first loves French impressionists: Debussy, Ravel. Around 16, Terry Riley, Phil Glass and his polyrhythms—and hermetic listening sessions with Fleetwood Mac's _Rumours_ (_Tusk_ at 22).
-
-She did Little Theater and went to Shakespeare Camp
-
 Will Oldham playing at Nevada City's Magic Theater was slipped her demos and email address
 
 Moorcrest: Mary/Marie/Married

@@ -9,24 +9,12 @@
         "dimension": 81.02189781021897,
         "children": [
           {
-            "id": "2e020e43913d0372",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Right-On/I. A Kite Unspools.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "9b7d4375aab136bb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (London).md",
+                "file": "Book of Right-On/II. Ys.md",
                 "mode": "source",
                 "source": false
               }
@@ -56,8 +44,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "bf538f03c305464a",
@@ -117,7 +104,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "fleetwood",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -134,8 +121,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -155,7 +141,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (London).md",
+                "file": "Book of Right-On/II. Ys.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -185,42 +171,42 @@
   },
   "active": "9b7d4375aab136bb",
   "lastOpenFiles": [
-    "Book of Right-On/Z. Runoff & Notes.md",
-    "Book of Right-On/IV. Divers.md",
-    "Book of Right-On/Untitled.md",
-    "Book of Right-On/II. Ys.md",
-    "Book of Right-On/I. A Kite Unspools.md",
-    "Pseudojournos/Pseudojourno (Met Cloisters).md",
-    "Pseudojournos/Pseudojourno (Airport & Flight).md",
-    "Pseudojournos/Pseudojourno (London).md",
-    "Book of Games/6. Builds.md",
-    "Pseudojournos/Pseudojourno (Earth & Easterspring).md",
-    "Pseudojournos/Pseudojourno (Conceptual Blending & MXE).md",
-    "Pseudojournos/Pseudojourno (Chicagogo and a New New Yawk).md",
-    "Pseudojournos/Pseudojourno (Eclipse).md",
-    "Book of the Wilderness/Desert Father Sayings.md",
-    "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/(Insert) Wind engines, water engines.md",
-    "Big Now/Apocalypse/Predator, Prophet, & Prototype.md",
-    "Big Now/Apocalypse",
+    "Book of Right-On/(Insert) The Other Newsoms.md",
+    "Book of Right-On/(Insert) Lemurian Time War.md",
+    "Book of Right-On/(Insert) Jenny Diver.md",
+    "Book of Right-On/(Insert) Bolinas.md",
     "Book of Right-On/(Insert) Bill Callahan.md",
-    "Book of Cycles/Oscillation/1. Intro.md",
-    "Book of Cycles/Oscillation/2. Vico, to Dansereau.md",
-    "Book of Cycles/Oscillation/8. The Whirlpool.md",
-    "Book of Cycles/Oscillation/6. Integration, Destruction, Churn.md",
-    "Book of Cycles/Oscillation/5. Ashes to Ashes.md",
-    "Book of Cycles/Oscillation/4. Manic-Depressive.md",
-    "Book of Cycles/Oscillation/3. Crash Early Crash Often.md",
-    "Book of Cycles/Oscillation/Inserts/(Insert) The Pit, to Fisher.md",
+    "Book of Right-On/I. A Kite Unspools.md",
+    "Book of Right-On/II. Ys.md",
+    "Book of Right-On/III. Have One On Me.md",
+    "Book of Right-On/IV. Divers.md",
+    "Book of Right-On/V. Moorcrest.md",
+    "Book of Right-On/Z. Runoff & Notes.md",
+    "Book of Divination/Builds/The Wizard.md",
+    "Book of Divination/Builds/The Prophet.md",
+    "Meta.md",
+    "Lucky Dragon 5.md",
+    "Criticism of Suspended Reason.md",
+    "Force & Communication/(Insert) Paglia, biography of Lucas.md",
+    "bolinas.md",
+    "Book of Journeys/Inserts/(Insert) The Grail.md",
+    "Book of Journeys/Saj' for Suspended Reason.md",
+    "Book of Journeys/Inserts/(Insert) Propp Fairytale Morphology.md",
+    "Book of Journeys/Inserts",
+    "Book of Journeys/Pirates of the Caribbean.md",
+    "Book of Journeys/Furiosa.md",
+    "Book of Journeys/Following the Map.md",
+    "Book of Journeys/Explore-exploit.md",
+    "Big Now/Apocalypse",
     "Book of Names",
     "Force & Communication",
     "Book of Cycles/Oscillation/Inserts",
-    "Book of Builds",
+    "Book of Divination/Builds",
     "Book of Journeys/Mexico",
     "Book of Journeys/St. Petersburg",
     "Book of Cycles/Inserts",
     "Book of Games/Encyclopedia/gamification",
-    "Book of Games/Encyclopedia/fingertraps",
     "Assets/Krotana.jpeg",
     "Pasted image 20240115220027.png",
     "Assets/TooManyBirds.jpeg",
