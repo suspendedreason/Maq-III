@@ -26,7 +26,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/Z. Runoff & Notes.md",
+                "file": "Pseudojournos/Pseudojourno (London).md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +134,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -154,7 +155,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/Z. Runoff & Notes.md",
+                "file": "Pseudojournos/Pseudojourno (London).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -184,6 +185,7 @@
   },
   "active": "9b7d4375aab136bb",
   "lastOpenFiles": [
+    "Book of Right-On/Z. Runoff & Notes.md",
     "Book of Right-On/IV. Divers.md",
     "Book of Right-On/Untitled.md",
     "Book of Right-On/II. Ys.md",
@@ -210,7 +212,6 @@
     "Book of Cycles/Oscillation/4. Manic-Depressive.md",
     "Book of Cycles/Oscillation/3. Crash Early Crash Often.md",
     "Book of Cycles/Oscillation/Inserts/(Insert) The Pit, to Fisher.md",
-    "Book of Cycles/Oscillation/Inserts/(Insert) The Pit, to Dillard.md",
     "Book of Names",
     "Force & Communication",
     "Book of Cycles/Oscillation/Inserts",

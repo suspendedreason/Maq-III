@@ -10,7 +10,7 @@ Two beetles on the old fluff of a dandelion, abdomens fused in rhythmic jerk'n's
 
 ## Planet of the Apes
 
-Down into the basement theater. "Any end of the world, last mand standing film—I love that." They come from the sky like lightning, like comets, like meteoroids (like bones from the void). "The past is never past, so—." Infiltrate the outer rim; penetrate the outer boundaries of the noosphere.
+Down into the basement theater. "Any end of the world, last mand standing film—I love that." They come from the sky like lightning, like comets, like meteoroids (like bones from the void). "The past is never past, so—." Infiltrate the outer rim; penetrate the outer boundaries of the noosphere. A friendly reminder before the showing: “If you notice a disturbance, please alert your server.”
 
 The clan lives among ruins they do not know the story of, cannot understand—technical marvels they cannot fathom or replicate. Only the steel lattices of the cities' skyscrapers remain, overgroaning with bush and vine. The pattern is Romano, Mayan, *Apocalypto*—slave raiders from the capital, rounding up the Dunbar-sized villages at spearpoint, trudging them back to the center. They come with their lectric prodding rods, their staffs of lightning. Everyone taken; only Noa, prince inheritor, is spared. He scavenges his enemy's weapon, to use against them. He crosses the mountainpass border into lands once prohibited to him, following his people's forced path. Noa never got along with his Father's Eagle, but now that his Father has been killed—killed defending him, killed freeing the eagles from their burning roost—it follows him around.
 
