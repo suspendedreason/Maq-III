@@ -6,6 +6,12 @@ Opening antediluvian setlists with Yarn and Glue
 
 “I had written most of the songs but I refined them after I heard Stormcock."
 
+Decadence (w/r/t Ys myth) a major theme, and how that descent happens, its causes. Also captivity and confinement, a wallet city amidst the ocean, the chaotic excess of water kept out. "A measure of resolution is always found through a flame, or a drowning." (Paris interview pub 2008)
+
+Already palimpsest and the layers of time are on her mind: "I think probably the version we know has been Christianized, and change from a much older version, and the moral undertones may have been very different at another time, at another iteration or generation of the myth. And that idea of an old and basic and instinctive knowledge being covered up and hidden by a new set of moral codes, Christianity, that's interesting to me." (Paris interview pub 2008)
+
+They say you can still hear the bells of the sunken cathedral of Ys ring on a quiet day, when the wind is blowing the right direction
+
 https://www.youtube.com/watch?v=osSPitXrXzw&list=PLoQaIms-NdJO1Th_nPCQSYJ8bxwez179H
 
 Images, objects, and symbols regularly return across the record: the notion of crossing, for one; the town-and-country dialectic. Light and the Lord, night and cold, fire and rivers and streams. Water and stone, songs and sights and sounds. Rope and strings, dogs and feathers, birds and bones, bodies and breezes and the windchimes they sound. Gates and mouths, hearts and eyes, borders and the horses which cross them. Little things and drunk things and quiet things. Easy things and hard things; time and timelessness. Fertile fields and prairies and meadows; the wheat and bread of harvest; and the fires which burn across the fields, and the mountains which hem the fields in, and the endless sea which waits across the landscape.
@@ -114,12 +120,16 @@ somewhere, with your pliers and glue, you make your first incision
 
 taxidermy of the bird echoed in the glass-struck brown bird of Only Skin
 
+long face, long ears, burro: donkey themes
+
 In the 2004 version, alternate lyrics:
 > It was not my mistake, it was not your mistake
 > There is a bell beneath the lake
 > And there, I believe the spell begins to break
 
 re: "horns and thorns"—She drew horns on her ninth-grade yearbook photo.
+
+Odysseus was bound to a tree (a mast) and his ears filled with bees(wax) to prevent his following his desires... ("You ought not! No you ought not!")
 
 
 ## Only Skin
