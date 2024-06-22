@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/II. Ys.md",
+                "file": "Book of Streams/Ripple.md",
                 "mode": "source",
                 "source": false
               }
@@ -121,8 +121,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -142,7 +141,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/II. Ys.md",
+                "file": "Book of Streams/Ripple.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -170,8 +169,11 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "9b7d4375aab136bb",
   "lastOpenFiles": [
+    "Book of Streams/2. Source, Spring, Delta.md",
+    "Book of Streams/Ripple.md",
+    "Book of Right-On/II. Ys.md",
     "Book of Right-On/(Insert) Wind engines, water engines.md",
     "Book of Right-On/(Insert) The Other Newsoms.md",
     "Book of Right-On/(Insert) Lemurian Time War.md",
@@ -179,7 +181,6 @@
     "Book of Right-On/(Insert) Bolinas.md",
     "Book of Right-On/(Insert) Bill Callahan.md",
     "Book of Right-On/I. A Kite Unspools.md",
-    "Book of Right-On/II. Ys.md",
     "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/IV. Divers.md",
     "Book of Right-On/V. Moorcrest.md",
@@ -197,8 +198,6 @@
     "Book of Journeys/Inserts",
     "Book of Journeys/Pirates of the Caribbean.md",
     "Book of Journeys/Furiosa.md",
-    "Book of Journeys/Following the Map.md",
-    "Book of Journeys/Explore-exploit.md",
     "Big Now/Apocalypse",
     "Book of Names",
     "Force & Communication",
