@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Streams/Z. To The Sea.md",
+                "file": "Book of Streams/Ripple.md",
                 "mode": "source",
                 "source": false
               }
@@ -141,7 +141,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Streams/Z. To The Sea.md",
+                "file": "Book of Streams/Ripple.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,6 +171,7 @@
   },
   "active": "9b7d4375aab136bb",
   "lastOpenFiles": [
+    "Book of Streams/Z. To The Sea.md",
     "Book of Streams/Ripple.md",
     "Book of Streams/2. Source, Spring, Delta.md",
     "Book of Right-On/II. Ys.md",
@@ -197,7 +198,6 @@
     "Book of Journeys/Inserts/(Insert) Propp Fairytale Morphology.md",
     "Book of Journeys/Inserts",
     "Book of Journeys/Pirates of the Caribbean.md",
-    "Book of Journeys/Furiosa.md",
     "Big Now/Apocalypse",
     "Book of Names",
     "Force & Communication",
