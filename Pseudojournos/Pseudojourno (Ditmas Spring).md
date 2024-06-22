@@ -25,7 +25,9 @@ Rain beats and brutalizes the petals, casualties strewn across the pavement. But
   
 Ivy's planted feet to grasping arms up trunkstructure.
 
-Stagnant water pools in the rutted path. The crossroads where two paths intersect form a local minimum, the point to which fallen rain drains and, having saturated the soil, sits awaiting the sun's evaporating return.  
+Stagnant water pools in the rutted path. The crossroads where two paths intersect, being doubly worn-away from foot traffic, form a local minimum, the point to which fallen rain drains and, having saturated the soil, sits awaiting the sun's evaporating return. Junction puddles, they call them.
+
+Gooley, edited and compiled: "Puddles are not random... Every puddle is a sign that the water has been blocked, stopped from traveling down through the ground... the ground beneath a [persistent] puddle is either not porous or it is saturated," so that the sudden appearance of puddles may indicate a change in the soil or rock beneath one's feet. Moreover, "every puddle [indicates] a low point in the local landscape," a local minimum where the liquid gets stuck. "Roads are designed with a camber so that the water flows from the centre to the edge of the road, [so it may] continue to flow gently downhill into a drain. But time has a tendency to warp and buckle the neat plans of road builders," and the most minor of irregularities may kickstart positive feedback loops, a small crack or shallow depression collecting water which dissolves the dirt or asphalt, the particulates of which are then displaced by flooding or contraction or passing traffic, so that the puddle or pothole grows over time.
   
 Newly disturbed land is uneven, jagged, full of troughs and peaks. The man-made road smooths the land to perfection. But time and rain and weathering, the expansion and contraction of asphalt in changing temps, form potholes in the road, so that it comes again to unevenness.
 

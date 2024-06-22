@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 81.02189781021897,
+        "dimension": 62.46418338108882,
         "children": [
           {
             "id": "9b7d4375aab136bb",
@@ -49,7 +49,7 @@
       {
         "id": "bf538f03c305464a",
         "type": "tabs",
-        "dimension": 18.97810218978102,
+        "dimension": 37.53581661891118,
         "children": [
           {
             "id": "d61b318c4c06f0e9",
@@ -57,7 +57,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/II. Ys.md",
+                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
                 "mode": "source",
                 "source": false
               }
@@ -125,7 +125,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "2fa415d0c22b7c07",
@@ -171,10 +172,13 @@
   },
   "active": "9b7d4375aab136bb",
   "lastOpenFiles": [
-    "Book of Streams/Z. To The Sea.md",
-    "Book of Streams/Ripple.md",
-    "Book of Streams/2. Source, Spring, Delta.md",
+    "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+    "Pseudojournos/Pseudojourno (Prospect Park Fall).md",
+    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Book of Right-On/II. Ys.md",
+    "Book of Streams/Ripple.md",
+    "Book of Streams/Z. To The Sea.md",
+    "Book of Streams/2. Source, Spring, Delta.md",
     "Book of Right-On/(Insert) Wind engines, water engines.md",
     "Book of Right-On/(Insert) The Other Newsoms.md",
     "Book of Right-On/(Insert) Lemurian Time War.md",
@@ -194,10 +198,7 @@
     "Force & Communication/(Insert) Paglia, biography of Lucas.md",
     "bolinas.md",
     "Book of Journeys/Inserts/(Insert) The Grail.md",
-    "Book of Journeys/Saj' for Suspended Reason.md",
-    "Book of Journeys/Inserts/(Insert) Propp Fairytale Morphology.md",
     "Book of Journeys/Inserts",
-    "Book of Journeys/Pirates of the Caribbean.md",
     "Big Now/Apocalypse",
     "Book of Names",
     "Force & Communication",
