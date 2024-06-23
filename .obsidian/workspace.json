@@ -21,6 +21,18 @@
             }
           },
           {
+            "id": "35c04af0f551e93f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Right-On/Z. Runoff & Notes.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "fb80fef17bcd51d1",
             "type": "leaf",
             "state": {
@@ -44,7 +56,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "bf538f03c305464a",
@@ -57,13 +70,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+                "file": "Introduction/Acknowledgments.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "98defb68ce45e6c2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "0.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -125,8 +151,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "2fa415d0c22b7c07",
@@ -142,7 +167,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+                "file": "0.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -170,10 +195,13 @@
       "khoj:Khoj": false
     }
   },
-  "active": "d61b318c4c06f0e9",
+  "active": "98defb68ce45e6c2",
   "lastOpenFiles": [
-    "Pseudojournos/Pseudojourno (Prospect Park Fall).md",
+    "Introduction/Acknowledgments.md",
+    "0.md",
+    "Book of Right-On/Z. Runoff & Notes.md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+    "Pseudojournos/Pseudojourno (Prospect Park Fall).md",
     "Book of Gardens/1. Intro.md",
     "Book of Streams/Ripple.md",
     "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
@@ -190,14 +218,11 @@
     "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/IV. Divers.md",
     "Book of Right-On/V. Moorcrest.md",
-    "Book of Right-On/Z. Runoff & Notes.md",
     "Book of Divination/Builds/The Wizard.md",
     "Book of Divination/Builds/The Prophet.md",
     "Meta.md",
     "Lucky Dragon 5.md",
     "Criticism of Suspended Reason.md",
-    "Force & Communication/(Insert) Paglia, biography of Lucas.md",
-    "bolinas.md",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
     "Book of Names",
