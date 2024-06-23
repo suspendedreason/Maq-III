@@ -4,7 +4,11 @@ Related entries:
 Book candidates:
   - Gardens
 ---
-Spring sprung forward til [[Pseudojourno (Prospect Park Fall)|fall back]], eh. 
+Spring sprung forward til [[Pseudojourno (Prospect Park Fall)|fall back]], eh. To gush; to burst forth; to leap; to free oneself, and be freed. (Cycles, eh.)
+
+_The word spring uses almost everything that the mouth can do, from front to back. It hisses the S, shuts it up with pursed lips and then explodes it with the P, releases the flowing RIN with the tongue touching the roof of the mouth, and closes the word from the top of the throat with the guttural G._ (William Bryant Logan)
+
+Awldabambzlebeez abuzzin witda saunders lectrick tournin struc to deck to'dast. Aweey frum generatior humna petalfull tree, ander seabreeze, angull cry; it culls 'yr die'. Depedals rote antwo deseoul anflowr detree anew.
 ## Blossoms
 
 The Edo period's kanzan cherry, hybridized and descended from the Oshima, lining the Ditmas streets now blossoming, pon six days of sixty degrees.

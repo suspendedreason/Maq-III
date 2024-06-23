@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 62.46418338108882,
+        "dimension": 41.7621776504298,
         "children": [
           {
             "id": "9b7d4375aab136bb",
@@ -49,7 +49,7 @@
       {
         "id": "bf538f03c305464a",
         "type": "tabs",
-        "dimension": 37.53581661891118,
+        "dimension": 58.2378223495702,
         "children": [
           {
             "id": "d61b318c4c06f0e9",
@@ -142,7 +142,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Gardens/1. Intro.md",
+                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -170,11 +170,12 @@
       "khoj:Khoj": false
     }
   },
-  "active": "9b7d4375aab136bb",
+  "active": "d61b318c4c06f0e9",
   "lastOpenFiles": [
-    "Book of Streams/Ripple.md",
-    "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Pseudojournos/Pseudojourno (Prospect Park Fall).md",
+    "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+    "Book of Gardens/1. Intro.md",
+    "Book of Streams/Ripple.md",
     "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Book of Right-On/II. Ys.md",
     "Book of Streams/Z. To The Sea.md",
@@ -197,7 +198,6 @@
     "Criticism of Suspended Reason.md",
     "Force & Communication/(Insert) Paglia, biography of Lucas.md",
     "bolinas.md",
-    "Book of Journeys/Inserts/(Insert) The Grail.md",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
     "Book of Names",
