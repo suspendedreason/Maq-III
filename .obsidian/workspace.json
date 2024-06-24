@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 41.7621776504298,
+        "dimension": 99.99999999999999,
         "children": [
           {
             "id": "9b7d4375aab136bb",
@@ -26,7 +26,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/Z. Runoff & Notes.md",
+                "file": "Book of Streams/2. Source, Spring, Delta.md",
                 "mode": "source",
                 "source": false
               }
@@ -51,38 +51,6 @@
               "type": "markdown",
               "state": {
                 "file": "Pseudojournos/Pseudojourno (London).md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "bf538f03c305464a",
-        "type": "tabs",
-        "dimension": 58.2378223495702,
-        "children": [
-          {
-            "id": "d61b318c4c06f0e9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Introduction/Acknowledgments.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "98defb68ce45e6c2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "0.md",
                 "mode": "source",
                 "source": false
               }
@@ -167,7 +135,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "0.md",
+                "file": "Book of Streams/2. Source, Spring, Delta.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -195,11 +163,11 @@
       "khoj:Khoj": false
     }
   },
-  "active": "98defb68ce45e6c2",
+  "active": "35c04af0f551e93f",
   "lastOpenFiles": [
+    "Book of Right-On/Z. Runoff & Notes.md",
     "Introduction/Acknowledgments.md",
     "0.md",
-    "Book of Right-On/Z. Runoff & Notes.md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Pseudojournos/Pseudojourno (Prospect Park Fall).md",
     "Book of Gardens/1. Intro.md",
