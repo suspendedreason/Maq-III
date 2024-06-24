@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Cycles/1. Intro.md",
+                "file": "Book of Streams/2. Source, Spring, Delta.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Harper",
+                "query": "Oscillation/",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Cycles/1. Intro.md",
+                "file": "Book of Streams/2. Source, Spring, Delta.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -152,6 +152,16 @@
   },
   "active": "9b7d4375aab136bb",
   "lastOpenFiles": [
+    "Book of Streams/Water Metaphors & Alan Watts.md",
+    "Book of Streams/Z. To The Sea.md",
+    "Book of Streams/2. Source, Spring, Delta.md",
+    "Book of Gardens/4. Rectangle Vision (Legibility).md",
+    "Big Now/Apocalypse/Predator, Prophet, & Prototype.md",
+    "Book of Names/Lucia.md",
+    "Book of Right-On/IV. Divers.md",
+    "Book of Games/8. Pseudojourno III (SoHo).md",
+    "Book of Cycles/Cycling in a Tiered World.md",
+    "Book of Cycles/1. Intro.md",
     "Book of Cycles/Ashes to Ashes.md",
     "Book of Cycles/Oscillation/Inserts/(Insert) The Pit, to Fisher.md",
     "Book of Cycles/Oscillation/Inserts/(Insert) The Fallen Tower.md",
@@ -162,22 +172,12 @@
     "Book of Cycles/Integration, Destruction, Churn.md",
     "Book of Cycles/Oscillation/8. The Whirlpool.md",
     "Book of Cycles/Inserts/(Insert) Dansereau Letters.md",
-    "Book of Streams/2. Source, Spring, Delta.md",
     "Book of Gardens/1. Intro.md",
     "Book of Streams/3. Bridges.md",
     "Book of Streams/4b. Accumulation II.md",
     "Book of Streams/4a. Accumulation I.md",
     "Book of Right-On/Z. Runoff & Notes.md",
     "Introduction/Acknowledgments.md",
-    "0.md",
-    "Pseudojournos/Pseudojourno (Ditmas Spring).md",
-    "Pseudojournos/Pseudojourno (Prospect Park Fall).md",
-    "Book of Streams/Ripple.md",
-    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
-    "Book of Right-On/II. Ys.md",
-    "Book of Streams/Z. To The Sea.md",
-    "Book of Right-On/(Insert) Wind engines, water engines.md",
-    "Book of Right-On/(Insert) The Other Newsoms.md",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
     "Book of Names",

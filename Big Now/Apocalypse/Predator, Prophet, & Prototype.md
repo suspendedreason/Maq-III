@@ -6,7 +6,7 @@ tags:
   - entropy
   - hillclimbing
 Related entries:
-  - "[[Book of Cycles/Oscillation/1. Intro|1. Intro]]"
+  - "[[Cycling in a Tiered World]]"
 Book candidates:
   - Cycles
   - Journeys

@@ -3,8 +3,8 @@ tags:
   - "#james-joyce"
   - lucia-joyce
 Related entries:
-  - "[[Book of Cycles/Oscillation/1. Intro|1. Intro]]"
   - "[[IV. Divers]]"
+  - "[[Cycling in a Tiered World]]"
 Book candidates:
   - Names
   - Cycles
