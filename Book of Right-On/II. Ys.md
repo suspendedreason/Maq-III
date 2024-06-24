@@ -96,7 +96,8 @@ from _Arthur Mag_:
 >
 > “I fought angrily against seeing particular types of poetic organization because it seemed awful to see my own life and these actual events in that way. But when you put forth an intention into the universe to speak a certain truth and narrate a certain period of your life, you start to see the sorts of symmetries that you are not usually supposed to be able to see until you are on your deathbed and your life flashes before your eyes. And you see exactly why everything happened. And even the most painful things you’ve ever been through can seem unbearably beautiful.”
 
-## Emily
+That book was Marion Zimmer Bradley's _The Mists of Avalon_. (And Bradley's daughter, Moira Greyland, was herself a harpist and singer, who has distanced herself from her mother's legacy citing her childhood abuse at the hands of both parents. "Famous gay pagan authors" she called them, her mother writing fantasy, her father Walter Breen an expert on coins. Starting in the early 60s, he would be accused within fandom circles, banned from the World Science Fiction Convention and the Fantasy Amateur Press Association.)
+
 
 "Jo" to a brother
 
