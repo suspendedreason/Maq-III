@@ -43,6 +43,8 @@ Montez a lover of Franz Liszt
 
 Montez spent a year in Grass Valley before her departure for Australia. Sargent: "Here she displayed her many excentricities to the amusement of some, and disgust of more of the inhabitants. She lived in a pretty little cottage on Mill Street, surrounded by pet bears, dogs, birds and flowers; and produced, out of the hard mountain soil, a perfect little paradise. Since her departure, the flowers have missed her tener care, and the spot looks dreary 'where once a garden smiled.'"
 
+Golden Girl Lotta was born here in nearby Grass Valley, her father Crabtree a New York bookseller two tardy with behind the Niners, finding gold not in the rivers but in the streams of miners in need of food and board, Lotta its dancing bear. Lola Montez, courtesan and mistress of King Ludwig, forced to flee stateside in the wake of '48's revolution, passed through Grass Valley in Lotta’s youth, providing lessons, a model of European court manners, a telegram from a larger world—before leaving for another gold rush, this time in Victoria, to perform her "erotic" spider dance to public outcry, her career waning and her manager fallen overboard, lost at sea, dying from syphilis in the last days of antebellum and buried at Greenwood Cemetery in Brooklyn. Lotta continued dancing, began plucking the banjo and touring, earning her parents fortune and fame like the Astor of Moorcrest, her mother amassing gold hauled about first in purse then in steamer trunk, until Lotta—now a woman—retired in the wake of an on-stage fall, returning for final encore in the 1915 Panama-Pacific Exposition. (See her vested in black boots with a cigar from her mouth like a young Sally Seton.)
+
 ## Baby Birch
 
 “Told her wherever you go little runaway bunny I will find you” (Baby Birch)
@@ -57,6 +59,12 @@ And I had thought it'd be harder to do but I caught her and skinned her quick"
 In "The Kingfisher," Mary Oliver had written: "I think this is / the prettiest world—so long as you don't mind / a little dying, how could there be a day in your whole life / that doesn't have its splash of happiness?" Well yes and—dying, there's the rub.
 
 The Kingfisher, so Rousseau tells us, does not think of these things: "When the wave snaps shut over his blue head, the water / remains water." This, of course, only & always a possibility in a world of speculation—we have no way of knowing—but neither do we, after all, know what happens after death. Nor whether laws formulated twenty centuries After Prophecy (a primitive time, we'll agree), and on a provincial backwater of the universe, will hold up across the spaceages. So the Heat Death of the Universe, the cold-iron (or really ) conclusion following naturally from premises is itself mere possibility, in a world of speculation, that has correlated with the whims of nature for but geologic instant. But we are getting ahead of ourselves. That is yet to come. The year is 2010. The album is _Have One On Me_. 
+
+---
+
+## Parts in need of a home
+
+Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the dusty woods, wood smoke cabin, too much whiskey, hurt her voice, she was forced to take 2 moths off
 
 [^1]: Sawdust & Diamonds
 [^2]: Nabokov's "I’m reasonably sure that we survive"
