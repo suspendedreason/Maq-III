@@ -1,14 +1,35 @@
-_Never get so attached to a poem you / Forget a truth that lacks lyricism._
+“I can’t forget the one they call Joanna… ,” her harp a shifting field of vibrations, tracers of resonance like starlings across its body. Polyrhythmic lyrecist, negligent mother of Management’s Kids. Birdwatcher, gardener, tugging and tugged by system of strings; cut’n’paste job of old magazines. A student (first- or secondhand) of Jung, as we all are (in Berlin, the words  “archetype” and “synchronicity” rolling off her tongue. In golden fields, singing odes to Tom Bombadil, can a harp fit in hatchbacks? 
 
-“I can’t forget the one they call Joanna… ,” her harp a shifting field of vibrations, tracers of resonance like starlings across its body. Polyrhythmic lyrecist, negligent mother of Management’s Kids. Birdwatcher, gardener, manager of a system of strings, a cardboard cut’n’paste job of old magazines. Reader of Jung, dropper of “archetype” and “synchronicity” in Berlin conversation, in golden fields, singing odes to Tom Bombadil, can a harp fit in hatchbacks? 
+*
 
-Opening antediluvian setlists with Yarn and Glue
+“I had written most of the songs but I refined them after I heard _Stormcock_." Roy Harper, child of the seventies, close to heart; in 2011 (a 70th birthday party), she'd duet "Another Day" on-stage. Its lyrics run: 
 
-“I had written most of the songs but I refined them after I heard _Stormcock_." Roy Harper a favorite; in 2011, for Roy's 70th birthday, she play his "Another Day" on-stage by his side—lyrics, "The kettle's on, the sun has gone, another day / She offers me Tibetan tea on a flower tray / She's at the door, she wants to score / She dearly needs to say / I loved you a long time ago, you know / Where the wind's own Forget-me-nots blow / But I just couldn't let myself go / Not knowing what on earth there was to know / But I wish that I had 'cause I'm feeling so sad / That I never had one of your children. / Then across the room, inside a tomb / A chance is waxed and wanes / The night is young / Why are we so hung up in each other's chains? / I must take her and I must make her while the dove domains / And feel the juice run as she flies / Run my wings under her sighs as the flames of eternity rise / To lick us with the first born lash of dawn."  Her covers often did this, echo her own symbolic ecology—Hendrix's "Little Wing" ("It's alright, she says, It's alright"), Melanie's "Ring the Living Bell" ("God I want to drink the water from the well... It's gonna get dark tonight... I been feelin kinda cold..."). America's "Man's Road" ("Horizon rising up to meet the purple dawn / Dust demon, screaming, bring me an eagle to lead me on / For in my heart I carry such a heavy load").
+> The kettle's on, the sun has gone, another day
+> ...She dearly needs to say
+> I loved you a long time ago, you know
+> Where the wind's own Forget-me-nots blow 
+> But I just couldn't let myself go 
+> Not knowing what on earth there was to know
+> But I wish that I had 'cause I'm feeling so sad
+> That I never had one of your children.
+> 
+> Then across the room, inside a tomb
+> A chance is waxed and wanes...
+> Why are we so hung up in each other's chains?
+> I must take her and I must make her while the dove domains
+> And feel the juice run as she flies
+> Run my wings under her sighs as the flames of eternity rise
+> To lick us with the firstborn lash of dawn.
 
-Decadence (w/r/t Ys myth) a major theme, and how that descent happens, its causes. Also captivity and confinement, a wallet city amidst the ocean, the chaotic excess of water kept out. "A measure of resolution is always found through a flame, or a drowning." (Paris interview pub 2008)
+Her covers did this often, echo and extend her symbolic ecology. Hendrix's "Little Wing" ("It's alright, she says, it's alright"). Melanie's "Ring the Living Bell" ("God I want to drink the water from the well... It's gonna get dark tonight... I been feelin kinda cold..."). America's "Man's Road" ("Horizon rising up to meet the purple dawn / Dust demon, screaming, bring me an eagle to lead me on / For in my heart I carry such a heavy load").
 
-Already palimpsest and the layers of time are on her mind: "I think probably the version we know has been Christianized, and change from a much older version, and the moral undertones may have been very different at another time, at another iteration or generation of the myth. And that idea of an old and basic and instinctive knowledge being covered up and hidden by a new set of moral codes, Christianity, that's interesting to me." (Paris interview pub 2008)
+Decadence a major theme—how a person or a culture enters such a stage; the causes. So too was captivity and confinement—Ys a walled city amidst the ocean, the renewing waters of chaos kept out of the cobblestone streets. On every song, she'd tell an interviewer in Paris, "a measure of resolution is... found through a flame, or a drowning."
+
+Already, in 2008 (still in Paris), palimpsest and time's layering accrual pique her focus. "I think probably the version we know [of the Ys myth] has been Christianized, and changed from a much older version, and the moral undertones may have been very different at another time, at another iteration or generation of the myth. And that idea of an old and basic and instinctive knowledge being covered up and hidden by a new set of moral codes, Christianity, that's interesting to me." This she had taken from—or been enboldened by—the same fantasy novel that inspired the record's title.
+
+"There was a time when a traveller..."—that book's preface opens—"could send his barge out into the Summer Sea and arrive not at Glastonbury of the monks, but at the Holy Isle of Avalon," a time "before the priests of the White Christ came to cover it all with their saints and legends." A young mother, Igraine, dwells on coastal craigs in the castle of Tintagel, in Cornwall. Year by year, the sea encroaches upon the shoreline, the land crumbling into Cornish sea; the fishermen there tell that a castle of Ys once stood nearby, sunken now into sea. "Here at the end of the world, where the sea ate endlessly at the land, it was easy to believe in drowned lands to the west; there were tales of a great fire mountain which had exploded, far to the south, and engulfed a great land there." Death by fire and death by drowning; death by wind ("a kite, jerking tight at its tether") and death by burial under earth. 
+
+The book was Marion Zimmer Bradley's _The Mists of Avalon_. (And Bradley's daughter, Moira Greyland, was herself a harpist and singer, had distanced herself from her mother's legacy citing abuse at the hands of her parents.)[^5] It told the legend of Arthur through the eyes of its women—priestesses in a Mother Goddess matriarchy, gifted 
 
 They say you can still hear the bells of the sunken cathedral of Ys ring on a quiet day, when the wind is blowing the right direction
 
@@ -16,7 +37,7 @@ https://www.youtube.com/watch?v=osSPitXrXzw&list=PLoQaIms-NdJO1Th_nPCQSYJ8bxwez1
 
 Images, objects, and symbols regularly return across the record: the notion of crossing, for one; the town-and-country dialectic. Light and the Lord, night and cold, fire and rivers and streams. Water and stone, songs and sights and sounds. Rope and strings, dogs and feathers, birds and bones, bodies and breezes and the windchimes they sound. Gates and mouths, hearts and eyes, borders and the horses which cross them. Little things and drunk things and quiet things. Easy things and hard things; time and timelessness. Fertile fields and prairies and meadows; the wheat and bread of harvest; and the fires which burn across the fields, and the mountains which hem the fields in, and the endless sea which waits across the landscape.
 
-"[The harp's] a living creature when you play against it, it's not dead; it doesn't just lie there; it's not a mechanical thing like a piano... It moves... The soundboard rests against your collarbone, so there's a balloon of vibrations around your head." A living thing like a dove, or a long-faced; like a system of strings, echoing ripples, a shifting field of vibrations, trails of resonance like swallows (gliding, glissando...). _La harpe des mers_ (Ashbery, _Flowchart_).
+"[The harp's] a living creature when you play against it, it's not dead; it doesn't just lie there; it's not a mechanical thing like a piano... It moves... The soundboard rests against your collarbone, so there's a balloon of vibrations around your head." A living thing like a dove, or a long-faced; like a system of strings, echoing ripples, a shifting field of vibrations, trails of resonance like swallows (gliding, glissando...). _La harpe des mers_; the harp of the waves (Ashbery, _Flowchart_).
 
 ## On twee
 
@@ -95,8 +116,6 @@ from _Arthur Mag_:
 > “To me that seemed like the craziest coincidence,” says Newsom. “It seemed like a confirmation, a chiming confirmation, that all was at it should be.” Such synchronicities had ghosted her throughout the project, as the interwoven stories of her convulsive year became even more bound together in her lyrical retelling of them. That, of course, is one of the gifts of the creative imagination: a sort of gratuitous grace that can shelter us from the gaping sky, an excess of meaning that is capable of redeeming the mess we’re in without denying how fucked up it is. Many of us have sensed a secret logic working through our lives, and at first Newsom resisted it.
 >
 > “I fought angrily against seeing particular types of poetic organization because it seemed awful to see my own life and these actual events in that way. But when you put forth an intention into the universe to speak a certain truth and narrate a certain period of your life, you start to see the sorts of symmetries that you are not usually supposed to be able to see until you are on your deathbed and your life flashes before your eyes. And you see exactly why everything happened. And even the most painful things you’ve ever been through can seem unbearably beautiful.”
-
-That book was Marion Zimmer Bradley's _The Mists of Avalon_. (And Bradley's daughter, Moira Greyland, was herself a harpist and singer, who has distanced herself from her mother's legacy citing her childhood abuse at the hands of both parents.[^5]
 
 
 "Jo" to a brother

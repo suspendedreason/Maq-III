@@ -6,7 +6,6 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 50,
         "children": [
           {
             "id": "9b7d4375aab136bb",
@@ -38,7 +37,31 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Streams/Water & Watts.md",
+                "file": "Book of Right-On/II. Ys.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "e3b6b7ffd2c9778f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Right-On/Z. Runoff & Notes.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "0da30e060494bca6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Right-On/I. A Kite Unspools.md",
                 "mode": "source",
                 "source": false
               }
@@ -46,25 +69,6 @@
           }
         ],
         "currentTab": 2
-      },
-      {
-        "id": "30a639b6a2e97e62",
-        "type": "tabs",
-        "dimension": 50,
-        "children": [
-          {
-            "id": "7a2021f1645e2e6d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Streams/2. Source, Spring, Delta.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          }
-        ]
       }
     ],
     "direction": "vertical"
@@ -105,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "aliveness",
+                "query": "\"mists of avalon\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -143,7 +147,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Streams/Water & Watts.md",
+                "file": "Book of Right-On/II. Ys.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -173,12 +177,14 @@
   },
   "active": "ca3a691bb1b130a0",
   "lastOpenFiles": [
-    "Book of Gardens/3. Garden of Forking Paths.md",
-    "Book of Games/To Make Oneself A Rock.md",
+    "Book of Streams/Z. To The Sea.md",
+    "Book of Right-On/II. Ys.md",
+    "Book of Right-On/Z. Runoff & Notes.md",
+    "Book of Right-On/I. A Kite Unspools.md",
     "Book of Streams/2. Source, Spring, Delta.md",
     "Book of Streams/Water & Watts.md",
-    "Book of Right-On/II. Ys.md",
-    "Book of Streams/Z. To The Sea.md",
+    "Book of Gardens/3. Garden of Forking Paths.md",
+    "Book of Games/To Make Oneself A Rock.md",
     "Book of Gardens/6. Hybrids.md",
     "Pseudojournos/Pseudojourno (London).md",
     "Book of Gardens/4. Rectangle Vision (Legibility).md",
@@ -197,8 +203,6 @@
     "Book of Cycles/Oscillation/1. Intro.md",
     "Book of Cycles/Integration, Destruction, Churn.md",
     "Book of Cycles/Oscillation/8. The Whirlpool.md",
-    "Book of Cycles/Inserts/(Insert) Dansereau Letters.md",
-    "Book of Gardens/1. Intro.md",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
     "Book of Names",
