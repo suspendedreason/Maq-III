@@ -186,6 +186,9 @@ https://allthebirds.tumblr.com/post/4515331470/thats-an-awfully-real-gun-only-sk
 
 A skinlessness, a sensitization needed, to get an album written. Now she takes a numbing bath; now she prepares the callouses on her fingerpads for a string of performance... 
 
+## Cosmia
+
+Partially written on her 2004 magical tour
 
 ## Parts in need of a home
 
