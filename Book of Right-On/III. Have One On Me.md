@@ -33,6 +33,8 @@ But the record will end with her cast out of a paradise that can no longer be he
 
 ### HOOM
 
+A draft written in the New York studio during a break from mixing _Ys_. 
+
 "The general form for that song is supposed to be located at one moment in time inside the mind of [Lola Montez], which is alternating between a fever and a breaking of the fever... so someone who is kind of ill, and narrating in that way, alternating between lucidity and then a more kind of scattered, hallucinatory narration."
 
 > moves from dreamy harp arpeggios to Old West saloon-song stylings to jaunty tarantellalike passages and beyond, through 11 minutes of whiplashing tempo and time-signature changes
@@ -59,6 +61,10 @@ And I had thought it'd be harder to do but I caught her and skinned her quick"
 In "The Kingfisher," Mary Oliver had written: "I think this is / the prettiest world—so long as you don't mind / a little dying, how could there be a day in your whole life / that doesn't have its splash of happiness?" Well yes and—dying, there's the rub.
 
 The Kingfisher, so Rousseau tells us, does not think of these things: "When the wave snaps shut over his blue head, the water / remains water." This, of course, only & always a possibility in a world of speculation—we have no way of knowing—but neither do we, after all, know what happens after death. Nor whether laws formulated twenty centuries After Prophecy (a primitive time, we'll agree), and on a provincial backwater of the universe, will hold up across the spaceages. So the Heat Death of the Universe, the cold-iron (or really ) conclusion following naturally from premises is itself mere possibility, in a world of speculation, that has correlated with the whims of nature for but geologic instant. But we are getting ahead of ourselves. That is yet to come. The year is 2010. The album is _Have One On Me_. 
+
+## Ribbon Bows
+
+"Ribbon Bows" came to her all at once in the morning, waking and walking downstairs. 
 
 ---
 

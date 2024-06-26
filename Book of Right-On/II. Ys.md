@@ -2,7 +2,10 @@
 
 The laws of a record label were unbreakable—though perhaps a young musician (even a homebody at heart) needs little tempting to take to the road with friends at 22. Before there could be a next record, there would be a tour. 
 
-We can picture the Subaru outback under the Western sky, blushing pink, the bushes ablur. Anohni—a witchy druid in her own right—called it the magical tour of 2004 and she should know. Red wine and _Rumours'_ "Dreams" in a living room. They were a tour family: Devendra Banhart (inevitably shirtless), Vetiver's Andy Cabic and Alissa Anderson and Kevin Barker. Bare torsos shaking tambourines trembling double-headed thumping masseuse sliding long the skin, just "working some stuff out" on a half-naked body. "S'okay? Some body hurt?" in a series of crashes. A Georgia Hello (only skin it's only sweat)
+We can picture the Subaru outback under the Western sky, blushing pink, the bushes ablur. Anohni—a witchy druid in her own right—called it the magical tour of 2004 and she should know. Red wine and _Rumours'_ "Dreams" in a living room. They were a tour family: Devendra Banhart (inevitably shirtless), Vetiver's Andy Cabic and Alissa Anderson and Kevin Barker. Bare torsos shaking tambourines trembling double-headed thumping masseuse sliding long the skin, just "working some stuff out" on a half-naked body. "S'okay? Some body hurt?" in a series of crashes. Devendra: "When was the last time you drank water?" Joanna: "I'm just gonna play up up and away in my beautiful balloon." A Georgia Hello (only skin it's only sweat)
+
+A blue-tiled mosaic: "Birds of a feather flock together." A silver sculpture of an eagle (or was it a pigeon?) spreading its wings in flight. "The family jams—when everyone would get on stage together and play, like the folk-singing families of old," Barker on banjo, Newsom's friend Stacy singing. Location: The Orange Show, an outsider art installation in Houston, assembled (maze-like) in a vacant suburban lot by a mail carrier in the 50s and 60s, an homage to the citrus fruit. Found materials from Houston's skyline, tractor seats, welded birds, a kaleidoscope of color and tile and filigree ornament.
+
 
 *
 
@@ -174,6 +177,8 @@ and the string sobbed,
 as it cut through the hustling breeze.
 
 https://allthebirds.tumblr.com/post/4515331470/thats-an-awfully-real-gun-only-skin-and-the
+
+
 
 *
 
