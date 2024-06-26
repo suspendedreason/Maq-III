@@ -49,7 +49,7 @@ The record was functionally done by the time she discovered the novel. The simil
  
 > Newsom spent a long time fishing for a name that would encapsulate the spirit of the project. One night she dreamed about the title, a swirling reverie that featured the letters Y and S smashing together in unusual combinations. Afterwards she began searching for a single-syllable word that bluntly combined the two letters. At the same time, Newsom also finally got around to reading the fantasy novel on her nightstand, which happened to be her best friend’s favorite book. She thought the novel might be cheesy, but she loved it. And one night, there it was: a passage about a seaside castle that had been raised “by the magic of the ancient folk of Ys.”
 
-That passage came not "one night" but on the very first page. Only a prologue and an acknowledgment section precedes it. It is never mentioned again. 
+That passage came not "one night" but on the very first page. Only a prologue and an acknowledgment section precedes it. Then the isle vanishes from the plot.
 
 [Story of Ys]  "A punishment for decadence, a metaphor for the triumph of Christianity over druidism," she called the Isle of Ys. 
 
