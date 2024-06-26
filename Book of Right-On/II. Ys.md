@@ -76,34 +76,8 @@ Images, objects, and symbols of her homeland return regularly throughout the rec
 *
 
 
+## Ys
 
-
- 
-
-
-
-
-
-
-
-
-
-
-*
-
-
-
-Now she takes a numbing bath, soaking fingers hard and calloused from plucking. There’s the time you let the world in, and there’s the time you show what’s been caught in the net. 
-
-*
-
-
-
-## Title
-
-
-
-> 
 > Et voila–Newsom had found her title. Ys is a lost city immortalized in the folklore of Brittany, a region that lies along the northwest coast of France. As Newsom read more deeply into the legend, things got a little spookier. Here, in a nutshell, is one version of the tale: Dahut, the blond daughter of King Gradlon, begs her father to build her a citadel by the sea. And so he does, creating a city that’s protected from the waves by an enormous wall of stone whose one entrance, a gigantic bronze door, is opened by a key that Gradlon carries around his neck. Like a lot of seaside towns, Ys attracts horny sailors laden with goods, and Dahut makes a wicked pact with the powers of the ocean to make the already decadent city rich. The agreement is rather kinky: every night the princess takes a new sailor as a lover, and places a black mask on his head. In the morning, when the song of the meadowlark is heard, the mask strangles the guy, whose body is then offered to the waves. Eventually Dahut meets her match: a haughty crimson-clad lover who persuades her to slip the key from around the neck of her sleeping father. The rake then opens the gates of Ys to the raging ocean, which swallows the city. Father and daughter escape on a magic steed, but daddy is forced to drop the princess into the sea and she drowns. In some tellings, she is then transformed into a mermaid.
 > 
 > Newsom saw so many parallels between this story and her own that it freaked her out. There were the themes of decadence and excess, of fathers and daughters and boundaries burst, not to mention details like the meadowlark and the heroine’s underwater metamorphosis. Then Newsom stumbled across the clincher: according to Breton folklore, on calm days along the coast you can hear the sunken bell of the cathedral of Ys, tolling evermore. Later, as Newsom finished the fantasy novel, she stumbled across yet another uncanny echo of her own tale: a line that spoke of “that damnable bell,” a direct sample, as it were, from “Sawdust & Diamonds.”
@@ -201,6 +175,11 @@ as it cut through the hustling breeze.
 
 https://allthebirds.tumblr.com/post/4515331470/thats-an-awfully-real-gun-only-skin-and-the
 
+*
+
+[_To end the section_]
+
+A skinlessness, a sensitization needed, to get an album written. Now she takes a numbing bath; now she prepares the callouses on her fingerpads for a string of performance... 
 
 
 ## Parts in need of a home
