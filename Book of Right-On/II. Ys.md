@@ -2,12 +2,13 @@
 
 The laws of a record label were unbreakable—though perhaps a young musician (even a homebody at heart) needs little tempting to take to the road with friends at 22. Before there could be a next record, there would be a tour. 
 
-We can picture the Subaru outback under the Western sky, blushing pink, the bushes ablur. Anohni—a witchy druid in her own right—called it the magical tour of 2004 and she should know. Red wine and _Rumours_ in a living room ("Dreams" of course, what else?). They were a tour family: Devendra Banhart (inevitably shirtless), Vetiver's Andy Cabic and Alissa Anderson and Kevin Barker. Southern heat; apologies for a Georgia Hello (it's only skin it's only sweat). Bare torso shaking tambourine trembling double-headed thumping masseuse sliding long the skin, just "working some stuff out" on a half-naked body. "S'okay? Some body hurt?" in a series of crashes. "I'm just gonna play up up and away in my beautiful balloon." 
+We can picture the Subaru outback under the Western sky, blushing pink, the bushes ablur. A silver eagle, wings spread in flight. Anohni—witchy druid in her own right—called it the magical tour of 2004 and she should know. Red wine and _Rumours_ in a living room ("Dreams" of course, what else?). 
 
-A blue-tiled mosaic reading "Birds of a feather flock together." A silver sculpture of an eagle, its wings spread in flight. "The family jams—when everyone would get on stage together and play, like the folk-singing families of old." Location: The Orange Show and Folk Museum (or a pink cantina, or impromptu backyard) assembled (maze-like) by a mail carrier—in an empty lot, in the Houston suburbs, in the 50s and 60s as homage to citrus. Found materials from Houston's skyline, tractor seats, welded birds, a kaleidoscope of color and tile and filigree ornament.
+They were a tour family: Devendra Banhart (inevitably shirtless), Vetiver's Andy Cabic and Alissa Anderson and Kevin Barker standing near a blue-tile mosaic reading "Birds of a feather flock together." Barker narrates: "The family jams—when everyone would get on stage together and play, like the folk-singing families of old." Location: The Orange Show and Folk Museum (or a pink cantina, or impromptu backyard) assembled (maze-like) by a mail carrier—in an empty lot, in the Houston suburbs, in the 50s and 60s as homage to citrus. (Found materials from Houston's skyline, tractor seats, welded birds—not far from glue & pliars—amidst a kaleidoscope of color, ornament, filigree.)
+
+All summer, the southern heat; apologies for a Georgia Hello[^6] (it's only skin it's only sweat). "Jo" to a brother— bare torso shaking tambourine trembling double-headed thumping masseuse sliding long the skin, just "working some stuff out" on a half-naked body. "S'okay? Some body hurt?" in a series of crashes. "I'm just gonna play up up and away in my beautiful balloon." 
 
 Some of that next record would be written on the road: swooping arpeggio; snatches of lyrics. A tragedy in one family interrupting the festivals of another. North Carolina would mourn her absence, as she mourned a friend.
-
 
 *
 
@@ -21,9 +22,10 @@ Blogposts cannot—unlike letters from Oberlin—be burned. And Newsom was disco
 
 *
 
-“I had written most of the songs but I refined them after I heard _Stormcock_." Roy Harper, child of the seventies, close to heart; in 2011 (a 70th birthday party), she'd duet "Another Day" on-stage. Its lyrics run: 
+“I had written most of the songs but I refined them after I heard _Stormcock_." Roy Harper, child of the seventies, close to our priestess's heart. In 2011 (a 70th birthday party), she'd duet "Another Day" on-stage, its lyrics running: 
 
 > The kettle's on, the sun has gone, another day
+> She offers me Tibetan tea on a flower tray
 > ...She dearly needs to say
 > I loved you a long time ago, you know
 > Where the wind's own Forget-me-nots blow 
@@ -40,11 +42,15 @@ Blogposts cannot—unlike letters from Oberlin—be burned. And Newsom was disco
 > Run my wings under her sighs as the flames of eternity rise
 > To lick us with the firstborn lash of dawn.
 
-Her covers did this often, echo and extend her symbolic ecology. Hendrix's "Little Wing" ("It's alright, she says, it's alright"). Melanie's "Ring the Living Bell" ("God I want to drink the water from the well... It's gonna get dark tonight... I been feelin kinda cold..."). America's "Man's Road" ("Horizon rising up to meet the purple dawn / Dust demon, screaming, bring me an eagle to lead me on / For in my heart I carry such a heavy load").
+Her covers do this often—echo and extend her symbolic ecology. See Hendrix's "Little Wing" ("It's alright, she says, it's alright"); Melanie's "Ring the Living Bell" ("God I want to drink the water from the well... It's gonna get dark tonight... I been feelin kinda cold..."); and America's "Man's Road" ("Horizon rising up to meet the purple dawn / Dust demon, screaming, bring me an eagle to lead me on / For in my heart I carry such a heavy load").
 
-Decadence a major theme—how a person or a culture enters such a stage; the causes. So too was captivity and confinement—Ys a walled city amidst the ocean, the renewing waters of chaos kept out of the cobblestone streets. On every song, she'd tell an interviewer in Paris, "a measure of resolution is... found through a flame, or a drowning."
+Four tragedies in one year, handled across four songs, and a fifth to sum them. That fifth was "Only Skin," the longest of the record at seventeen minutes. The nature of the tragedies—personal; unspeakable. We can infer a few outlines from footage and song, but do we dare point to them in public? There was a friend. There was a child. There was a lover—maybe two. Something terrible had happened.
 
-Already, in 2008 (still in Paris), palimpsest and time's layering accrual pique her focus. "I think probably the version we know [of the Ys myth] has been Christianized, and changed from a much older version, and the moral undertones may have been very different at another time, at another iteration or generation of the myth. And that idea of an old and basic and instinctive knowledge being covered up and hidden by a new set of moral codes, Christianity, that's interesting to me." This she had taken from—or been enboldened by—the same fantasy novel that inspired the record's title.
+Somehow, amidst this tragedy, decadence was a major theme—how a person or a culture enters such a stage; the causes. So too were captivity and confinement—Ys a walled city of myth, fortified against the ocean—chaos's renewing waters kept out of cobblestone streets. On every song, she'd tell an interviewer in Paris, "a measure of resolution is... found through a flame, or a drowning."
+
+*
+
+And already, in 2008 (still in Paris), palimpsest and time's layering accrual pique her focus. "I think probably the version we know [of the Ys myth] has been Christianized, and changed from a much older version, and the moral undertones may have been very different at another time, at another iteration or generation of the myth. And that idea of an old and basic and instinctive knowledge being covered up and hidden by a new set of moral codes, Christianity, that's interesting to me." This she had taken from—or been enboldened by—the same fantasy novel that inspired the record's title.
 
 "There was a time when a traveller..."—that book's preface opens—"could send his barge out into the Summer Sea and arrive not at Glastonbury of the monks, but at the Holy Isle of Avalon," a time "before the priests of the White Christ came to cover it all with their saints and legends." A young mother, Igraine, dwells on coastal craigs in the castle of Tintagel, in Cornwall. Year by year, the sea encroaches upon the shoreline, the land crumbling into Cornish sea; the fishermen there tell that a castle of Ys once stood nearby, sunken now into sea. "Here at the end of the world, where the sea ate endlessly at the land, it was easy to believe in drowned lands to the west; there were tales of a great fire mountain which had exploded, far to the south, and engulfed a great land there." Death by fire and death by drowning; death by wind ("a kite, jerking tight at its tether") and death by burial under earth. 
 
@@ -56,34 +62,9 @@ The record was functionally done by the time she discovered the novel. The simil
 
 That passage came not "one night" but on the very first page. Only a prologue and an acknowledgment section precedes it. Then the isle vanishes from the plot.
 
-[Story of Ys]  "A punishment for decadence, a metaphor for the triumph of Christianity over druidism," she called the Isle of Ys. 
+[Story of Ys summarized using below materials:]
 
-Debussy—her first love—in another striking coincidence—had written a piece about the isle, and its sunken cathedral; legend held that on a quiet day, when the wind blew calm and straight, one could hear its bells still tolling from the water. And the French composer had conjured these drowned bells on his pianoforte with looping parallel fifths.
-
-*
-
-And then the record's cover, the artist's posture immortalized: in egg and oil alternately layered, the technique of old Flemish masters. The layering creates a richness, a depth and a shine. It is worth mentioning these last steps, at the beginning, because—though chosen last—they are what a listener sees first. They are the sight traveling faster than sound. They are midwives, helping us find our way back in.
-
-Techgnostic and PKD scholar, editor of Philip’s ichthys-inspired exegesis, Erik Davis describes the record’s cover:
-
-> In the portrait, Newsom sits stiffly in an old oak chair, wearing a plain brown maiden’s dress, a broad leather belt, and a wreath of wheat and flowers in her loosely braided hair. She is framed by a horse skull, a blackbird, and more flowers, some of which—like the poppy in her hair and the morning glories surrounding her chair—are visionary plants. The color of the morning glories, which are somehow growing out of the floorboards, echoes the hues of the sky. The outside is within, they seem to say, just as the ordered, formal composition is fringed with wildness. But the symbolic heart of the painting lies in Newsom’s hands. Like the skull on the wall, the nicked sickle in her left hand is a memento mori, a reminder of death, its lunar shape echoed by the airplane contrail in the sky, another image of impermanence. In her right hand, she holds a framed and mounted specimen of the order Lepidoptera. At first I took the critter to be a butterfly, which made sense, if for no other reason than the fact that Newsom loves Nabokov. The butterfly also represents the transformative emergence from a death-like state, and is a traditional symbol of the soul (the Greek word psyche, or soul, also means butterfly). But after a round of late-night Google searching, I finally discovered that the thing is actually a moth—a Cosmia moth, to be exact, pinned and framed and protected, after a fashion, from the ravages of time.
-
-A crow with a cherry in its beak. A forested mountain with a winding path ascending. A crown of wildflowers (poppies, cornflowers) and wheat. A skull—what sort of skull? A bear's? A horse's? A black vase with poppies. Morning glories wrapping her wooden armchair, its arms swirling into wooden faces (perhaps of monkeys?). A scythe. A pinned moth in a wooden frame. A leather belt and gold buckle with a heart-shaped tip. A great red velvet curtain, drawn back with a cord.
-
-*
-
-And what sound carries? A voice “eight and eighty, dawn and dusk”[^1] over a Lyon & Healy pedal harp. Quivering coloratura, microtonal melisma. A ship doth founder / from an excess of water. A liquid death, darling. Out with the courage of a clown, or a cur, or a kite, jerking tight in the wind at its tether. The orchestra strings are like creatures with wings: restless, aimless, drunk and dour; like swarming bees and bats; like flocks of starlings. (Zephyr wrenching's fiercer force.)
-
-True to birth country she'd become a miner of memory and language. Underground as soon she'd go undersea. Meteorites overhead streaking like gold veins lit up like Chinese lanterns tracing parabolic; like nite-kites half-flying half-falling.
-
-Images, objects, and symbols of her homeland return regularly throughout the record: a notion of crossing; a town-and-country dialectic. Light and the Lord, night and cold, fire and rivers and streams. Water and stone, songs and sights and sounds. Rope and strings, dogs and feathers, birds and bones, bodies and breezes and the windchimes they sound. Gates and mouths, hearts and eyes, borders and the horses which cross them. Little things and drunk things and quiet things. Easy things and hard things; time and timelessness. Fertile fields and prairies and meadows; the wheat and bread of harvest; and the fires which burn across the fields, and the mountains which hem the fields in, and the endless sea which waits across the landscape.
-
-*
-
-
-## Ys
-
-> Et voila–Newsom had found her title. Ys is a lost city immortalized in the folklore of Brittany, a region that lies along the northwest coast of France. As Newsom read more deeply into the legend, things got a little spookier. Here, in a nutshell, is one version of the tale: Dahut, the blond daughter of King Gradlon, begs her father to build her a citadel by the sea. And so he does, creating a city that’s protected from the waves by an enormous wall of stone whose one entrance, a gigantic bronze door, is opened by a key that Gradlon carries around his neck. Like a lot of seaside towns, Ys attracts horny sailors laden with goods, and Dahut makes a wicked pact with the powers of the ocean to make the already decadent city rich. The agreement is rather kinky: every night the princess takes a new sailor as a lover, and places a black mask on his head. In the morning, when the song of the meadowlark is heard, the mask strangles the guy, whose body is then offered to the waves. Eventually Dahut meets her match: a haughty crimson-clad lover who persuades her to slip the key from around the neck of her sleeping father. The rake then opens the gates of Ys to the raging ocean, which swallows the city. Father and daughter escape on a magic steed, but daddy is forced to drop the princess into the sea and she drowns. In some tellings, she is then transformed into a mermaid.
+ Et voila–Newsom had found her title. Ys is a lost city immortalized in the folklore of Brittany, a region that lies along the northwest coast of France. As Newsom read more deeply into the legend, things got a little spookier. Here, in a nutshell, is one version of the tale: Dahut, the blond daughter of King Gradlon, begs her father to build her a citadel by the sea. And so he does, creating a city that’s protected from the waves by an enormous wall of stone whose one entrance, a gigantic bronze door, is opened by a key that Gradlon carries around his neck. Like a lot of seaside towns, Ys attracts horny sailors laden with goods, and Dahut makes a wicked pact with the powers of the ocean to make the already decadent city rich. The agreement is rather kinky: every night the princess takes a new sailor as a lover, and places a black mask on his head. In the morning, when the song of the meadowlark is heard, the mask strangles the guy, whose body is then offered to the waves. Eventually Dahut meets her match: a haughty crimson-clad lover who persuades her to slip the key from around the neck of her sleeping father. The rake then opens the gates of Ys to the raging ocean, which swallows the city. Father and daughter escape on a magic steed, but daddy is forced to drop the princess into the sea and she drowns. In some tellings, she is then transformed into a mermaid.
 > 
 > Newsom saw so many parallels between this story and her own that it freaked her out. There were the themes of decadence and excess, of fathers and daughters and boundaries burst, not to mention details like the meadowlark and the heroine’s underwater metamorphosis. Then Newsom stumbled across the clincher: according to Breton folklore, on calm days along the coast you can hear the sunken bell of the cathedral of Ys, tolling evermore. Later, as Newsom finished the fantasy novel, she stumbled across yet another uncanny echo of her own tale: a line that spoke of “that damnable bell,” a direct sample, as it were, from “Sawdust & Diamonds.”
 >
@@ -91,14 +72,31 @@ Images, objects, and symbols of her homeland return regularly throughout the rec
 >
 > “I fought angrily against seeing particular types of poetic organization because it seemed awful to see my own life and these actual events in that way. But when you put forth an intention into the universe to speak a certain truth and narrate a certain period of your life, you start to see the sorts of symmetries that you are not usually supposed to be able to see until you are on your deathbed and your life flashes before your eyes. And you see exactly why everything happened. And even the most painful things you’ve ever been through can seem unbearably beautiful.”
 
+"A punishment for decadence, a metaphor for the triumph of Christianity over druidism," she called the Isle of Ys. 
 
-"Jo" to a brother
+And Debussy—her first love—in another striking coincidence—had written a piece about the isle, and its sunken cathedral; legend held that on a quiet day, when the wind blew calm and straight, one could hear its bells still tolling from the water. And the French composer had conjured these drowned bells on his pianoforte with looping parallel fifths.
 
-Remember: Sister Emily not yet saint-snatched stands near riverbank forever—the image never lost, the memory unsnatchable—skipping stones across stream-surface, frowning at the angle where they're lost and slip under forever (raising mud-clouds, mica-spangled, like the sky breathing on a mirror). And amidst the hidden layers, a secret feminine history, the lines of a face in the dotter of a dotter of a dotter. 
+*
 
+Finally the record's cover, the artist's posture immortalized: in egg and oil alternately layered, the technique of old Flemish masters. The layering creates a richness, a depth and a shine. It is worth mentioning these last steps in the album's process from the beginning, because—though chosen last—they are what a listener sees first. They are the sight traveling faster than sound. They are midwives, helping us find our way back in.
 
+Techgnostic and PKD scholar, editor of Philip’s ichthys-inspired exegesis, Erik Davis describes the record’s cover:
 
-## Emily
+> In the portrait, Newsom sits stiffly in an old oak chair, wearing a plain brown maiden’s dress, a broad leather belt, and a wreath of wheat and flowers in her loosely braided hair. She is framed by a horse skull, a blackbird, and more flowers, some of which—like the poppy in her hair and the morning glories surrounding her chair—are visionary plants. The color of the morning glories, which are somehow growing out of the floorboards, echoes the hues of the sky. The outside is within, they seem to say, just as the ordered, formal composition is fringed with wildness. But the symbolic heart of the painting lies in Newsom’s hands. Like the skull on the wall, the nicked sickle in her left hand is a memento mori, a reminder of death, its lunar shape echoed by the airplane contrail in the sky, another image of impermanence. In her right hand, she holds a framed and mounted specimen of the order Lepidoptera. At first I took the critter to be a butterfly, which made sense, if for no other reason than the fact that Newsom loves Nabokov. The butterfly also represents the transformative emergence from a death-like state, and is a traditional symbol of the soul (the Greek word psyche, or soul, also means butterfly). But after a round of late-night Google searching, I finally discovered that the thing is actually a moth—a Cosmia moth, to be exact, pinned and framed and protected, after a fashion, from the ravages of time.
+
+A crow with a cherry in its beak. A forested mountain with a winding path ascending. A crown of wildflowers (poppies, cornflowers) and wheat. A skull—what sort of skull? A bear's? A horse's? A black vase with poppies. Morning glories wrapping her wooden armchair, its arms swirling into wooden faces (perhaps of monkeys?). A scythe. A pinned moth in a wooden frame. A leather belt and gold buckle with a heart-shaped tip. A great red velvet curtain, drawn back with a cord.
+
+# Emily
+
+And what sound carries? A voice “eight and eighty, dawn and dusk”[^1] over a Lyon & Healy pedal harp. Quivering coloratura, microtonal melisma. A ship doth founder / from an excess of water. A liquid death, darling. Out with the courage of a clown, or a cur, or a kite, jerking tight in the wind at its tether. The orchestra strings are like creatures with wings: restless, aimless, drunk and dour; like swarming bees and bats; like flocks of starlings. (Zephyr wrenching's fiercer force.)
+
+A fitting feeling: over two decades the harp had become an "extension of her body," the most natural thing in the world. "It's a living creature when you play against it, it's not dead; it doesn't just lie there; it's not a mechanical thing like a piano... It moves... The soundboard rests against your collarbone, so there's a balloon of vibrations around your head." A living thing like a dove, or a long-faced; like a system of strings, echoing ripples, a shifting field of vibrations, trails of resonance like swallows (gliding, glissando...). _La harpe des mers_; the harp of the waves (Ashbery, _Flowchart_). 
+
+And true to birth country she'd become a miner of memory and language. Underground as soon she'd go undersea. Meteorites overhead streaking like gold veins lit up like Chinese lanterns tracing parabolic; like nite-kites half-flying half-falling.
+
+Images, objects, and symbols of her homeland return regularly throughout the record: a notion of crossing; a town-and-country dialectic. Light and the Lord, night and cold, fire and rivers and streams. Water and stone, songs and sights and sounds. Rope and strings, dogs and feathers, birds and bones, bodies and breezes and the windchimes they sound. Gates and mouths, hearts and eyes, borders and the horses which cross them. Little things and drunk things and quiet things. Easy things and hard things; time and timelessness. Fertile fields and prairies and meadows; the wheat and bread of harvest; and the fires which burn across the fields, and the mountains which hem the fields in, and the endless sea which waits across the landscape.
+
+*
 
 The Pharisees dredging the tall grass, dragging a comb through the meadow (an Ace over the Moon of Vega)
 
@@ -194,7 +192,7 @@ Partially written on her 2004 magical tour
 
 ## Parts in need of a home
 
-- An "extension of her body," the most natural thing in the world. "[The harp's] a living creature when you play against it, it's not dead; it doesn't just lie there; it's not a mechanical thing like a piano... It moves... The soundboard rests against your collarbone, so there's a balloon of vibrations around your head." A living thing like a dove, or a long-faced; like a system of strings, echoing ripples, a shifting field of vibrations, trails of resonance like swallows (gliding, glissando...). _La harpe des mers_; the harp of the waves (Ashbery, _Flowchart_). 
+- 
 - chim-choo-ree: "a bird that doesn't conform to your reality standards"
 - Ys Street Band EP:
 	- “Colleen” tells a Selkie story—an amnesiac Fall in reverse, a spirit lifted and dragged out from the sea, “surf a-pounding,” “run aground.” Her bare feet shod; Christian prayer is she (a Celtic pagan) taught. She kills her plants by overwatering, oversaturating (by flood); and the air) compared to the tractable buoyancy of water feels empty; her efforts to ascend to its surface (as if waking from a dream) thwarted (“a missing stair”). Still she dreams of the sea, which cries for her like a child for its mother. In her sleep she “dive[s] for [her] child with a wildness.” Or sees a humpback whale, a gray and sloping-shouldered thing, who asks why she is corseted in his baleen. (“The Duchess,” one patent for baleen corsets was called—“the shape being permanently retained by a series of narrow whalebones… [such that] a fashionable and elegant appearance [is] secured.”) It is a visiting sailor who, showing her a leatherbound book with an image of a narwhale (“He-Who-Easily-Can-Curve-Himself-Across-The-Sky”) awakens old memories of self in her, a light in her eyes—invites her to flee the boundaried land with him and return to the freedom of the sea. (One remembers _Acts of Thomas_ and the Hymn of the Pearl—but also the warning of “Monkey and Bear,” and Monkey’s similar promise of freedom.) 
@@ -206,3 +204,4 @@ Partially written on her 2004 magical tour
 [^3]: Sargent
 [^4]: Sargent
 [^5]: "Famous gay pagan authors" she called them, her mother writing fantasy, her father Walter Breen an expert on coins. Starting in the early 60s, he divided the local Berkeley community, and would be accused within fandom circles, banned from the World Science Fiction Convention and the Fantasy Amateur Press Association. Breen was a Crowleyite and a NAMBLA member, and wrote a book entitled _Greek Love_.)
+[^6]: Note to myself: Georgia Hello is what Newsom calls it when she sweatily hugs a fellow tour member
