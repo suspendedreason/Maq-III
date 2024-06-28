@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Games/Duveen and Berenson, Salesman & Authenticator.md",
+                "file": "Book of Right-On/(Notes) Noah Georgeson.md",
                 "mode": "source",
                 "source": false
               }
@@ -57,6 +57,24 @@
           }
         ],
         "currentTab": 1
+      },
+      {
+        "id": "235a4942d89652f1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c0228d87006c097e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Right-On/(Notes) Joanna Newsom.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -134,7 +152,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Games/Duveen and Berenson, Salesman & Authenticator.md",
+                "file": "Book of Right-On/(Notes) Noah Georgeson.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -164,8 +182,10 @@
   },
   "active": "fb80fef17bcd51d1",
   "lastOpenFiles": [
-    "Book of Right-On/II. Ys.md",
+    "Book of Right-On/(Notes) Joanna Newsom.md",
+    "Book of Right-On/(Notes) Noah Georgeson.md",
     "Book of Games/Duveen and Berenson, Salesman & Authenticator.md",
+    "Book of Right-On/II. Ys.md",
     "Book of Right-On/I. A Kite Unspools.md",
     "Book of Right-On/III. Have One On Me.md",
     "Lucky Dragon 5.md",
@@ -188,8 +208,6 @@
     "Book of Cycles/Oscillation/Inserts/(Insert) The Pit, to Fisher.md",
     "Book of Cycles/Oscillation/Inserts/(Insert) The Fallen Tower.md",
     "Book of Cycles/Oscillation/7. Faith & Infidelity.md",
-    "Book of Cycles/Oscillation/4. Manic-Depressive.md",
-    "Book of Cycles/Oscillation/3. Crash Early Crash Often.md",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
     "Book of Names",

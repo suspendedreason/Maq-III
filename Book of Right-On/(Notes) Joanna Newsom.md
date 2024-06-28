@@ -1,0 +1,3 @@
+- A Capricorn, born on a Christian feast day
+- "I used to love Paula Abdul. I lead a Paula Abdul dance troupe. We choreographed dances exclusively to Paula Abdul songs and performed them outside the auditorium on the lawn by the school."
+- played with Bright Black

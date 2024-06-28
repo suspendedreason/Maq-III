@@ -1,0 +1,18 @@
+- at heart of early oughts freak folk, working with Newsom but also Vetiver and Banhart and Bert Jansch
+- Masters at Mills in music, mentored by Maggie Payne, Les Stuck, Alvin Curran, Fred Frith
+	- "To me, the Music Department building at Mills feels like a temple – as though the greatness that has passed through there over the last hundred years has seeped into the stones. Pauline Oliveros, Morton Subotnick, John Cage, Terry Riley, Anthony Braxton, Lou Harrison, Steve Reich, Henry Cowell, Maggie Payne and Laurie Anderson all spent time there. Some of the foundational ideas of electronic music and synthesizers came out of there. Pauline Oliveros taught me about her concept of ‘Deep Listening’ there, and she also taught me how to sing two notes at the same time. PS I don’t even sing one note at the same time on this record."
+	- Noah and Gyan Riley—Terry's son—were the only kids who played classical guitar in Nevada City. The Riley family lived at Sri Moonshine ranch; Georgeson would stay the night and play guitar, and sometimes he would hear Terry improvising at piano. "It infinitely expanded my idea of what music could be, the instant I heard it."
+- working from a studio-loft in a building dating back to Nevada City's founding, an old convent and orphanage; a Newsom b-side recorded in there (probably "What We Have Known")
+- Mixed MEM at their shared home in San Francisco
+	- Lived with Newsom while she wrote MEM
+- Though both from Nevada City, Newsom seems to have met Noah while at Mills 
+	- He was 7 years older than her
+	- 1997-2001 at San Francisco State University; Mills College 2001-2003
+- Formed The Pleased in 1999 (or 2000, or 2001, or 2002, depending how you count) after Georgeson visited guitarist Rich Good in England, and Good moved to the Bay Area. Each member wrote their own part, but Noah wrote the songs' spines. Rich and Noah split the lyrical duties, depending who took vocals. Their first buzz came from England.
+	- They "all loved quiet music"
+	- Georgeson was interested in Borges and Eco; Luckey Remington read Ken Kesey; Rich loved the band Life Without Buildings.
+	- Hung out at Hemlock Tavern, or sat in the garden drinking tea
+	- Their sound was vaguely Britpop—Newsom influenced by Television (in 2002, "one of my favourite bands ever") and Talking Heads; Rich by Roxy Music; Noah by Pixies. When she spoke on the band's shared loves, The Walkmen were mentioned, and the High Drivers
+	- Joanna wrote the chorus to "One Horse" (a half-joke? a single line: "We all got one horse")
+- played with Banhart at his first SF show, at an Ethiopian restaurant, Devendra ("a friend and a fan") "shaking a dried seedpod"
+	- Georgeson and Banhart both 80s Cali kids with New Age parents; they bonded over the sensory symphony of a health shop peanut butter machine, grinding nuts into butter—"regurgitating its beige, chunky ambrosia; the smell of the peanuts mingling with the wafting scent of the supplement aisle, the profound disappointment at the blandness of unsalted peanut butter, and the omnipresent [sound of] grinding, accompanied by the strains of the Windham Hill records played on repeat."
