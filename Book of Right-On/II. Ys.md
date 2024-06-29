@@ -10,6 +10,14 @@ All summer, the southern heat; apologies for a Georgia Hello[^6] (it's only skin
 
 Some of that next record would be written on the road: swooping arpeggio; snatches of lyrics. A tragedy in one family interrupting the festivals of another. North Carolina would mourn her absence, as she mourned a friend.
 
+---
+
+> Especially on this last US tour with Devendra and Vetiver, it really felt like a little wave of notice and press and buzz was moving through the country just ahead of us; each show seemed progressively better-attended, charged with a gradually intensifying silence...it was bizarre. We poured out from our vans, all dirty and tired and silly, into these halls full of mysterious people who were coming in droves
+
+Banhart "a dear friend and an incredible musician and a source of great magic and beauty in the universe"
+
+---
+
 *
 
 But there was another legacy of _Milk-Eyed Mender_ to contend with. Every success extracts its due cost. Now she was running from the inevitable "twee" pejorative—critics descriptions' of her as "elfin princess," "faerie queen," "flower," "childlike chanteuse."

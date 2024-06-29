@@ -1,0 +1,11 @@
+- Separated in late 2007
+	- River Ain't Too Much to Love was recorded late 2004 and already she had played piano on "Rock Bottom Riser" & by summer 2006 taken his press photos
+		- In one photo, he wears a casual, faded blue button-up, and stands against a wooden fence. The sun makes Newsom's figure visible, "projected" in shadow over his body
+	- June 2 he had opened for her, and they were linked romantically
+	- And October Guardian article linked them as bf/gf
+	- Callahan was 16 years her elder, showed her Van Dyke Parks
+	- In September 2004, at the London Homefires Festival, she supported him
+- Callahan had allegedly written "To Be Of Use" for Cat Power, and in 2003 she released "To Be A Good Woman" in turn: "I want to be a good woman / And I want for you to be a good man / This is why I will be leaving"
+	- _Red Apple Falls_, the album of To Be Of Use, had a cathedral on its cover (which?)
+	- I was interested in this idea of “reflecting God’s majesty.” Putting it in stone. Encapsulating big empty spaces. Cathedrals just seemed like big power chords to me. Or the biggest Marshall Stack you’ve ever seen. That’s what they were built for. They’re reverb units.
+- “All Your Women Things" perhaps referenced on "Does Not Suffice"

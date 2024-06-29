@@ -1,3 +1,8 @@
 - A Capricorn, born on a Christian feast day
 - "I used to love Paula Abdul. I lead a Paula Abdul dance troupe. We choreographed dances exclusively to Paula Abdul songs and performed them outside the auditorium on the lawn by the school."
-- played with Bright Black
+- played with Bright Black early in her career
+- "All my songs tend to be autobiographical" (2006, TMT)
+	- "the voice does sort of just come straight from my gut, my muscles, blood and bones'
+- Lyrical technique:
+	- "stringing words together so their syllabic emphases intersect or syncopate with the harp's downbeat in interesting ways; or playing with assonance, alliteration, interior rhymes, chiasmi, zeugmas, double meanings"
+	- "I've always been sort of obsessed by the alchemy of closeness, of cramming things together, compacting myth denser and denser."

@@ -5,14 +5,19 @@
 - working from a studio-loft in a building dating back to Nevada City's founding, an old convent and orphanage; a Newsom b-side recorded in there (probably "What We Have Known")
 - Mixed MEM at their shared home in San Francisco
 	- Lived with Newsom while she wrote MEM
-- Though both from Nevada City, Newsom seems to have met Noah while at Mills 
+- Though both from Nevada City, Newsom seems to have met Noah while at Mills; both were studying composition albeit she undergrad he grad
+	- They started dating sometime in 2001 or 2002. In late January of 2006, four years on, a published interview said they were still dating
 	- He was 7 years older than her
 	- 1997-2001 at San Francisco State University; Mills College 2001-2003
+	- From Pleased website: "A recommendation from composer Terry Riley allowed Noah to earn a Master’s degree in music from Mills College, where he learned to write music for orchestras and computers, and where he met Joanna."
 - Formed The Pleased in 1999 (or 2000, or 2001, or 2002, depending how you count) after Georgeson visited guitarist Rich Good in England, and Good moved to the Bay Area. Each member wrote their own part, but Noah wrote the songs' spines. Rich and Noah split the lyrical duties, depending who took vocals. Their first buzz came from England.
+	- First record in 2002, first show in 2001, first songs in 2000, first daydreaming and acquaintance in 99
 	- They "all loved quiet music"
 	- Georgeson was interested in Borges and Eco; Luckey Remington read Ken Kesey; Rich loved the band Life Without Buildings.
+	- "The Pleased played their first show at a (legal) herb seller’s shop in the fall of 2001"
 	- Hung out at Hemlock Tavern, or sat in the garden drinking tea
 	- Their sound was vaguely Britpop—Newsom influenced by Television (in 2002, "one of my favourite bands ever") and Talking Heads; Rich by Roxy Music; Noah by Pixies. When she spoke on the band's shared loves, The Walkmen were mentioned, and the High Drivers
 	- Joanna wrote the chorus to "One Horse" (a half-joke? a single line: "We all got one horse")
+	- "the band was never really a central musical project for me, or something that I felt very creatively involved in; I didn't write any of the songs, for example, and played pretty minimal parts. It was more about getting to travel around with my boyfriends and contribute to his project"
 - played with Banhart at his first SF show, at an Ethiopian restaurant, Devendra ("a friend and a fan") "shaking a dried seedpod"
 	- Georgeson and Banhart both 80s Cali kids with New Age parents; they bonded over the sensory symphony of a health shop peanut butter machine, grinding nuts into butter—"regurgitating its beige, chunky ambrosia; the smell of the peanuts mingling with the wafting scent of the supplement aisle, the profound disappointment at the blandness of unsalted peanut butter, and the omnipresent [sound of] grinding, accompanied by the strains of the Windham Hill records played on repeat."
