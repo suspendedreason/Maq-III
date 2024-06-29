@@ -34,3 +34,7 @@ The arm she leaves behind is tattooed with her star map. She is taken under the 
 She is a dark and fallen angel. She goes beyond vengeance. Her enemies are swallowed by desert sands. She hunts the Gray King, as her mother hunted his hunchmen. She tracks him through a sandstorm and tortures the Gray King, as the Gray King tortured her mother. He has the Jack Sparrow swagger of a sex offender. He presents himself as victim. She drags him behind the car. She is already dead. Has she become what she hates, a monster to slay a monster?
 
 She takes him back, to the Citadel. She takes him to the place where she sat with a lover, in the hydroponic gardens—where the light plays, and water trickles. She chains him to a rock. In his bowels, she plants the stonefruit. And in his flesh, a tree grows. And in the tree, a fruit.
+
+*
+
+The geometric vision of _Furiosa_ director George Miller: Raiders and settlers, citadel and wilderness, metal and flesh. Machines organic and inorganic. Power means speed and distance; power is fuel plus engine—for the metal machines (two-wheelers, four-wheelers, eighteen-wheelers), that fuel is gas; for the flesh machines, that fuel is either hope (religious hope, as in Valhalla myths) or vengeance.
