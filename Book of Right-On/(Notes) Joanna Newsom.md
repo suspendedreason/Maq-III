@@ -6,3 +6,5 @@
 - Lyrical technique:
 	- "stringing words together so their syllabic emphases intersect or syncopate with the harp's downbeat in interesting ways; or playing with assonance, alliteration, interior rhymes, chiasmi, zeugmas, double meanings"
 	- "I've always been sort of obsessed by the alchemy of closeness, of cramming things together, compacting myth denser and denser."
+	- 'Among the responsibilities of any writer is that, no matter what else, they know what they mean. So, even if no one else knows what you're talking about, you do. The listener can sense that, even if they don't get the literal meaning. The faith that they place in the clues and the connections and the secrets of the lyrics is of the utmost importance.'
+- "Some of the records she grew up listening to include Texas Gladden, Ruth Crawford Seeger, The Lomax Brothers, Donovan, Karen Dalton, Patti Smith, and Billie Holiday."

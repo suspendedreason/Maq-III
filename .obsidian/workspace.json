@@ -6,7 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 16.207455429497568,
+        "dimension": 34.35980551053485,
         "children": [
           {
             "id": "9b7d4375aab136bb",
@@ -62,7 +62,7 @@
       {
         "id": "235a4942d89652f1",
         "type": "tabs",
-        "dimension": 83.79254457050244,
+        "dimension": 65.64019448946516,
         "children": [
           {
             "id": "c0228d87006c097e",
@@ -70,7 +70,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Journeys/Furiosa.md",
+                "file": "Book of Right-On/I. A Kite Unspools.md",
                 "mode": "source",
                 "source": false
               }
@@ -154,7 +154,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Journeys/Furiosa.md",
+                "file": "Book of Right-On/I. A Kite Unspools.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -184,14 +184,15 @@
   },
   "active": "c0228d87006c097e",
   "lastOpenFiles": [
-    "Book of Right-On/(Notes) Bill Callahan.md",
     "Book of Right-On/(Notes) Noah Georgeson.md",
+    "Book of Right-On/(Notes) Joanna Newsom.md",
+    "Book of Journeys/Furiosa.md",
+    "Book of Right-On/(Notes) Bill Callahan.md",
     "Book of Right-On/Z. Runoff & Notes.md",
     "Book of Right-On/I. A Kite Unspools.md",
     "Book of Right-On/(Notes) Will Oldham.md",
     "Book of Right-On/II. Ys.md",
     "Book of Right-On/(Notes) Andy Samberg.md",
-    "Book of Right-On/(Notes) Joanna Newsom.md",
     "Book of Games/Duveen and Berenson, Salesman & Authenticator.md",
     "Book of Right-On/III. Have One On Me.md",
     "Lucky Dragon 5.md",
@@ -209,7 +210,6 @@
     "Book of Games/8. Pseudojourno III (SoHo).md",
     "Book of Cycles/Cycling in a Tiered World.md",
     "Book of Cycles/1. Intro.md",
-    "Book of Cycles/Ashes to Ashes.md",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
     "Book of Names",
