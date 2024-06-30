@@ -75,8 +75,19 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "69b4fcb032f81590",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.6.5"
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -182,7 +193,7 @@
       "khoj:Khoj": false
     }
   },
-  "active": "c0228d87006c097e",
+  "active": "69b4fcb032f81590",
   "lastOpenFiles": [
     "Book of Right-On/(Notes) Noah Georgeson.md",
     "Book of Right-On/(Notes) Joanna Newsom.md",
