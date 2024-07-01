@@ -70,7 +70,8 @@ The Kingfisher, so Rousseau tells us, does not think of these things: "When the 
 
 ## Parts in need of a home
 
-Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the dusty woods, wood smoke cabin, too much whiskey, hurt her voice, she was forced to take 2 moths off
+- Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the dusty woods, wood smoke cabin, too much whiskey, hurt her voice, she was forced to take 2 moths off
+- Post-vocal cord nodes, all that came out when she sang was "like the hiss on opening a Coke can"
 
 [^1]: Sawdust & Diamonds
 [^2]: Nabokov's "I’m reasonably sure that we survive"
