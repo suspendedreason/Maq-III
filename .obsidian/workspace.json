@@ -70,7 +70,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Streams/5. Turbulence along the Channel.md",
+                "file": "Pseudojournos/Pseudojourno (Anteros).md",
                 "mode": "source",
                 "source": false
               }
@@ -117,7 +117,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "anteros",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -139,8 +139,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "2fa415d0c22b7c07",
@@ -156,7 +155,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/(Notes) Noah Georgeson.md",
+                "file": "Pseudojournos/Pseudojourno (Anteros).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -184,13 +183,13 @@
       "khoj:Khoj": false
     }
   },
-  "active": "fb80fef17bcd51d1",
+  "active": "c0228d87006c097e",
   "lastOpenFiles": [
     "Book of Streams/5. Turbulence along the Channel.md",
+    "Book of Right-On/(Notes) Noah Georgeson.md",
     "Book of Streams/6. Process Philosophy.md",
     "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/I. A Kite Unspools.md",
-    "Book of Right-On/(Notes) Noah Georgeson.md",
     "Book of Right-On/(Notes) Joanna Newsom.md",
     "Book of Journeys/Furiosa.md",
     "Book of Right-On/(Notes) Bill Callahan.md",
