@@ -70,7 +70,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Games/Encyclopedia/selecting yourself out.md",
+                "file": "Book of Right-On/(Notes) The Last Unicorn.md",
                 "mode": "source",
                 "source": false
               }
@@ -117,7 +117,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "anteros",
+                "query": "\"acapella\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -134,7 +134,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -154,7 +155,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Games/Encyclopedia/selecting yourself out.md",
+                "file": "Book of Right-On/(Notes) The Last Unicorn.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -184,15 +185,16 @@
   },
   "active": "c0228d87006c097e",
   "lastOpenFiles": [
-    "Book of Games/Encyclopedia/mixed-motive games.md",
+    "Book of Right-On/I. A Kite Unspools.md",
+    "Book of Right-On/(Notes) The Last Unicorn.md",
     "Book of Games/Encyclopedia/selecting yourself out.md",
+    "Book of Games/Encyclopedia/mixed-motive games.md",
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
     "Pseudojournos/Pseudojourno (Anteros).md",
     "Book of Streams/5. Turbulence along the Channel.md",
     "Book of Right-On/(Notes) Noah Georgeson.md",
     "Book of Streams/6. Process Philosophy.md",
     "Book of Right-On/III. Have One On Me.md",
-    "Book of Right-On/I. A Kite Unspools.md",
     "Book of Right-On/(Notes) Joanna Newsom.md",
     "Book of Journeys/Furiosa.md",
     "Book of Right-On/(Notes) Bill Callahan.md",
@@ -209,7 +211,6 @@
     "Book of Games/To Make Oneself A Rock.md",
     "Book of Gardens/6. Hybrids.md",
     "Pseudojournos/Pseudojourno (London).md",
-    "Book of Gardens/4. Rectangle Vision (Legibility).md",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
     "Book of Names",
