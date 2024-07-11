@@ -25,6 +25,8 @@ In 2006, her influences:
 
 https://www.youtube.com/watch?v=osSPitXrXzw&list=PLoQaIms-NdJO1Th_nPCQSYJ8bxwez179H
 
+Dusted Mag, late 00s: "My favorite authors are Hemingway, Faulkner, Nabokov, Virginia Woolf and Cormac McCarthy."
+
 ### Qs for Joanna
 
 - Did she own dogs growing up?
