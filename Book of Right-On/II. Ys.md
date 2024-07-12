@@ -52,6 +52,8 @@ Blogposts cannot—unlike letters from Oberlin—be burned. And Newsom was disco
 
 Her covers do this often—echo and extend her symbolic ecology. See Hendrix's "Little Wing" ("It's alright, she says, it's alright"); Melanie's "Ring the Living Bell" ("God I want to drink the water from the well... It's gonna get dark tonight... I been feelin kinda cold..."); and America's "Man's Road" ("Horizon rising up to meet the purple dawn / Dust demon, screaming, bring me an eagle to lead me on / For in my heart I carry such a heavy load").
 
+![[(Insert) Albatross]]
+
 Four tragedies in one year, handled across four songs, and a fifth to sum them. That fifth was "Only Skin," the longest of the record at seventeen minutes. The nature of the tragedies—personal; unspeakable. We can infer a few outlines from footage and song, but do we dare point to them in public? There was a friend. There was a child. There was a lover—maybe two. Something terrible had happened.
 
 Somehow, amidst this tragedy, decadence was a major theme—how a person or a culture enters such a stage; the causes. So too were captivity and confinement—Ys a walled city of myth, fortified against the ocean—chaos's renewing waters kept out of cobblestone streets. On every song, she'd tell an interviewer in Paris, "a measure of resolution is... found through a flame, or a drowning."
@@ -200,7 +202,8 @@ Partially written on her 2004 magical tour
 
 ## Parts in need of a home
 
-- 
+- re: "Be a woman"... interview fr 2010: 
+  > She says the femininity is something she’s never had a problem with. “That’s one of the few things in this world I don’t feel I have a troublesome relationship with. For me that’s natural and fun and part of the earthly physical world, which I like. But we live in a world that disembodies and abstracts the feminine.”
 - chim-choo-ree: "a bird that doesn't conform to your reality standards"
 - Ys Street Band EP:
 	- “Colleen” tells a Selkie story—an amnesiac Fall in reverse, a spirit lifted and dragged out from the sea, “surf a-pounding,” “run aground.” Her bare feet shod; Christian prayer is she (a Celtic pagan) taught. She kills her plants by overwatering, oversaturating (by flood); and the air) compared to the tractable buoyancy of water feels empty; her efforts to ascend to its surface (as if waking from a dream) thwarted (“a missing stair”). Still she dreams of the sea, which cries for her like a child for its mother. In her sleep she “dive[s] for [her] child with a wildness.” Or sees a humpback whale, a gray and sloping-shouldered thing, who asks why she is corseted in his baleen. (“The Duchess,” one patent for baleen corsets was called—“the shape being permanently retained by a series of narrow whalebones… [such that] a fashionable and elegant appearance [is] secured.”) It is a visiting sailor who, showing her a leatherbound book with an image of a narwhale (“He-Who-Easily-Can-Curve-Himself-Across-The-Sky”) awakens old memories of self in her, a light in her eyes—invites her to flee the boundaried land with him and return to the freedom of the sea. (One remembers _Acts of Thomas_ and the Hymn of the Pearl—but also the warning of “Monkey and Bear,” and Monkey’s similar promise of freedom.) 
