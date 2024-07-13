@@ -7,9 +7,15 @@ https://medium.com/@hexagn/meaning-and-mathematics-in-joanna-newsom-s-the-things
 
 https://www.are.na/suspended-reason/joanna-newsom
 
+https://review.gale.com/2020/09/08/canaries-in-the-coal-mine/
+
+https://medium.com/@hexagn/choo-choo-all-aboard-joanna-newsom-s-train-to-rovenshere-66cd0c010bba
+
 Nevada (Spanish "snow-covered"). Sandy loam atop granite
 
 contrapuntal magic, shimmering percussive
+
+Harp (like a harpoon) of obscure etymological origin, but perhaps linked by the sense of claw, crock, and crook
 
 At some point in her life, she tried to write a novel, and still holds out a hope that oneday she might.
 

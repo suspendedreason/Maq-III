@@ -117,7 +117,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "devendra",
+                "query": "fossil poem",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -183,14 +183,16 @@
       "khoj:Khoj": false
     }
   },
-  "active": "e3b6b7ffd2c9778f",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
+    "Big Now/(Insert) Commonsense Media Reviews.md",
+    "Book of Right-On/Z. Runoff & Notes.md",
+    "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/(Notes) Noah Georgeson.md",
     "Book of Right-On/II. Ys.md",
     "Book of Right-On/I. A Kite Unspools.md",
     "Book of Right-On/IV. Divers.md",
     "Book of Right-On/(Insert) Albatross.md",
-    "Book of Right-On/Z. Runoff & Notes.md",
     "Book of Right-On/(Notes) The Last Unicorn.md",
     "Book of Games/Encyclopedia/selecting yourself out.md",
     "Book of Games/Encyclopedia/mixed-motive games.md",
@@ -198,7 +200,6 @@
     "Pseudojournos/Pseudojourno (Anteros).md",
     "Book of Streams/5. Turbulence along the Channel.md",
     "Book of Streams/6. Process Philosophy.md",
-    "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/(Notes) Joanna Newsom.md",
     "Book of Journeys/Furiosa.md",
     "Book of Right-On/(Notes) Bill Callahan.md",
@@ -210,7 +211,6 @@
     "Book of Streams/2. Source, Spring, Delta.md",
     "Book of Streams/Water & Watts.md",
     "Book of Gardens/3. Garden of Forking Paths.md",
-    "Book of Games/To Make Oneself A Rock.md",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
     "Book of Names",

@@ -72,6 +72,8 @@ The Kingfisher, so Rousseau tells us, does not think of these things: "When the 
 
 - Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the dusty woods, wood smoke cabin, too much whiskey, hurt her voice, she was forced to take 2 moths off
 - Post-vocal cord nodes, all that came out when she sang was "like the hiss on opening a Coke can"
+	- > For two months she went around with a notebook, forbidden from singing, speaking or even crying. “In fact crying was the absolutely worst thing I could do to my voice. So I was constantly telling myself, don’t feel, don’t feel, don’t feel.”
+- Ys was a water-sign album; HOOM is all "earth and dirt," grounded, interested in home.
 
 [^1]: Sawdust & Diamonds
 [^2]: Nabokov's "I’m reasonably sure that we survive"
