@@ -2,7 +2,7 @@
 
 The laws of a record label were unbreakable—though perhaps a young musician (even a homebody at heart) needs little tempting to take to the road with friends at 22. Before there could be a next record, there would be a tour. 
 
-We can picture the Subaru outback under the Western sky, blushing pink, the bushes ablur. A silver eagle, wings spread in flight. Anohni—witchy druid in her own right—called it the magical tour of 2004 and she should know. Red wine and _Rumours_ in a living room ("Dreams" of course, what else?). 
+We can picture the Subaru outback under the Western sky, blushing pink, the bushes ablur. (_Subaru_: the Japanese word for the Pleiades constellation.) A silver eagle, wings spread in flight. Anohni—witchy druid in her own right—called it the magical tour of 2004 and she should know. Red wine and _Rumours_ in a living room ("Dreams" of course, what else?). 
 
 They were a tour family: Devendra Banhart (inevitably shirtless), Vetiver's Andy Cabic and Alissa Anderson and Kevin Barker standing near a blue-tile mosaic reading "Birds of a feather flock together." Barker narrates: "The family jams—when everyone would get on stage together and play, like the folk-singing families of old." Location: The Orange Show and Folk Museum (or a pink cantina, or impromptu backyard) assembled (maze-like) by a mail carrier—in an empty lot, in the Houston suburbs, in the 50s and 60s as homage to citrus. (Found materials from Houston's skyline, tractor seats, welded birds—not far from glue & pliars—amidst a kaleidoscope of color, ornament, filigree.)
 

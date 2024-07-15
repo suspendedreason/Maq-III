@@ -349,3 +349,11 @@ Metaphor by of _The_ _Matrix _(a modern adaptation of Plato’s Cave…): the pi
 [^3]: One thinks “Outer Rim,” after _Star Wars_.
 
 [^4]: “Fool’s Gold, pt 2”
+
+---
+
+## Runoff, Overflow
+
+Good is UP, bad is DOWN... Uphill suggests difficulty and ascent; downhill perhaps ease but equally decline... Ground is dirty, air is clean... We upgrade... We reach the pinnacle, the climax... We hold the high-ground... We plunge into the abyss... We get high, and we come down... We are high-level, highbrow... We rise above our emotions... Morality is up, sin is down... Heaven is up, Hell is down... We have control and power "over"; we are "under" another's power; we are "on top" of a situation... Excitement is up—cranked up, wound up, wired up, up in the air
+
+If rationality is up, then emotionality is a drowning, waves: “engulfed by passion,” “emotions swept over her,” “waves of passion came over him,” “his emotions subsided.” We get carried away... Emotions as wild horses (Plato), and breaking waves as white horses (Poseidon; Beagle, Tolkien).
