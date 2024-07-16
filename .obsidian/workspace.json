@@ -6,7 +6,6 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 48.9051094890511,
         "children": [
           {
             "id": "9b7d4375aab136bb",
@@ -26,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/II. Ys.md",
+                "file": "Book of Games/12. Opticracy.md",
                 "mode": "source",
                 "source": false
               }
@@ -46,25 +45,6 @@
           }
         ],
         "currentTab": 1
-      },
-      {
-        "id": "235a4942d89652f1",
-        "type": "tabs",
-        "dimension": 51.09489051094891,
-        "children": [
-          {
-            "id": "c0228d87006c097e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Right-On/IV. Divers.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          }
-        ]
       }
     ],
     "direction": "vertical"
@@ -105,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "pleiades",
+                "query": "smell",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -143,7 +123,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/II. Ys.md",
+                "file": "Book of Games/12. Opticracy.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,8 +151,13 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "fb80fef17bcd51d1",
   "lastOpenFiles": [
+    "Book of Right-On/(Notes) The Last Unicorn.md",
+    "Book of Games/12. Opticracy.md",
+    "Book of Gardens/2. Walls.md",
+    "Book of Right-On/IV. Divers.md",
+    "Book of Right-On/II. Ys.md",
     "Book of Cycles/Cycling in a Tiered World.md",
     "Book of Games/8. Pseudojourno III (SoHo).md",
     "Book of Right-On/(Insert) Albatross.md",
@@ -190,16 +175,11 @@
     "Big Now/(Insert) Commonsense Media Reviews.md",
     "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/(Notes) Noah Georgeson.md",
-    "Book of Right-On/II. Ys.md",
     "Book of Right-On/I. A Kite Unspools.md",
-    "Book of Right-On/IV. Divers.md",
-    "Book of Right-On/(Notes) The Last Unicorn.md",
     "Book of Games/Encyclopedia/selecting yourself out.md",
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
     "Pseudojournos/Pseudojourno (Anteros).md",
     "Book of Streams/5. Turbulence along the Channel.md",
-    "Book of Streams/6. Process Philosophy.md",
-    "Book of Right-On/(Notes) Joanna Newsom.md",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
     "Book of Names",
