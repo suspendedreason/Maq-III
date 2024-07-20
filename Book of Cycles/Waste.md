@@ -12,5 +12,11 @@ The management of waste is a critical step in the evolution of eusociality: “T
 
 And what is the Sea? A saline basin of bacteria.
 
+*
+
+And one organism's trash is another's treasure, as one being's waste product might is another's meal... Excrement, from _krei-_, to sieve—that which is sifted out... The dung beetle feeds on feces... The housefly lays its eggs in shit, for its maggot children to eat their way out of...
+
+Joyce was torn between whether he wanted literature to be like gestating a child or whether he wanted literature to be like shitting, and I think you've got to pick one, they're formally similar but radically different in terms of content...
+
 [^1]: _Prometheus Rising_ by Robert Anton Wilson. H/t Ultimape.
 [^2]:  Biologist Joan Strassman, interview. H/t Ultimape.

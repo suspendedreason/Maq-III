@@ -6,6 +6,7 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
+        "dimension": 81.75182481751825,
         "children": [
           {
             "id": "9b7d4375aab136bb",
@@ -25,7 +26,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
+                "file": "Book of Cycles/Waste.md",
                 "mode": "source",
                 "source": false
               }
@@ -45,6 +46,25 @@
           }
         ],
         "currentTab": 1
+      },
+      {
+        "id": "cdb6b31651dd483c",
+        "type": "tabs",
+        "dimension": 18.248175182481752,
+        "children": [
+          {
+            "id": "8859a3d0a312e5dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -85,7 +105,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "bathysphere",
+                "query": "excret",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -123,7 +143,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
+                "file": "Book of Cycles/Waste.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,15 +171,27 @@
       "khoj:Khoj": false
     }
   },
-  "active": "fb80fef17bcd51d1",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
+    "Book of Cycles/There and Back Again.md",
+    "Book of Cycles/Return to the Beginning.md",
+    "Book of Cycles/Pseudojourno (Cycles).md",
+    "Book of Cycles/Nostalgia.md",
+    "Book of Cycles/Modernity.md",
+    "Book of Cycles/Integration, Destruction, Churn.md",
+    "Book of Cycles/Charisma, Formalization, Collapse.md",
+    "Book of Cycles/Cycling in a Tiered World.md",
+    "Book of Cycles/1. Intro.md",
+    "Book of Cycles/Ashes to Ashes.md",
+    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
+    "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+    "ditmas.md",
     "Book of Right-On/(Insert) Bill Callahan.md",
     "Book of Games/12. Opticracy.md",
     "Book of Right-On/(Notes) The Last Unicorn.md",
     "Book of Gardens/2. Walls.md",
     "Book of Right-On/IV. Divers.md",
     "Book of Right-On/II. Ys.md",
-    "Book of Cycles/Cycling in a Tiered World.md",
     "Book of Games/8. Pseudojourno III (SoHo).md",
     "Book of Right-On/(Insert) Albatross.md",
     "Book of Games/Encyclopedia/capture, audience.md",
@@ -167,19 +199,7 @@
     "Book of Games/Encyclopedia/audience capture.md",
     "Book of Magic/Fool's Gold.md",
     "Book of Magic/ACiM.md",
-    "Book of Magic/Infohazards.md",
-    "Book of Magic/Transfer Phenomena.md",
-    "Book of Games/00. Meta structure.md",
-    "Book of Games/Encyclopedia/mixed-motive games.md",
     "Book of Magic",
-    "Book of Right-On/Z. Runoff & Notes.md",
-    "Big Now/(Insert) Commonsense Media Reviews.md",
-    "Book of Right-On/III. Have One On Me.md",
-    "Book of Right-On/(Notes) Noah Georgeson.md",
-    "Book of Right-On/I. A Kite Unspools.md",
-    "Book of Games/Encyclopedia/selecting yourself out.md",
-    "Pseudojournos/Pseudojourno II (Groenwijck).md",
-    "Pseudojournos/Pseudojourno (Anteros).md",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
     "Book of Names",
