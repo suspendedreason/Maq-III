@@ -5,13 +5,13 @@ tags:
 ---
 https://en.wikipedia.org/wiki/New_York_Crystal_Palace
 
-BQ Convenience, 1508 Newkirk. Awning text: "Cigarettes, tobaccos, candy, soda, Juul, lotto, coffee, ice cream, snack, EBT." The window displays are lined with giant glassware bongs, and a poster of Mona Lisa ripping from a RAW reefer adorns the push-cart entrance.  
+BQ Convenience, 1508 Newkirk. Awning text: "Cigarettes, tobaccos, candy, soda, Juul, lotto, coffee, ice cream, snack, EBT." The window displays are lined with giant glassware bongs, and a poster of Mona Lisa ripping from a RAW reefer adorns the push-cart entrance. 
   
 Me, a pedestrian, looking away at an ambiguous intersection so the car will go, feigning obliviousness so it won't accommodate me in its calculus.  
   
 Sometimes the streetlight rhythms are with you, at your back, just green pastures for miles of city-block. Sometimes the lights are against you, sometimes they switch full-stop just as you pull up to the curb, nipping your momentum in its bud.
 
-I drop my phone; the view-screen splinters; a crack snakes across it, the transparent made apparent and present-at-hand. I drop my phone; a cracking spreads across it like a spiderweb, radial and epicentric.
+A Galaxy slips from a hand's sweaty grip. Its crystal viewscreen splinters, snakes lightning. The trans- becomes ap-parent; _vorhanden, zuhanden_. I drop the phone; a cracking spreads across its obsidian surface like a spiderweb—radiant, epicentric.
 
 *
 

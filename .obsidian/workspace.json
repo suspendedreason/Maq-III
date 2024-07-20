@@ -26,7 +26,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Cycles/Waste.md",
+                "file": "Book of Glass/Book of Bananas & Glass.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,12 +122,12 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "2fa415d0c22b7c07",
@@ -143,7 +143,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Cycles/Waste.md",
+                "file": "Book of Glass/Book of Bananas & Glass.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,8 +171,9 @@
       "khoj:Khoj": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "fb80fef17bcd51d1",
   "lastOpenFiles": [
+    "Book of Cycles/Waste.md",
     "Book of Cycles/There and Back Again.md",
     "Book of Cycles/Return to the Beginning.md",
     "Book of Cycles/Pseudojourno (Cycles).md",
@@ -198,7 +199,6 @@
     "Book of Games/Encyclopedia/capture, value.md",
     "Book of Games/Encyclopedia/audience capture.md",
     "Book of Magic/Fool's Gold.md",
-    "Book of Magic/ACiM.md",
     "Book of Magic",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
