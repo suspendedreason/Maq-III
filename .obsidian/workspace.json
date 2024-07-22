@@ -33,6 +33,18 @@
             }
           },
           {
+            "id": "1614ee49e3ea47d2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Introduction/Pottery, Just Pottery.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "0da30e060494bca6",
             "type": "leaf",
             "state": {
@@ -45,7 +57,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       },
       {
         "id": "cdb6b31651dd483c",
@@ -105,7 +117,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "excret",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -126,8 +138,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "2fa415d0c22b7c07",
@@ -143,7 +154,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Glass/Book of Bananas & Glass.md",
+                "file": "Introduction/Pottery, Just Pottery.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,8 +182,15 @@
       "khoj:Khoj": false
     }
   },
-  "active": "fb80fef17bcd51d1",
+  "active": "1614ee49e3ea47d2",
   "lastOpenFiles": [
+    "Pseudojournos/Pseudojourno (Columbia Years).md",
+    "Introduction/Pottery, Just Pottery.md",
+    "Pseudojournos/Pseudojourno (Eclipse).md",
+    "Book of Streams/4a. Accumulation I.md",
+    "Book of Cycles/Inserts/(Insert) Dansereau Letters.md",
+    "Book of Glass/Book of Bananas & Glass.md",
+    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Book of Cycles/Waste.md",
     "Book of Cycles/There and Back Again.md",
     "Book of Cycles/Return to the Beginning.md",
@@ -184,7 +202,6 @@
     "Book of Cycles/Cycling in a Tiered World.md",
     "Book of Cycles/1. Intro.md",
     "Book of Cycles/Ashes to Ashes.md",
-    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "ditmas.md",
     "Book of Right-On/(Insert) Bill Callahan.md",
@@ -193,12 +210,6 @@
     "Book of Gardens/2. Walls.md",
     "Book of Right-On/IV. Divers.md",
     "Book of Right-On/II. Ys.md",
-    "Book of Games/8. Pseudojourno III (SoHo).md",
-    "Book of Right-On/(Insert) Albatross.md",
-    "Book of Games/Encyclopedia/capture, audience.md",
-    "Book of Games/Encyclopedia/capture, value.md",
-    "Book of Games/Encyclopedia/audience capture.md",
-    "Book of Magic/Fool's Gold.md",
     "Book of Magic",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",

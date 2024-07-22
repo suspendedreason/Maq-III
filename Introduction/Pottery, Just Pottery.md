@@ -1,0 +1,7 @@
+Pottery, just pottery.
+
+Potsherds of posthumous potshots postulant for posterity—potassium from potash; posturing potamologists. Like pottery, she said. A misremembered meme—and who to notice, who correct her, a hundred years later? Like pottery, and potter's fields. 
+
+The wind wirleth about continual and returneth again, in accord with its circuit. (As from whence the rivers come, so they too returneth.) But a cycle makes progress through simple gestures: A fig tree's inner bark, thin-shaved and pounded to pulp, dried and wafer-coated in a plaster of lime to receive its symbols. Or: scraps into the Hollander beater, rag soaking and hydrated, down the raceway to rotating blades, beating the ragscraps to slurry and pulp, and the blend splayed out on framed screen, dried and pressed to drain the waterweight.
+
+Well, carve it. Yeah, carve it, all of us—carve our names, and celebrate the event. The sea takes no marks, nay, nor wind, but dry clay retains it for a while, til flooding swells and bursts the boundaries. (Or til wind-borne fire which burns through cellulose, licks curling corners—a slow lip across prairies with precision.) In a scratching abstracted, a new choreography of the fingers now—not the guiding of a line, as it loops and leaps, but a tapdancing in place. A grip once clawed and bird-beaked becoming now the pitter-patterning of rain on palm frond.
