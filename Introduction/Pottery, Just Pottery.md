@@ -1,6 +1,6 @@
 Pottery, just pottery.
 
-Potsherds of posthumous potshots postulant for posterity—potassium from potash; posturing potamologists. Like pottery, she said. A misremembered meme—and who to notice, who correct her, a hundred years later? Like pottery, and potter's fields. 
+Potsherds of posthumous potshots postulant for posterity—potassium from potash; posturing potamologists. Like pottery, she said. A misremembered meme—and who to notice, who correct her, a hundred years hence? Like pottery, and potter's fields. 
 
 The wind wirleth about continual and returneth again, in accord with its circuit. (As from whence the rivers come, so they too returneth.) But a cycle makes progress through simple gestures: A fig tree's inner bark, thin-shaved and pounded to pulp, dried and wafer-coated in a plaster of lime to receive its symbols. Or: scraps into the Hollander beater, rag soaking and hydrated, down the raceway to rotating blades, beating the ragscraps to slurry and pulp, and the blend splayed out on framed screen, dried and pressed to drain the waterweight.
 
