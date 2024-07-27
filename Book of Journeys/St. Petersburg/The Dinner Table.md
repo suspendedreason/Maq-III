@@ -1,0 +1,9 @@
+Around the dinner table it’s family stories. Prehistory. Genealogy and biography. 
+
+They're a sailing family, a water family. Her grandfather Ingo, and his father before him, grew up in sail boats on the lakes and canals of Germany. And her father grew up sailing Canada's inland waters. When they get old and retire, they move to the sea, the sea, where they can hear the gulls and breathe the ocean salty.
+
+How did they end up in Canada? Rosie moved first; she sent Ingo Sunday editions of the *Montreal Star*, got him hooked on the Anglosphere. She was single then; he longed to join her. Then she got herself a German husband, but he crossed the Atlantic anyway. He’d met a nice German girl of his own in the meantime, Susanne. Now he started sending Susanne copies of the *Montreal Star*. Two years later she crossed the sea to join him. “My whole life is women,” Ingo says.
+
+My son Craig didn’t want a donkey, Lala says, but she convinced him to come look anyways. They showed him all the nice friendly donkeys in the corral and he didn’t want any of them. Just as he was leaving, he spotted a wild donkey with big floppy ears standing alone on the outskirts. The donkey was mean, and wouldn’t let you touch him. “That’s my donkey,” Craig said. Craig is always falling in love with the precarious, the troubled, the misfit. Not just wild donkeys but foreign girls with visa issues, or high school buddies with cash-flow problems.
+
+The woman who kept the donkeys was from the Old World. She’d built her house to be like something from the Brothers Grimm. She’d even brought her old donkey over from Germany by sea, he had his own stall separate from all the other donkeys. Ingo quite liked her. He said if he hadn’t been with Lala, maybe he would have visited her again sometime, if she knew what he meant.  

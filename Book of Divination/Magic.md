@@ -42,6 +42,9 @@ _Turn now from these wide questions of good to a certain class of questions of f
 
 Sarah Perry describes magic as "an idea from the sphere of thought, an intention, it [sic] set loose upon the world, and changes it."
 
+Social anxiety is performance anxiety is writerly anxiety, of how one is read . Public speak having the extra wrinkle of mass broadcasting, the easy entrance into new common-knowledge regimes.
+
+Silence, born of futility, flinch, failure—is a withdrawal of the same flame as passivity, inaction—the resignation of impotence, the fear of making a situation worse. The desire to avoid responsibility, blame—others' blame, your own.  The spectral serenity of non-influence, both dream and nightmare, trapped dystopia and paradise. (Cf & L/u "In Praise of Passivity)
 
 ## Notes
 

@@ -1,0 +1,1 @@
+Referring to rare effortful cases where an [[economy of consciousness]] may not apply.

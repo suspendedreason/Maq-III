@@ -8,48 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "445201578efb31dc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Gardens/0. Scraps.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "c47b735d0e6ece0b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Streams/1. TOC.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "4fac6c59a5c07ac0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "Book of Gardens/Spaceship Earth, Silent Running.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "e557af47713195bf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Cycles/Integration, Destruction, Churn.md",
                 "mode": "source",
                 "source": false
               }
@@ -76,84 +40,12 @@
             }
           },
           {
-            "id": "b7d984172148e94d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Gardens/Labyrinths.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "68650a41ffea6186",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Gardens/Walls.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "33724f9b3bf3eed8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Stamps/Hinge Top 40.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "35f516dee27110a9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Cycles/Ashes to Ashes.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "e6069392523a2374",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Gardens/Walls.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "2d5a5c36e72eb930",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "Book of Glass/Book of Glass.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "a984778aa8f7169e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Stamps/A Wook Wordbank.md",
                 "mode": "source",
                 "source": false
               }
@@ -214,6 +106,52 @@
               "type": "release-notes",
               "state": {
                 "currentVersion": "1.5.11"
+              }
+            }
+          },
+          {
+            "id": "d46227d3defca55c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Journeys/Mexico/Mercado Sonora.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "064c5754e3007f60",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.5.12"
+              }
+            }
+          },
+          {
+            "id": "f1b4a7fbde7a0e31",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Book of Journeys/Mexico/Mexico.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "fc48e21993b9dd9c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "conflict-files-obsidian-git.md",
+                "mode": "source",
+                "source": false
               }
             }
           },
@@ -290,7 +228,7 @@
             }
           }
         ],
-        "currentTab": 17
+        "currentTab": 12
       }
     ],
     "direction": "vertical"
@@ -356,7 +294,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "conflict-files-obsidian-git.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -384,41 +322,47 @@
       "khoj:Khoj": false
     }
   },
-  "active": "6cdfbeaef8f5c523",
+  "active": "fc48e21993b9dd9c",
   "lastOpenFiles": [
-    "Book of Right-On/Z. Runoff & Notes.md",
-    "Book of Games/Pseudojourno I (Ridgewood).md",
-    "Book of Games/Pseudojourno II (Greenwich).md",
-    "Book of Games/Pseudojourno III (SoHo).md",
-    "Book of Right-On/V. Moorcrest.md",
-    "Book of Right-On/IV. Divers.md",
-    "Book of Right-On/III. Have One On Me.md",
-    "Book of Right-On/II. Ys.md",
-    "Book of Right-On/I. Kite Unspools.md",
-    "Book of Glass/Book of Glass.md",
-    "Book of Glass",
-    "Book of Cycles/1. Intro.md",
-    "Book of Streams/Accumulation.md",
-    "Book of Right-On",
-    "Stamps/A Wook Wordbank.md",
-    "Book of Games/Book of Games — Sundry.md",
-    "Book of Gardens/Walls.md",
-    "Book of Cycles/Pseudojourno (Cycles).md",
-    "Book of Divination/1939 World's Fair.md",
-    "Book of Provinces/S.I. Hayakawa.md",
-    "Book of Streams/Pseudojourno - Ragafest.md",
-    "Book of Gardens/Earl McGrath’s scene.md",
-    "Book of Provinces/Subcultural histories/UK para-academic history.md",
-    "Book of Gardens/Hybrids.md",
-    "Book of Cycles/Manic-Depressive.md",
-    "Book of the Wilderness/Desert Father Sayings.md",
-    "Book of Provinces/James Rebanks on the Shepherd's Life.md",
-    "Book of Provinces/Center, Periphery.md",
-    "Book of Maps",
-    "Book of Tunnels",
-    "Book of Divination/Tarot",
+    "Book of Journeys/Mexico/Mexico.md",
+    "conflict-files-obsidian-git.md",
+    "Book of Journeys/Mexico/Mercado Sonora.md",
+    "Book of Journeys/St. Petersburg/The Mangroves.md",
+    "Untitled.md",
+    "Sundry Stamps/The Pink Temple.md",
+    "Sundry Stamps/The Invisibles.md",
+    "Sundry Stamps/James Cameron, LSD Trip.md",
+    "Sundry Stamps/Hinge Top 40.md",
+    "Sundry Stamps/Freewheelin Ellison.md",
+    "Sundry Stamps/A Wook Wordbank.md",
+    "Sundry Stamps/20s Chronologies.md",
+    "Sundry Stamps",
+    "Pseudojournos/The Columbia Years.md",
+    "Pseudojournos/Reggio Transcript.md",
+    "Pseudojournos/Pseudojourno II (Groenwijck).md",
+    "Pseudojournos/Pseudojourno - Ragafest.md",
+    "Pseudojournos/Pseudojourno (Prospect pt 2).md",
+    "Pseudojournos/Pseudojourno (Pearl Street).md",
+    "Pseudojournos/Pseudojourno (NYGSI).md",
+    "Pseudojournos/Pseudojourno (Inwood Hill Park).md",
+    "Pseudojournos/Pseudojourno (Detroit).md",
+    "Pseudojournos/Pseudojourno (Christmas in the City).md",
+    "Pseudojournos/Pseudojourno (Airport & Flight).md",
+    "Pseudojournos/NYC Pseudojourno Scraps.md",
+    "Pseudojournos/Ditmas Halloween.md",
+    "Pseudojournos/Anteros.md",
+    "Pseudojournos",
+    "Introduction",
+    "Book of Pearls",
+    "Book of Journeys/St. Petersburg",
+    "Book of Journeys/Mexico",
+    "Book of Games/Inserts",
+    "Book of Games/Encyclopedia",
+    "Book of Cycles/Oscillation",
+    "Book of Cycles/Inserts",
+    "Assets/TooManyBirds.jpeg",
+    "Assets/Krotana.jpeg",
     "Assets/Labyrinth.png",
-    "Assets/Postrat vs artworld.png",
-    "Campaigns"
+    "Assets/Postrat vs artworld.png"
   ]
 }

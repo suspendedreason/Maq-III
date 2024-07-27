@@ -1,0 +1,7 @@
+_and sometimes the player believed the universe had spoken to it through the sunlight that came through the shuffling leaves of the summer trees_
+
+_and sometimes the player believed the universe had spoken to it through the light that fell from the crisp night sky of winter, where a fleck of light in the corner of the player’s eye might be a star a million times as massive as the sun, boiling its planets to plasma in order to be visible for a moment to the player, walking home at the far side of the universe, suddenly smelling food, almost at the familiar door, about to dream again_
+
+_and sometimes the player believed the universe had spoken to it through the zeros and ones, through the electricity of the world, through the scrolling words on a screen at the end of a dream_
+
+“End Poem,” Minecraft

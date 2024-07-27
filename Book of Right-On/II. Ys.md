@@ -8,17 +8,17 @@ A voice “eight and eighty, dawn and dusk”[^1] over a Lyon & Healy pedal harp
 
 Egghead writers half fallen for her
 
-“This is an old song; these are old blues; this is not my tune, but it’s mine to use”
-
 “Colleen” tells a Selkie story—an amnesiac Fall in reverse, a spirit lifted and dragged out from the sea, “surf a-pounding,” “run aground.” Her bare feet shod; Christian prayer is she (a Celtic pagan) taught. She kills her plants by overwatering, oversaturating (by flood); and the air) compared to the tractable buoyancy of water feels empty; her efforts to ascend to its surface (as if waking from a dream) thwarted (“a missing stair”). Still she dreams of the sea, which cries for her like a child for its mother. In her sleep she “dive[s] for [her] child with a wildness.” Or sees a humpback whale, a gray and sloping-shouldered thing, who asks why she is corseted in his baleen. (“The Duchess,” one patent for baleen corsets was called—“the shape being permanently retained by a series of narrow whalebones… [such that] a fashionable and elegant appearance [is] secured.”) It is a visiting sailor who, showing her a leatherbound book with an image of a narwhale (“He-Who-Easily-Can-Curve-Himself-Across-The-Sky”) awakens old memories of self in her, a light in her eyes—invites her to flee the boundaried land with him and return to the freedom of the sea. (One remembers _Acts of Thomas_ and the Hymn of the Pearl—but also the warning of “Monkey and Bear,” and Monkey’s similar promise of freedom.) 
 
 The selkie story recalls another: Ursilla (like Ursula; the homonym could not go unmissed)—handsome but with a sternness of manner and firmness of features (hiding, as with a film of ice, a loving heart within). This masculine feature extended to her choice of husband, rather than waiting to be chosen; she selected her father's barn-man, but feared an injury to family pride, and disinheritance, the laborer being beneath her. Only upon her father's death was she liberated (Virginia comes to mind, her liberation on the passing of pater Leslie in 1904). But the marriage was not happy; she sat on a rock at high-tide, shedding seven tears into the sea, to start speech with the selkie folk, and lay with a selkie man, so that her children were born with webbed hands and feet.
 
-Now Ys. Quivering coloratura, microtonal melisma. A ship doth founder / from an excess of water. A liquid death, darling. Out with the courage of a clown, or a cur, or a kite, jerking tight in the wind at its tether. The orchestra strings are like creatures with wings: restless, aimless, drunk and dour; like swarming bees and bats; like flocks of starlings.
+Now Ys. Quivering coloratura, microtonal melisma. A ship doth founder / from an excess of water. A liquid death, darling. Out with the courage of a clown, or a cur, or a kite, jerking tight in the wind at its tether. The orchestra strings are like creatures with wings: restless, aimless, drunk and dour; like swarming bees and bats; like flocks of starlings.  (Zephyr wrenching's fiercer force.)
 
 See her posture immortalized: in egg and oil alternately layered, the technique of old Flemish masters. The layering creates a richness, a depth and a shine. Techgnostic and PKD scholar, editor of Philip’s ichthys-inspired exegesis, Erik Davis describes the record’s cover:
 
 > In the portrait, Newsom sits stiffly in an old oak chair, wearing a plain brown maiden’s dress, a broad leather belt, and a wreath of wheat and flowers in her loosely braided hair. She is framed by a horse skull, a blackbird, and more flowers, some of which—like the poppy in her hair and the morning glories surrounding her chair—are visionary plants. The color of the morning glories, which are somehow growing out of the floorboards, echoes the hues of the sky. The outside is within, they seem to say, just as the ordered, formal composition is fringed with wildness. But the symbolic heart of the painting lies in Newsom’s hands. Like the skull on the wall, the nicked sickle in her left hand is a memento mori, a reminder of death, its lunar shape echoed by the airplane contrail in the sky, another image of impermanence. In her right hand, she holds a framed and mounted specimen of the order Lepidoptera. At first I took the critter to be a butterfly, which made sense, if for no other reason than the fact that Newsom loves Nabokov. The butterfly also represents the transformative emergence from a death-like state, and is a traditional symbol of the soul (the Greek word psyche, or soul, also means butterfly). But after a round of late-night Google searching, I finally discovered that the thing is actually a moth—a Cosmia moth, to be exact, pinned and framed and protected, after a fashion, from the ravages of time.
+
+The Ys cover: A crow with a cherry in its beak. A forested mountain with a winding path ascending. A crown of wildflowers (poppies, cornflowers) and wheat. A skull—what sort of skull? A bear's? A horse's? A black vase with poppies. Morning glories wrapping her wooden armchair, its arms swirling into wooden faces (perhaps of monkeys?). A scythe. A pinned moth in a wooden frame. A leather belt and gold buckle with a heart-shaped tip. A great red velvet curtain, drawn back with a cord.
 
 True to birth country she became a miner of memory, language. Underground as soon she'd go undersea. Meteorites overhead streaking like gold veins lit up like Chinese lanterns tracing parabolic; like nite-kites half-flying half-falling.
 
@@ -36,11 +36,87 @@ Ursula shedding her body, transcendent, transhuman.
 
 > Dahut, the blond daughter of King Gradlon, begs her father to build her a citadel by the sea. And so he does, creating a city that’s protected from the waves by an enormous wall of stone whose one entrance, a gigantic bronze door, is opened by a key that Gradlon carries around his neck. Like a lot of seaside towns, Ys attracts horny sailors laden with goods, and Dahut makes a wicked pact with the powers of the ocean to make the already decadent city rich. The agreement is rather kinky: every night the princess takes a new sailor as a lover, and places a black mask on his head. In the morning, when the song of the meadowlark is heard, the mask strangles the guy, whose body is then offered to the waves. Eventually Dahut meets her match: a haughty crimson-clad lover who persuades her to slip the key from around the neck of her sleeping father. The rake then opens the gates of Ys to the raging ocean, which swallows the city… Newsom saw so many parallels between this story and her own that it freaked her out. There were the themes of decadence and excess, of fathers and daughters and boundaries burst, not to mention details like the meadowlark and the heroine’s underwater metamorphosis. Then Newsom stumbled across the clincher: according to Breton folklore, on calm days along the coast you can hear the sunken bell of the cathedral of Ys, tolling evermore.
 
+*
+
+*MEM* tour: A Subaru outback under the Western sky all pinks and bushes a'blur. The magical tour of 2004, Anohni declared it. Red wine and _Rumours'_ "Dreams" in a living room. Bare torsos shaking tambourines trembling double-headed thumping masseuse sliding long the skin, just "working some stuff out" on a half-naked body. "S'okay? Some body hurt?" in a series of crashes. Yes, the question was now answered—the harp could fit in a hatchback, but only an Outback, and only with all the seats down. A Georgia Hello (only skin it's only sweat)
 
 *
+
+The Pharisees dredging the tall grass, dragging a comb through the meadow (an Ace over the Moon of Vega)
 
 There are cycles to this thing. Persephone spends half the year beneath ground and Earth becomes a wasteland; Persephone arises, is reunited with Demeter. (A sun that banishes winter.) 
 
 Now she takes a numbing bath, soaking fingers hard and calloused from plucking. There’s the time you let the world in, and there’s the time you show what’s been caught in the net. 
 
-[^1]:      Currituck Co.’s Kevin Barker
+*
+
+Was Ys also a reference to Y-chromosomes, to the shape of an unbroken wishbone, to French and Anglo homonyms "ease" and "wise"?
+
+## Sawdust & Diamonds
+
+murthering=mothering+murderous
+
+From the top of the flight
+Of the wide, white stairs
+Through the rest of my life
+Do you wait for me there?
+
+somewhere, with your pliers and glue, you make your first incision
+
+taxidermy of the bird echoed in the glass-struck brown bird of Only Skin
+
+## Only Skin
+
+Sawdust & Diamons was functionally complete by November 4th 2004, when she performed it at London's Institute of Contemporary Arts. “Only Skin” emerged as a set of fragments throughout 2005 and assembled in complete form by July 2005. (shoutout Alex Tsang)
+
+- "You call upon the dusk of the / Musk of a squid: / Shot full of ink, until you sink into your crib"
+	- a squidself, ink produced by the body and written on the world
+
+#### Back to Only Skin
+
+And there was a booming above you ("And then went down to the ship, Set keel to breakers, forth on the godly sea").
+
+Beached whales, sea-dwelling creatures washed up in the tides on that shore atween land and sea, slowly collapsing under their own weight. 
+
+The planes naked and blind like mole rats tunneling through the earth, the sky not something high and transcendent but something cthonic and low
+
+Shelled snails, fleshy bodies lacking hard protective cover, coming under dropped munitions.
+
+As a peasant gal was once concealed under Vincent's tall grass, so the firebreather lies beneath the clover, in cold clay forever.
+
+Sex:
+And I watched how the water was kneading so neatly
+Gone treacly
+Nearly slowed to a stop in this heat;
+In a frenzy coiling flush along the mussels/muscles beneath
+Press on me
+We are restless things
+
+a toothless hound-dog choking on a feather.
+
+
+While the river was twisting and braiding, the bait bobbed
+and the string sobbed,
+as it cut through the hustling breeze.
+
+https://allthebirds.tumblr.com/post/4515331470/thats-an-awfully-real-gun-only-skin-and-the
+
+---
+
+Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the dusty woods, wood smoke cabin, too much whiskey, hurt her voice, she was forced to take 2 moths off
+
+[^1]: "Sawdust & Diamonds"
+[^2]: Nabokov's "I’m reasonably sure that we survive"
+[^3]: Nick Sturm
+[^4]: _On the Mesa: An Anthology of Bolinas Writing_ introduction
+[^5]: Tom Clark, 1970 letter to Clark Coolidge
+[^6]: Kevin Opstedal
+[^7]: Kevin Opstedal
+[^8]: Philo T. Farnsworth III, son of the American inventor Farnsworth II, built the town's first dome on the Mesa.
+[^9]: In “Palimpsest and Pentimenti,” Newsom close-reader Michael Hicks—alluding to the tabula rasa and historical sedimentation themes of Divers, wrote: “Back in 2015, I was willing to bet that Joanna Newsom has at least been tempted to write a song with the word ‘palimpsest’ in it. The bet still stands!”
+[^10]: Also from "Only Skin": “Life is thundering blissful towards death / In a stampede / Of his fumbling green gentleness”
+[^11]: From “Baby’s Breath”: “There grows a weed looks like a flower / Looks like baby's breath on a mirror”—“The sacrifice was made / It was not an easy undertaking / The root’s grip sucked like a living grave”
+
+[^1]:   Currituck Co.’s Kevin Barker
+[^12]: David Meir Grossman, Tablet Mag 2022
+[^13]: Wormhole to GoFP

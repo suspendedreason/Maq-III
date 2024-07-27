@@ -2,9 +2,28 @@
 tags:
   - joanna-newsom
 ---
-
-
 > When making this record, I had the feeling of being a little kid coming home from church. I was in my tight, scratchy sailor dress and my tight, scratchy patent-leather shoes. It was the feeling of tearing it all off and running around outside in my underwear.
 
+So did Newsom testify, as the album in question had concluded with empty closets, unburdened hooks, and vacant drawers. So did the papers uncover: «Silly vicarious feelings, mostly... *Have One On Me*, was (and this is no secret, though reviewers seem hesitant to state it outright) a breakup album concerning the thoughtful, enigmatic songwriter Bill Callahan. Callahan, in turn, had turned around and written a breakup album about Newsom—*Sometimes I Wish We Were An Eagle*. That two of our most talented songwriters have offered accounts of the psychology of romantic collapse, and the albums sketch the same events from distinct points of view, is a gift to listeners.»
 
-Practiced together with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the dusty woods, wood smoke cabin, too much whiskey, hurt her voice, she was forced to take 2 moths off
+There had been a shared life. It had been destroyed, and by fire. Dresses, as well as songs, persisted. And "gilded buttons": they had indeed adorned cartouche and tweed; so closets (which listeners thought Callahan's) would yield coats of bouclé, jacquard and cashmere. A paisley shirt was found in photographs, the couple on a velvet couch, a green-glass Becks in Newsom's hands. A print of Jo's high-heeled tootsies pressed on silent organ pedals, "X-Ray Waiting" stickered pinkly to its side. (A photograph! It is like a photograph of Penelope at her string-ed loom, warp-woof-wimble weaving time.)
+
+So did Callahan complain of "too many birds," of too many words on a branching line. _Eagle_ imagined the thrill of flight but also its homelessness, its lack of "place to land." This on the tail of their "Only Skin" harmonies: "Last week, our picture window / Produced a half-word / Heavy and hollow / Hit by a brown bird." The waxwing presumed dead, it was taken by Newsom—we must posit the bird once-living and real—to some higher place, where no carrion bird could toy with it, pick at it, like a gossip rag a relationship. Here, elevated, it suddenly took flight—resurrected—but still in peril, as "Dogs still run roughly around." This, written at the midway point of the romance: was Bill, all along, Monkey, and Joanna Bear? Was it somehow disrespectful seeking correspondence to concretes? Were the verses in reference to some other lover? There was no question that Newsom was the brown bird, or half of it: "You stopped by; I was all alive / In my doorway, we shucked and jived / And when you wept, I was gone; / See, I got gone when I got wise / But I can’t with certainty" (here inverting _Pale Fire_[^2]) "say we survived." And in _Eagle_, Callahan repeats the image: "And when the wind just dies / And the dove won't rise / From your window sill." Perhaps it was Jerry Jeff Walker's influence alone, on "Little Bird"—just a bit of synchronicity. But then there was the choice of dove, a bird "made with love: made with glue, and a glove, and some pliers."[^1]
+
+![[TooManyBirds.jpeg]]
+
+In "HOOM" she's extend the Dancing Bear metaphor with Lola Montez, ta da, doing her famous dance for you. Here to "Lighten up your pockets"—coins, like bear, but also calling back to the pregnant pockets of Only Skin.
+
+Instrumentation: Hammond and pump organs, harpsichords and accordions, Bulgarian tamburas, Balkan kavals, bass clarinets, banjos and mandolins, the medieval vielle and rebec, koras and recorders, gamba, a tarhu (a 1980s invention of Australian craftsman Peter Biffin), a Mediterranean lyra, 
+### HOOM
+
+"The general form for that song is supposed to be located at one moment in time inside the mind of [Lola Montez], which is alternating between a fever and a breaking of the fever... so someone who is kind of ill, and narrating in that way, alternating between lucidity and then a more kind of scattered, hallucinatory narration."
+
+## Baby Birch
+
+“Told her wherever you go little runaway bunny I will find you” (Baby Birch)
+
+> The plot of [The Runaway Rabbit] deals with a small rabbit, who wants to run away. His mother, however, tells him that "if you run away, I will run after you."
+
+"I saw a rabbit as slick as a knife and as pale as a candlestick /
+And I had thought it'd be harder to do but I caught her and skinned her quick"
