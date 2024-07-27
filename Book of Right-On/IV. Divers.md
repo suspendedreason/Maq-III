@@ -10,6 +10,8 @@ _En promenade_ across West Village tobacco fields. A brief crack of light betwee
 
 She'd sung of divers before, but always glancingly: "I dreamed you were skipping little stones across the surface of the water  / Frowning at the angle where they were lost, and slipped under forever / In a mud-cloud, mica-spangled, like the sky'd been breathing on a mirror"
 
+Carl Wilson: "They plunge into the sea, plummet out of airplanes, dig into the dirt (or the archives), fall in and out of love, slip from the womb, belly-flop on battlefields, swoop down as myriad species of birds... and rise again as quantum particles flitting through dimensions—all of them, all of us, helplessly tumbling in the backdraft of ungovernable time, in who-can-say-which direction, leaving who-can-say-what trails?"
+
 Her personal "aesthetic," her "vibe" had always been medieval, mythological, connected to nature & pastoral without the idealization of nostalgia—but now it felt modern too, myth bridging scientifiction. (As if she were a time traveler, or outside of time; as if she were a Swintonian vamp-thru-the0ages, leveling up, bridging time through perdurance.)
 
 On the pavement-covered scrapyards she'd become “a mistress of structure and time" (Nico Muhly)
@@ -17,6 +19,8 @@ On the pavement-covered scrapyards she'd become “a mistress of structure and t
 the album art a photograph of of sky-dyes suspended in an aquarium tank[^5 ] (The artist encountered flaneuring round New Yark), blue green orange yellow scarlet billows spreading
 
 There are cycles to this thing. A mighty sun; a rosy-fingered moon; a golden-sandalled dawn. “A cave, a grave, a day: arise, ascend.” Brother Lazarus entombed is raised; the mother is the daughter of the mother. "The first aorist of the verb *to raise*"—or was it _springtime_? How did we get here? Milk-Eyed Mender Newsom's short-story Dubliners; Ys a 5-chaptered Portrait; Have One an 18-chapter trilogy; Divers a ring composition a la Wake.
+
+As an infant, she had a dream—perhaps her earliest memory; the record does not reflect—in which she looked up a staircase and saw eternity. "I think every song I write is an attempt to bring back this moment," she'd reflect. "Pulling the perspective out to the cosmic scale—to the vanishing point," a scale at which human intuition fails, a cold and impersonal scale, "eternity," about which we are not prepared to reason. Do we find liberation or doom there, where the light won't bend, nor end, or is warped at the event horizon of a spacetime vortex? "Rivers of dazzling contrapuntal harp runs...," folk polyphony, secular prayer to "the nullifying, defeating, negating, repeating / joy of life."[^17] 
 
 She'd come to write music as if from a bomb shelter in some post-apocalyptic future, a scratchy radio and canned vegetables, pepper staples. (“And no one’s listening anyhow”—that in regards to expressed shame, remorse over “half the things I say,” but it “don’t make no difference, now”—the imagined situation, a self-isolation with no eventual presentation, allowing her to speak openly.)
 
@@ -30,6 +34,51 @@ Producer Noah Georgeson: "Nothing was to a click or a grid, and the edits were n
 
 Like Whitman: “I find I incorporate gneiss, coal, long-threaded moss, fruits, grains, esculent roots,/ And am stucco’d with quadrupeds and birds all over,/ And have distanced what is behind me for good reasons,/ But call any thing back again when I desire it.” Diverse as in "diverse"; as in French *divers*, as in various and sundry.
 
+*
+
+
+Back came Mary Oliver, with that oscillation between rapture at nature, and thoughts of mortality. Had she ever gone away? "The ripe, floating caps / of the fly amanita / glow in the pinewoods. / I don't even think of the eventual corruption of my body." That's amanita muscaria, famously hallucinatory, beloved of the Vikings, perhaps even taken by Christ.
+
+[Include Inherent Vice narration stitched in]
+
+[Read Sound & Fury before you wrap the book]
+
+https://web.archive.org/web/20110615123238/http://entertainment.timesonline.co.uk/tol/arts_and_entertainment/music/article7032768.ece
+
+*
+
+### Production
+
+A break from touring—all her clothing "smelled like bus"—coinciding with children.
+
+A large diverse group of musicians & arrangers was brought in, a new mixture for each track. "I wanted each song to inhabit its own specific world. I wanted the air to smell different. I wanted the quality of the light to be different. I wanted the ground to feel different underfoot."
+
+She was strongly opinionated about the drum and guitar sounds, the piano pedal and sustain, the punch and "corona" of the harp
+
+Eighteen months of overdubbling. Six months mixing. Eleven times mastered and remastered. Birdsong mixes with Newsom's vocals, layered and multiplied chorally. Newsom, for the first time, is absent from her album art. 
+
+Newsom had no way of listening to digital music in her home.
+
+Marxophone, Neupert clavichord, Fender Rhodes, Baldwin Discoverer portable organm, Estey Field Organ, Minimoog synth, Roland Juno-106 analog
+
+"[Albini] records things the way I would like to remember them, with this warm nostalgia suffused throughout."
+
+*
+
+#### Cover
+
+The landscape is built out of small plastic flowers, collected over the course of two years and built into a composite scene over two weeks. Keevers on the origins of his project: "I had seen a nature special which talked about how flowering plants originated in China and did not migrate easily to the other continents because, at the time, some millions of years ago, the continents were splitting apart. A botanist had stopped his car along a country road in China and pointed out about 150 species of flowering plants that only found their way to England and America through trade with China in the nineteenth century. I found the idea very poetic and inspiring. I think of the Wildflower series as that point in time, millions of years ago."[^18]
+
+*
+
+# Tracks
+
+## Divers
+
+an infinite regress: a mise en abîme, into the abyss... an infinite recursion, a la Las Meninas, or van Eyck's Arnolfini, or a fractal, or the Hagia Sophia inside the Hagia Sophia
+
+An endless knot, an Escher painting, a lemniscate, an ouroboros.
+
 ### Anecdotes
 
 "But what is this sample proving? / Anecdotes cannot say what time may do"—that line delivered so that the final notes rise, rather than fall, the way the previous verse fell, so that we anticipate improperly. We listeners have sampled the song from a single verse and projected forward, but there is no perfect prediction; no induction nor deduction, only abduction.
@@ -37,12 +86,15 @@ Like Whitman: “I find I incorporate gneiss, coal, long-threaded moss, fruits, 
 "Anecdotes can't tell..."; the bleed between divination and magic, prophecy and spell-casting, in that one word told; Cassandra an approached asymptote, her mute lack of consequence a horrible fantasy, an impossible freedom from the anxiety of influence. "If a tree falls in a forest..." (the forest hears). _She watched the water ripple ripple ripple ripple light._ Some ripples, amplified by resonance, echo, can last a thousand years without absorption in the mainstream, the maelstrom, still reverberating; sound waves causing shifts in bodies of water.
 ### Pin-Light Bent
 
+My life came and went / Short flight, free descent
+
 In our lives is a common sense
 That relies on the common fence
 That divides, and attends
 But provides scant defense
 From the Great Light that shines through a pin-hole
-When the pin-light calls itself Selfhood
+(cf Melville, polytheism, White Whale)
+
 ### Divers
 
 June 25, 2012 at San Fran’s Warfield—how easily I might have been there in the flesh!—and Joanna takes to the stage with Phil Glass, playing together to save the old Henry Miller Library, where I’d see Owen Pallett just nine months later. Phil playing _Glassworks_ on piano (how it sounds like rushing water; how loops in its glinting polyrhythmic time, ode to the Glass Age). They do Glass and Suso’s “Orchard” together, and “France”—before rotating individual, Joanna on “Sawdust” and “Sadie” before debuting a new song from _Divers_—erroneously called, in press coverage and leaks, “The Diver’s Wife,” to the consternation of Joanna (“it shifts the meaning entirely”). 
@@ -74,19 +126,83 @@ Humpty Dumpty's eggshells scatter; break a work into parts and reassemble them, 
 
 ### The Things You Say
 
-Lucia: Some lines aimed at Joyce: “What happened to the man you were, / when you loved somebody before her?”
+Lucia in : Some lines aimed at Joyce: “What happened to the man you were, / when you loved somebody before her?”
+
+Michael Hicks:
+> My mind goes in a few directions as to why this little bar trick would console. First, the sheer topsy-turviness of it all reminds me of reversal. Streams flowing backwards and all that. Second, I’m drawn to the physics of the match, the heating of air like that in hot air balloons. The last direction, though, is to reflect on what draws the wine in. While already an old idea, vacuum technology developed during the age of industrialization, particularly in conjunction with steam engines to keep miners from drowning. Thomas Edison’s incandescent light bulb also relied on vacuum technology to protect its fragile filament. Others then began to explore how vacuum tubes could amplify sound. In a work so immersed in water, light, and sound waves as Divers, the vacuum clearly plays its part. And we shouldn’t forget another critical wave connected to vacuums: gravity.
+
+## Leaving the City
+
+Re: "splintered light" Michael Hicks directs us to which brings us to Melville's polytheism (Book of Waters):
+> Whatever world of meanings and significances we apprehend around us is therefore already in part a product of prior poetic responses to what is divinely given from beyond ourselves a 'refracted light' which has been splintered from its pure white into a glorious array of colours only by being passed first through the prism of our humanity. We experience the world in accordance with the capacities invested in our nature, and far from being essentially passive and receptive, those capacities turn out to involve us necessarily in acts of construction, interpretation and 'sense making' from the very first. (Trevor Hart, "Theology and the Future of Creativity")
 
 
 ### Same Old Man
 
 “Same ole man, sittin at the mill; mill turns round of its own free will. Yes I’m certainly glad to be home; New York City will keep turnin on its own.” The mill in question built in 1746 off the coast of Nantucket in the Dutch Style, one Nathaniel Wilbur—sailor, off-islander—claiming to have visited Holland and gained a knowledge of the methods by which they employed wind power for grinding grain. “Like fools” did locals contract and pool funds, our Wilbur disappearing upon touching mainland (death perhaps faked). Was the Mill built from oak beams washed ashore from wrecked vessels? Or with timber grown across Dead Horse Valley? The record is unclear. Either way, Eliakim Swain appears to be our same ole miller, keeping at his post for decades until (deceased) the mill was sold to one Jared Gardner as firewood, such bad shape was it in, but Gardner (a carpenter by actual trade) restored it to working condition before its sale again in the post-bellum to Azorean miller John Francis Sylvia. 
 
+The millwheel cyclically turns, but in its repetitions, a product accumulates: flour, lumber, energy. The wagon wheel, in its circling, advances the wagon linearly across ground. The spinning wheel makes thread and yarn. And so forth.
+
 "creek is lying flat & still" / in "winter round the ruined mill" / "it is water though it's frozen" ("On A Good Day")
 
+So she puts out clothes to dry in the downpour. _Wring out the cloths! Wring in the dew! Godavari, vert the showers! And grant thaya grace! Aman._ (Joyce, FW)
+
+from "On A Good Day":
+> Our nature does not change by will
+In the winter, 'round the ruined mill
+The creek is lying, flat and still
+It is water, though it's frozen
 
 
+The mill converts circular, cyclical motion into vertical motion of the saw, as it cuts through timber, which is converted into planks and sawdust.
+## Waltz of the 
 
+1849: A company of men, headed by Captain A. A. Townsend and a Reverend Pope, crosses the great plains and then the Sierras. They call themselves the Rough & Ready Company, in honor of their captain's service fighting Injuns under Zachary Taylor ("Ole Rough'n'Ready").
 
+Like many caravans that head west in search of fortune, theirs is a company half in the military, half in the business sense of operation. To claim a digging on a map, in a Sacramento office, was not equivalent to claiming it in the territory. Thousands of Nisenan Indians still lived in the nearby valleys of Nevada County; they could be held off only at the end of a musket. 
+
+The early mills and waterwheels, preceeding the towns of Nevada and Grass Valley proper, were sites of disputations with the local Amerindians. Holt's water mill, in May of 1850, was raided, Holt Sr. killed and Jr. escaping, severely injured, to the musket-armed camp of a Judge Walsh.[^11] A company of U.S. soldiers, and several hundred Deer Creek miners, soon arrived to defend the camp, and had soon "killed and run off all the Indians." [Look into: Are they Nisenan indians run off?]
+
+The companies of men that came west were emissaries of the future. They carried the future's armaments and custom's, and spoke the future's language. Like Columbus's "amphibious assault on the Arawaks,"[^20] they were here to obliterate the past, to wipe out the historical people's who lived there.
+
+*
+
+[In 19XX, Old Man Bill Burroughs became obsessed with lemurs...]
+
+*
+
+"They have raged drunk over their old grandmothers. They have stumbled on the ghosts of the children. After that, all their nerves click like frozen leaves." (Mary Oliver)
+
+Reciprocity of perspectives: To walk through a museum, noticing one's relation as viewing subject to viewed object (history), and establishing an analogous perspective on oneself as object, viewed by some future subject. To see one's own time as historical, instead of "modern"; to see one's own living buildings as proto-ruins; to see oneself, and one's loved ones, as already dead. _This too shall pass._
+
+The waltz—a circular dance form. Its requisite bodily contact ("her arms half round the loins of a huge hussar-looking gentleman I never set eyes on before") horrified Lord Byron, father of Ada Lovelace, the woman behind the man, Charles Babbage—parents of computation. Can we imagine them as they imagined themselves—as modern? Does Byron's response evoke a contemporary recognition, the waltz analogous to the 21st century's grind and twerk? 
+
+Today, the waltz's "teutonic orderliness leaves us feeling automatic and mechanical" (Hicks). Then—perhaps—it was intoxicating, drunken.
+
+Half a league, half a league onward... into the valley of Death, the jaws of Hell (from such great heights). "Someone had blundered. / Theirs not to make reply, / Theirs not to reason why, / Theirs but to do and die." (The horror of a conscious billiard ball.) Homeric, thus, we ask: When can their glory fade? Honour, remember—already they are forgot.
+
+*
+
+Railroad: a way to travel through space. Photography, cinema, recording technology: a way of traveling through time. Of course, each is bound up in the other, hence timetables and timezones, hence the cultural transportation of imported wax.
+
+The waltz a kind of clockwork in 3/4. (The clock of the clocktower, synchronizing us all to its ticking.) Hicks:
+> Rather than wait for Congress, the railroad companies decreed 4 national time zones in 1883, causing some to decry it as an “attempt to change the immutable laws of God Almighty.” Two decades later, the schoolteacher who first proposed the idea was killed by a train. Fate? The hand of God?
+
+simulacreage portmanteau: a sory of illusory space
+
+American 101st Airborne
+
+## A Pin-Light Bent
+
+> Although Artistotle was the first to talk about inverted images through pinholes, back in 400bc, the idea of the Camera Obscura as an invention, an object, was first mentioned in the ‘Book of Optics’, written by the Persian scientist Ibn al-Haytham in the 9thCentury. His invention was simple. It was a tiny hole that led into a dark room, where by he lit candles outside, documenting the light that passed through the pin hole. This experiment has alone powered centuries of scientific thought. The pinhole process became a standard method for generations of physicists after Haytham. Isaac Newton, for example, used it to conduct his famous prism experiment in which he analysed white light into basic colours.[^19]
+
+(From the pinhole came the pinhole camera, an early form of photography—a means of fixing a moment in time for posterity.)
+
+## Time as a Symptom
+
+Joyce: “Joy! Again, around–a pause, a sound–a song: a way a lone a last a loved a long“.
+
+(The last seconds of the song played backwards: "Somewhere far away / Making friends"
 
 
 # Sapokanikan
@@ -95,7 +211,9 @@ https://ictnews.org/archive/scalping-in-america
 
 "An indelibly American song"[^3]; a "ragtimey encomium to the forces of remembrance, forgetting, accretion, concealment, amendment, erasure, distortion, canonization, obsolescence and immortality,"[^1] a flâneuse round the park, pathway tracings, new steps compacting dirt and dust a'layering, on the pavement's blank canvas, boundless and bare (wintry frozen, life's Gray December) beckoning the hand, the crayon-scribble, sleigh-ruts in the snow-covered Wisconsin Ice Sheet, which reveals millennia-young mammoth-flesh, consumed at Natural History banquet—the ice revealed not as tabula rasa but as palimpsest, erasure an approached and impossible asymptote.[^2]
 
-In Paul's video she sits on a bench in front of Alexander Lyman Holley's bronze bust atop Indiana limestone—Holley a 19th C engineer who adapted the Bessemer steel-making process to America, allowing the New World to participate in the mass production of steel, bringing it fully into the industrial age.[^10] Stands (fur-collared caped & upright) at Jefferson Market Garden plus Courthouse with its clocktower and fire lookout platform, then past historied Reggio[^13], teased in an upper-hand corner of the screen before cutting to the IFC marquis and Cafe Wha?, "Greenwich's Swingest Coffee House," where Dylan once played with Fred Neil and Karen Dalton (the venue, in recall, a "subterranean cavern, liquorless, ill lit, low ceiling"), the venue opened by actor and WW2 vet Manny Roth[^14]—swerves down Minetta Lane and past the bend of Minetta Street along where the brook once ran and the city's oldest manholes rest. Now strolls through Papaya Dog at the base of the Arts & Crafts Varitype lofts on 6th and Cornelia, Eberling's flatiron-style tower from 1907—the space once occupied by Le Petit Dejeuner, or "Little Lunch"—where painter John French Sloan once rented studio space, surfaced in Sloan's dusky _The City from Greenwich Village_ 1922. (Newsom's rapid in-and-out recalling Anderson's video for Radiohead's "Daydreaming," Yorke continually passing through a series of doors and passageways, never quite arriving until the snow-blanketed mountainside of the song's final seconds.[^12]) Now skipping sunlit down positively 4th Street; now (night fallen) backing toward an ambulance, sirens lit and flashing, bouncing and reflecting off storefront windows and aluminum car bodies, as the song reaches its highest pitch on Jones and 4th Street, the exact spot where the album cover for _Freewheelin' Bob Dylan_, arm'n'arm with now-forgotten Suze Rotolo, was shot. Striding towards the Christopher Park subway entrance, Stonewall Inn and the historic Village Cigars[^11] just across the street, and descending down its steps into the underworld below. 
+In Paul's video she sits on a bench in front of Alexander Lyman Holley's bronze bust atop Indiana limestone—Holley a 19th C engineer who adapted the Bessemer steel-making process to America, allowing the New World to participate in the mass production of steel, bringing it fully into the industrial age.[^10] Stands (fur-collared caped & upright) at Jefferson Market Garden plus Courthouse with its clocktower and fire lookout platform, then past historied Reggio[^13], teased in an upper-hand corner of the screen before cutting to the IFC marquis and Cafe Wha?, "Greenwich's Swingest Coffee House," where Dylan once played with Fred Neil and Karen Dalton (the venue, in recall, a "subterranean cavern, liquorless, ill lit, low ceiling"), the venue opened by actor and WW2 vet Manny Roth[^14]—swerves down Minetta Lane and past the bend of Minetta Street along where the brook once ran and the city's oldest manholes rest. Now strolls through Papaya Dog at the base of the Arts & Crafts Varitype lofts on 6th and Cornelia, Eberling's flatiron-style tower from 1907—the space once occupied by Le Petit Dejeuner, or "Little Lunch," ie breakfast—where painter John French Sloan once rented studio space, surfaced in Sloan's dusky _The City from Greenwich Village_ 1922 featuring the old El train, steel collonades torn down. (Newsom's rapid in-and-out recalling Anderson's video for Radiohead's "Daydreaming," Yorke continually passing through a series of doors and passageways, never quite arriving until the snow-blanketed mountainside of the song's final seconds.[^12]) Now skipping sunlit down positively 4th Street; now (night fallen) backing toward an ambulance, sirens lit and flashing, bouncing and reflecting off storefront windows and aluminum car bodies, as the song reaches its highest pitch on Jones and 4th Street, the exact spot where the album cover for _Freewheelin' Bob Dylan_, arm'n'arm with now-forgotten Suze Rotolo, was shot. Striding towards the Christopher Park subway entrance, Stonewall Inn and the historic Village Cigars[^11] just across the street, and descending down its steps into the underworld below.
+
+Snowfall'n, the snomelt reflex & glints the sunlite. She and Paul were fresh off Kim Keevers' laboratory, near Tompkins, where they'd shot "Divers." This was a two-for-one: one indoors, an artificial world of natural simulacra; another outdoors, an artificial world of urbanity.
 
 
 - Time sanding—not just down, with grit—but covering up with shifting desert dunes
@@ -155,7 +273,7 @@ In Paul's video she sits on a bench in front of Alexander Lyman Holley's bronze 
 		- "Leave your stepping stones behind you... Forget the debt/death you've left / They will not follow you... strike another match. Yeah, go start new, go start new"
 		- The saints marching through the Book of Revelation, under solar and lunar eclipses, a trumpet announcing the final judgment as the saints cross through the pearly gates.
 		- But Baez had "devoured" previous lovers and mentors, stolen their stuff, stolen their art without credit. Trace back the chain long enough and every devoured is unveiled as devourer...
-		- Dylan was pulled into the "ever-expanding maelstrom"[^15] of his own success, a kind of "madness" in which Baez, too, was "swept".[^16] She would sing about their collapse, their descent into the void, on "Diamonds & Rust"—"Heading [[Book of Cycles/Oscillation/1. Intro|straight for a fall...]]" Bob was "temporarily lost at sea"; Joan was "the girl on the half-shell"; now, "We both know what memories can bring / They bring diamonds and rust." 
+		- Dylan was pulled into the "ever-expanding maelstrom"[^15] of his own success, a kind of "madness" in which Baez, too, was "swept".[^16] She would sing about their collapse, their descent into the void, on "Diamonds & Rust"—"Heading [[Book of Cycles/Cycling in a Tiered World|straight for a fall...]]" Bob was "temporarily lost at sea"; Joan was "the girl on the half-shell"; now, "We both know what memories can bring / They bring diamonds and rust." 
 			- In her '87 memoir, a section entitled "Wind of the Old Days," she recalled a morning when, "in spite of a darkening sky, [she] took the wash out to hang with bright-colored clothespins on the circular clothesline," when uncut gems tumbled out of the laundry ("We both know what memories can bring"). They had lived out a myth together in the village, she his "sister mystic and fellow outlaw," walking windy streets, shoulders hunched, him sharing half-finished thoughts, "lunatic psychedelia." She dressed him in finery, in cufflinks with "lumpy, opaque, violet rocks," and a white shirt and black blazer. "From that day forward, it was as though we moved slowly out of the eye of the hurricane into the turbulence, the wind knocking his hand away from mine at the first step." There was a planned child; they named her Shannon; but she never into being. He reaches out to her, in a maelstrom crowd, "swallowed up by tweed jackets and raincoats," but she didn't take it, decided to wait for the coming calm. It never came.
 	- now eclipsed by her former lover
 	- See the cover of _Freewheelin'_, Dylan with Suze Rotolo down Jones Street, just fifty feet from positively West 4th in the West Village, a Volkswagon van in the backdrop. "He wore a very thin jacket," remembered Rotolo, "because image was all." Rotolo's strong influence on Dylan only recently acknowledged (an introduction to Rimbaud, to Brecht)
@@ -165,18 +283,19 @@ In Paul's video she sits on a bench in front of Alexander Lyman Holley's bronze 
 - printed headlines of Gutenberg's galaxy
 - "when I’m improvising music with someone and sitting and listening really carefully and playing off what they’re doing and they’re playing off what I’m doing; it starts feeling like an organism in some way." (wormhole to fit)
 - Roger Babson: Predicted Great Depression with physics equations. Fought gravity. Grandson drowned, Stephen Hawking submitted to the essay contest, in New Statesman she wanted to ban Stephen Hawking for life (did she know about Epstein?). “Gradually, I found that ‘old man Gravity’ is not only directly responsible for millions of deaths each year but also for millions of accidents. Broken hips and other broken bones, as well as numerous circulatory, intestinal, and other internal troubles, are directly due to the people's inability to counteract gravity at a critical moment.”
-
+- Lucia: for a black swan best flush featherquill down lettrines
+- The songs not so much performed as drawn like nets dredging sea— heavy with kelp and flotsam and minnows that flashed before darting again to the deep. The troughs of the waves paw like dogs. Which traces back to creekside sitting and all the lines, the borders fading in her little kingdom, beatific, like a vision of the Tree With Lights In It—come undone, skinless, unbuffered and at the mercy of environ. A wild spot, a circle of stones: three days fasting, lonely nights, doing nought but watch the rivers. “I was a completely different person before I went to the river, and a completely different person after… None of the calluses or borders or walls we put up to protect ourselves from going absolutely insane while experiencing life—none of those stood anymore. They had been worn completely away. I was infantile and dysfunctional, a weepy, drunken mess.” Those who've returned have not returned, for the woman who steps back across the threshold is not the woman who crossed it.
+- On Joyce connections:
+	- Close friend Pecknold had taken a sabbatical from Fleet Foxes to study Joyce under Kitchner, and Josephine Foster (who Newsom described as recording "the most incredible, knowing, brilliant songwriting, and always backed by interesting instrumentation and fueled by a true, genuine spirit: uncompromising and not influenced by trends or whatever" for *Stopsmiling Mag*) included an arrangement of Joyce poem "My Dove, My Darling" on 2016's _No More Lamps In The Morning_..  
+		- (This in a steady stream of influences on popular song: Car Seat Head Rest's "The Drum," Tangerine Dream's _Finnegans Wake_, Japandroids _Near to the Wild Heart_, Crystal Castles' "Air War," Wilco's proto-Yankee Hotel Foxtrot _Here Comes Everybody_. John Lennon, patron saint of pop music, half a century prior, called his discovery of Joyce "like finding Daddy.") 
+		- And John Cage was a fan, with '85's _ASLSP_ and “Nowth upon Nacht“
+- Wake: the traces and ripples of a passing object. Wake: a funereal vigil. Wake: the entrance of consciousness, a new beginning. A watchful consciousness in circular motion: springing forward, falling back. A shockwave behind motion that inhibits passage. A clearing cut through obstacle, by motion, that enables passage.
+- [Emma Nevada](https://noehill.com/nevada_county_california/cal0628.asp) 
 ### The Things I Say
 
 Lucia Joyce in Paris, France (as opposed to Paris, Texas...). Lucia, like Newsom, maybe have lost a child; in neither case do we know; all we have are hints. (All we ever have are hints, but some are more conclusive.)
 
-### Same Old Man
-
-Our nature does not change by will
-In the winter, 'round the ruined mill
-The creek is lying, flat and still
-It is water, though it's frozen
-
+Mastering the art of loss: first place, and person, then passion and pride.
 ### Make Hay
 
 The rarest of all birds, read the press release: a timepiece, the missing minutes of recorded sessions, gifted to divers and delvers to divine.
@@ -199,3 +318,7 @@ The rarest of all birds, read the press release: a timepiece, the missing minute
 [^14]: Activistic scene leaders The Fugs, famed for "CIA Man" (Who can plan a riot in Vietnam? / Who can have the troops restore the calm? / Who can squash republics like bananas? Simply if they do not like their social manners? / CIA Man) called "the most vulgar thing the human mind could possibly conceive" in an FBI file on The Doors, played Cafe Wha? in 1966, two years before Manny sold it off. Tuli Kupferberg, who started the band, plunged from Manhattan Bridge in 1944 and survived, appearing in Ginsberg's _Howl_ as having "walked away unknown and forgotten into the ghostly daze of Chinatown soup alleyways and firetrucks".
 [^15]: Tom Taylor, *Far Out Mag*. Wormhole from "maelstrom" to "whirlpools" sections
 [^16]: Dylan in interview, 2000s
+[^17]: All graf quotes from Carl Wilson
+[^18]: The 405 interview, 2015.
+[^19]: Open Eye Gallery, Liverpool. "History of Pinhole."
+[^20]: Michael Hicks

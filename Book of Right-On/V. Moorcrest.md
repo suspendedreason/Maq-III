@@ -18,7 +18,20 @@ The structures she left behind, upon spirit’s ascent?[^9] “Leaded stained-gl
 
 Now Joanna sits under the eaves where veggie ‘phists compared a day’s keynotes—Methods for Discerning Human Aura, and After-Death Experiences of Soldiers Killed in Battle. She’s just a California girl—raised in gold-rush country NorCal[^11] sure but planted now in Sur—but her penchant for layers (does Paul’s sirened short film attest) is decidedly Eastern in orient. Raise a Peach Melba and clink your grails in toast, King Fisher, “dear Mr. Smith,” for the mill churns eternal return on the waterway, bound to the wheel, round and round, again and again—a sense of cycles from the tomb of the womb to the womb of the tomb, amidst cypress trees and sun-bleached stone and chaliced poppies flamed to red—O Great Mother of Eternal Sleep. A lightning bolt flashes on a stormed horizon as our Pocahontas watches. _O Mother, has he sent this ship for me?_ Two no more: one. And the water rushes down the rapids as Vorspiel sings. _O Mother, why did you not tell me more?_[^10]
 
+# Notes
+
+Theosophy had always been with her in some form or another. She'd grown up in a Waldorf school, founded on the philosophy of Rudolf Steiner and an offshoot of the movement named Anthroposophy. Steiner had spent a decade and a half in or around the Society, invited for his esoteric readings of Goethe, and rising to the head of its German section. This section would eventually schism with the Adyar centered group under Blavatsky.
+
 https://californiafreemason.org/2022/03/20/the-infinite-lodge/
+
+In addition to its Odd Fellow's Lodge, Sons of Temperance group, and Order of Templars, Nevada City had two Masonic Lodges by the mid-1850s; one of them still stands prominent in the town's historic downtown.
+
+Krishnamurti's Journals: "He always had this strange lack of distance between himself and the trees, rivers, mountains."
+> In 1911 the Theosophical Society established the Order of the Star in the East (OSE) to prepare the world for the expected appearance of the World Teacher. Krishnamurti was named as its head, with senior Theosophists assigned various other positions.
+
+> In 1921 Krishnamurti fell in love with Helen Knothe, a 17-year-old American whose family associated with the Theosophists. The experience was tempered by the realisation that his work and expected life-mission precluded what would otherwise be considered normal relationships and by the mid-1920s the two of them had drifted apart.[41]
+
+Consider writing up Krishnamurti as a connection to _Dune_. https://en.wikipedia.org/wiki/Maitreya_(Theosophy)
 
 ---
 

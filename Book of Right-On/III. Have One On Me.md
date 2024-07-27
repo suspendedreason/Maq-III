@@ -15,9 +15,37 @@ So did Callahan complain of "too many birds," of too many words on a branching l
 In "HOOM" she's extend the Dancing Bear metaphor with Lola Montez, ta da, doing her famous dance for you. Here to "Lighten up your pockets"—coins, like bear, but also calling back to the pregnant pockets of Only Skin.
 
 Instrumentation: Hammond and pump organs, harpsichords and accordions, Bulgarian tamburas, Balkan kavals, bass clarinets, banjos and mandolins, the medieval vielle and rebec, koras and recorders, gamba, a tarhu (a 1980s invention of Australian craftsman Peter Biffin), a Mediterranean lyra, 
+
+Where Ys was airy, watery, filled with fire, Newsom described Have One On Me as a grounded record of earth.
+
+## Cover
+
+> She is a lifelong insomniac — she says that she goes to bed “somewhere in the 4 a.m. to 8 a.m. window” — and often spends the wee hours looking for antiques online. Her taste leans toward Victoriana and Deco and taxidermy; she has a particular fondness for the opulent Orientalism of the interiors at Hearst Castle, William Randolph Hearst’s estate in San Simeon, Calif.
+> 
+> For the cover photo of “Have One on Me,” Newsom dragged many of her belongings into her living room — a stuffed peacock,[^4] a leopard-print ottoman, tchotchkes and clothes and rugs and partitions — and arranged them on and around her couch, which sits in front of a wall-hung 18th-century tapestry. It’s a cabinet of curiosities, with Newsom mounted in the middle: stretched out on the sofa wearing a strapless dress and a flapper headband, peering back at the viewer, sphinxlike, with mascara-ringed eyes.
+
+But insomniac isn't quite right—more like a constant postponement of the little death. She slept fine once she got there. It was the acceptance of getting there, putting oneself down, that was the problem.
+## Easy
+
+_Easy, my man & me—could rest & remain here, easily._ That—in part—was what the online antiqueing was about. "I really would have preferred if everything I need to do in this life would just come to my front door." Home a little plot of land in a Garden of Eden, so did she discover the world through books, and (it is as if anathema!) the Net. All the world at an arm's reach, a finger's press—it is as if magic.
+
+But the record will end with her cast out of a paradise that can no longer be hers, is no longer paradise. (Fall as exile, like a selkie from the sea.)
+
 ### HOOM
 
+A draft written in the New York studio during a break from mixing _Ys_. 
+
 "The general form for that song is supposed to be located at one moment in time inside the mind of [Lola Montez], which is alternating between a fever and a breaking of the fever... so someone who is kind of ill, and narrating in that way, alternating between lucidity and then a more kind of scattered, hallucinatory narration."
+
+> moves from dreamy harp arpeggios to Old West saloon-song stylings to jaunty tarantellalike passages and beyond, through 11 minutes of whiplashing tempo and time-signature changes
+
+Montez a lover of Franz Liszt
+
+> She performed her famous “spider dance”— a burlesque in which she shook rubber tarantulas out of her raised skirts — at the Nevada Theater. Today her portrait hangs in the lobby of the National Hotel. The highest point in Nevada County, rearing up on the horizon northeast of the house where Newsom grew up, is named for Montez: Mount Lola.
+
+Montez spent a year in Grass Valley before her departure for Australia. Sargent: "Here she displayed her many excentricities to the amusement of some, and disgust of more of the inhabitants. She lived in a pretty little cottage on Mill Street, surrounded by pet bears, dogs, birds and flowers; and produced, out of the hard mountain soil, a perfect little paradise. Since her departure, the flowers have missed her tener care, and the spot looks dreary 'where once a garden smiled.'"
+
+Golden Girl Lotta was born here in nearby Grass Valley, her father Crabtree a New York bookseller two tardy with behind the Niners, finding gold not in the rivers but in the streams of miners in need of food and board, Lotta its dancing bear. Lola Montez, courtesan and mistress of King Ludwig, forced to flee stateside in the wake of '48's revolution, passed through Grass Valley in Lotta’s youth, providing lessons, a model of European court manners, a telegram from a larger world—before leaving for another gold rush, this time in Victoria, to perform her "erotic" spider dance to public outcry, her career waning and her manager fallen overboard, lost at sea, dying from syphilis in the last days of antebellum and buried at Greenwood Cemetery in Brooklyn. Lotta continued dancing, began plucking the banjo and touring, earning her parents fortune and fame like the Astor of Moorcrest, her mother amassing gold hauled about first in purse then in steamer trunk, until Lotta—now a woman—retired in the wake of an on-stage fall, returning for final encore in the 1915 Panama-Pacific Exposition. (See her vested in black boots with a cigar from her mouth like a young Sally Seton.)
 
 ## Baby Birch
 
@@ -27,3 +55,25 @@ Instrumentation: Hammond and pump organs, harpsichords and accordions, Bulgarian
 
 "I saw a rabbit as slick as a knife and as pale as a candlestick /
 And I had thought it'd be harder to do but I caught her and skinned her quick"
+
+## Kingfisher
+
+In "The Kingfisher," Mary Oliver had written: "I think this is / the prettiest world—so long as you don't mind / a little dying, how could there be a day in your whole life / that doesn't have its splash of happiness?" Well yes and—dying, there's the rub.
+
+The Kingfisher, so Rousseau tells us, does not think of these things: "When the wave snaps shut over his blue head, the water / remains water." This, of course, only & always a possibility in a world of speculation—we have no way of knowing—but neither do we, after all, know what happens after death. Nor whether laws formulated twenty centuries After Prophecy (a primitive time, we'll agree), and on a provincial backwater of the universe, will hold up across the spaceages. So the Heat Death of the Universe, the cold-iron (or really ) conclusion following naturally from premises is itself mere possibility, in a world of speculation, that has correlated with the whims of nature for but geologic instant. But we are getting ahead of ourselves. That is yet to come. The year is 2010. The album is _Have One On Me_. 
+
+## Ribbon Bows
+
+"Ribbon Bows" came to her all at once in the morning, waking and walking downstairs. 
+
+---
+
+## Parts in need of a home
+
+- Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the dusty woods, wood smoke cabin, too much whiskey, hurt her voice, she was forced to take 2 moths off
+- Post-vocal cord nodes, all that came out when she sang was "like the hiss on opening a Coke can"
+
+[^1]: Sawdust & Diamonds
+[^2]: Nabokov's "I’m reasonably sure that we survive"
+[^3]: Sargent
+[^4]: Newsom a collector of taxidermied birds

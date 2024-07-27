@@ -1,0 +1,11 @@
+The Archangel Michael in tempera and precious metal tramples—impales the lower jaw of—the AntiChrist, a demon-chimera of faces and fangs, his arms amphibian, his tail avian, his thighs the heads of horses and his torso a monster’s grimace. 
+
+His orkish form is fetid pink flesh and swampy military green. Snakes coil and knot from his ears. The gremlin squirms and gummily smiles perverse delight in the agony of domination.
+
+Michael stands over the AntiChrist, armor shining like the sun and the moon, his face a stern resolve of hygenic, Apollonian conquest over Dionysian hybridity. His posture is composed of straight lines, in contrast with the bending curve of his prey. The lance which delivers death is the same shaft which holds the cross up to heaven. Modernisme is promised by his mask of disinterest; Enlightenment by his radiant halo. Behind Michael, the sky is aflame with gold-burst and sugar-making petals.
+
+Beside it, in carved walnut, Saint Anthony serves as second altarpiece—object of cathexis, and meditation—a writhing devil at his feet, a writhing liquid grotesque, a contested form, a contrast to the smooth parenthetical curve of Anthony's body. He too is orally impaled.
+
+Past the liquid pillars; past a chest like a castle keep; past a mirror to double the light. Under the arch where warship topcastles fly swallow-tailed pennants. (A mobile tower, a howdah of the sea.) St. John's gospel in gold is an eagle that clutches the serpent—their intertwined forms the support for a lectern, the clutching a metaphor for clergy. Stone walls surround the faux monastic fortress; through the arcades, we wander in a garden—a fountain at its center, an overflowing cup, a spring—its bubbling waters glinting in the light of the sun. (So this is the cloistered promise that opens *To The Wonder*.) 
+
+A pear tree is espaliered against granite. "The unicorn rests in the garden," but enchained, encircled, and bleeding. Scaffold and trellis, pillar and tower, floorboard and wall, wire and pipe, street grids and irrigation canal. Crutches and peglegs, swords and shields. These are the archetypal forms of spatial structure; they rebuff, they support, they channel. They support by rebuffing. They channel by buffering, and buffer with channels.

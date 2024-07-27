@@ -11,17 +11,21 @@ Nevada (Spanish "snow-covered"). Sandy loam atop granite
 
 contrapuntal magic, shimmering percussive
 
-Her father specialized in cancers of the blood; her mother in internal organs.
-
-Her first loves French impressionists: Debussy, Ravel. Around 16, Terry Riley, Phil Glass and his polyrhythms—and hermetic listening sessions with Fleetwood Mac's _Rumours_ (_Tusk_ at 22).
-
-She did Little Theater and went to Shakespeare Camp
+At some point in her life, she tried to write a novel, and still holds out a hope that oneday she might.
 
 Will Oldham playing at Nevada City's Magic Theater was slipped her demos and email address
 
 Moorcrest: Mary/Marie/Married
 
 >  I love William Faulkner, Dolly Parton, fried chicken, Van Dyke Parks, the Grand Canyon, Topanga Canyon, bacon cheeseburgers with horseradish, Georgia O'Keeffe, Grand Ole Opry, Gary Snyder, Gilda Radner, Radio City Music Hall, Big Sur, Ponderosa pines, Southern BBQ, Highway One, Kris Kristofferson, National Arts Club in New York, Ruth Crawford Seeger, Joni Mitchell, Ernest Hemingway, Harriet Tubman, Hearst Castle, Ansel Adams, Kenneth Jay Lane, Yuba River, South Yuba River Citizens League, “Alice Doesn't Live Here Anymore”, “Hired Hand”, “The Jerk”, “The Sting”, “Butch Cassidy and the Sundance Kid”, clambakes, lobster rolls, s'mores, camping in the Sierra Nevadas, land sailing in the Nevada desert, riding horseback in Canyon de Chelly; Walker Percy, Billie Holiday, Drag City, Chez Panisse/Alice Waters/slow food movement, David Crosby, Ralph Lauren,San Francisco Tape Music Center, Albert Brooks, Utah Phillips, Carol Moseley Braun, Bolinas CA, Ashland OR, Lawrence KS, Austin TX, Bainbridge Island WA, Marilyn Monroe, Mills College, Elizabeth Cotton, Carl Sandburg, the Orange Show in Houston, Toni Morrison, Texas Gladden, California College of Ayurvedic Medicine, Louis Comfort Tiffany, Saturday Night Live, Aaron Copland, Barack Obama, Oscar de la Renta, Alan Lomax, Joyce Carol Oates, Fred Neil, Henry Cowell, Barneys New York, Golden Gate Park, Musee Mechanique, Woody Guthrie, Maxfield Parrish, Malibu, Maui, Napa Valley, Terry Riley, drive-in movies, homemade blackberry ice cream from blackberries picked on my property, Lil Wayne, Walt Whitman, Halston, Lavender Ridge Grenache from Lodi CA, Tony Duquette, Julia Morgan, Lotta Crabtree, Empire Mine, North Columbia Schoolhouse, Disneyland, Nevada County Grandmothers for Peace; Roberta Flack, Randy Newman, Mark Helprin, Larry David, Prince; cooking on Thanksgiving; Shel Siverstein, Lee Hazlewood, Lee Radziwill, Jackie Onassis, E.B. White, William Carlos Williams, Jay Z, Ralph Stanley, Allen Ginsberg, Cesar Chavez, Harvey Milk, RFK, Rosa Parks, Arthur Miller, “The Simpsons”, Julia Child, Henry Miller, Arthur Ashe, Anne Bancroft, The Farm Midwifery Center in TN, Martha Graham, Alvin Ailey, Jr., Eleanor Roosevelt, Clark Gable, Harry Nilsson, Woodstock, and some other stuff.
+
+
+In 2006, her influences:
+> West African harp (kora) figures; the composer Ruth Crawford Seeger; Bulgarian Polyphony; Venezuelan harp; Shakespearean and Petrarchan sonnets; Vladimir Nabokov; Ogden Nash; my parents; my brother (an amazing drummer); a good beat for dancing; the mountains outside my window in Nevada City; longing for things; the seaside; dirt; bones clinking together; sleeping all the time; the harp and its endless feast of potential noises and moods; geez, everything good and bad
+
+https://www.youtube.com/watch?v=osSPitXrXzw&list=PLoQaIms-NdJO1Th_nPCQSYJ8bxwez179H
+
+Dusted Mag, late 00s: "My favorite authors are Hemingway, Faulkner, Nabokov, Virginia Woolf and Cormac McCarthy."
 
 ### Qs for Joanna
 

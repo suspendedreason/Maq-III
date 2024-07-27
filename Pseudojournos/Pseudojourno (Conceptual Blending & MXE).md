@@ -1,0 +1,27 @@
+---
+Related entries:
+  - "[[6. Hybrids]]"
+Book candidates:
+  - Gardens
+---
+> A soundworld can be hostile or docile in many ways. The former can mean disquieting, gloomy, violent... The latter can mean cozy, ethe real, seductive... Sometimes the most compelling music is a heteroge neous mixture of the two. A tropical island shoreline past which you glimpse catacombs obscured by vines. A wasteland of scrap metal populated by Robocop-style toxic sludge mutants, in which you eventually discover a monastic order maintaining an irrigation-channeled garden…[^1]
+
+I took MXE for the first time in a long time in the baby-blue kitchen of L & N's apartment. dissolved into imageboard conversations on Hegel and Broth ers K and then went to the Rubin at 7:30 and smoked a spliff by the entrance and went inside and went down to the theatre and went upstairs to get my ticket and went downstairs to find the group. 
+
+We were watching *Fantastic Planet* a beautiful '73 Laloux animated sci-fi with a raga group doing a a live score. had no idea the Rubin was so New Agey; the next night they scheduled an exploration of trance that sounded adjacent to a sober rave, and the curator who introduced the film incited us consider "time: the past, the present... and the future." 
+
+*Fantastic Planet* does interesting conceptual blending, i.e. the cross-domain mapping of complex inputs, such that many facets of the inputs can be com pared metaphorically or contrasted through juxtaposition, such that each facet (and by extension input) is illuminated through its definition in the light of the other. Here our framing structural inputs are "the world of the Fantastic Planet with its humanoid Oms" and our "actual" Earth. But whereas middlebrow art too often shoots for clean sets of one-to-one metaphors, Laloux's correspondences are messy. The viewer's forced to evaluate them on their own terms, rather than through the ideology of the author the way a 1:1 metaphor inevitably pushes a worldview. 
+
+Someone I think it was Phillip Prager? said conceptual blending is what Dada does, stuff like Man Ray's *Gift* and Duchamp's *Fountain*—illuminating the qualities of the iron through those of the nail, or illuminating the "male" through the female-do mestic sensibilities the iron and nails suggest. (Illu minating the qualities of art through non-art, or the architecture and choreographies of the salon through those of a bathroom.) 
+
+Conceptual blending basically seems like a varia tion on the Lakoff/Hofstadter theses about con ceptual metaphors and figurative cognitionthat we understand abstract domains like love and ro mance through more concrete domains like journeys. Like in conceptual blending, conceptual metaphors are "general mappings across conceptu al domains," a "fixed pattern of ontological correspondences... that may or may not be applied to a source domain knowledge structure or a source domain lexical item." Time is a space we move to ward; night is death; "we're driving in the fast lane on the freeway of love." 
+
+Acid is a morning drug. 3-MeO is an afternoon drug. MXE is an evening drug. After the initial hour of confusion and dissolution, when things be gin to come back together and your brain reorga nizes itself is where there is so much opportunity. Anything is is possible. 3-MeO is the same except the half-life is longer, you gotta start earlier or you'll fall asleep at 5am just when the good stuff kicks in. I get the idea watching Fantastic Planet to pull out a PC and start mapmaking again as an art form, or maybe get Linux to run on the OS I've got now. I spent so many years of my life as a young adoles cent just building maps for a silly flash game, N, and its community, Numa. I wonder if they remem ber me. I wonder if anyone from the olden days is still around. You'd assemble the mapsthey were game environments, reallyinto a mappack, a se ries of games or challenges. The best had some kind of narrative or formal or conceptual arc which brought them together, created a proper journey in stead of a set of disparate experiences. 
+
+I think of a passage from Deleuze, in a 1990s letter to Michele Cressole, where he writes:
+
+> But I suppose the main way I coped with it at the time was to see the history of philosophy as a sort a of buggery or (it comes to the same thing) immacu late conception. I saw myself as taking an author from behind and giving him a child that would be his own offspring, yet monstrous. It was really im portant for it to be his own child, because the au thor had to actually say all I had him saying. But the child was bound to be monstrous too, because it resulted from all sorts of shifting, slipping, disloca tions and hidden emissions that really enjoyed. 
+
+Maybe because I've been reading poetry and training my neural nets to be more self-observant, or perhaps because it was a long long time since last dissociating, came away with words I hadn't had before to describe the dissociative headspace, body sensations like neck crack and knuckle pop. There were mild audio distortions, the sounds of music, full coherent melodies being top-down projected onto street noise and radiators. Buzzing, whistling, ringing. Wasps around making me think of the Sartre quote about crabs.
+
+[^1]: Mvuent, Aloysius Place

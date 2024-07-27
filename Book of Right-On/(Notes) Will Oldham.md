@@ -1,0 +1,1 @@
+"to me he is _magic_, through and through; true  kindness and authenticity, and musicality, and joy and dirt"

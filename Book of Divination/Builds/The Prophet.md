@@ -1,0 +1,1 @@
+The Peruvian Current was once named, in the West, the Humboldt current—Alexander having included measurements in _Cosmos_—'he who had much named after him, earned and unearned.' A Spaniard knew of it before him. Both are oppressor-settler to the Indians.
