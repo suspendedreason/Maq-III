@@ -1,3 +1,5 @@
+_Note: Consider restructuring, starting with mood cycles (the most instantly relatable model) and then, via "mood as weather forecasting," move on to objective calibration cycles, and how mood tracks prediction error._
+
 ### On structure
 
 All structure that is concerned with conserving or harnessing energy (work) is infrastructure… Anyone involved in the production of structure, insofar as it is not pathological or “for its own sake”—anyone involved in the contestation of structure, the restructuring and even destructuring of structure—is concerned with managing the world’s energy flows...
