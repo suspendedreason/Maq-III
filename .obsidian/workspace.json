@@ -38,7 +38,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Games/Encyclopedia/capture, audience.md",
+                "file": "Book of Games/8. Pseudojourno III (SoHo).md",
                 "mode": "source",
                 "source": false
               }
@@ -117,7 +117,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "subway",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -134,7 +134,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -154,7 +155,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Games/Encyclopedia/capture, audience.md",
+                "file": "Book of Games/8. Pseudojourno III (SoHo).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -185,6 +186,7 @@
   "active": "1614ee49e3ea47d2",
   "lastOpenFiles": [
     "Book of Cycles/Cycling in a Tiered World.md",
+    "Book of Games/Encyclopedia/capture, audience.md",
     "Introduction/Pottery, Just Pottery.md",
     "Pseudojournos/Pseudojourno (Columbia Years).md",
     "Pseudojournos/Pseudojourno (Eclipse).md",
@@ -209,7 +211,6 @@
     "Book of Right-On/(Notes) The Last Unicorn.md",
     "Book of Gardens/2. Walls.md",
     "Book of Right-On/IV. Divers.md",
-    "Book of Right-On/II. Ys.md",
     "Book of Magic",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
