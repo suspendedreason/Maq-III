@@ -1,0 +1,1 @@
+When you beat someone you school them: you show them a different, better way to play. This also means that, by playing winning strategies, you reduce your own edge, making such games anti-inductive: your victories now undermine your victories tomorrow.

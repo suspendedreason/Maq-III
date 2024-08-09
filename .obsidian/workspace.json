@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Games/10. Book of Games — Encyclopedia.md",
+                "file": "Book of Gardens/Ecosystem Engineering.md",
                 "mode": "source",
                 "source": false
               }
@@ -96,7 +96,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "empowerment",
+                "query": "pleistocene",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -113,7 +113,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -133,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Games/10. Book of Games — Encyclopedia.md",
+                "file": "Book of Gardens/Ecosystem Engineering.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -161,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Games/10. Book of Games — Encyclopedia.md"
+                "file": "Book of Gardens/Ecosystem Engineering.md"
               }
             }
           }
@@ -182,12 +183,21 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "690d079e5862a631",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
-    "Book of Games/Encyclopedia/memetic maximalism.md",
-    "Book of Games/Encyclopedia/anti-inductive.md",
+    "Book of Right-On/II. Ys.md",
+    "Book of Gardens/Ecosystem Engineering.md",
+    "Book of Cycles/Waste.md",
+    "Book of Gardens/2. Walls.md",
+    "Book of Games/Gaming For Artists/Weberian cycles.md",
+    "Book of Games/10. To Make Oneself A Rock.md",
+    "Book of Games/Gaming For Artists/Duveen and Berenson, Salesman & Authenticator.md",
+    "Book of Games/Gaming For Artists",
+    "Book of Games/Encyclopedia/deception, self-.md",
     "Book of Games/10. Book of Games — Encyclopedia.md",
-    "Book of Games/Gamer's Guide for Artists.md",
+    "Book of Games/Encyclopedia/anti-inductive.md",
+    "Book of Games/Encyclopedia/memetic maximalism.md",
+    "Book of Games/Gaming For Artists/Gamer's Guide for Artists.md",
     "Book of Games/Encyclopedia/lifestyle.md",
     "Book of Games/Encyclopedia/capture, system.md",
     "Book of Games/Encyclopedia/games, selection.md",
@@ -195,21 +205,13 @@
     "Book of Games/12. Opticracy.md",
     "Book of Games/Encyclopedia/zero-sum.md",
     "Book of Games/Encyclopedia/PvE and PvP.md",
-    "Book of Games/Encyclopedia/deception, self-.md",
     "Book of Games/Encyclopedia/opticracy.md",
     "Book of Games/Encyclopedia/home court advantage.md",
     "Book of Games/Encyclopedia/communication.md",
     "Book of Games/Encyclopedia/naturalization.md",
     "Book of Games/Encyclopedia/sacrifice.md",
-    "Book of Games/Weberian cycles.md",
     "Book of Games/Encyclopedia/mops, geeks, sociopaths.md",
     "Book of Games/Encyclopedia/PIG optimality.md",
-    "Book of Games/Encyclopedia/justification.md",
-    "Book of Games/Encyclopedia/legibility.md",
-    "Book of Games/Encyclopedia/player, dead.md",
-    "Book of Games/Encyclopedia/player, live.md",
-    "Book of Games/Encyclopedia/lithification.md",
-    "Book of Games/Encyclopedia/legitimacy.md",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
     "Assets/Images",
@@ -220,7 +222,6 @@
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
     "Book of Names",
-    "Force & Communication",
     "Assets/Images/Krotana.jpeg",
     "Pasted image 20240115220027.png",
     "Assets/Images/Labyrinth.png",

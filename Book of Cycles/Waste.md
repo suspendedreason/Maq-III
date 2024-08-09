@@ -22,5 +22,9 @@ Culture from _cuitlatl_, and one organism's trash is another's treasure, as one 
 
 Joyce was torn between whether he wanted literature to be like gestating a child or whether he wanted literature to be like shitting, and I think you've got to pick one, they're formally similar but radically different in terms of content...
 
+*
+
+And poverty (one might say: hunger) is the great recycler. "Waves of gleaners sift the sweepings of Hanoi's streets, just as children pick over the rubbish of Maputo's main tip. Every city in Asian and Latin America has an industry based on gathering up old cardboard boxes."^[The Economist, 2007] 
+
 [^1]: _Prometheus Rising_ by Robert Anton Wilson. H/t Ultimape.
 [^2]:  Biologist Joan Strassman, interview. H/t Ultimape.
