@@ -6,7 +6,6 @@
       {
         "id": "55979764b3091517",
         "type": "tabs",
-        "dimension": 81.75182481751825,
         "children": [
           {
             "id": "9b7d4375aab136bb",
@@ -60,7 +59,31 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Climate Change Poem.md",
+                "file": "1519 (Tenochitlan).md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "ff15afabf88ca924",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Big Now/Apocalypse/Big Now (Climate Change).md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "1455a698772d8ae2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "conflict-files-obsidian-git.md",
                 "mode": "source",
                 "source": false
               }
@@ -79,26 +102,7 @@
             }
           }
         ],
-        "currentTab": 4
-      },
-      {
-        "id": "cdb6b31651dd483c",
-        "type": "tabs",
-        "dimension": 18.248175182481752,
-        "children": [
-          {
-            "id": "8859a3d0a312e5dc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          }
-        ]
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -139,7 +143,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "subway",
+                "query": "excrement",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -176,7 +180,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Climate Change Poem.md",
+                "file": "conflict-files-obsidian-git.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -186,13 +190,34 @@
                 "unlinkedCollapsed": true
               }
             }
+          },
+          {
+            "id": "4ae1d316e5b9e934",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "f2f868c72977f305",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "conflict-files-obsidian-git.md"
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -201,51 +226,52 @@
       "switcher:Open quick switcher": false,
       "canvas:Create new canvas": false,
       "command-palette:Open command palette": false,
-      "markdown-importer:Open format converter": false
+      "markdown-importer:Open format converter": false,
+      "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "961a67719eee966b",
+  "active": "1455a698772d8ae2",
   "lastOpenFiles": [
+    "Big Now/Apocalypse/Big Now (Climate Change).md",
+    "conflict-files-obsidian-git.md",
+    "Big Now/Apocalypse/Big Now (Dystopia).md",
     "Climate Change Poem.md",
-    "Book of Cycles/Cycling in a Tiered World.md",
-    "Book of Games/Encyclopedia/capture, audience.md",
-    "Introduction/Pottery, Just Pottery.md",
-    "Pseudojournos/Pseudojourno (Columbia Years).md",
-    "Pseudojournos/Pseudojourno (Eclipse).md",
-    "Book of Streams/4a. Accumulation I.md",
-    "Book of Cycles/Inserts/(Insert) Dansereau Letters.md",
-    "Book of Glass/Book of Bananas & Glass.md",
-    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
+    "Recording 20240809124942.webm",
     "Book of Cycles/Waste.md",
-    "Book of Cycles/There and Back Again.md",
-    "Book of Cycles/Return to the Beginning.md",
-    "Book of Cycles/Pseudojourno (Cycles).md",
-    "Book of Cycles/Nostalgia.md",
-    "Book of Cycles/Modernity.md",
-    "Book of Cycles/Integration, Destruction, Churn.md",
-    "Book of Cycles/Charisma, Formalization, Collapse.md",
-    "Book of Cycles/1. Intro.md",
-    "Book of Cycles/Ashes to Ashes.md",
+    "Book of Gardens/6. Hybrids.md",
+    "Book of Streams/1. Intro.md",
+    "1519 (Tenochitlan).md",
+    "Book of Divination/Tarot/Ungulate.md",
+    "Book of Journeys/Saj' for Suspended Reason.md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
-    "ditmas.md",
-    "Book of Right-On/(Insert) Bill Callahan.md",
-    "Book of Games/12. Opticracy.md",
-    "Book of Right-On/(Notes) The Last Unicorn.md",
-    "Book of Gardens/2. Walls.md",
+    "Book of the Wilderness/Ecology.md",
+    "Book of Journeys/Inserts/(Insert) Propp Fairytale Morphology.md",
+    "Book of Cycles/Integration, Destruction, Churn.md",
+    "Book of Streams/Twitter Stream.md",
+    "Pseudojournos/Pseudojourno (Ragafest).md",
+    "Pseudojournos/Pseudojourno (Eclipse).md",
+    "Book of Games/4. Aqueduct Racetrack.md",
+    "Book of Journeys/Mexico/Mercado Sonora.md",
+    "Sundry Stamps/Hinge Top 40.md",
+    "Book of Glass/Book of Bananas & Glass.md",
+    "Sundry Stamps/A Wook Wordbank.md",
+    "Book of Games/Inserts/(Insert) Brangelina.md",
+    "Meta.md",
+    "Assets/Images/TooManyBirds.jpeg",
+    "Assets/Images",
+    "Assets/Recordings",
+    "Assets/Recordings/Recording 20240809104409.webm",
+    "Recording 20240809104254.webm",
+    "Who is Suspended Reason?.md",
+    "Book of Cycles/Cycling in a Tiered World.md",
     "Book of Magic",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
     "Book of Names",
     "Force & Communication",
-    "Book of Cycles/Oscillation/Inserts",
-    "Book of Divination/Builds",
-    "Book of Journeys/Mexico",
-    "Book of Journeys/St. Petersburg",
-    "Book of Cycles/Inserts",
-    "Assets/Krotana.jpeg",
+    "Assets/Images/Krotana.jpeg",
     "Pasted image 20240115220027.png",
-    "Assets/TooManyBirds.jpeg",
-    "Assets/Labyrinth.png",
-    "Assets/Postrat vs artworld.png"
+    "Assets/Images/Labyrinth.png",
+    "Assets/Images/Postrat vs artworld.png"
   ]
 }
