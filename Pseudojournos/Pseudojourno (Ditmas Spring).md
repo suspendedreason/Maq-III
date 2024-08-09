@@ -16,6 +16,10 @@ And what of the ways a tree overlaps itself, blocks its own sunlight, makes itse
   
 There was something about a housetree in particular—century-old arbors planted with a home's construction, their crowns stretching nearly as large as the roof, and seeming to meet the house at its level, as peer, as companion and counterpoint and complement. Two great anchored living structures, watching, changing, forgetting through the years. I wished to live in a house with a tree like that. And would that I might plant such trees as a walnut, which shows no fruits for decades. And would that I might plant trees whose shade I'll never sit in. _Serit arbores, quae alteri saeclo prosint._
 
+And the yards are tended by battalions of Latin landscapers, arriving weekday mornings by the truckloads, while the owners are out to work. And the hydrangeas planted in the yards have been bred with all their false flowers, and not a lick of pollen. Oh the sterile optics, the advertisements, and none of the nectar promised.  
+  
+And all the exotic plants are pest-free, because the bugs have not yet learned to eat them. (Not so far from the way that Macbooks once were free of virus—being rare enough they were not worth predators' optimizing.) For it is not the interlock of an ecosystem: these plants have been brought together, within a generation, assembled from every corner of the globe, and chosen for color and flare, and kept alive by fertilizer and pesticide.
+
 In the fresh-poured, suburban sidewalk concrete there were left ghostly impression fossils left from where a falling leave stuck in the wet cement—its branching highways of vasculature perfectly intact—and where a helicopter seed pod (technical name "samara," folk name "whirlybird") had fallen, infertile on impact, encased in stone.
 # Neighborhood & History
 

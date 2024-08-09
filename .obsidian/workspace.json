@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Gardens/Ecosystem Engineering.md",
+                "file": "Book of Gardens/11. Fit.md",
                 "mode": "source",
                 "source": false
               }
@@ -96,7 +96,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "pleistocene",
+                "query": "mammoth",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Gardens/Ecosystem Engineering.md",
+                "file": "Book of Gardens/11. Fit.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Gardens/Ecosystem Engineering.md"
+                "file": "Book of Gardens/11. Fit.md"
               }
             }
           }
@@ -185,8 +185,9 @@
   },
   "active": "092c36f858c48bcd",
   "lastOpenFiles": [
-    "Book of Right-On/II. Ys.md",
+    "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Book of Gardens/Ecosystem Engineering.md",
+    "Book of Right-On/II. Ys.md",
     "Book of Cycles/Waste.md",
     "Book of Gardens/2. Walls.md",
     "Book of Games/Gaming For Artists/Weberian cycles.md",
@@ -211,7 +212,6 @@
     "Book of Games/Encyclopedia/naturalization.md",
     "Book of Games/Encyclopedia/sacrifice.md",
     "Book of Games/Encyclopedia/mops, geeks, sociopaths.md",
-    "Book of Games/Encyclopedia/PIG optimality.md",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
     "Assets/Images",
