@@ -1,0 +1,1 @@
+Conceptually opposed to [[commitment]].

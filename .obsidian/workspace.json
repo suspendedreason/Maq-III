@@ -8,89 +8,54 @@
         "type": "tabs",
         "children": [
           {
-            "id": "9b7d4375aab136bb",
+            "id": "690d079e5862a631",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Streams/2. Source, Spring, Delta.md",
+                "file": "Book of Games/10. Book of Games — Encyclopedia.md",
                 "mode": "source",
                 "source": false
               }
             }
           },
           {
-            "id": "fb80fef17bcd51d1",
+            "id": "0be1f7b01fb6fa76",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Glass/Book of Bananas & Glass.md",
+                "file": "Book of Games/Encyclopedia/anti-inductive.md",
                 "mode": "source",
                 "source": false
               }
             }
           },
           {
-            "id": "1614ee49e3ea47d2",
+            "id": "c376f64bb18c3b7b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Games/8. Pseudojourno III (SoHo).md",
+                "file": "Book of Games/Encyclopedia/memetic maximalism.md",
                 "mode": "source",
                 "source": false
               }
             }
           },
           {
-            "id": "ad1d5c4b9531ef4a",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.6.7"
-              }
-            }
-          },
-          {
-            "id": "961a67719eee966b",
+            "id": "ab5fc6c6b4680b12",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1519 (Tenochitlan).md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "ff15afabf88ca924",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lucky Dragon 5.md",
-                "mode": "preview",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "93fb7db332f94139",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Big Now/Apocalypse/Big Now (Climate Change).md",
+                "file": "Book of Games/Encyclopedia/PvE and PvP.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -131,7 +96,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "empowerment",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -168,7 +133,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Big Now/Apocalypse/Big Now (Climate Change).md",
+                "file": "Book of Games/10. Book of Games — Encyclopedia.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -196,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Big Now/Apocalypse/Big Now (Climate Change).md"
+                "file": "Book of Games/10. Book of Games — Encyclopedia.md"
               }
             }
           }
@@ -217,35 +182,35 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "93fb7db332f94139",
+  "active": "690d079e5862a631",
   "lastOpenFiles": [
-    "Book of Games/Encyclopedia/feedback.md",
-    "Big Now/Apocalypse/Big Now (Climate Change).md",
-    "Book of Right-On/(Notes) Noah Georgeson.md",
-    "Big Now/Apocalypse/Big Now (AI).md",
-    "Pseudojournos/Pseudojourno (Eclipse).md",
-    "Lucky Dragon 5.md",
-    "Meta.md",
-    "Introduction/Who is Suspended Reason?.md",
-    "Criticism of Suspended Reason.md",
-    "Climate Change Poem.md",
-    "conflict-files-obsidian-git.md",
-    "Big Now/Apocalypse/Big Now (Dystopia).md",
+    "Book of Games/Encyclopedia/memetic maximalism.md",
+    "Book of Games/Encyclopedia/anti-inductive.md",
+    "Book of Games/10. Book of Games — Encyclopedia.md",
+    "Book of Games/Gamer's Guide for Artists.md",
+    "Book of Games/Encyclopedia/lifestyle.md",
+    "Book of Games/Encyclopedia/capture, system.md",
+    "Book of Games/Encyclopedia/games, selection.md",
+    "Book of Games/Encyclopedia/termism, long-.md",
+    "Book of Games/12. Opticracy.md",
+    "Book of Games/Encyclopedia/zero-sum.md",
+    "Book of Games/Encyclopedia/PvE and PvP.md",
+    "Book of Games/Encyclopedia/deception, self-.md",
+    "Book of Games/Encyclopedia/opticracy.md",
+    "Book of Games/Encyclopedia/home court advantage.md",
+    "Book of Games/Encyclopedia/communication.md",
+    "Book of Games/Encyclopedia/naturalization.md",
+    "Book of Games/Encyclopedia/sacrifice.md",
+    "Book of Games/Weberian cycles.md",
+    "Book of Games/Encyclopedia/mops, geeks, sociopaths.md",
+    "Book of Games/Encyclopedia/PIG optimality.md",
+    "Book of Games/Encyclopedia/justification.md",
+    "Book of Games/Encyclopedia/legibility.md",
+    "Book of Games/Encyclopedia/player, dead.md",
+    "Book of Games/Encyclopedia/player, live.md",
+    "Book of Games/Encyclopedia/lithification.md",
+    "Book of Games/Encyclopedia/legitimacy.md",
     "Assets/Recordings/Recording 20240809124942.webm",
-    "Book of Cycles/Waste.md",
-    "Book of Gardens/6. Hybrids.md",
-    "Book of Streams/1. Intro.md",
-    "1519 (Tenochitlan).md",
-    "Book of Divination/Tarot/Ungulate.md",
-    "Book of Journeys/Saj' for Suspended Reason.md",
-    "Pseudojournos/Pseudojourno (Ditmas Spring).md",
-    "Book of the Wilderness/Ecology.md",
-    "Book of Journeys/Inserts/(Insert) Propp Fairytale Morphology.md",
-    "Book of Cycles/Integration, Destruction, Churn.md",
-    "Book of Streams/Twitter Stream.md",
-    "Pseudojournos/Pseudojourno (Ragafest).md",
-    "Book of Games/4. Aqueduct Racetrack.md",
-    "Book of Journeys/Mexico/Mercado Sonora.md",
     "Assets/Images/TooManyBirds.jpeg",
     "Assets/Images",
     "Assets/Recordings",

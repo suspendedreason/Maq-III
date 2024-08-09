@@ -77,7 +77,11 @@ When one begins to forge a world, everything in it rhymes.
 
 A world is revealed in the light of a mood—in that querying energy that penetrates and receives.
 
-Lifeworld: Change the self, change the world. “I feel I’m in another world right now" (Mario Montez, Warhol screen test, when asked about the phenomenology of his drag persona)
+Lifeworld: Change the self, change the world. “I feel I’m in another world right now" (Mario Montez, Warhol screen test, when asked about playing his drag persona).
+
+*
+
+Slowly the structure decenters. 
 
 ## Footnotes
 

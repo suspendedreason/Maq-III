@@ -1,0 +1,1 @@
+"The world will be normal again; it will be an Asian world, as it always was except for these last thousand years. They are working like hell to make that happen, whereas we are consuming like hell" (Swedish statistician Hans Rosling).

@@ -84,6 +84,10 @@ There are two main modes of representing clusterspace. One method defines the ce
 
 *
 
+And the center stays solid—as Schelling point, if not the physical artifact; every body replaces its cells. Ten thousand years has Jericho held. Five thousand years, the city of Shalem. (Though Manhattan's material, continuously swapped, is refreshed entire twice a century.)
+
+Density swells economy—efficiency in [[4a. Accumulation I|accumulation]]. Less a ten-mile walk to wells; more commute by _mustan_.
+
 *
 
 Keith Critchlow, _Islamic Patterns_:

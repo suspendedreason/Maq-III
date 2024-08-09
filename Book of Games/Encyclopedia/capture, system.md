@@ -1,0 +1,7 @@
+Take the throne to act / and the throne acts upon you. Which is to say the game exerts its power on all who join it, that the qualities needed for survival in a system of selection are the qualities needed for survival.
+
+We were talking about the way that, in learning how to master a system, one is mastered by the system. I wanted to call it “system capture.”
+
+In [[audience capture]], the individuals that make up an audience or democratic body constitute the selection environment in which content creators or politicians survive, are rewarded or punished, etcetera. Thus creators, politicians must shape and regularize themselves to “fit” existing desires, even as they are also able to move desires. They must identify niches in this environment which will support them. We can say that, cybernetically, Hitler was mastered by the German people and mastered the German people. 
+
+System capture is like audience capture but with an emphasis on institutional structure and s selection games. You adapt your sense of possibility—of the interesting, the successful, the meaningful—in accord with your institution's definitions, because success within the institution's ongoing advancement tournament is evaluated precisely on such senses (of the successful, the interesting, the meaningful). But in doing so, even as you capture power, you are captured by power—you forget your old allegiances, you shed beliefs that are not easily re-located.

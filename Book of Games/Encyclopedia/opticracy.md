@@ -1,0 +1,1 @@
+_Optics_ + _cracy_ (as in _meritocracy_). See full entry [[12. Opticracy]].

@@ -1,3 +1,7 @@
+---
+aliases:
+  - excrement
+---
 _Flushing to the Sea..._
 
 > I have always been a voracious reader of what I call invisible literatures — scientific journals, technical manuals, pharmaceutical company brochures, think-tank internal documents, PR company position papers — part of that universe of published material to which most literate people have scarcely any access but which provides the most potent compost for the imagination. (W. Burroughs)

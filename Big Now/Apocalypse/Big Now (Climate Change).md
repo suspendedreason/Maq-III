@@ -16,12 +16,12 @@ Not so much the new, lacking precedent, as the old, reasserted. Abberation in pe
 
 The skeletons, saved in sediment testify to traumas—1 in 4 by violence. Yet sitting in the Studio Bar, at the new Whitney over expensive cortados—Hawk's  "Nourish" as our Byzantine backdrop—we wax eloquent on the state of the world, which will one day be remembered with nostalgia. "I just can't see this getting worse": though the ketamine's held out, there's the top shortage, a pressing problem for a life centered on sterile sex (on group masturbation). A failure of imagination—our Gazan gore an afternoon's work in the Great War.
 
-And whose temporary peace was secured by a wizard: by Borlaug in México, battling rust when 2 out of 3 Méxicanos went hungry. Who did not capitulate to Robigus, one hundred thousand genes; who was not cowed by odds, or math, or Owen's wrath, but countered numbers with numbers: ten thousand crosses, tested in the heat of the Tropic of Cancer, til yields of wheat nearly trebled.
+And whose temporary peace was secured by a wizard: by Borlaug in México, battling rust when 2 out of 3 Méxicanos went hungry. Who did not capitulate to Robigus, one hundred thousand genes; who was not cowed by odds, or math, or Owen's wrath, but countered numbers with numbers: ten thousand crosses, tested in the heat of the Tropic of Cancer, til yields of wheat had trebled.
 
 Now Muir's contemplative conservation—and Emerson's transcendence—seem luxuries in hindsight. (Though luxury beliefs abound: the club kids push for degrowth, as they jet across the seas.) For romance cannot survive a crisis, and local disavowal cannot stop a global crisis. (Though the planet is never in danger.) "Oh, it ain't no thang—just life as we know it"
 
-This is what history—forgotten—can promise. What is possible is shown by—but not limited to—what has happened before: A Younger Dryas: thirty degrees in a handful of years. Disruption is the great killer; along with aging, the only thing that kills. Our meddling stopped Ice Ages: 
+This is what history—forgotten—can promise. What is possible is shown by—but not limited to—what has happened before: A Younger Dryas: thirty degrees in a handful of years. Disruption is the great killer; along with aging, the only thing that kills. Our meddles stopped an Ice Age: now, this terraformed Earth, we have taken too far.
 
-And the dying farmers—median age in the 50s—and the plummeting birth rate—are cause and consequence of what is to come.
+And the dying farmers—median age in the 50s—and the plummeting birth rate—are cause and consequence of what is to come. Reunciation—better, some think, than being responsible. Hands off for purity, millennia late. What is this but cowardice? When even the beaver changes his niche.
 
-This is the wizard’s manifesto: Economics is the toy of ecology. Voids are plugged by plower. And the game makes a move from all inaction.
+This is the wizard’s manifesto: Economics is the toy of ecology. Voids are plugged by plower. And the game makes a move from all inaction. So it is written; so it is done.
