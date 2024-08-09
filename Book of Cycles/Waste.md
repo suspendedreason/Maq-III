@@ -14,7 +14,7 @@ And what is the Sea? A saline basin of bacteria.
 
 *
 
-And one organism's trash is another's treasure, as one being's waste product might is another's meal... Excrement, from _krei-_, to sieve—that which is sifted out... The dung beetle feeds on feces... The housefly lays its eggs in shit, for its maggot children to eat their way out of...
+Culture from _cuitlatl_, and one organism's trash is another's treasure, as one being's waste product might is another's meal... Excrement, from _krei-_, to sieve—that which is sifted out... The dung beetle feeds on feces... The housefly lays its eggs in shit, for its maggot children to eat their way out of... The Plains grow green with buffalo chips, which the cowboys burned for fire... And the Spaniards blood-let for sun-excrement (_tahkin_)
 
 Joyce was torn between whether he wanted literature to be like gestating a child or whether he wanted literature to be like shitting, and I think you've got to pick one, they're formally similar but radically different in terms of content...
 

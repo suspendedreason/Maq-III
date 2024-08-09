@@ -1,5 +1,12 @@
-#myth, #herosJourney, #archetype
-
+---
+tags:
+  - myth
+  - monomyth
+  - archetype
+Book candidates:
+  - Cycles
+  - Gardens
+---
 Vladimir I. Propp:
 1.  One of the members of a family absents himself from home (ββ)
 2.  An interdiction is addressed to the hero (γγ)

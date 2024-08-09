@@ -1,0 +1,27 @@
+
+![[Recording 20240809124942.webm]]
+
+We have been long in the summer. How much depends on a tranquil climate—on a change in the weather. A billion at the whim of the monsoon—the Pacific trade winds slacken. 
+
+Repetition knocks you down; duration kills you. Drought is king-killer; ten-decade drought—destroyer of worlds, and how small are history’s hinges: five hundred ballots in Florida, crocs in Canadian seas. Heat migrates from the equator at 25 miles per decade; the rabbits 3. Deposed as Costas was deposed—by fire. (Or rising seas—the _difrasismo_ for war.)
+
+A hundred down with dengue in New York. A trillion tons of methane make a clathrate gun. "Chockablock with loops," impossible to model: a small change in initial conditions...
+
+"Tenth percentiles of the coasts: to the high ground! The untouchables are coming!" Fleeing from feedback: the white ice reflects rays; the black sea absorbs rays; so that melt is both cause and consequence. 
+
+Fixed-sum games from collapsed capacity: not Eliot’s waste, but [[Mad Max|Immortan Joe’s]].
+Pestilence is a short-lived peace; when all is in abril abundance, mothers grow mouths; their pluripotential? Returns us to war.
+
+Not so much the new, lacking precedent, as the old, reasserted. Abberation in peace, and stable temps.
+
+The skeletons, saved in sediment testify to traumas—1 in 4 by violence. Yet sitting in the Studio Bar, at the new Whitney over expensive cortados—Hawk's  "Nourish" as our Byzantine backdrop—we wax eloquent on the state of the world, which will one day be remembered with nostalgia. "I just can't see this getting worse": though the ketamine's held out, there's the top shortage, a pressing problem for a life centered on sterile sex (on group masturbation). A failure of imagination—our Gazan gore an afternoon's work in the Great War.
+
+And whose temporary peace was secured by a wizard: by Borlaug in México, battling rust when 2 out of 3 Méxicanos went hungry. Who did not capitulate to Robigus, one hundred thousand genes; who was not cowed by odds, or math, or Owen's wrath, but countered numbers with numbers: ten thousand crosses, tested in the heat of the Tropic of Cancer, til yields of wheat nearly trebled.
+
+Now Muir's contemplative conservation—and Emerson's transcendence—seem luxuries in hindsight. (Though luxury beliefs abound: the club kids push for degrowth, as they jet across the seas.) For romance cannot survive a crisis, and local disavowal cannot stop a global crisis. (Though the planet is never in danger.) "Oh, it ain't no thang—just life as we know it"
+
+This is what history—forgotten—can promise. What is possible is shown by—but not limited to—what has happened before: A Younger Dryas: thirty degrees in a handful of years. Disruption is the great killer; along with aging, the only thing that kills. Our meddling stopped Ice Ages: 
+
+And the dying farmers—median age in the 50s—and the plummeting birth rate—are cause and consequence of what is to come.
+
+This is the wizard’s manifesto: Economics is the toy of ecology. Voids are plugged by plower. And the game makes a move from all inaction.

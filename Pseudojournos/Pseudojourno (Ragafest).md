@@ -1,7 +1,7 @@
 ---
 tags:
   - pseudojourno
-  - NYC
+  - nyc
 ---
 "Let the gamaka flow like the Ganges," says the vocal instructor in her online film.
 

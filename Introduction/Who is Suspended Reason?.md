@@ -1,7 +1,11 @@
----
-tags:
-  - meta
----
+And me—a wandering ronin, a man'o'the waves. Pragmatist by temperament; bridge engineer by way of aspiration.
+
+"A man of no fortune, and with a name to come."
+
+Irreverent: no need for flipturns (yet, that time would come) or color-coded notes, or showing work. 
+
+# Criticism of Suspended Reason
+
 _Anonymous comment, RareCandy.org 2016_
 
 > Wreaks of analysis paralysis: hypothetical listmaking, the word 'aesthetic' adorning every sentence, an unnecessary correction altogether lacking concision, cohesion, and hook.

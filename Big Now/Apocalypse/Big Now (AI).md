@@ -1,3 +1,7 @@
+---
+Campaigns: Apocalypse
+---
+
 Perhaps this is the last great book of men. Perhaps the not-men of tomorrow will insist that they are men, but you and I reader of my now, you and I know what men are. Even if books are still made by men who call themselves men,  they will not be men.
 
 This is a [_beacon of hope, shining in the darkness, guiding us on our journey*_] [_treasure trove of knowledge and wisdom*_] [_warning to future generations*_] [_cautionary tale*_] [_record of our triumphs and failures*_] [_testament to the enduring strength of the human spirit, even in the darkest of times*_].

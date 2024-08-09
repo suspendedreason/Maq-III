@@ -1,9 +1,10 @@
 ---
 tags:
-  - Big-Now
   - subcultural-society
   - woo
-  - Bleeding-Edge
+  - big-now
+Book candidates:
+  - Coins
 ---
 - Mother Ayahuasca’s feminine essence
 - shaman with an ungrammatical Sanskrit name

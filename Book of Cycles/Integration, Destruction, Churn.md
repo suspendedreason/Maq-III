@@ -1,4 +1,11 @@
-#charisma, #institutionalization, #charlesOlson
+---
+tags:
+  - charisma
+  - routinization
+  - charles-olsen
+Book candidates:
+  - Cycles
+---
 
 Sky-touched we are, animals of mud touched by the sky, touched by Apollo's clear blue clarity... 
 

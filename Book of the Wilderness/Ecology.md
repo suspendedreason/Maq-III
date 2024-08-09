@@ -1,5 +1,12 @@
-#ecology, #trophicCascades, #ecosystems
-
+---
+tags:
+  - trophic-cascades
+  - ecology
+  - ecosystem
+Book candidates:
+  - Gardens
+  - Wilderness
+---
 ![[eco pyramid.png]]
 "everywhere on earth, nature is organized from the bottom up"
 
