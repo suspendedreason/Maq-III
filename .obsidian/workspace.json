@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Gardens/11. Fit.md",
+                "file": "Big Now/(Insert) Junkhost.md",
                 "mode": "source",
                 "source": false
               }
@@ -113,8 +113,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -134,7 +133,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Gardens/11. Fit.md",
+                "file": "Big Now/(Insert) Junkhost.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -162,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Gardens/11. Fit.md"
+                "file": "Big Now/(Insert) Junkhost.md"
               }
             }
           }
@@ -183,8 +182,11 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "690d079e5862a631",
   "lastOpenFiles": [
+    "Big Now/(Insert) Drug Megalist.md",
+    "Big Now/(Insert) Junkhost.md",
+    "Book of Gardens/11. Fit.md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Book of Gardens/Ecosystem Engineering.md",
     "Book of Right-On/II. Ys.md",
@@ -209,9 +211,6 @@
     "Book of Games/Encyclopedia/opticracy.md",
     "Book of Games/Encyclopedia/home court advantage.md",
     "Book of Games/Encyclopedia/communication.md",
-    "Book of Games/Encyclopedia/naturalization.md",
-    "Book of Games/Encyclopedia/sacrifice.md",
-    "Book of Games/Encyclopedia/mops, geeks, sociopaths.md",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
     "Assets/Images",
