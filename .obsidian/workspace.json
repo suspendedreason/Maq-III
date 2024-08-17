@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Names/Lucia.md",
+                "file": "Book of Games/6. Builds.md",
                 "mode": "source",
                 "source": false
               }
@@ -96,7 +96,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "mammoth",
+                "query": "dyad",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -113,7 +113,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -133,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Names/Lucia.md",
+                "file": "Book of Games/6. Builds.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -161,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Names/Lucia.md"
+                "file": "Book of Games/6. Builds.md"
               }
             }
           }
@@ -184,6 +185,7 @@
   },
   "active": "690d079e5862a631",
   "lastOpenFiles": [
+    "Book of Names/Lucia.md",
     "Book of Games/Encyclopedia/bargaining.md",
     "Book of Games/Encyclopedia/convention.md",
     "Book of Games/Encyclopedia/focal points.md",
@@ -210,7 +212,6 @@
     "Book of Games/Encyclopedia/memetic maximalism.md",
     "Book of Games/Gaming For Artists/Gamer's Guide for Artists.md",
     "Book of Games/Encyclopedia/lifestyle.md",
-    "Book of Games/Encyclopedia/capture, system.md",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
     "Assets/Images",
