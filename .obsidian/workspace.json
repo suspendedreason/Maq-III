@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Big Now/Apocalypse/Big Now (Climate Change).md",
+                "file": "Introduction/Pottery, Just Pottery.md",
                 "mode": "source",
                 "source": false
               }
@@ -133,7 +133,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Big Now/Apocalypse/Big Now (Climate Change).md",
+                "file": "Introduction/Pottery, Just Pottery.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Big Now/Apocalypse/Big Now (Climate Change).md"
+                "file": "Introduction/Pottery, Just Pottery.md"
               }
             }
           }
@@ -184,6 +184,7 @@
   },
   "active": "690d079e5862a631",
   "lastOpenFiles": [
+    "Big Now/Apocalypse/Big Now (Climate Change).md",
     "Big Now/Big Now (Everyday Bathroom Products).md",
     "Big Now/(Insert) Commonsense Media Reviews.md",
     "Big Now/(Insert) Junkhost.md",
@@ -210,7 +211,6 @@
     "Book of Games/12. Opticracy.md",
     "Book of Games/Encyclopedia/zero-sum.md",
     "Book of Games/Encyclopedia/PvE and PvP.md",
-    "Book of Games/Encyclopedia/opticracy.md",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
     "Assets/Images",
