@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Games/6. Builds.md",
+                "file": "Book of Streams/1. Intro.md",
                 "mode": "source",
                 "source": false
               }
@@ -96,7 +96,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "dyad",
+                "query": "vitus",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Games/6. Builds.md",
+                "file": "Book of Streams/1. Intro.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Games/6. Builds.md"
+                "file": "Book of Streams/1. Intro.md"
               }
             }
           }
@@ -185,6 +185,7 @@
   },
   "active": "690d079e5862a631",
   "lastOpenFiles": [
+    "Book of Games/6. Builds.md",
     "Book of Names/Lucia.md",
     "Book of Games/Encyclopedia/bargaining.md",
     "Book of Games/Encyclopedia/convention.md",
@@ -211,7 +212,6 @@
     "Book of Games/Encyclopedia/anti-inductive.md",
     "Book of Games/Encyclopedia/memetic maximalism.md",
     "Book of Games/Gaming For Artists/Gamer's Guide for Artists.md",
-    "Book of Games/Encyclopedia/lifestyle.md",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
     "Assets/Images",
