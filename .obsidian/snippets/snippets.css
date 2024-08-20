@@ -1,0 +1,5 @@
+.theme-dark .cm-s-obsidian span.cm-highlight,
+.markdown-rendered mark {
+  background-color: transparent !important; /* remove highlight background */
+  font-variant: small-caps !important; /* force small-caps */
+}

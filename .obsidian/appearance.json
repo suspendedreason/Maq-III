@@ -1,5 +1,8 @@
 {
   "accentColor": "#396548",
   "theme": "obsidian",
-  "baseFontSize": 17
+  "baseFontSize": 17,
+  "enabledCssSnippets": [
+    "snippets"
+  ]
 }

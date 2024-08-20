@@ -2,60 +2,49 @@ _Note: Consider restructuring, starting with mood cycles (the most instantly rel
 
 ### On structure
 
-All structure that is concerned with conserving or harnessing energy (work) is infrastructure… Anyone involved in the production of structure, insofar as it is not pathological or “for its own sake”—anyone involved in the contestation of structure, the restructuring and even destructuring of structure—is concerned with managing the world’s energy flows...
+All ==structure== that is concerned with conserving or harnessing ==energy== (work) is infrastructure… Anyone involved in the production of structure, insofar as it is not pathological or “for its own sake”—anyone involved in the contestation of structure, the restructuring and even destructuring of structure—is concerned with managing the world’s ==energy flows==...
 
-Trellices and scaffolds, walls and towers, bridges and pillars, grids and garments—all archetypal forms of spatial structure. All support, rebuff, or channel—support, that is, by rebuffing energy-draining and energy-countering forces... 
+Trellices and scaffolds, ==walls== and ==towers==, ==bridges== and pillars, ==grids== and garments—all archetypal forms of spatial structure. All support, rebuff, or channel—support, that is, by rebuffing energy-draining and energy-countering forces... 
 
 Clocks and calendars—archetypal forms of temporal structure. All coordinate and synchronize—man with the natural world; man with man... Energy is saved, and energy-saving structure produced, through measurement... 
 
-Language, taxonomy, habit—forms of conceptual structure, communicative-cognitive structure—efficiency through the elimination of wasted effort... Bicycles, windmills, cloth sails, combustion engines—archetypal structures for harnessing kinetic energy…
+Language, taxonomy, habit—forms of conceptual structure, communicative-cognitive structure—efficiency through the elimination of wasted effort... Bicycles, ==windmills==, cloth sails, combustion engines—archetypal structures for harnessing kinetic energy…
 
-Art, properly imagined: structures for re-channeling energy, for intervening on the structure of the world’s energy flows... Damming, undamming, redirecting. Slowing or accelerating. All energy-saving structure requires an initial expenditure of energy. Structure is premised on the repetition of similar acts, on initial energy investments which earn their keep through time... The vortex is a metaphor for creative energy-harnessing, the energy converted into structure which is later converted into energy…
+Art, properly imagined: structures for re-channeling ==energy==, for intervening on the structure of the world’s energy flows... Damming, undamming, redirecting. Slowing or accelerating. All energy-saving structure requires an initial expenditure of energy. Structure is premised on the repetition of similar acts, on initial energy investments which earn their keep through time... The ==vortex== is a metaphor for creative energy-harnessing, the energy converted into structure which is later converted into energy…
 
-Capital (structure) is built using surplus energy… As the amount of surplus energy available increases, the system’s capacity for producing structure increases in turn… 
-
+Capital (==structure==) is built using surplus energy… As the amount of surplus energy available increases, the system’s capacity for producing structure increases in turn… 
 
 ### On structure: a visual introduction
 
 
-    > Back in his village, Vavilov had found it extraordinarily difficult to obtain a small pane of glass, a batch of factory-made bricks, window catches for the hospital windows, awnings to put over the school doors, or an iron girder for a mill they were building. Nails were in such short supply that they were accounted for individually rather than by weight. It had been difficult to obtain dry, seasoned wood, rather than still-damp spruce, for the school roof. A new floor for the village school had been a source of constant anxiety and taken an inordinate amount of time to complete. A building roofed with corrugated iron had seemed like a mansion.
-
-	> 
-
-
-    > The ruined buildings of Stalingrad revealed the wealth that had gone into their construction. Thousands of sheets of twisted corrugated iron lay scattered over the ground; stretches of street hundreds of metres long were covered by dead mounds of precious brick; pavements glittered, as if covered in fish scales… Wherever he looked, there were screws, door handles, bits of chewed-up iron and nails made soft by the wild, drunken flames. Huge steel rails and girders lay torn and twisted.  
-
-	> 
-
-
-    > Much sweat had gone into hewing rough stone, into extracting copper and iron from their ores, into turning sand into glass and bare rock into rows of steel girders. Thousands of teams of masons, carpenters, painters, glaziers and metalworkers had worked here year after year, from dawn until dusk. 
+> Back in his village, Vavilov had found it extraordinarily difficult to obtain a small pane of glass, a batch of factory-made bricks, window catches for the hospital windows, awnings to put over the school doors, or an iron girder for a mill they were building. Nails were in such short supply that they were accounted for individually rather than by weight. It had been difficult to obtain dry, seasoned wood, rather than still-damp spruce, for the school roof. A new floor for the village school had been a source of constant anxiety and taken an inordinate amount of time to complete. A building roofed with corrugated iron had seemed like a mansion.
+> 
+> The ruined buildings of Stalingrad revealed the wealth that had gone into their construction. Thousands of sheets of twisted corrugated iron lay scattered over the ground; stretches of street hundreds of metres long were covered by dead mounds of precious brick; pavements glittered, as if covered in fish scales… Wherever he looked, there were screws, door handles, bits of chewed-up iron and nails made soft by the wild, drunken flames. Huge steel rails and girders lay torn and twisted.  
+> 
+> Much sweat had gone into hewing rough stone, into extracting copper and iron from their ores, into turning sand into glass and bare rock into rows of steel girders. Thousands of teams of masons, carpenters, painters, glaziers and metalworkers had worked here year after year, from dawn until dusk. 
 
 <p style="text-align: right">
 Grossman—<em>Stalingrad</em>—via Lysford</p>
-
-
-
 ### On papyrus
 
 Information: something transmitted by structure (physical patterning) through time. Meaning degrades as the total context in which it made sense degrades… All computation occurs in context, the treatment of a part by a whole… We can translate a Sumerian joke word-for-word, but the punchline forever eludes us… Sapphic papyrus made newly information-carrying by the invention of X-ray fluorescence… 
 
-“A linguistic idea is not a ‘pure’ representation of reality, but an intervention in a history of discourse.” Once-novel, once-shocking ideas no longer shock. Metaphors fossilize. The idea must be made new again. 
+“A linguistic idea is not a ‘pure’ representation of reality, but an intervention in a history of discourse.” Once-novel, once-shocking ideas no longer shock. Metaphors ==fossilize==. The idea must be made new again. 
 
 
 ### Joyce
 
 Kenner saw Joyce’s _Ulysses_ as progressing from 19C naturalism to a parodic critique of modernist objectivity… The novel begins in the abandoned Martello Tower…  
 
-To Eco, Joyce’s life was an ontological journey marked by belief, disillusionment, and reimagination… The young, Jesuitical Joyce of early _Portrait _perceives the universe as “organized, systematic whole.” Over _Portrait_’s course, he Falls out of faith, is plunged into crisis, and recovers into a modernist individualism of self-as-creator. (The pattern echoed half-a-century later in hippy cults of freedom…) Tradition is extended by individual talent in _Ulysses_—the structure is mythological and archetypal, convened and mustered by cultural participants, rather than inherent, essential, divine…  
-
+To Eco, Joyce’s life was an ontological journey marked by belief, disillusionment, and reimagination… The young, Jesuitical Joyce of early _Portrait_ perceives the universe as “organized, systematic whole.” Over _Portrait_’s course, he ==falls== out of faith, is plunged into crisis, and recovers into a modernist individualism of self-as-creator. (The pattern echoed half-a-century later in hippy cults of ==freedom==…) Tradition is extended by individual talent in _Ulysses_—the structure is mythological and archetypal, convened and mustered by cultural participants, rather than inherent, essential, divine…  
 
 ### The Tower
 
-Ford and Martel: “The Tower [card in Tarot]… encapsulates Genesis, the concept of the Fall… The Tower [symbolizes] the failure of systematizing processes, of attempts at capturing the totality in some kind of man-made artifact, whether it be a philosophical system or a civilization. The things of this world cannot contains things of the Other World, and if they try, they will eventually come up against the Real, symbolized in this card by the lightning bolt.”
+Ford and Martel: “The Tower [card in Tarot]… encapsulates Genesis, the concept of the Fall… The Tower [symbolizes] the failure of systematizing processes, of attempts at capturing the totality in some kind of man-made artifact, whether it be a philosophical system or a civilization. The things of this world cannot contains things of the Other World, and if they try, they will eventually come up against the Real, symbolized in this card by the ==lightning== bolt.”
 
-The Tower may have a clock at the top, standardizing and synchronizing the rhythms of the city around it, a construced source of truth… The Tower may have an observatory at its top, with a telescope for star-gazing… The Tower is in the shape of a telescope, eyepiece pointed to the sky… The Tower may support a spotlight, an all-seeing eye—nefariously searching city streets for deviance, or sea-combing to steer a ship around a reef… “The lighthouse of consciousness”: body as tower. 
+The Tower may have a clock at the top, standardizing and synchronizing the rhythms of the city around it, a construced source of truth… The Tower may have an observatory at its top, with a ==telescope== for star-gazing… The Tower is in the shape of a telescope, eyepiece pointed to the sky… The Tower may support a spotlight, an all-seeing eye—nefariously searching city streets for deviance, or sea-combing to steer a ship around a reef… “The lighthouse of consciousness”: body as tower. 
 
-In its modern incarnation, the Tower may be the dark and shadowy symbol of corporate conspiracy (at its top, the boardroom, whose lofty windows are scenery and symbol of power). The World Trade Center was a monument to globalization: this is why it needed striking down. The Tower may be a haunted Howth Castle & environs, home of mad scientists’ chimeras and human-made lightning harnessed in Tesla coils…  
+In its modern incarnation, the Tower may be the dark and shadowy symbol of corporate conspiracy (at its top, the boardroom, whose lofty windows are scenery and symbol of power). The World Trade Center was a monument to ==globalization==: this is why it needed striking down. The Tower may be a haunted Howth Castle & environs, home of mad scientists’ ==chimeras== and human-made lightning harnessed in Tesla coils…  
 
 Or the Tower of Tarot is the Tower of Babel is the hope of Esperanto… ONE unified language, ONE god universe (Burroughs), ONE totalizing code and system… A transient and local max personified, masquerading as timeless global peak… A working edifice built through labor which gives great vantage in lofty airs. Which is struck down by a bolt of lightning, a bolt of reality intruding from outside the system (Murphy’s Law), a bolt of the unaccounted-for. Or which is overwhelmed and washed away by the tidal terrors of the Sea’s absolving unity. Or which is blown over by great winds. Or which is ransacked by vandals. Joyce (and [[IV. Divers|Newsom]], following Joyce) uses the metaphor of eggshells, Humpty-Dumpty’s great Fall. (The cracking shape of the eggshell the path of lightning as it travels to Earth.) The fragile, protective barrier (structure) cracks up, in a thundering rubble. Finn’s tumbles from his ladder and is resurrected. Christ, mounted on the Cross, reaches the peak of his powers and reincarnates in textual form… 
 
@@ -138,7 +127,7 @@ Conventions differ—is optimality an minimum, or a fitness maximum—but here w
 
 Complexity and disruption cast us out—topple the Towers of our labored-for structures… We plunge from sky to sea and mud, garden to wilderness… From such great heights we fall to the chaos of the trough… The middle way that is _media res_—where only with labors may we ascend—modifying, experimenting—searching for a new peak, a new temporary stability… And the road to the summit, unreachable yet ever-sought, is littered with bodies (as evolution is a process of learning through death)... And they are the bodies of our family members (as all evolved species are brethren)…  And they are the bodies of failed regulators, corpses of disproven hypotheses… 
 
-We are Icarus, our wax wings melted at the moment of our greatest (manic) joy—or dissolved at our moment of greatest ecstasy—plunging us into the Sea below. (Another of Father’s experiments…) From light into darkness, thin air to heavy water: crashing and diving into underworld… From Heavenly faith to the Hellish infidelity, a crisis of consciousness. Pulled by gravity, sucked by downdraught, whisked by whirlpool drowned. The heavens are a high-flying mania, the ecstasy of low entropies and immaculate conceptions—the world simplified, seeming (as a crack of light between the darkness) to fit a simple model—while Pluto mans the melancholia entropy reasserted, never defeated, the Pit of all that which escapes our models… 
+We are Icarus, our wax wings melted at the moment of our greatest (manic) joy. (Lightness, euphoria, clouds.) And dissolved at our moment of greatest ecstasy—==plunged== into the ==sea== below. (Another of Father’s experiments…) From light into darkness, thin air to heavy water: crashing and diving into underworld… From Heavenly faith to the Hellish infidelity, a crisis of consciousness. Pulled by gravity, sucked by downdraught, whisked by whirlpool drowned. The heavens are a high-flying mania, the ecstasy of low entropies and immaculate conceptions—the world simplified, seeming (as a crack of light between the darkness) to fit a simple model—while Pluto mans the melancholia entropy reasserted, never defeated, the Pit of all that which escapes our models… 
 
 
 ### On species of cycle
@@ -160,55 +149,41 @@ James Wood:
 
 > Soaked in theology, Melville was alert to the Puritan habit of seeing the world allegorically, that is, metaphorically. The world was a place of signs and wonders which could always yield up its meaning like a secret ink... [Moby-Dick] is a book in which [this] habit of of... seeing stable meanings... is mocked by an almost grotesque abundance of metaphor... The Godhead is indeed broken into pieces. Truth is kaleidoscopically affronted... The whale is 'inscrutable.' It is so full of meaning that it threatens to have no meaning at all.  
 
-  
-
 And James Joyce answers:  
 
 > the Stephen Dedalus of earlier portions of _Portrait of the Artist as a Young Man_ embodies the young Joyce for whom the universe was an organized, systematic whole in which lists, inventories, keys to symbolic interpretation, cyclical conceptions of nature, and hierarchical chains of events demonstrate a “medieval disposition” in the aesthetic principles of the author. Stephen’s subsequent loss of faith in the course of the book creates a significant break with his medieval forebears and produces a crisis in which individual consciousness must ultimately take philosophical primacy…  
 > 
 > In the absence of God, Joyce offers the presence of art filtered through the individual consciousness in the nature of the epiphany. More than a way of discovering and understanding the world. the epiphany reveals to the poet "the profound soul of things, and it is he who makes them exist solely through the poetic word.” ...[F]orm constitutes the essential meaning of _Ulysses_, a book which exemplifies the chaos of life yet uses structural order and coherence reminiscent of medieval models [to organize that chaos].[^1]  
 
-  
-
 Where do these systems come from; where and why does the author project them? Bourdieusean habitus responds, echoing the American pragmatists' habits of conceptualization: These systems are cultural schemas which are structured and structuring, designed and selected for their accomplishment of practical tasks. And the practical tasks and purposes which underlying these schemas are themselves contributory to the survival of the organism. All myth and archetype, all religion and worldview, may be traced back to this evolutionary origin—even if their present branch is a cult-de-sac, evolutionarily speaking.
 
 All that is up to us is the extending of these schemas, and the realignment of these schemas, so that they are not degenerate, do not fall apart, are not suicidal.
 
-
 ### Icarus
 
-At too high an altitude… in the vacuum of space… the water pulled out of your cells, tearing the cell walls’ structure. Ebullient, evaporating, desiccating. Oxygen expanding rupturing the lungs; blood boiling and bubbling (the Bends—like rising too fast from the depths of the Sea). The body exposed to extreme temperature fluctuations, where skin melts and freezes. We men are fitted to the mesa-, and are mesa-optimizers; the great heights are not ours to inhabit; in their polarity is their similarity.
-
+At too high an altitude… in the vacuum of space… the ==water== pulled out of your cells, tearing the cell walls’ structure. Ebullient, evaporating, desiccating. Oxygen expanding rupturing the lungs; blood boiling and bubbling (the Bends—like rising too fast from the depths of the ==sea==). The body exposed to extreme temperature fluctuations, where skin melts and freezes. We men are fitted to the mesa-, and are mesa-optimizers; the great heights are not ours to inhabit; in their polarity is their similarity.
 
 ### Crashing early crashing often
 
-Fearing a crash we cling too long… We are so busy holding together we do not notice the structure is not worth holding together… 
+Fearing a ==crash== we cling too long… We are so busy holding together we do not notice the structure is not worth holding together… 
 
 If we cannot return, perhaps we can lean into the crash. So says Venkatesh: “It is one of those counter-intuitive things, like turning into a skid while driving, getting an airplane out of a tailspin by pushing the stick forward instead of back… or emptying your lungs when exiting a sinking submarine instead of exiting with a big lungful.”
 
 At the beginning of our fall: compulsive tics, denial, delusion, the false half-bliss of aspired ignorance. To accelerate into a crash: to regain, perhaps, some modicum of control. 
 
 But none of this is what a pilot does when the power is cut to his propeller. (When the power is cut to the wind turbine which keeps him aloft.) 
-
-
 ### The Sea
 
 _Wittgenstein, “Notes on Frazer’s Golden Bough”: “Again and again I must submerge myself in the water of doubt.”_
 
 The Sea, the Sea—the unmarked and unstructured, the ever-shifting, the renewing chaos from which all life is born and into which all life dissolves. Violent uterine of blood… Blood is the Sea taken inside ourselves, the ancestral environ replicated within skinsuit… Here in the trough where water has settled—the unsimulatable Sea—is the opportunity for rebirth… Menace and carress. Ashen-faced and animated by water. Only in storing up energy, and devising a new form, can combat gravity again, tame entropy again, reach such great heights again… Here at rock-bottom, some Pearl of insight must be retrieved, some realization about the raw reality one has been exposed to. Perhaps with such a shining Pearl’s light will we rise again—ascend, awaken to higher faculties and upper airs… 
 
-  
-
 Undersea, the weight of water crushes us to death, crumples our lungs, forces water into us until our cells split. In the dark and the cold, homeostasis approaches hypothermia. 
-
-
 ### The Hero
 
 The Hero ventures deliberately into the trough, the underworld… Dives into the deep Sea… Exchanges garden for wilderness… Descends from the tower into the canyon… He does this to find a Pearl… The Pearl will renew the Garden… This is why the pearl is a fertility symbol… The pearl is the little moon at the bottom of the ocean… 
 
 The Hero’s circular journey transforms identically onto the sinewave cycle of Fall and Resurrection… 
-
-
 ### On cycles’ progress
 
 A wheel, if it keeps contact with a surface, will move forward linearly as it turns… A windmill, as it turns, produces an accumulating stock of grain as byproduct… The gears of a clock, as they turn, track of time, and toll the hours across town…  
