@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Cycles/Cycling in a Tiered World.md",
+                "file": "Book of Streams/4a. Accumulation I.md",
                 "mode": "source",
                 "source": false
               }
@@ -96,7 +96,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "vitus",
+                "query": "morgan",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Cycles/Cycling in a Tiered World.md",
+                "file": "Book of Streams/4a. Accumulation I.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Cycles/Cycling in a Tiered World.md"
+                "file": "Book of Streams/4a. Accumulation I.md"
               }
             }
           }
@@ -183,8 +183,11 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "690d079e5862a631",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
+    "Pseudojournos/NYC Pseudojourno Scraps.md",
+    "Pseudojournos/Pseudojourno (Columbia Years).md",
+    "Book of Cycles/Cycling in a Tiered World.md",
     "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Book of Streams/1. Intro.md",
@@ -209,9 +212,6 @@
     "Book of Games/10. To Make Oneself A Rock.md",
     "Book of Games/Gaming For Artists/Duveen and Berenson, Salesman & Authenticator.md",
     "Book of Games/Gaming For Artists",
-    "Book of Games/Encyclopedia/deception, self-.md",
-    "Book of Games/10. Book of Games — Encyclopedia.md",
-    "Book of Games/Encyclopedia/anti-inductive.md",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
     "Assets/Images",
