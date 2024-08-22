@@ -41,9 +41,25 @@ The carved, undulating landscape of the cemetary is a feature of the moraine's r
 
 Poster in the park for a Mommy & Me Sound Bath, "Dads Welcome!"—perfect for unwinding and baby-bonding, featuring crystal sound bowls, ocean drums, and tingsha bells—$25 suggested donation.
 
+The Ravine/North Woods: The distance treetops of Lasker Pool from the Blockhouse, while (unwitting) a few yards distant, head is given and received. 
+
+Overheard: "I fuk wit who I fuk wit... She thinkin I'm sleepin wit her nigga, bitch, look at your house. Look how I live. Look how you live. You think I'd stoop to fukin wit your man?"
+
+the face in the gate of the loch (i.e. the Glen Span Arch)
+
+Shifting sight-angles over the treetops, alternately concealing and revealing the towers of town. And the negative space between the towers is its own stepwise skyscraper (Maddie Shepherd, summer of '14).
+
+Scottish dialect (R. Burns) and the puckface (W. Shakespeare) in bronze
+
+106th entrance: Stranger's Gate in stone
+
 
 ## Uptown
 
 _from Manhattan walk with Nico, August 2024_
 
-Barnum & Bailey House at Sugar Hill; a silver wine cooler to show support, to Alex—love Georgie. And the Burr-Hamilton pistols displayed in a J.P. Morgan boardroom (and their creator, one Wogdon, is buried at St. Bart's)—the bank being a descendent of Burr's Manhattan Company, with exclusive water rights to the city
+Barnum & Bailey House at Sugar Hill; a silver wine cooler to show support, to Alex—love Georgie. And the Burr-Hamilton pistols displayed in a J.P. Morgan boardroom (and their creator, one Wogdon, is buried at St. Bart's)—the bank being a descendent of Burr's Manhattan Company, with [[4a. Accumulation I#^3053cb|exclusive water rights to the city]].
+
+Hamilton Grange: Bisected by the new grid's 143rd Street and scheduled for demolition, the home was moved—twiced—first to 141st, then to St. Nicholas Park. (46 years that second move took—in one piece, the house intact.)
+
+Trump Towers to Tiffany's chains and locks, in rosegold and spiked dog collars. And the Lalique windows on 5th, and the cubist cascades of the Rockefeller Greenacre, and Karizma's twinklelit balcony, and the oculus to India's mission. Past the castle ramparts of Hermitage and Cloister, the walled gardens of the Ford Foundation and through to Tudor City, where Prospect Towers overlook the manned electric gates of the U.N. building. (And finally Rolf's Christmastime, and Coletta's cafe amaretto, and trapeze rigging hanging off the Wavertree.)

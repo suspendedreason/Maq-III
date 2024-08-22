@@ -8,24 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "690d079e5862a631",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Streams/4a. Accumulation I.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "0be1f7b01fb6fa76",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Games/Encyclopedia/anti-inductive.md",
+                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Streams/4a. Accumulation I.md",
+                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -162,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Streams/4a. Accumulation I.md"
+                "file": "Pseudojournos/NYC Pseudojourno Scraps.md"
               }
             }
           }
@@ -183,8 +171,11 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "0be1f7b01fb6fa76",
   "lastOpenFiles": [
+    "Book of Games/Encyclopedia/anti-inductive.md",
+    "Pseudojournos/Pseudojourno (NYGSI).md",
+    "Book of Streams/4a. Accumulation I.md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Pseudojournos/Pseudojourno (Columbia Years).md",
     "Book of Cycles/Cycling in a Tiered World.md",
@@ -208,9 +199,6 @@
     "Book of Right-On/II. Ys.md",
     "Book of Cycles/Waste.md",
     "Book of Gardens/2. Walls.md",
-    "Book of Games/Gaming For Artists/Weberian cycles.md",
-    "Book of Games/10. To Make Oneself A Rock.md",
-    "Book of Games/Gaming For Artists/Duveen and Berenson, Salesman & Authenticator.md",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
