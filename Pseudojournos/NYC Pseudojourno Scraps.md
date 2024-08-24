@@ -63,3 +63,7 @@ Barnum & Bailey House at Sugar Hill; a silver wine cooler to show support, to Al
 Hamilton Grange: Bisected by the new grid's 143rd Street and scheduled for demolition, the home was moved—twiced—first to 141st, then to St. Nicholas Park. (46 years that second move took—in one piece, the house intact.)
 
 Trump Towers to Tiffany's chains and locks, in rosegold and spiked dog collars. And the Lalique windows on 5th, and the cubist cascades of the Rockefeller Greenacre, and Karizma's twinklelit balcony, and the oculus to India's mission. Past the castle ramparts of Hermitage and Cloister, the walled gardens of the Ford Foundation and through to Tudor City, where Prospect Towers overlook the manned electric gates of the U.N. building. (And finally Rolf's Christmastime, and Coletta's cafe amaretto, and trapeze rigging hanging off the Wavertree.)
+
+## Ridgewood
+
+And Arbitration Rock—aglacial stone which, after a thousand miles and a thousand years of travel, quietly settled a border dispute between [[Book of Streams/1. Intro#^e05a3d|Newtown]]'s Queens County, and Bushwick's Kings. (But was buried by roadwork, and left underground til preservation at the Onderdonk House—or so the House believes, all certainty lost to time.)

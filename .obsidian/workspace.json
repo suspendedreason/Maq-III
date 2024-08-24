@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Games/Encyclopedia/habitus.md",
+                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
                 "mode": "source",
                 "source": false
               }
@@ -84,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "morgan",
+                "query": "newtown",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -101,8 +101,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -122,7 +121,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Games/Encyclopedia/habitus.md",
+                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -150,7 +149,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Games/Encyclopedia/habitus.md"
+                "file": "Pseudojournos/NYC Pseudojourno Scraps.md"
               }
             }
           }
@@ -173,8 +172,11 @@
   },
   "active": "0be1f7b01fb6fa76",
   "lastOpenFiles": [
-    "Book of Right-On/IV. Divers.md",
+    "Book of Streams/1. Intro.md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
+    "Newtown.md",
+    "Book of Games/Encyclopedia/habitus.md",
+    "Book of Right-On/IV. Divers.md",
     "Book of Games/Encyclopedia/anti-inductive.md",
     "Pseudojournos/Pseudojourno (NYGSI).md",
     "Book of Streams/4a. Accumulation I.md",
@@ -182,7 +184,6 @@
     "Book of Cycles/Cycling in a Tiered World.md",
     "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
-    "Book of Streams/1. Intro.md",
     "Book of Games/6. Builds.md",
     "Book of Names/Lucia.md",
     "Book of Games/Encyclopedia/bargaining.md",
@@ -197,8 +198,6 @@
     "Big Now/(Insert) Drug Megalist.md",
     "Book of Gardens/11. Fit.md",
     "Book of Gardens/Ecosystem Engineering.md",
-    "Book of Right-On/II. Ys.md",
-    "Book of Cycles/Waste.md",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
