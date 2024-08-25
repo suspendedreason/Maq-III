@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
+                "file": "Mad Max.md",
                 "mode": "source",
                 "source": false
               }
@@ -84,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "newtown",
+                "query": "suicide fuel injected",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -101,7 +101,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -121,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
+                "file": "Mad Max.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -149,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Pseudojournos/NYC Pseudojourno Scraps.md"
+                "file": "Mad Max.md"
               }
             }
           }
@@ -170,10 +171,11 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "0be1f7b01fb6fa76",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
-    "Book of Streams/1. Intro.md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
+    "Mad Max.md",
+    "Book of Streams/1. Intro.md",
     "Newtown.md",
     "Book of Games/Encyclopedia/habitus.md",
     "Book of Right-On/IV. Divers.md",
@@ -197,7 +199,6 @@
     "Big Now/(Insert) Junkhost.md",
     "Big Now/(Insert) Drug Megalist.md",
     "Book of Gardens/11. Fit.md",
-    "Book of Gardens/Ecosystem Engineering.md",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
