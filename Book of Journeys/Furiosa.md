@@ -23,7 +23,7 @@ Her new King believes in the power of making an example. His favorite example is
 
 Together they visit the Tower of Death. She wears a virginal shroud. She is sold off for political gain to the Tower’s PriestKing as a concubine. She steals away from the PriestKing’s brood, cuts her hair and hides in his legions as a boy. She lives in the cracks. She watches her new world closely, and learns its logic; she proves herself, and moves up its ranks. 
 
-Finally—on a convoy run across the empty desert, from Citadel to GasTown—game meets game. First she steals his weapon and turns it against him—but he bests her. Then he offers her a chance to enlist. She offers back his weapon. He tells her she’ll need it. He takes her under his wing. He is a father figure and a lover.
+Finally—on a convoy run across the empty desert, from Citadel to GasTown—game meets game. First she steals his weapon, then she turns it against him. He bests her, offers her partners. She offers him his weapon. He tells her she’ll need it. He takes her under his wing. He is a father figure and a lover.
 
 He’s a rogue, an independent, a third way. The wars between the Red King and the Priest King are still cold, but soon heat up. Before the barbarians take GasTown, there was a wicked stability in place, but a stability nonetheless. The city administrator paints John William Waterhouse from his oculus. The Red King’s raiders cannot maintain a working system; they can only extract from working systems. 
 

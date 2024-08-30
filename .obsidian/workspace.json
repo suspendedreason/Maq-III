@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mad Max.md",
+                "file": "Book of Journeys/Furiosa.md",
                 "mode": "source",
                 "source": false
               }
@@ -84,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "suicide fuel injected",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Mad Max.md",
+                "file": "Book of Journeys/Furiosa.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Mad Max.md"
+                "file": "Book of Journeys/Furiosa.md"
               }
             }
           }
@@ -171,10 +171,10 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "0be1f7b01fb6fa76",
   "lastOpenFiles": [
-    "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Mad Max.md",
+    "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Book of Streams/1. Intro.md",
     "Newtown.md",
     "Book of Games/Encyclopedia/habitus.md",
