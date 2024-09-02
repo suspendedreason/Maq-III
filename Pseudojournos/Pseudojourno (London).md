@@ -1,3 +1,5 @@
+Gatwick (i.e. airport) = the Goat Farm
+
 ## Bloomsbury
 
 Rain slows and brollies fold, droop, and drip. Walking at the bottom of this swirling sea of gases we call atmosphere. Gower's visionary pre-Raphaelites now a laser surgery and cataract removal center. SKZO's former Ridgmount petrol station, a commemorative mosaic a timetraveler's backdrop, memory clinging to the place in flatstatic, idealized representations; in understones and overtones; (a fossil poem—first oil, now a Sichuan boiled fish—two sources of fuel; two stages in the decomposition of organic matter's after life, when spirit flees and cannot maintain flesh). 
