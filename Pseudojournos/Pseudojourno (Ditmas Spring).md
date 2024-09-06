@@ -1,8 +1,11 @@
 ---
 Related entries:
   - "[[Pseudojourno (Ditmas Halloween)]]"
+  - "[[Pseudojourno (Prospect Park Spring)]]"
 Book candidates:
   - Gardens
+tags:
+  - spring
 ---
 Spring sprung forward til [[Pseudojourno (Prospect Park Fall)|fall back]], eh. To gush; to burst forth; to leap; to free oneself, and be freed, eh.
 

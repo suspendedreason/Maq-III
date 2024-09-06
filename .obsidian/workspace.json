@@ -8,24 +8,24 @@
         "type": "tabs",
         "children": [
           {
-            "id": "0be1f7b01fb6fa76",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Games/Encyclopedia/opticracy.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "c376f64bb18c3b7b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "Book of Games/Encyclopedia/memetic maximalism.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "a5b7165af1876c75",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "April Showers.md",
                 "mode": "source",
                 "source": false
               }
@@ -43,7 +43,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -122,7 +123,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Games/Encyclopedia/opticracy.md",
+                "file": "April Showers.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -150,7 +151,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Games/Encyclopedia/opticracy.md"
+                "file": "April Showers.md"
               }
             }
           }
@@ -171,9 +172,14 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "0be1f7b01fb6fa76",
+  "active": "a5b7165af1876c75",
   "lastOpenFiles": [
+    "Book of Games/Encyclopedia/memetic maximalism.md",
+    "April Showers.md",
+    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+    "Book of Games/Encyclopedia/opticracy.md",
+    "Pseudojournos/Pseudojourno (Earth & Easterspring).md",
     "Pseudojournos/Pseudojourno (London).md",
     "Book of Journeys/Furiosa.md",
     "Mad Max.md",
@@ -187,7 +193,6 @@
     "Book of Streams/4a. Accumulation I.md",
     "Pseudojournos/Pseudojourno (Columbia Years).md",
     "Book of Cycles/Cycling in a Tiered World.md",
-    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Book of Games/6. Builds.md",
     "Book of Names/Lucia.md",
     "Book of Games/Encyclopedia/bargaining.md",
@@ -195,10 +200,6 @@
     "Book of Games/Encyclopedia/focal points.md",
     "Big Now/Big Now (FWB Fest Report).md",
     "Big Now/Apocalypse/Big Now (Climate Change).md",
-    "Introduction/Pottery, Just Pottery.md",
-    "Big Now/Big Now (Everyday Bathroom Products).md",
-    "Big Now/(Insert) Commonsense Media Reviews.md",
-    "Big Now/(Insert) Junkhost.md",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",

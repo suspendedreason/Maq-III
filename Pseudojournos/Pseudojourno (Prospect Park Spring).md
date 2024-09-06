@@ -4,6 +4,8 @@ Related entries:
   - "[[Pseudojourno (Prospect Park Fall)]]"
 Book candidates:
   - Gardens
+tags:
+  - spring
 ---
 Past Two Pioneer Laundromat—O Pioneer!—heading across the park, stepping over islands of moss in a sea of concrete and coming across the bench inscribed: _For our girls Artemis & Asteria_. _Only a moment in our arms but forever in our hearts. Mommy & Baba._
 
