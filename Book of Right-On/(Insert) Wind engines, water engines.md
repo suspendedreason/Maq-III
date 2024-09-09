@@ -1,4 +1,4 @@
-It is difficult, without context, for us moderns to understand the importance of the mill in pre-Industrial life. From _The Structures of Everyday Life_:
+It is difficult, without context, for us moderns to understand the importance of the mill in pre-Industrial life. From Braudel's _The Structures of Everyday Life_:
 
 > The West experienced its first mechanical revolution in the eleventh, twelfth, and thirteenth centuries... a whole series of... changes brought about by the increased numbers of wind- and watermills. The power form these 'primary engines' was probably not very great—from two to five horse-power from a water-wheel, sometimes five, at most ten, from the sails of a windmill. But they represented a considerable increase of power... And they undoubtedly played a part in Europe's first age of growth.
 > 

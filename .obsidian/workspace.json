@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "April Showers.md",
+                "file": "Book of Right-On/(Insert) Wind engines, water engines.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "boswijck",
+                "query": "industrial revolution",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -123,7 +123,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "April Showers.md",
+                "file": "Book of Right-On/(Insert) Wind engines, water engines.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "April Showers.md"
+                "file": "Book of Right-On/(Insert) Wind engines, water engines.md"
               }
             }
           }
@@ -174,8 +174,9 @@
   },
   "active": "a5b7165af1876c75",
   "lastOpenFiles": [
-    "Book of Games/Encyclopedia/memetic maximalism.md",
+    "Campaigns/Parks Department.md",
     "April Showers.md",
+    "Book of Games/Encyclopedia/memetic maximalism.md",
     "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Book of Games/Encyclopedia/opticracy.md",
@@ -199,7 +200,6 @@
     "Book of Games/Encyclopedia/convention.md",
     "Book of Games/Encyclopedia/focal points.md",
     "Big Now/Big Now (FWB Fest Report).md",
-    "Big Now/Apocalypse/Big Now (Climate Change).md",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
