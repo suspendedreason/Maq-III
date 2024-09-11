@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/(Insert) Wind engines, water engines.md",
+                "file": "Book of Right-On/II. Ys.md",
                 "mode": "source",
                 "source": false
               }
@@ -102,8 +102,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -123,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/(Insert) Wind engines, water engines.md",
+                "file": "Book of Right-On/II. Ys.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Right-On/(Insert) Wind engines, water engines.md"
+                "file": "Book of Right-On/II. Ys.md"
               }
             }
           }
@@ -174,8 +173,12 @@
   },
   "active": "a5b7165af1876c75",
   "lastOpenFiles": [
-    "Campaigns/Parks Department.md",
+    "1519 (Tenochitlan).md",
     "April Showers.md",
+    "Lucky Dragon 5.md",
+    "Mad Max.md",
+    "Book of Right-On/(Insert) Wind engines, water engines.md",
+    "Campaigns/Parks Department.md",
     "Book of Games/Encyclopedia/memetic maximalism.md",
     "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
@@ -183,7 +186,6 @@
     "Pseudojournos/Pseudojourno (Earth & Easterspring).md",
     "Pseudojournos/Pseudojourno (London).md",
     "Book of Journeys/Furiosa.md",
-    "Mad Max.md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Book of Streams/1. Intro.md",
     "Newtown.md",
@@ -197,9 +199,6 @@
     "Book of Games/6. Builds.md",
     "Book of Names/Lucia.md",
     "Book of Games/Encyclopedia/bargaining.md",
-    "Book of Games/Encyclopedia/convention.md",
-    "Book of Games/Encyclopedia/focal points.md",
-    "Big Now/Big Now (FWB Fest Report).md",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
