@@ -53,7 +53,9 @@ Her covers did this often—echo and extend her ecology of symbols. See Hendrix'
 
 Balloons burst, and ships are fallible (or so they say). That which takes to the sky comes down again, in a series of crashes. Four tragedies in one year, treated across four songs—and a fifth to sum them. That fifth was "Only Skin," the longest of the record, seventeen minutes. The nature of the tragedies? Personal. Unspeakable. We can infer a few outlines from footage and song, but do we dare point to them in public? Some things can be said with confidence. There was a friend. There was a child. There was a lover—maybe two. 
 
-And somehow—amidst this tragedy, perhaps blamed for the tragedy—decadence was a major theme. How a person or a culture enters this stage of being; the causes. Also braided in were captivity and confinement—Ys a walled city of myth, fortified against the ocean—chaos's renewing waters kept out of cobblestone streets. By the end of every song, she'd tell an interviewer in Paris, "a measure of resolution is [...] found through a flame, or a drowning."
+And somehow—amidst this tragedy, perhaps blamed for the tragedy—decadence was a major theme. How a person or a culture enters this stage of being; the causes. And decadence came out of death as well—was part of "a whole collection of human tendencies that creep up in reaction to mortality and loss."
+
+Also braided in were captivity and confinement—Ys a walled city of myth, fortified against the ocean—chaos's renewing waters kept out of cobblestone streets. By the end of every song, she'd tell an interviewer in Paris, "a measure of resolution is [...] found through a flame, or a drowning."
 
 *
 
@@ -87,7 +89,13 @@ Finally the record's cover, the artist's posture immortalized: in egg and oil al
 
 Newsom is seated in a oaken chair, made from the remnants of a felled life, gape-mouthed faces caved into its armrests. She is dressed in what Davis terms a maiden's dress, with billowing white shirt sleeves open like the pedals of a peony. Around her waist, a leather belt and gold buckle with a heart-shaped tip. Behind her a red velvet curtain, drawn back with a cord. The sky, through the window, is the mountain purple of evening.
 
-A crown of wheat and wildflowers (poppies, cornflowers) sits on her skull. Her flaxen hair is braided, in the Celtic way. Morning glory vines grow through the cracks in the floorboards and bloom a lunar purple around her seat. A green beetle blends in with its leaves; a caterpillar climbs its stem; a bee pollinates its anthers. The vine tendrils wrap and twist around themselves, like a rope in tension, emerging into curlicue. On the windowsill, next to a single fallen leaf, a crow perches with a ripe cherry in its beak. A winding path recedes in the distance, from a bridge that crosses the creek, and climbs a wooded peak. A skull—what sort of skull? A bear's? A horse's? A black vase with poppies. Morning glories wrapping her wooden armchair, its arms swirling into wooden faces (perhaps of monkeys?). A nicked scythe in her left hand—nicked and where steel met stone. And her right? A pinned Cosmia moth, splayed behind glass, in a wooden frame, with its trademark stigmata (Davis: "protected, after a fashion, from the ravages of time"). 
+A crown of wheat and wildflowers (poppies, cornflowers) sits on her skull. Her flaxen hair is braided, in the Celtic way. The moles on her face are a constellation of stars. Morning glory vines grow through the cracks in the floorboards and bloom a lunar purple around her seat. A green beetle blends in with its leaves; a caterpillar climbs its stem; a bee pollinates its anthers. The vine tendrils wrap and twist around themselves, like a rope in tension, emerging into curlicue. On the windowsill, next to a single fallen leaf, a crow perches with a ripe cherry in its beak. A winding path recedes in the distance, from a bridge that crosses the creek, and climbs a wooded peak. A skull—what sort of skull? A bear's? A horse's? A black vase with poppies. Morning glories wrapping her wooden armchair, its arms swirling into wooden faces (perhaps of monkeys?). A nicked scythe in her left hand—nicked and where steel met stone. And her right? A pinned Cosmia moth, splayed behind glass, in a wooden frame, with its trademark stigmata (Davis: "protected, after a fashion, from the ravages of time"). 
+
+A Benjamin Vierling (California-based, his sister Rose a dancer) did the portrait. His goal, in all his portraits, to combine "the intimately personal and the universally timeless"—to portray the nuances individual's character, yet elevate that individual's "mythical persona to an archetypal level." In this he was influenced by Holbein's "dignified vision" and meticulous rendering. Vierling, moreover, believed that "nature provides a model of perfection that we are already a part of," and would illustrate a series of occult herbals in the 2010s.
+
+## Van Dyke Parks
+
+Parks would do the strings. Bloody Marys (Parks a "southern gentleman") in the breaks between sessions. The collaboration beginning with a thirty-page manifesto full of adjectives, what each section should sound like—mostly emotions, associations.
 
 # Emily
 
@@ -104,6 +112,8 @@ Images, objects, and symbols of her homeland return regularly throughout the rec
 The Pharisees dredging the tall grass, dragging a comb through the meadow (an Ace over the Moon of Vega)
 
 There are cycles to this thing. Persephone spends half the year beneath ground and Earth becomes a wasteland; Persephone arises, is reunited with Demeter. (A sun that banishes winter.) 
+
+Jo, On Emily: "She likes to feel the sunlight on her face."
 
 ## Monkey and Bear
 

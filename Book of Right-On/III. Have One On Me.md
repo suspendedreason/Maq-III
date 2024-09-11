@@ -25,6 +25,8 @@ Where Ys was airy, watery, filled with fire, Newsom described Have One On Me as 
 > For the cover photo of “Have One on Me,” Newsom dragged many of her belongings into her living room — a stuffed peacock,[^4] a leopard-print ottoman, tchotchkes and clothes and rugs and partitions — and arranged them on and around her couch, which sits in front of a wall-hung 18th-century tapestry. It’s a cabinet of curiosities, with Newsom mounted in the middle: stretched out on the sofa wearing a strapless dress and a flapper headband, peering back at the viewer, sphinxlike, with mascara-ringed eyes.
 
 But insomniac isn't quite right—more like a constant postponement of the little death. She slept fine once she got there. It was the acceptance of getting there, putting oneself down, that was the problem.
+
+The title of HOOM, like Ys, again about decadence (an "intense physicality") but also feminine self-sacrifice, the pouring of the self from the bottle. (Lola Montez like a Giving Tree.)
 ## Easy
 
 _Easy, my man & me—could rest & remain here, easily._ That—in part—was what the online antiqueing was about. "I really would have preferred if everything I need to do in this life would just come to my front door." Home a little plot of land in a Garden of Eden, so did she discover the world through books, and (it is as if anathema!) the Net. All the world at an arm's reach, a finger's press—it is as if magic.

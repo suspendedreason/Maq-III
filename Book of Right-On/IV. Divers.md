@@ -158,6 +158,8 @@ It is water, though it's frozen
 
 
 The mill converts circular, cyclical motion into vertical motion of the saw, as it cuts through timber, which is converted into planks and sawdust.
+
+This record was written during her return to New York. And New York was home to something which, in her early twenties, she'd disdained: music and "artistry" that was "soulless, mindless, watered-down, image-obsessed, [and] artless." A fashion-chasing of "whatever was big in Williamsburg" Brooklyn, performances by "fraudulent vampires" (_Stop Smiling_, 2006).
 ## Waltz of the 
 
 1849: A company of men, headed by Captain A. A. Townsend and a Reverend Pope, crosses the great plains and then the Sierras. They call themselves the Rough & Ready Company, in honor of their captain's service fighting Injuns under Zachary Taylor ("Ole Rough'n'Ready").
