@@ -85,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "industrial revolution",
+                "query": " lightning clay",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -102,7 +102,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -171,7 +172,7 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "a5b7165af1876c75",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
     "Book of Cycles/1. Intro.md",
     "Book of Right-On/IV. Divers.md",
