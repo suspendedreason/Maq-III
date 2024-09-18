@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Book of Cycles/1. Intro.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Book of Cycles/1. Intro.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md"
+                "file": "Book of Cycles/1. Intro.md"
               }
             }
           }
@@ -173,6 +173,7 @@
   },
   "active": "a5b7165af1876c75",
   "lastOpenFiles": [
+    "Book of Right-On/IV. Divers.md",
     "Book of Right-On/III. Have One On Me.md",
     "Book of Right-On/II. Ys.md",
     "Book of Right-On/I. A Kite Unspools.md",
@@ -194,7 +195,6 @@
     "Book of Streams/1. Intro.md",
     "Newtown.md",
     "Book of Games/Encyclopedia/habitus.md",
-    "Book of Right-On/IV. Divers.md",
     "Book of Games/Encyclopedia/anti-inductive.md",
     "Pseudojournos/Pseudojourno (NYGSI).md",
     "Book of Streams/4a. Accumulation I.md",
