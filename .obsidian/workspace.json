@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Introduction/Pottery, Just Pottery.md",
+                "file": "Book of Right-On/II. Ys.md",
                 "mode": "source",
                 "source": false
               }
@@ -123,7 +123,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Introduction/Pottery, Just Pottery.md",
+                "file": "Book of Right-On/II. Ys.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Introduction/Pottery, Just Pottery.md"
+                "file": "Book of Right-On/II. Ys.md"
               }
             }
           }
@@ -172,8 +172,9 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "a5b7165af1876c75",
   "lastOpenFiles": [
+    "Introduction/Pottery, Just Pottery.md",
     "Book of Cycles/1. Intro.md",
     "Book of Right-On/IV. Divers.md",
     "Book of Right-On/III. Have One On Me.md",
@@ -199,7 +200,6 @@
     "Book of Games/Encyclopedia/habitus.md",
     "Book of Games/Encyclopedia/anti-inductive.md",
     "Pseudojournos/Pseudojourno (NYGSI).md",
-    "Book of Streams/4a. Accumulation I.md",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",

@@ -154,6 +154,7 @@ re: "horns and thorns"—She drew horns on her ninth-grade yearbook photo.
 
 Odysseus was bound to a tree (a mast) and his ears filled with bees(wax) to prevent his following his desires... ("You ought not! No you ought not!")
 
+The system of strings, in the old theater wings, evoking Chesterton—"And we poor men stand under the steeple / Drawing the cords that can draw the people." Oh, that damnable bell—and it tolls for we.
 
 ## Only Skin
 
