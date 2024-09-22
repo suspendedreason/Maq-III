@@ -2,4 +2,4 @@ I was with him a little after his dad passed away, summer of 2024. He had a play
 
 He'd moved into a luxury apartment; he bragged that it was Chicago's most luxurious. He had chosen the thirteenth floor (of some thirty-odd) so that he would be first off the elevator, but still get a view. Security was tight; it was a small nightmare being a guest, having to request a temporary keycard every time you wanted to leave the building, needing to be accompanied by your host if you wanted to use the upstairs offices, or see the roof, or go for a swim in the lap pool. He had a set of brand-new, expensive leather couches, and us with our cat always looking for furniture to scratch, we had to keep her locked up in a small room all day. 
 
-He was stressed about the 
+He was stressed about the s
