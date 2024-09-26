@@ -137,6 +137,12 @@ Re: "splintered light" Michael Hicks directs us to which brings us to Melville's
 > Whatever world of meanings and significances we apprehend around us is therefore already in part a product of prior poetic responses to what is divinely given from beyond ourselves a 'refracted light' which has been splintered from its pure white into a glorious array of colours only by being passed first through the prism of our humanity. We experience the world in accordance with the capacities invested in our nature, and far from being essentially passive and receptive, those capacities turn out to involve us necessarily in acts of construction, interpretation and 'sense making' from the very first. (Trevor Hart, "Theology and the Future of Creativity")
 
 
+Karen Dalton: "Are you leaving for the country?
+You say the city brings you down
+Leave the iron cloud behind
+And feel the circus moving on... Do you feel like something's not real?
+Let the Spirit move you again"
+
 ### Same Old Man
 
 “Same ole man, sittin at the mill; mill turns round of its own free will. Yes I’m certainly glad to be home; New York City will keep turnin on its own.” The mill in question built in 1746 off the coast of Nantucket in the Dutch Style, one Nathaniel Wilbur—sailor, off-islander—claiming to have visited Holland and gained a knowledge of the methods by which they employed wind power for grinding grain. “Like fools” did locals contract and pool funds, our Wilbur disappearing upon touching mainland (death may be faked). Was the Mill built from oak beams washed ashore from wrecked vessels? Or with timber grown across Dead Horse Valley? The record is unclear. Either way, Eliakim Swain appears to be our same ole miller, keeping at his post for decades until (deceased) the mill was sold to one Jared Gardner as firewood, such bad shape was it in, but Gardner (a carpenter by actual trade) restored it to working condition before its sale again in the post-bellum to Azorean miller John Francis Sylvia. 
