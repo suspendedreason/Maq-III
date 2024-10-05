@@ -97,7 +97,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": " lightning clay",
+                "query": "\"the round\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -184,7 +184,7 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "c2445954cd9938cd",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
     "Book of Gardens/8. Foreign & Familiar (Sundry).md",
     "The Martyrdom of Ariel.md",

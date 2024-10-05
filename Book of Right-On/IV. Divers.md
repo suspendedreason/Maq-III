@@ -154,6 +154,9 @@ And New York City is that millwheel, and the forces which turn it are as natural
 She had sung of mills before, on HOOM's "Good Day": Our nature does not change by will / In the winter 'round the ruined mill / The creek is lying flat and still / It is water though it's frozen." A sense of stagnation in human habit, a riverine determinacy. 
 
 
+On 2007's *Woke on a Whaleheart*, Callahan had sung "The wagon rolls like an old millstone... To make my home, Lord / In a stable spoke, Lord / Inside a turning wheel would be good..." And on the Moore Brothers 2013 "The Round," they'd sung "Some things will never change / Some things you'll never know / It's best of all to step into the Round."
+
+
 So she puts out clothes to dry in the downpour. _Wring out the cloths! Wring in the dew! Godavari, vert the showers! And grant thaya grace! Aman._ (Joyce, FW)
 
 from "On A Good Day":
