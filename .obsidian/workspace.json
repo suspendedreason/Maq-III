@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Pseudojournos/Great American Road Trip/Tribute to the Susquehanna.md",
                 "mode": "source",
                 "source": false
               }
@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"raise a standard\"",
+                "query": "lucia",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -126,8 +126,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -147,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md",
+                "file": "Pseudojournos/Great American Road Trip/Tribute to the Susquehanna.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -175,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Right-On/IV. Divers.md"
+                "file": "Pseudojournos/Great American Road Trip/Tribute to the Susquehanna.md"
               }
             }
           }
@@ -198,8 +197,11 @@
   },
   "active": "c2445954cd9938cd",
   "lastOpenFiles": [
-    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Book of Right-On/IV. Divers.md",
+    "Pseudojournos/Great American Road Trip/Tribute to the Susquehanna.md",
+    "Pseudojournos/Great American Road Trip",
+    "Book of Right-On/I. A Kite Unspools.md",
+    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Book of Streams/4a. Accumulation I.md",
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
@@ -211,7 +213,6 @@
     "Introduction/Pottery, Just Pottery.md",
     "Book of Cycles/1. Intro.md",
     "Book of Right-On/III. Have One On Me.md",
-    "Book of Right-On/I. A Kite Unspools.md",
     "Book of Games/Encyclopedia/PvE and PvP.md",
     "1519 (Tenochitlan).md",
     "April Showers.md",
@@ -223,7 +224,6 @@
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Book of Games/Encyclopedia/opticracy.md",
     "Pseudojournos/Pseudojourno (Earth & Easterspring).md",
-    "Pseudojournos/Pseudojourno (London).md",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
@@ -234,7 +234,6 @@
     "Book of Magic",
     "Book of Journeys/Inserts",
     "Big Now/Apocalypse",
-    "Book of Names",
     "Assets/Images/Krotana.jpeg",
     "Pasted image 20240115220027.png",
     "Assets/Images/Labyrinth.png",
