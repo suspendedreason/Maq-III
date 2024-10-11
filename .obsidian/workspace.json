@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
+                "file": "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
                 "mode": "source",
                 "source": false
               }
@@ -68,7 +68,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "plaza",
+                "query": "\"raise a standard\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -147,7 +147,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/NYC Pseudojourno Scraps.md",
+                "file": "Book of Right-On/IV. Divers.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Pseudojournos/NYC Pseudojourno Scraps.md"
+                "file": "Book of Right-On/IV. Divers.md"
               }
             }
           }
@@ -196,10 +196,15 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "c2445954cd9938cd",
   "lastOpenFiles": [
-    "93401.md",
+    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Book of Right-On/IV. Divers.md",
+    "Book of Streams/4a. Accumulation I.md",
+    "Pseudojournos/Pseudojourno II (Groenwijck).md",
+    "Pseudojournos/NYC Pseudojourno Scraps.md",
+    "Big Now/(Insert) House of Yes.md",
+    "93401.md",
     "Book of Gardens/8. Foreign & Familiar (Sundry).md",
     "The Martyrdom of Ariel.md",
     "Book of Right-On/II. Ys.md",
@@ -215,15 +220,10 @@
     "Book of Right-On/(Insert) Wind engines, water engines.md",
     "Campaigns/Parks Department.md",
     "Book of Games/Encyclopedia/memetic maximalism.md",
-    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Book of Games/Encyclopedia/opticracy.md",
     "Pseudojournos/Pseudojourno (Earth & Easterspring).md",
     "Pseudojournos/Pseudojourno (London).md",
-    "Book of Journeys/Furiosa.md",
-    "Pseudojournos/NYC Pseudojourno Scraps.md",
-    "Book of Streams/1. Intro.md",
-    "Newtown.md",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",

@@ -43,5 +43,6 @@ Watch the cloud as it drifting passes. (Clouds passed, the drops which fall from
 
 Newly disturbed land is uneven, jagged, full of troughs and peaks. The man-made road smooths the land to perfection. But time and rain and weathering, the expansion and contraction of asphalt in changing temps, form potholes in the road, so that it comes again to unevenness.
 
+*
 
-
+And on the mudded path, hooftracks around the reservoir—three-miles bridlecourse through the meadow, pass and exeunt atween Frederick MacMonnies's '99 _Horse Tamers_, MacMonnies just a Brooklyn boy by way of Paris, and his sculpture an allegory of mind over body, the intellect of man over the power of equine muscle. (The plaster models, 1:1 scale, shown at Parisian Salon, shown at the 00's Universal Expo).
