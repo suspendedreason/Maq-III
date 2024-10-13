@@ -50,6 +50,8 @@ Brooklyn's Garden, they called Flatbush
 
 The period homes of Ditmas are mostly gablefront, but some have gambrel roofs, and a few even are timber-framed, in the old German-Dutch style—great black posts and beams against a cream backdrop.
 
+There are no pedestrian smiles, no greeting rites among walkers in this town. Just pretend you don't see them, and carry along...  
+
 ## Lending libraries
 
 I walked across the neighborhood, to the coffeeshop, and saw a lending library, and silly as it was, it was also pitiful, and I took the time to right it, to dust off the books and set them upright on their shelf. And I thought:  

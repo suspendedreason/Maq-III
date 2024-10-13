@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Great American Road Trip/Tribute to the Susquehanna.md",
+                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
                 "mode": "source",
                 "source": false
               }
@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "lucia",
+                "query": "bonsai",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -126,7 +126,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -146,7 +147,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/Great American Road Trip/Tribute to the Susquehanna.md",
+                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Pseudojournos/Great American Road Trip/Tribute to the Susquehanna.md"
+                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md"
               }
             }
           }
@@ -195,12 +196,14 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "c2445954cd9938cd",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
-    "Book of Right-On/IV. Divers.md",
-    "Pseudojournos/Great American Road Trip/Tribute to the Susquehanna.md",
-    "Pseudojournos/Great American Road Trip",
+    "Book of Streams/3. Bridges.md",
     "Book of Right-On/I. A Kite Unspools.md",
+    "Pseudojournos/Pseudojourno (Chicagogo and a New New Yawk).md",
+    "Pseudojournos/Great American Road Trip/Tribute to the Susquehanna.md",
+    "Book of Right-On/IV. Divers.md",
+    "Pseudojournos/Great American Road Trip",
     "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Book of Streams/4a. Accumulation I.md",
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
@@ -222,8 +225,6 @@
     "Campaigns/Parks Department.md",
     "Book of Games/Encyclopedia/memetic maximalism.md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
-    "Book of Games/Encyclopedia/opticracy.md",
-    "Pseudojournos/Pseudojourno (Earth & Easterspring).md",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
