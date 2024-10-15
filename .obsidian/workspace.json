@@ -8,24 +8,24 @@
         "type": "tabs",
         "children": [
           {
-            "id": "c376f64bb18c3b7b",
+            "id": "6b43a352bf3dae8c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "93401.md",
+                "file": "Book of Right-On/I. A Kite Unspools.md",
                 "mode": "source",
                 "source": false
               }
             }
           },
           {
-            "id": "6b43a352bf3dae8c",
+            "id": "e5465f4b872aed7a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
+                "file": "Pseudojournos/Great American Road Trip/5. Bracing & Strange.md",
                 "mode": "source",
                 "source": false
               }
@@ -43,7 +43,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -84,7 +85,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "shadow",
+                "query": "donner",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -121,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "93401.md",
+                "file": "Pseudojournos/Great American Road Trip/5. Bracing & Strange.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -149,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "93401.md"
+                "file": "Pseudojournos/Great American Road Trip/5. Bracing & Strange.md"
               }
             }
           }
@@ -170,9 +171,12 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "c376f64bb18c3b7b",
+  "active": "e5465f4b872aed7a",
   "lastOpenFiles": [
-    "Pseudojournos/Great American Road Trip/5. Basin & Range.md",
+    "Book of Right-On/I. A Kite Unspools.md",
+    "Pseudojournos/Great American Road Trip/5. Bracing & Strange.md",
+    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
+    "93401.md",
     "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
     "Pseudojournos/Great American Road Trip/3. Flatland Fairytale.md",
     "Pseudojournos/Great American Road Trip/2. Paris in a Prairie.md",
@@ -182,17 +186,14 @@
     "Book of Streams/Ripple.md",
     "Big Now/Apocalypse/Predator, Prophet, & Prototype.md",
     "Big Now/Big Now (Idyllwild FWB Fest Report).md",
-    "93401.md",
     "Pseudojournos/Pseudojourno (Columbia Years).md",
     "Book of Streams/4a. Accumulation I.md",
     "Pseudojournos/Pseudojourno (Eclipse).md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Book of Streams/3. Bridges.md",
-    "Book of Right-On/I. A Kite Unspools.md",
     "Pseudojournos/Pseudojourno (Chicagogo and a New New Yawk).md",
     "Book of Right-On/IV. Divers.md",
     "Pseudojournos/Great American Road Trip",
-    "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
     "Pseudojournos/NYC Pseudojourno Scraps.md",
     "Big Now/(Insert) House of Yes.md",
