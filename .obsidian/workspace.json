@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Columbia Years).md",
+                "file": "93401.md",
                 "mode": "source",
                 "source": false
               }
@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "stuyve",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -147,7 +147,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Columbia Years).md",
+                "file": "93401.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Columbia Years).md"
+                "file": "93401.md"
               }
             }
           }
@@ -198,9 +198,9 @@
   },
   "active": "c2445954cd9938cd",
   "lastOpenFiles": [
+    "Pseudojournos/Pseudojourno (Columbia Years).md",
     "Book of Streams/4a. Accumulation I.md",
     "Pseudojournos/Pseudojourno (Eclipse).md",
-    "Pseudojournos/Pseudojourno (Columbia Years).md",
     "93401.md",
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Book of Streams/3. Bridges.md",
