@@ -53,7 +53,7 @@ At night, I again retreat woodward. When you hear a strange sound in the dark, y
 
 And "everyone knew" about A16Z, long before official announcement, so that insider trading caused price spikes.
 
-A valley is formed from the erosion born of gravity's flow, or by the pulling-apart of the world's plate-armor. But a mountain is formed when two opposing pressures meet—or by eruptions of molten and underground source. All these breaks and sutures in the fabric of things.
+A valley is formed from the erosion born of gravity's flow, or by the pulling-apart of the world's plate-armor. But a mountain is formed when two opposing pressures meet—or by eruptions of molten and underground source. All these breaks and sutures in the fabric of things.[^1]
 
 *
 
@@ -108,3 +108,5 @@ Fool's Gold, earliness, charisma, anti-inductive—all these are tied up in a wa
 There are very few ideas in Idyllwild, little that's new or of note. At its edgiest, and most self-aware, the speakers offer watered-down 70s French theory, 90s indie rock ethics, and rehashed Adam Curtis docus. The soundstage echoes ominous with "Fake news, Finstas, and Neo-Feudalism." But he who writes for fools finds a large audience. And the Fool, like a Pied Piper—staring at the stars, whistling birdsong—may draw a following of children, or make his mil, before he tumbles down the chasm. The cost of fortune: to be synchronized with fools. Boyd's roll call: will you do something in this life, or be someone? Christ was too early; he had no cash-out; he died on the cross, and never dreamed of an indulgence.
 
 In between lectures, sponsoring brands evangelize, turn converts toward shilling. A folding table's stacked with the pre-rolls of a woman-owned business: the pot is planted on the moon cycle, and harvested astrologically. Classes of omens, packaged as smokeables. The speakers wear camo hats—another debt to Bushwick—one stage earlier than their audience, in the great pipeline. And the theater's set design: pine trees in planter-pots, brought inside, wrenched from their context, now become ornaments of nature. 
+
+[^1]: John McPhee: "Most mountain ranges around the world are the result of compression, of segments of the earth's crust being brought together, bent, mashed, thrust and folded, squeezed up into the sky—the Himalaya, the Appalachians, the Alps, the Urals, the Andes."
