@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+                "file": "93401.md",
                 "mode": "source",
                 "source": false
               }
@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "bonsai",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -147,7 +147,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+                "file": "93401.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Pseudojournos/Pseudojourno (Ditmas Spring).md"
+                "file": "93401.md"
               }
             }
           }
@@ -196,8 +196,9 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "c2445954cd9938cd",
   "lastOpenFiles": [
+    "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Book of Streams/3. Bridges.md",
     "Book of Right-On/I. A Kite Unspools.md",
     "Pseudojournos/Pseudojourno (Chicagogo and a New New Yawk).md",
@@ -224,7 +225,6 @@
     "Book of Right-On/(Insert) Wind engines, water engines.md",
     "Campaigns/Parks Department.md",
     "Book of Games/Encyclopedia/memetic maximalism.md",
-    "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
