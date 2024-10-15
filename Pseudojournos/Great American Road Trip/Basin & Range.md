@@ -1,0 +1,3 @@
+Time's accumulations stack across space. Interstate roadcuts—great gashes in the rock—expose the sedimented layers. (If memory, to Freud, was like the accumulation of stone and deserts sands, then was the same not true of trauma?) Cut a new one, and geologists will flock to it "like missionaries racing anthropologists to a tribe just discovered up the Xingu." The interstate is like a knife disecting stone, a cross-country slice. 
+
+Out east, "the roads had no choice but to run northeast-southwest among the long ropy trends of the deformed mountains, following the endless ridges." And here in the Basin & Range province of the West, the 
