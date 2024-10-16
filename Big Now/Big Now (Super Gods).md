@@ -1,4 +1,25 @@
-## Grant Morrison, Supergods
+---
+tags:
+  - comics
+  - superheroes
+  - grant-morrison
+  - mcu
+  - modern-myth
+  - myth
+  - apocalypse
+  - big-now
+  - hybridity
+  - mimesis
+  - nyc
+  - magic
+  - transhumanism
+  - cold-war
+  - fantasy
+Book candidates:
+  - Games
+  - Journeys
+---
+## Cold War
 
 "Like visions of Heaven and Hell on a medieval triptych, the postatomic wastelands of my dad's mags sat side by side with the exotic, triple-sunned vistas that graced the covers of my mum's beloved science fiction paperbacks.... On television, images of pioneering astronatus vied with bleak scenes from Hiroshima and Vietnam: It was an all-or-nothing choice between the A-Bomb and the Spaceship... the Cold War tension between Apocalypse and Utopia was becoming almost unbearable." Which way Western man? 
 
@@ -6,7 +27,7 @@ Radiation did not destroy superheroes: it created them.[^1] Bruce Bannon becomes
 
 And their enemies were of such great scales as to make an atom bomb—or climate change—or misaligned AGI—seem provincial by contrast.
 
-*
+## Superman
 
 In the Oughts, Disney would show families Mr. Incredible—gifted, yet trying desperately to be normal—bowing to public pressure, hiding his exceptionalism—tied-down by tedious office work, and bullied by a petty, pencil-sharpening supervisor. Then he throws off the yoke of modernity, begins weight-training with train engines. It was an echo of the Great Depression's Superman, a "bold humanist reponse" to the era's "runaway scientific advance and soulless industrialism" (Morrison). The cover of his debut comic Morrison describes as "like a cave painting waiting to be discovered on a subway wall ten thousand years from now—a powerful, at once futuristic and primitive image of a hunter killing a rogue car." His superhuman strength saw him "wrestling giant trains to a standstill, overturning tanks, or bench-pressing construction cranes," in a rewrite of John Henry's futile and folk-heroic battle against the steam hammer. 
 
@@ -16,7 +37,7 @@ And the Zeus parallel was structural: Superman's S a stylized [[#lightning|light
 
 Superman was a "do-gooding orphan from another world who decided to use his... powers to help the people of his adopted world achieve their greatness." He was "Apollo, the sun god... the righteous inner authority and lover of justice that blazed behind the starched-shirt front of hierarchical conformity." He was "hero of the day, bright and gaudy and ultimately optimistic." It's this sunny optimism that would drive him out of fashion, replaced by Batman, and darker antiheroes. 
 
-*
+## Batman
 
 ![[da Vinci ornithopter.png]]
 
@@ -38,7 +59,7 @@ His stories played with elements of the grotesque: One, "indebted to the Decaden
 
 His sources were numerous. The wings, from da Vinci's sketches for an ornithopter. The inheritance and black mask from Johnston McCulley's Zorro—a defender of Indians and commoners against the tyrannical and corrupt—who by day is the heir of Don Alejandro de la Vego, the great California land baron.[^3] He would have the inference of Sherlock Holmes, and work in the shadows of hard-boiled noir. Two other bat men appeared in comics, at the same time—the Bat, and the Black Bat (also by McCulley)—a convergent evolution which testifies to an opened niche in mythic space. 
 
-*
+## Joker
 
 To use a teenaged phrase, which nonetheless speaks legions about a teenage culture: Batman was cooler than Superman, and the Joker was cooler than Batman.
 
@@ -48,11 +69,11 @@ And his gang of rogues were a complete catalogue of DSM diagnoses: the schizophr
 
 A touch of darkness: a "demonic presence who worked on the side of angels." That is Batman. Written for a cynical world which had written off Superman-style humanism as tacky, as "nostalgic self-delusion." Eventually, their worlds would merge, and spawn a new cosmology "spanning decades and hundreds of thousands of pages, with its own rules, laws of physics, and alternative forms of time." This universe began with "this grand separation of light from dark," began with a "kabbalistic, Hermetic symmetry," the first light casting the first shadow. "A kind of alchemy was under way." 
 
-*
+## Mythology
 
 As the comics industry exploded, Classical and Norse mythology became primary sources of inspiration. Hawkman was a "hieroglyphic god from an Egyptian frieze, an avatar of hawk-headed Horus." Green Lantern was an "updated Aladdin story" featuring an American railwayman. The Sub-Mariner Prince Namor ("Roman," reversed) was a chaotic hybrid, half-human terrorist, riding on whaleback "at the foaming apocalyptic crest" of a tsunami. (Directed, of course, at New York City—site of so many attacks.[^4]) And The Flash was a Hermes in a "tin-winged helmet," messenger of the gods, swift and slippery as language. ("In India, he is personified as elephant-headed Ganesh, who writes the story of existence with his own broken-off tusk... Viking mythology knew him as Odin, the one-eyed god, from whose shoulders the magical ravens—thought and memory—fly hither and yon to bring the god instant knowledge from all corners of the cosmos. In 1940 Hermes just couldn't resist showing up in person to join in all the fun as his fellow gods were reborn on paper. He washed up with the rest of the trash in the swill of twentieth-century gutter culture but was given a new vitality down there where no one but children and illiterates were looking.)
 
-Captain Marvel was "the _bishonen_, the condemned young man," with a shamanic origin story 
+Captain Marvel was "the _bishonen_, the condemned young man," with a shamanic origin story, in "a world where the _word_ took center stage." He begins as the orphan Billy Batson, who rides a train though a "psychedelic tunnel"—the train "from another reality, with modernist motifs daubed across its side like graffiti painted by Joan Miró"; the tunnel a portal to that world. At the end of the tunnel, a sword of Damocles hangs above a wisened old wizard. A thunderclap, a lightning flash; Billy speaks the name "Shazam," and the sword falls on the wizard, his powers transferred to the now-adult William. ("Shazam" an acronym: Solomon's wisdom, Hercules' strength, Atlas's stamina, Zeus's power, Achilles' courage, Mercury's speed.) _Captain Marvel_ was Ken Kesey's favorite comic; his Pranksters took on comic-like alter egos—Mountain Girl, Cool Breeze, Black Maria—and Kesey took trips into the mountains, trying to summon acid-like lightning which could change the world. Elvis Presley would have costumes designed after Marvel—short capes, high collars, the "tousled, jet-blue" haircut. The "beginning of a continuing cross-pollination between comics and popular music, two equally despised and scapegoated midcentury art forms." 
 
 
 
