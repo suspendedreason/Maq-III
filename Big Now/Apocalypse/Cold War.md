@@ -18,6 +18,8 @@ Superman was a "do-gooding orphan from another world who decided to use his... p
 
 *
 
+![[da Vinci ornithopter.png]]
+
 Batman was dreamed up by Bob Kane as a foil to the dominant Superman. He was mortal. He was human. He had no supernatural powers—his abilities were hard-won, through learning and training. 
 
 He would be an East Coast playboy and sophisticate, in contrast to the Kent's Midwestern farmer. "Clark had a boss; Bruce had a butler. Clark pined after Lois; Bruce burned through a string of debutantes." 
@@ -34,7 +36,7 @@ Mystery and the occult—rather than science—defined the powers of his his adv
 
 His stories played with elements of the grotesque: One, "indebted to the Decadent and Symbolist authors of the late nineteenth century, was set in Paris and featured a man whose face had been wiped blank."
 
-His sources were numerous. The wings, from da Vinci's sketches for an ornithopter. The trust fund and black mask from Johnston McCulley' Zorro—a defender of Indians and commoners against the tyrannical and corrupt—who by day is the heir of Don Alejandro de la Vego, the great California land baron. He would have the inference of Sherlock Holmes, and work in the shadows of hard-boiled noir. Two other bat men appeared in comics, at the same time—the Bat, and the Black Bat—a convergent evolution which testifies to an opened niche in mythic space. 
+His sources were numerous. The wings, from da Vinci's sketches for an ornithopter. The inheritance and black mask from Johnston McCulley's Zorro—a defender of Indians and commoners against the tyrannical and corrupt—who by day is the heir of Don Alejandro de la Vego, the great California land baron.[^3] He would have the inference of Sherlock Holmes, and work in the shadows of hard-boiled noir. Two other bat men appeared in comics, at the same time—the Bat, and the Black Bat (also by McCulley)—a convergent evolution which testifies to an opened niche in mythic space. 
 
 *
 
@@ -42,15 +44,21 @@ To use a teenaged phrase, which nonetheless speaks legions about a teenage cultu
 
 Batman without Joker is inconceivable, just as Batman is inconceivable without Superman. An insperable dyad. A different sort of structured opposition. Chamelionic, protean, Loki-like. A grim jester, a "sour-faced homicidal maniac" from the first issue. Genderqueer in his white face makeup and hairdye; a "foreshadow" of Johnny Rotten, Steerpike, Bowie ("strung out in Berlin"), Madonna, and Gaga. A "European response to Batman's essentially can-do New World determination, toned physique, and outrageous wealth." A "punk-influenced agent of performance-art-inspired chaos"; a "grinning skull caked under troweled layers of cosmetics," hunching "beneath bare bulbs like a heroin addict facing a nightmare comedown with an acid tongue and a graveyard wit," in some "unhallowed marriage of showbiz, drag culture, and the art of the mortician."
 
-And his gang of rogues were a complete catalogue of DSM diagnoses: the schizophrenic Two-Face, the phobic Scarecrow, the klepto Catwoman. All these forms of madness haunt Batman; insanity a constant spectre. He consorts with "damaged sex kittens" and "deranged fetish queens" like Poison Ivy—buffed out with hypno-lipstick. Where "Superman was rational, Apollonian," a perfect and abstract enactment of justice, Batman was a vigilante, nearly drunk from violence and human impulse. 
+And his gang of rogues were a complete catalogue of DSM diagnoses: the schizophrenic Two-Face, the phobic Scarecrow, the klepto Catwoman. All these forms of madness haunt Batman; insanity a constant spectre. He consorts with "damaged sex kittens" and "deranged fetish queens" like Poison Ivy—buffed out with hypno-lipstick. He is a descendent of an American revolutionary general nicknamed "Mad Anthony." Where "Superman was rational, Apollonian," a perfect and abstract enactment of justice, Batman was a vigilante, nearly drunk from violence and human impulse. 
 
 A touch of darkness: a "demonic presence who worked on the side of angels." That is Batman. Written for a cynical world which had written off Superman-style humanism as tacky, as "nostalgic self-delusion." Eventually, their worlds would merge, and spawn a new cosmology "spanning decades and hundreds of thousands of pages, with its own rules, laws of physics, and alternative forms of time." This universe began with "this grand separation of light from dark," began with a "kabbalistic, Hermetic symmetry," the first light casting the first shadow. "A kind of alchemy was under way." 
 
-
 *
+
+As the comics industry exploded, Classical and Norse mythology became primary sources of inspiration. Hawkman was a "hieroglyphic god from an Egyptian frieze, an avatar of hawk-headed Horus." Green Lantern was an "updated Aladdin story" featuring an American railwayman. The Sub-Mariner Prince Namor ("Roman," reversed) was a chaotic hybrid, half-human terrorist, riding on whaleback "at the foaming apocalyptic crest" of a tsunami. (Directed, of course, at New York City—site of so many attacks.[^4]) And The Flash was a Hermes in a "tin-winged helmet," messenger of the gods, swift and slippery as language. ("In India, he is personified as elephant-headed Ganesh, who writes the story of existence with his own broken-off tusk... Viking mythology knew him as Odin, the one-eyed god, from whose shoulders the magical ravens—thought and memory—fly hither and yon to bring the god instant knowledge from all corners of the cosmos. In 1940 Hermes just couldn't resist showing up in person to join in all the fun as his fellow gods were reborn on paper. He washed up with the rest of the trash in the swill of twentieth-century gutter culture but was given a new vitality down there where no one but children and illiterates were looking.)
+
+Captain Marvel was "the _bishonen_, the condemned young man," with a shamanic origin story 
+
 
 
 
 
 [^1]: (And this a transformation of an older galvinism, by way of Frankenstein: Barry Allen, struck by lightning, becomes The Flash; Madeline Joyce, Miss America. Or see the Ultraverse comic _The Strangers_, or E4 series _Misfits_.)
 [^2]: This was also true of villains. The Japanese Godzilla—invented in the wake of the [[Lucky Dragon 5]] incident—bore a reptilian skin was inspired by Hiroshima victims' keloids; radioactive lasers shot from his eyes; he had been awakened by Fat Man and Little Boy.
+[^3]: The masked hero could be traced further, to Baroness Orczy's 1903 *Scarlet Pimpernel*, and would appear throughout the 1930s as the Lone Ranger. Reeves, a legendary figure in his own right, was born into slavery and served thirty years in the Oklahoma territory, where killed Jim Webb and arrested his own son for exoricide.) The archetype of the uber-wealthy vigilante, meanwhile, dates at back to _The Count of Monte Cristo._ 
+[^4]: Batman's Gotham, and Superman's Metropolis are both thinly veiled Manhattans. Spiderman's New York City is not even thinly veiled. Steve Rogers is from Brooklyn, and Tony Stark is from Manhattan. Marvel Studios would set most of its early-phase films in New York City: _Captain America_, _Iron Man_, _Avengers_, _Doctor Strange_. And in television, _Daredevil_, _Hawkeye_, _Jessica Jones_, _Luke Cage_, _The Falcon_. No doubt because of the strip-writers and artists grew up in New York: Jack Kirby on the Lower East Side; Stan Lee in Washington Heights and the Bronx; Bob Kane in the Bronx; Bill Finger in the Bronx.
