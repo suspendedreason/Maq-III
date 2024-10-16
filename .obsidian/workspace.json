@@ -4,47 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "55979764b3091517",
+        "id": "56b8fd39b297b6dc",
         "type": "tabs",
         "children": [
           {
-            "id": "6b43a352bf3dae8c",
+            "id": "485af18872daee75",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Right-On/I. A Kite Unspools.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "e5465f4b872aed7a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Right-On/I. A Kite Unspools.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "ab5fc6c6b4680b12",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Book of Right-On/I. A Kite Unspools.md",
+                "file": "Big Now/Apocalypse/Cold War.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -85,7 +60,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "colt",
+                "query": "lightning",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -123,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Right-On/I. A Kite Unspools.md",
+                "file": "Big Now/Apocalypse/Cold War.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Right-On/I. A Kite Unspools.md"
+                "file": "Big Now/Apocalypse/Cold War.md"
               }
             }
           }
@@ -172,8 +147,13 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "e5465f4b872aed7a",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
+    "Big Now/Apocalypse/Predator, Prophet, & Prototype.md",
+    "Big Now/Apocalypse/Cold War.md",
+    "Big Now/Apocalypse/Big Now (AI).md",
+    "Super Gods.md",
+    "Book of Right-On/I. A Kite Unspools.md",
     "Book of Games/8. Pseudojourno III (SoHo).md",
     "93401.md",
     "Book of Games/Gaming For Artists/Duveen and Berenson, Salesman & Authenticator.md",
@@ -182,12 +162,10 @@
     "Pseudojournos/Great American Road Trip/3. Flatland Fairytale.md",
     "Pseudojournos/Great American Road Trip/2. Paris in a Prairie.md",
     "Pseudojournos/Great American Road Trip/1. Tribute to the Susquehanna.md",
-    "Book of Right-On/I. A Kite Unspools.md",
     "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Book of Games/Encyclopedia/memetic maximalism.md",
     "Book of Right-On/II. Ys.md",
     "Book of Streams/Ripple.md",
-    "Big Now/Apocalypse/Predator, Prophet, & Prototype.md",
     "Big Now/Big Now (Idyllwild FWB Fest Report).md",
     "Pseudojournos/Pseudojourno (Columbia Years).md",
     "Book of Streams/4a. Accumulation I.md",
@@ -198,9 +176,6 @@
     "Book of Right-On/IV. Divers.md",
     "Pseudojournos/Great American Road Trip",
     "Pseudojournos/Pseudojourno II (Groenwijck).md",
-    "Pseudojournos/NYC Pseudojourno Scraps.md",
-    "Big Now/(Insert) House of Yes.md",
-    "Book of Gardens/8. Foreign & Familiar (Sundry).md",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
     "Assets/Images/TooManyBirds.jpeg",
