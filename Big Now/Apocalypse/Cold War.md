@@ -14,261 +14,43 @@ And like the Incredibles—like so many modern superheroes—Superman was forced
 
 And the Zeus parallel was structural: Superman's S a stylized [[#lightning|lightning]] stroke, "motivating bolt of stern authority and just retribution." He was also a Christ, "an unkillable champion sent down by his heavenly father (Jore-El) to redeem us by example," and teach us the merit of cooperation and bargaining. 
 
-And he was "Apollo, the sun god... the righteous inner authority and lover of justice that blazed behind the starched-shirt front of hierarchical conformity." He was "hero of the day, bright and gaudy and ultimately optimistic." It's this sunny optimism that would drive him out of fashion, replaced by Batman, and darker antiheroes. 
+Superman was a "do-gooding orphan from another world who decided to use his... powers to help the people of his adopted world achieve their greatness." He was "Apollo, the sun god... the righteous inner authority and lover of justice that blazed behind the starched-shirt front of hierarchical conformity." He was "hero of the day, bright and gaudy and ultimately optimistic." It's this sunny optimism that would drive him out of fashion, replaced by Batman, and darker antiheroes. 
 
 *
 
-**
+Batman was dreamed up by Bob Kane as a foil to the dominant Superman. He was mortal. He was human. He had no supernatural powers—his abilities were hard-won, through learning and training. 
+
+He would be an East Coast playboy and sophisticate, in contrast to the Kent's Midwestern farmer. "Clark had a boss; Bruce had a butler. Clark pined after Lois; Bruce burned through a string of debutantes." 
+
+Batman would be introverted and cognitive, versus extroverted and brawny. His schedule was crepuscular; he "owned his twilight territory with the swiftness of an alpha predator." 
+
+His enemies, in industrial modernity, were formless and insidious: not the hulking metal of _Superman_, but chemical warfare, gas attacks, mass hypnotism, and terrorist pharmaceuticals. (Morrison: "Laughing gas, mind-control lipstick, Fear Dust, toxic aerosols, and 'artificial phobia pills'"—"his career had barely begun before he was heroically inhaling countless bizarre chemical conctions cooked up by mad black-market alchemists.)
+
+His world was dark stormclouds and rolling thunder, instead of the illuminating flash of lightning. Grayscale, to Superman's color. "He was the Rolling Stones to Superman's Beatles," Morrison writes—with the sex appeal, the transgression, the danger, the darkness. Where "stories in the Superman strips dealt with politics and injustice on the daylight stage of jobs, media, and government... Batman took the fight to the shadows: the grimy derelict warehouses and dive bars where the criminal scum plied their trade beyond the reach of the law." A world not of open expansive skies and cornfields, or even of suburbs and highway—but of claustrophobic backalley.
+
+Mystery and the occult—rather than science—defined the powers of his his adversaries. 
+
+> Crime, madness, and the supernatural defined Batman's theater of operations and allowed him to mine a rich seam of blood and thunder sensationalism stretching back a couple of centuries to the Gothic horror novels of Horace Walpole and "Monk" Lewis. Indeed, the eerie and atmospheric story of one of Batman's earliest supernatural opponents, the vampire Monk, seemed to directly reference the Gothic classics... (Morrison)
+
+His stories played with elements of the grotesque: One, "indebted to the Decadent and Symbolist authors of the late nineteenth century, was set in Paris and featured a man whose face had been wiped blank."
+
+His sources were numerous. The wings, from da Vinci's sketches for an ornithopter. The trust fund and black mask from Johnston McCulley' Zorro—a defender of Indians and commoners against the tyrannical and corrupt—who by day is the heir of Don Alejandro de la Vego, the great California land baron. He would have the inference of Sherlock Holmes, and work in the shadows of hard-boiled noir. Two other bat men appeared in comics, at the same time—the Bat, and the Black Bat—a convergent evolution which testifies to an opened niche in mythic space. 
+
+*
+
+To use a teenaged phrase, which nonetheless speaks legions about a teenage culture: Batman was cooler than Superman, and the Joker was cooler than Batman.
+
+Batman without Joker is inconceivable, just as Batman is inconceivable without Superman. An insperable dyad. A different sort of structured opposition. Chamelionic, protean, Loki-like. A grim jester, a "sour-faced homicidal maniac" from the first issue. Genderqueer in his white face makeup and hairdye; a "foreshadow" of Johnny Rotten, Steerpike, Bowie ("strung out in Berlin"), Madonna, and Gaga. A "European response to Batman's essentially can-do New World determination, toned physique, and outrageous wealth." A "punk-influenced agent of performance-art-inspired chaos"; a "grinning skull caked under troweled layers of cosmetics," hunching "beneath bare bulbs like a heroin addict facing a nightmare comedown with an acid tongue and a graveyard wit," in some "unhallowed marriage of showbiz, drag culture, and the art of the mortician."
+
+And his gang of rogues were a complete catalogue of DSM diagnoses: the schizophrenic Two-Face, the phobic Scarecrow, the klepto Catwoman. All these forms of madness haunt Batman; insanity a constant spectre. He consorts with "damaged sex kittens" and "deranged fetish queens" like Poison Ivy—buffed out with hypno-lipstick. Where "Superman was rational, Apollonian," a perfect and abstract enactment of justice, Batman was a vigilante, nearly drunk from violence and human impulse. 
+
+A touch of darkness: a "demonic presence who worked on the side of angels." That is Batman. Written for a cynical world which had written off Superman-style humanism as tacky, as "nostalgic self-delusion." Eventually, their worlds would merge, and spawn a new cosmology "spanning decades and hundreds of thousands of pages, with its own rules, laws of physics, and alternative forms of time." This universe began with "this grand separation of light from dark," began with a "kabbalistic, Hermetic symmetry," the first light casting the first shadow. "A kind of alchemy was under way." 
+
+
+*
 
 
 
 
 [^1]: (And this a transformation of an older galvinism, by way of Frankenstein: Barry Allen, struck by lightning, becomes The Flash; Madeline Joyce, Miss America. Or see the Ultraverse comic _The Strangers_, or E4 series _Misfits_.)
-[^2]: This was also true of villains. The Japanese Godzilla—invented in the wake of the [[Lucky Dragon 5]] incident—bore a reptilian skin was inspired by Hiroshima victims' keloidsi
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-; radioactive lasers shot from his eyes; he had been awakened by Fat Man and Little Boy.
+[^2]: This was also true of villains. The Japanese Godzilla—invented in the wake of the [[Lucky Dragon 5]] incident—bore a reptilian skin was inspired by Hiroshima victims' keloids; radioactive lasers shot from his eyes; he had been awakened by Fat Man and Little Boy.
