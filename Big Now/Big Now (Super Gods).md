@@ -27,6 +27,9 @@ Radiation did not destroy superheroes: it created them.[^1] Bruce Bannon becomes
 
 And their enemies were of such great scales as to make an atom bomb—or climate change—or misaligned AGI—seem provincial by contrast.
 
+
+# Golden Age
+
 ## Superman
 
 In the Oughts, Disney would show families Mr. Incredible—gifted, yet trying desperately to be normal—bowing to public pressure, hiding his exceptionalism—tied-down by tedious office work, and bullied by a petty, pencil-sharpening supervisor. Then he throws off the yoke of modernity, begins weight-training with train engines. It was an echo of the Great Depression's Superman, a "bold humanist reponse" to the era's "runaway scientific advance and soulless industrialism" (Morrison). The cover of his debut comic Morrison describes as "like a cave painting waiting to be discovered on a subway wall ten thousand years from now—a powerful, at once futuristic and primitive image of a hunter killing a rogue car." His superhuman strength saw him "wrestling giant trains to a standstill, overturning tanks, or bench-pressing construction cranes," in a rewrite of John Henry's futile and folk-heroic battle against the steam hammer. 
@@ -69,13 +72,28 @@ And his gang of rogues were a complete catalogue of DSM diagnoses: the schizophr
 
 A touch of darkness: a "demonic presence who worked on the side of angels." That is Batman. Written for a cynical world which had written off Superman-style humanism as tacky, as "nostalgic self-delusion." Eventually, their worlds would merge, and spawn a new cosmology "spanning decades and hundreds of thousands of pages, with its own rules, laws of physics, and alternative forms of time." This universe began with "this grand separation of light from dark," began with a "kabbalistic, Hermetic symmetry," the first light casting the first shadow. "A kind of alchemy was under way." 
 
-## Mythology
+*
 
-As the comics industry exploded, Classical and Norse mythology became primary sources of inspiration. Hawkman was a "hieroglyphic god from an Egyptian frieze, an avatar of hawk-headed Horus." Green Lantern was an "updated Aladdin story" featuring an American railwayman. The Sub-Mariner Prince Namor ("Roman," reversed) was a chaotic hybrid, half-human terrorist, riding on whaleback "at the foaming apocalyptic crest" of a tsunami. (Directed, of course, at New York City—site of so many attacks.[^4]) And The Flash was a Hermes in a "tin-winged helmet," messenger of the gods, swift and slippery as language. ("In India, he is personified as elephant-headed Ganesh, who writes the story of existence with his own broken-off tusk... Viking mythology knew him as Odin, the one-eyed god, from whose shoulders the magical ravens—thought and memory—fly hither and yon to bring the god instant knowledge from all corners of the cosmos. In 1940 Hermes just couldn't resist showing up in person to join in all the fun as his fellow gods were reborn on paper. He washed up with the rest of the trash in the swill of twentieth-century gutter culture but was given a new vitality down there where no one but children and illiterates were looking.)
+As the comics industry grew, Classical and Norse mythology became primary sources of inspiration. Hawkman was a "hieroglyphic god from an Egyptian frieze, an avatar of hawk-headed Horus." Green Lantern was an "updated Aladdin story" featuring an American railwayman. The Sub-Mariner Prince Namor ("Roman," reversed) was a chaotic hybrid, half-human terrorist, riding on whaleback "at the foaming apocalyptic crest" of a tsunami. (Directed, of course, at New York City—site of so many attacks.[^4]) 
 
 Captain Marvel was "the _bishonen_, the condemned young man," with a shamanic origin story, in "a world where the _word_ took center stage." He begins as the orphan Billy Batson, who rides a train though a "psychedelic tunnel"—the train "from another reality, with modernist motifs daubed across its side like graffiti painted by Joan Miró"; the tunnel a portal to that world. At the end of the tunnel, a sword of Damocles hangs above a wisened old wizard. A thunderclap, a lightning flash; Billy speaks the name "Shazam," and the sword falls on the wizard, his powers transferred to the now-adult William. ("Shazam" an acronym: Solomon's wisdom, Hercules' strength, Atlas's stamina, Zeus's power, Achilles' courage, Mercury's speed.) _Captain Marvel_ was Ken Kesey's favorite comic; his Pranksters took on comic-like alter egos—Mountain Girl, Cool Breeze, Black Maria—and Kesey took trips into the mountains, trying to summon acid-like lightning which could change the world. Elvis Presley would have costumes designed after Marvel—short capes, high collars, the "tousled, jet-blue" haircut. The "beginning of a continuing cross-pollination between comics and popular music, two equally despised and scapegoated midcentury art forms." 
 
+# Silver Age
 
+> The Promethean age had been announced; the time of men as gods who bore fir ein the palms of their hands had come. And with that recognition of the superhero's Promethean dimension came the acknowledgment of punishment, Fall, retribution, and guilt... From now on, having superpowers would come at the very least with great responsibility and, at worst, would be regared as a horrific curse. [Morrison]
+
+## The Flash
+
+The Flash was Hermes in a "tin-winged helmet," messenger of the gods, swift and slippery as language. ("In India, he is personified as elephant-headed Ganesh, who writes the story of existence with his own broken-off tusk... Viking mythology knew him as Odin, the one-eyed god, from whose shoulders the magical ravens—thought and memory—fly hither and yon to bring the god instant knowledge from all corners of the cosmos. In 1940 Hermes just couldn't resist showing up in person to join in all the fun as his fellow gods were reborn on paper. He washed up with the rest of the trash in the swill of twentieth-century gutter culture but was given a new vitality down there where no one but children and illiterates were looking." [Morrison])
+
+He was no linebacker strongman but a runner, lithe and sinewy. Carmine Infantino, who first drew the Flash, used a "jazzy, expressive brushstroke," taking cues from Duchamp's _Nude Descending a Staircase_ and the Italian Futurist Boccioni. The Flash, in lightspeed blur, became "a multilimbed composite of a body in motion through time" [Morrison]. 
+
+He was "androgynous, mercurial, sleek, and intelligent" [Morrison]. The wings on his helmet resembled  hood ornaments. 
+> His villains were rogue personifications of scientific principles: thermodynamic (Heat Wave, Captain Cold), optical (Mirror Master), meteorological (Weather Wizard), sonic (the Pied Piper), gyroscopic (the Top), chemical (Mr. Element)... [Morrison]
+
+## The Fantastic Four
+
+## Iron Man
 
 
 
