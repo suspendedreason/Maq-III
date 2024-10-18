@@ -37,7 +37,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "April Showers.md",
+                "file": "The Leynerverse.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "f61020b57a2ed416",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pseudojournos/Great American Road Trip/1. Tribute to the Susquehanna.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +97,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "bring may",
+                "query": "8ace",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -123,7 +135,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "April Showers.md",
+                "file": "The Leynerverse.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +163,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "April Showers.md"
+                "file": "The Leynerverse.md"
               }
             }
           }
@@ -173,18 +185,23 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "a85d04f006cba48e",
   "lastOpenFiles": [
-    "1519 (Tenochitlan).md",
+    "Book of Cycles/Waste.md",
+    "Big Now/Big Now (Idyllwild FWB Fest Report).md",
+    "The Leynerverse.md",
+    "Big Now/Big Now (Super Gods).md",
+    "Big Now/Big Now (Guardians of the Galaxy, vol 2).md",
     "93401.md",
+    "1519 (Tenochitlan).md",
+    "April Showers.md",
+    "Pseudojournos/Great American Road Trip/1. Tribute to the Susquehanna.md",
     "Meta.md",
     "The Martyrdom of Ariel.md",
     "Mad Max.md",
     "Lucky Dragon 5.md",
-    "Big Now/Big Now (Super Gods).md",
     "Super Gods.md",
     "Pseudojournos/Great American Road Trip/5. Bracing & Strange.md",
-    "Pseudojournos/Great American Road Trip/1. Tribute to the Susquehanna.md",
     "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
     "Pseudojournos/Great American Road Trip/3. Flatland Fairytale.md",
     "Pseudojournos/Great American Road Trip/2. Paris in a Prairie.md",
@@ -199,11 +216,6 @@
     "Book of Games/8. Pseudojourno III (SoHo).md",
     "Book of Games/Gaming For Artists/Duveen and Berenson, Salesman & Authenticator.md",
     "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
-    "Book of Games/Encyclopedia/memetic maximalism.md",
-    "Book of Right-On/II. Ys.md",
-    "Book of Streams/Ripple.md",
-    "Big Now/Big Now (Idyllwild FWB Fest Report).md",
-    "Pseudojournos/Pseudojourno (Columbia Years).md",
     "Pseudojournos/Great American Road Trip",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",

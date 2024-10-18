@@ -1,5 +1,17 @@
-## Guardians of the Galaxy, vol 2
-
+---
+Related entries:
+  - "[[Big Now (Super Gods)]]"
+  - "[[Farscape]]"
+Book candidates:
+  - Journeys
+tags:
+  - big-now
+  - superheroes
+  - modern-myth
+  - myth
+  - film
+  - outer-space
+---
 As in _Farscape_ and _Flash Gordon_, revolution begins in the prison cell, with those excluded from the social order, with the misfits and malcontents of empire.
 
 Groot makes a bad decision about who to trust, and it costs him, and he's punished for it—shown the real cruelty of the world for the first time, at the hands of disgusting drunken pirates—and you wonder if he'll ever have that same, unburdened swagger again

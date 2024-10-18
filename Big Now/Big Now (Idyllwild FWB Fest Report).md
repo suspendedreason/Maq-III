@@ -61,7 +61,7 @@ Morning, Day Two. Dawn petals open shop to antennae like stamens. The Uniswap Ca
 
 Humor in the ancient groves—the jaja of a carpintero. And the rodents, pumping out brood, to outpace the raptor, who grows many and fat on its count. And the mortars scraped from bedrock, where ʔívil̃uqaletem ground acorns into meal—for structural bounds must first be broken, to unlock the nutrient within. And the cleared path makes a flightpath for winged things—flies like helis, tracing the Thames—so the trail is shared, and the spiders oblige in drawing nets across the chasm.
 
-In the Lowman lecture hall, the talk's of grifts and CBD-oil salesmen. And how Bushwick cuties made Brat Summer happen. (Scatterings of hexcode #8ace00 in the crowd, and audience chatter: who got the bag, who didn't; whose bag is deserved, whose isn't. The bags nearly secured, the bags secured and lost. Who they know and what they hold and should they keep on holding it. For God is in the details, but the devil's in the timing.) 
+In the Lowman lecture hall, the talk's of grifts and CBD-oil salesmen. And how Bushwick cuties made Brat Summer happen. (Scatterings of hexcode \#8ace00 in the crowd, and audience chatter: who got the bag, who didn't; whose bag is deserved, whose isn't. The bags nearly secured, the bags secured and lost. Who they know and what they hold and should they keep on holding it. For God is in the details, but the devil's in the timing.) 
 
 *
 

@@ -18,7 +18,12 @@ tags:
 Book candidates:
   - Games
   - Journeys
+Notes: Can be used to open a section on modern superhero—a Morrison-narrated, comic-book backstory which will help introduce and contextualize my own discussion of MCU films.
+Related entries:
+  - "[[Big Now (Guardians of the Galaxy, vol 2)]]"
 ---
+_Quotes marked Morrison from Grant Morrison's "Supergods"._
+
 ## Cold War
 
 "Like visions of Heaven and Hell on a medieval triptych, the postatomic wastelands of my dad's mags sat side by side with the exotic, triple-sunned vistas that graced the covers of my mum's beloved science fiction paperbacks.... On television, images of pioneering astronatus vied with bleak scenes from Hiroshima and Vietnam: It was an all-or-nothing choice between the A-Bomb and the Spaceship... the Cold War tension between Apocalypse and Utopia was becoming almost unbearable." Which way Western man? 
@@ -121,6 +126,30 @@ He was "androgynous, mercurial, sleek, and intelligent" [Morrison]. The wings on
 > His villains were rogue personifications of scientific principles: thermodynamic (Heat Wave, Captain Cold), optical (Mirror Master), meteorological (Weather Wizard), sonic (the Pied Piper), gyroscopic (the Top), chemical (Mr. Element)... [Morrison]
 
 ## Iron Man
+
+Morrison on Iron Man (legal name Tony Stark): 
+
+> He was the millionaire man-and-machien cyborg we were all becoming, grafted to our phones and VDUs, our poker faces like locked and polished doors... The man of metal had a shattered heart of shrapnel. Tony Stark became the tender center, the wounded soul in the military machine that helped to sell a war and humanize its warriors. [Morrison]
+
+In _Civil War_ he would be pitted against Captain America:
+
+> Billionaire tech genius Stark represented the twenty-first-century model of success in an America whose wartime symbol Captain America was an essentially outmoded picture of a self-reliant rugged individualism, a pioneer spirit no longer welcome in a globally connected world. The first issue of _Civil War_ concluded with Captain America on the run—a wanted outlaw in his own country—and it signaled the end of the vigilante hero. [Morrison]
+
+# Dark Age
+
+Dark not so much for a decline in quality, but for its grim cynicism, its mature themes, its existentialism, its violence. If the Golden Age was the age of daylight rays, an Apollonian Superman, the Dark Age was the age of the underworld, of gritty realism, the age of Batman. Writers Alan Moore (*Watchmen*), Frank Miller (_The Dark Knight Returns_, _Sin City_) and Grant Morrison (_Doom Patrol, Arkham Asylum, The Invisibles_) defining the era.
+
+> Where Alan Moore had peered beneath the masks [in _Watchmen_] to find frightened, confused, hopeful people very much like the rest of us, Mills [in _Marshal Law_] found only deviants, perverts, liars, and monsters. He saw superheroes as emblematic of regressive reactionary forces and disastrous foreign policy. They were America's self-delusion, a fantasy of US omnipotence that Mills despised and set about eviscerating with the glee of a revolutionary on a purge. If superheroes were the face of mythic America, Mills planned to rub their noses in the shit of real-life America—which he exposed with meticulously researched, coldly delivered info-dump captions detailing a world of CIA dirty tricks, torture camps, denial, vivisection, corrupt politics, and ruined lives. This was hard-core lefty comics, taking the superhero back to his socialist roots with a shot of sleazy antisocial satire. [Morrison]
+
+The Pat Mills Spider-Man was "a compulsive masturbator"; his Doctor Strange "spouted glossolalic gibberish while his hands jerked in cruel spastic parody of the original's magical passes and gestures" [Morrison]. Morrison: "It was said of _Marshal Law_ that _Watchmen_ killed the superhero but that _Marshal Law_ danced on its corpse." And realism, as Morrison would critique, "had become confused with a particularly adolescent kind of pessimism and angry sexuality," eschewing all possibility of transcendence or spirituality.
+
+And comics, like every genre, had become increasingly self-conscious; their creators aspiring to art, a development from that same nascent impulse which had led Stan Lee to banner "Pop Art" on all his comic covers. By the eighties, they were fully postmodern. In _Zenith_, Morrison's influences included Robert Anton Wilson, MKUltra, HP Lovecraft, Antonin Artaud, John Byrne, Jean Paul Gaultier, Vivienne Westwood. His _Doomt Patrol_ pastiched De Quincey, Plath, and Calvino; he kept dream diaries, used spellcheck creatively, borrowed techniques from the surrealists, and nurtured a psychedelic hyperrealism. The strip's villains were named the Brotherhood of Dada, menacing Wester Civ's Paris absurdism, nihilism, relativism. In the "eerie lantern-lit mushroom high" of psilocybin, he developed a theory of time travel through comics, the comic book a kind of "hologram" [Morrison].
+
+## Film
+
+And in film, realism and darkness also reigned. Christopher Nolan's Batman "was a soldier, pure and simple, adapting military equipment and tactics to suit a vigilante terror war on crime." [Morrison]. His costume was armor, form following function. In a trilogy of films, the "brooding Gothic hero" (Christian Bale) and his mad, scarred rival (Heath Ledger) would bring in box office numbers that would change the film industry, and begin a twenty-year glut of superhero films culminating with _Avengers: Endgame_, the fifth-highest grossing film of all time. The Marvel Cinematic Universe, as it would be called, is the world's highest-grossing franchise, at over $31 billion.
+
+Ledger "owned the screen from the moment he first appeared and slammed a pencil through a man's head"—"until his final dangling turn as the hanged man of the tarot, condemning Batman to an upside-down world of darkness and madness" [Morrison]. He was a "twitching, tongue-chewing agent of chaos... Where Cesar Romero's Joker had been a gibbering, essentially harmless mental patient and Nicholson's a twisted Pop Artist, Ledger's Joker was a force of dark nature" [Morrison]. The film ended with "both the crusading DA and the film's heroine dead, the Joker still alive, and the Dark Knight on his steed, accused of all the crimes," hunted by the law, an "outcast hero in a corrupt nighttime city," a hero "for a world in darkness" [Morrison].
 
 
 [^1]: (And this a transformation of an older galvinism, by way of Frankenstein: Barry Allen, struck by lightning, becomes The Flash; Madeline Joyce, Miss America. Or see the Ultraverse comic _The Strangers_, or E4 series _Misfits_.)

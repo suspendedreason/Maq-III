@@ -26,5 +26,9 @@ Joyce was torn between whether he wanted literature to be like gestating a child
 
 And poverty (one might say: hunger) is the great recycler. "Waves of gleaners sift the sweepings of Hanoi's streets, just as children pick over the rubbish of Maputo's main tip. Every city in Asian and Latin America has an industry based on gathering up old cardboard boxes."^[The Economist, 2007] 
 
+*
+
+Evolution does the dirtywork—every available mineral incorporated—so that one organism's shit becomes another organism's meal. Microbes break down fecal matter, and the soil is fertilized by buffalo chips. The grass is always greener over the septic tank.
+
 [^1]: _Prometheus Rising_ by Robert Anton Wilson. H/t Ultimape.
 [^2]:  Biologist Joan Strassman, interview. H/t Ultimape.
