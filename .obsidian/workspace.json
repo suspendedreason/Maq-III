@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "56b8fd39b297b6dc",
+        "id": "080e8f92ea755040",
         "type": "tabs",
         "children": [
           {
-            "id": "485af18872daee75",
+            "id": "dea6a1575167f312",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Gardens/8. Foreign & Familiar (Sundry).md",
+                "file": "Pseudojournos/Great American Road Trip/5. Bracing & Strange.md",
                 "mode": "source",
                 "source": false
               }
@@ -60,7 +60,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "lightning",
+                "query": "mcphee",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -77,7 +77,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -97,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Book of Gardens/8. Foreign & Familiar (Sundry).md",
+                "file": "Pseudojournos/Great American Road Trip/5. Bracing & Strange.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -125,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Book of Gardens/8. Foreign & Familiar (Sundry).md"
+                "file": "Pseudojournos/Great American Road Trip/5. Bracing & Strange.md"
               }
             }
           }
@@ -146,8 +147,11 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "485af18872daee75",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
+    "Pseudojournos/Great American Road Trip/3. Flatland Fairytale.md",
+    "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
+    "Book of Gardens/8. Foreign & Familiar (Sundry).md",
     "Force & Communication/(Insert) Paglia, biography of Lucas.md",
     "Big Now/Big Now (Super Gods).md",
     "Assets/da Vinci ornithopter.png",
@@ -160,9 +164,7 @@
     "Book of Games/8. Pseudojourno III (SoHo).md",
     "93401.md",
     "Book of Games/Gaming For Artists/Duveen and Berenson, Salesman & Authenticator.md",
-    "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
     "Pseudojournos/Great American Road Trip/5. Bracing & Strange.md",
-    "Pseudojournos/Great American Road Trip/3. Flatland Fairytale.md",
     "Pseudojournos/Great American Road Trip/2. Paris in a Prairie.md",
     "Pseudojournos/Great American Road Trip/1. Tribute to the Susquehanna.md",
     "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
@@ -176,7 +178,6 @@
     "Pseudojournos/Pseudojourno (Ditmas Spring).md",
     "Book of Streams/3. Bridges.md",
     "Pseudojournos/Pseudojourno (Chicagogo and a New New Yawk).md",
-    "Book of Right-On/IV. Divers.md",
     "Pseudojournos/Great American Road Trip",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
