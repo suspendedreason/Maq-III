@@ -23,7 +23,7 @@ Book candidates:
 
 "Like visions of Heaven and Hell on a medieval triptych, the postatomic wastelands of my dad's mags sat side by side with the exotic, triple-sunned vistas that graced the covers of my mum's beloved science fiction paperbacks.... On television, images of pioneering astronatus vied with bleak scenes from Hiroshima and Vietnam: It was an all-or-nothing choice between the A-Bomb and the Spaceship... the Cold War tension between Apocalypse and Utopia was becoming almost unbearable." Which way Western man? 
 
-Radiation did not destroy superheroes: it created them.[^1] Bruce Bannon becomes the Hulk by way of a gamma bomb test. Peter Parker becomes Spiderman once bitten by a radioactive spider. Jon Osterman is an atomic physicist whose exposure to radiation gradually transforms him into Doctor Manhattan. Matt Murdoch becomes Daredevil, after radioactive chemicals blind him, and buff his other senses. The Four become Fantastic from flying through clouds of cosmic radiation. Jean Grey becomes Phoenix by similar causes.[^2]
+Radiation did not destroy superheroes: it created them.[^1] "In the Marvel [Universe], radiation was a kind of pixie dust: sprinkle it on a scientist, and voilà! A superhero was born." Bruce Bannon becomes the Hulk by way of a gamma bomb test. Peter Parker becomes Spiderman once bitten by a radioactive spider. Jon Osterman is an atomic physicist whose exposure to radiation gradually transforms him into Doctor Manhattan. Matt Murdoch becomes Daredevil, after radioactive chemicals blind him, and buff his other senses. The Four become Fantastic from flying through clouds of cosmic radiation. Jean Grey becomes Phoenix by similar causes.[^2]
 
 And their enemies were of such great scales as to make an atom bomb—or climate change—or misaligned AGI—seem provincial by contrast.
 
@@ -80,7 +80,31 @@ Captain Marvel was "the _bishonen_, the condemned young man," with a shamanic or
 
 # Silver Age
 
-> The Promethean age had been announced; the time of men as gods who bore fir ein the palms of their hands had come. And with that recognition of the superhero's Promethean dimension came the acknowledgment of punishment, Fall, retribution, and guilt... From now on, having superpowers would come at the very least with great responsibility and, at worst, would be regared as a horrific curse. [Morrison]
+> The Promethean age had been announced; the time of men as gods who bore fir ein the palms of their hands had come. And with that recognition of the superhero's Promethean dimension came the acknowledgment of punishment, Fall, retribution, and guilt... From now on, having superpowers would come at the very least with great responsibility and, at worst, would be regared as a horrific curse [Morrison].
+
+> The Golden Age mystery men fought crime because that was what you did. DC's Silver Age science heroes did it because they read about it in Golden Age Comics [Morrison]. 
+
+> "A Marvel Pop Art Production" [Banner on Stan Lee's Marvel issues]
+
+In the Silver Age, Marvel was pioneering a new kind of hero—one who "tussled not only with monsters and mad scientists but also with relatable personal issues." He might have had superpowers, but he himself was an a
+
+It was also the beginning of the Marvel's Multiverse. Characters' storylines began to be interbraided, and strips moved from a self-contained 'episodic' to the sequential and 'serialized' format. Morrison:
+
+> As new troubled heroes were added to the mix, the stories began to build on one another, cross-referencing various titles to develop an engrossing mossaic of a new world. At [rival] DC [Comics], an earth-shaking event could happen in one issue and be forgotten by the next. Batman might be nursing a broken leg in his own title while bouncing across the rooftops in _World's Finest_, _Detective_, or _Justice League_, but the Marvel universe was laying down more solid foundations. Thus, if Peter Parker had a bruise at the end of one story, he'd still have it at the beginning of the next, which made the entire Marvel line one huge and interwoven saga.
+
+## The Fantastic Four
+
+And the heroes were now a kind of surrogate nuclear family. "The exploration fo their constantly shifting, always familiar, family dynamic made them a perpetual-motion story engine" [Morrison]. Their series' first issue cover composition showed the gang in "a swirling figure eight that enclosed and trapped" a monster that was "all mouth, all devouring." "The figure eight was the eternal family braid of the [Fantastic Four], the promise of a saga that might never end, [as well as] the sign of the cosmic voyager, the astronaut of the infinite" [Morrison].
+
+To slay monsters, the family had become monsters. Their patriarch, hell-bent on "beating the Commies," takes the pre-hero normals through cosmic rays in a race to the bottom. "We had to do it! We had to be the first!" he shouts, triumphant, over "the leonine roar of the Kennedy spaceman claiming the vacuum," with "the hubris of the golden young president and the atom-age scientist," which preceded their fall.[^5] The cosmic rays transform the model citizens into freaks.
+
+As a family—forged by shared catastrophe, a shared boundary experience—the Fantastic Four were a team of complementary and interlocking [[6. Builds|builds]], and their supernatural abilities had a magical realist quality of metaphor. The glamorous blonde future housewife became Invisible Girl. The teenage "son" Johnny became a Human Torch, hot-headed and impulsive. The patriarch, Reed, is guilt-stricken by the consequences of his hubris, and becomes the endlessly elastic Mr. Fantastic. 
+
+## Spider-Man
+
+Peter Parker, in his introductory issue, was declared "Midtown High's only professional wallflower." Awkward, bookish, bullied and bespectacled (an echo of Kent). Transformed into Spider-Man once bitten by a radioactive spider, he uses his powers "not to fight criminals but to make money" in paid wrestling matches, where he becomes an "unlikeable powertripping" celebrity. The stage was set for his fall.  
+
+Called by a police officer for assistance in catching a criminal, Spider-Man refuses the call. "Sorry pal! That's your job! I'm through being pushed around! From now on I just look out for number one!" In monomythic fashion, the tragedy must now strike at home, the Lars family burnt by Stormtroopers in _New Hope_. Peter returns from a television performance to find that a criminal—the same criminal which he'd earlier allowed to escape. The episode closes with a sentence that has entered the common parlance of American culture (which appeared on t-shirts of the Associated Student Body led by this author's father). "With great power there must also come great responsibility."
 
 ## The Flash
 
@@ -89,15 +113,14 @@ The Flash was Hermes in a "tin-winged helmet," messenger of the gods, swift and 
 He was no linebacker strongman but a runner, lithe and sinewy. Carmine Infantino, who first drew the Flash, used a "jazzy, expressive brushstroke," taking cues from Duchamp's _Nude Descending a Staircase_ and the Italian Futurist Boccioni. The Flash, in lightspeed blur, became "a multilimbed composite of a body in motion through time" [Morrison]. 
 
 He was "androgynous, mercurial, sleek, and intelligent" [Morrison]. The wings on his helmet resembled  hood ornaments. 
+
 > His villains were rogue personifications of scientific principles: thermodynamic (Heat Wave, Captain Cold), optical (Mirror Master), meteorological (Weather Wizard), sonic (the Pied Piper), gyroscopic (the Top), chemical (Mr. Element)... [Morrison]
 
-## The Fantastic Four
-
 ## Iron Man
-
 
 
 [^1]: (And this a transformation of an older galvinism, by way of Frankenstein: Barry Allen, struck by lightning, becomes The Flash; Madeline Joyce, Miss America. Or see the Ultraverse comic _The Strangers_, or E4 series _Misfits_.)
 [^2]: This was also true of villains. The Japanese Godzilla—invented in the wake of the [[Lucky Dragon 5]] incident—bore a reptilian skin was inspired by Hiroshima victims' keloids; radioactive lasers shot from his eyes; he had been awakened by Fat Man and Little Boy.
 [^3]: The masked hero could be traced further, to Baroness Orczy's 1903 *Scarlet Pimpernel*, and would appear throughout the 1930s as the Lone Ranger. Reeves, a legendary figure in his own right, was born into slavery and served thirty years in the Oklahoma territory, where killed Jim Webb and arrested his own son for exoricide.) The archetype of the uber-wealthy vigilante, meanwhile, dates at back to _The Count of Monte Cristo._ 
 [^4]: Batman's Gotham, and Superman's Metropolis are both thinly veiled Manhattans. Spiderman's New York City is not even thinly veiled. Steve Rogers is from Brooklyn, and Tony Stark is from Manhattan. Marvel Studios would set most of its early-phase films in New York City: _Captain America_, _Iron Man_, _Avengers_, _Doctor Strange_. And in television, _Daredevil_, _Hawkeye_, _Jessica Jones_, _Luke Cage_, _The Falcon_. No doubt because of the strip-writers and artists grew up in New York: Jack Kirby on the Lower East Side; Stan Lee in Washington Heights and the Bronx; Bob Kane in the Bronx; Bill Finger in the Bronx.
+[^5]: Wormhole to [[Cycling in a Tiered World]]
