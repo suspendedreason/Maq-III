@@ -4,6 +4,7 @@ Related entries:
 tags:
   - new-world
   - mexica
+  - aztec
 Book candidates:
   - Divination
 ---

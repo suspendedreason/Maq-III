@@ -32,6 +32,8 @@ And their enemies were of such great scales as to make an atom bomb—or climate
 
 ## Superman
 
+"Behold, I teach you the superman: He is this lightning, he is this madness!" (Nietzsche, _Also sprach Zarathustra_)
+
 In the Oughts, Disney would show families Mr. Incredible—gifted, yet trying desperately to be normal—bowing to public pressure, hiding his exceptionalism—tied-down by tedious office work, and bullied by a petty, pencil-sharpening supervisor. Then he throws off the yoke of modernity, begins weight-training with train engines. It was an echo of the Great Depression's Superman, a "bold humanist reponse" to the era's "runaway scientific advance and soulless industrialism" (Morrison). The cover of his debut comic Morrison describes as "like a cave painting waiting to be discovered on a subway wall ten thousand years from now—a powerful, at once futuristic and primitive image of a hunter killing a rogue car." His superhuman strength saw him "wrestling giant trains to a standstill, overturning tanks, or bench-pressing construction cranes," in a rewrite of John Henry's futile and folk-heroic battle against the steam hammer. 
 
 And like the Incredibles—like so many modern superheroes—Superman was forced to have a double identity. "Hercules was always Hercules. Agamemnon and Perseus were heroes from the moemnt they leapt out of bed in the morning until the end of a long battle-crazed day, but Superman was secretly someone else... like Zeus, he would disguise himself as a mortal to walk among the common people and stay in touch with their dramas and passions." (Morrison). A reader-identification strategy, Morrison calls it, without any cynical disavowal. Identification is the point. Kent would be "misunderstood, put-upon, denied respect in spite of his obvious talents." And since pretty girls preferred "bounding heroic warriors"—preferred the impossible Superman to the everyman Kent—this trial too would be captured in print. 
@@ -86,11 +88,13 @@ Captain Marvel was "the _bishonen_, the condemned young man," with a shamanic or
 
 > "A Marvel Pop Art Production" [Banner on Stan Lee's Marvel issues]
 
-In the Silver Age, Marvel was pioneering a new kind of hero—one who "tussled not only with monsters and mad scientists but also with relatable personal issues." He might have had superpowers, but he himself was an a
+In the Silver Age, Marvel was pioneering a new kind of hero—one who "tussled not only with monsters and mad scientists but also with relatable personal issues." He might have had superpowers, but he himself was an almost ordinary everyman, flawed and relatable, still growing, still maturing, still learning hard lessons, still learning that actions had consequences. The new Marvel hero also needed a "psychological Achilles' heel," in contrast to DC heroes' "totemistic weaknesses" (to wood, fire, kryptonite, the color yellow). 
 
 It was also the beginning of the Marvel's Multiverse. Characters' storylines began to be interbraided, and strips moved from a self-contained 'episodic' to the sequential and 'serialized' format. Morrison:
 
 > As new troubled heroes were added to the mix, the stories began to build on one another, cross-referencing various titles to develop an engrossing mossaic of a new world. At [rival] DC [Comics], an earth-shaking event could happen in one issue and be forgotten by the next. Batman might be nursing a broken leg in his own title while bouncing across the rooftops in _World's Finest_, _Detective_, or _Justice League_, but the Marvel universe was laying down more solid foundations. Thus, if Peter Parker had a bruise at the end of one story, he'd still have it at the beginning of the next, which made the entire Marvel line one huge and interwoven saga.
+
+These characters jockeyed for power, for territory, for glory and fame. "Superheroes had battled against injustice in the 1930s and fought Hitler in the 40s, while the 1950s superhumans had tackled monsters and aliens." In the 60s, supers' loyalties shifted and rearranged, and infighting was incessant.
 
 ## The Fantastic Four
 

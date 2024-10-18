@@ -1,3 +1,9 @@
+---
+tags:
+  - desert
+  - nomads
+Related entries:
+---
 ## OG film watch notes
 
 a fuel-injected suicide machine

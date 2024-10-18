@@ -1,1 +1,0 @@
-"Behold, I teach you the superman: He is this lightning, he is this madness!" (Nietzsche, _Also sprach Zarathustra_)
