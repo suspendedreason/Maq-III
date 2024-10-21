@@ -12,11 +12,11 @@ tags:
   - film
   - outer-space
 ---
-As in _Farscape_ and _Flash Gordon_, revolution begins in the prison cell, with those excluded from the social order, with the misfits and malcontents of empire.
+As in a _Farscape_ episode, or cinema's _Flash Gordon_, revolution begins in the prison cell. With those excluded from the social order. With the misfits and malcontents of empire.
 
-Groot makes a bad decision about who to trust, and it costs him, and he's punished for it—shown the real cruelty of the world for the first time, at the hands of disgusting drunken pirates—and you wonder if he'll ever have that same, unburdened swagger again
+Groot—a sprightly, anthropomorphic sapling—makes a bad decision about who to trust, and it costs him, and he's punished for it. Is shown the real cruelty of the world for the first time, at the hands of disgusting drunken pirates—and you wonder if he'll ever have that same, unburdened swagger again.
 
-Yondu fights using a ruler-length needle, holstered at his hip, which he controls by whistling, a power enabled via a chip in his brain
+Yondu fights with a Yaku arrow: a flying, ruler-length needle, controlled by a computerized fin atop his skull, and steered by Yondu whistling. At rest, it sits in a holster at his hip, as if the hero of a Western combined his blues harp and his six-shooter.
 
 Just like with the prison break, Yondu and Rocket and Groot head toward the center, the command tower, of the whole system. There, they used that central command to shut down the system, hijack the guard-bots. Here they use its security cameras (cf Batman, _Dark Knight_) to get the locations of the mutineers, take them out one by one, a merciless slaughter as upbeat, feel-good classic rock plays—a scene that more or less epitomizes the tone of _Guardians_.
 
@@ -36,7 +36,7 @@ The Sovereigns are Midas-gold, prideful and shallow.
 
 Peter is a sort of John Crichton: a human cast out into cold space, making friends with a ragtag and multicultural team of aliens. (This makes Gomora the film's Aeryn Sun.) We get some of the same shots, like the Ravager funeral firework show, and similar comedic beats and character arcs. There's the space cowboy stuff, the outlaws-save-the-galaxy stuff, all the references to Earth culture that Peter's found-family doesn't understand. Kayti Burt, Collder.com: "A Ken-doll of a nerd gets thrown into the other side of the universe where he meets and reluctantly teams up with a hodgepodge of weird, morally ambiguous, escaped prisoner aliens. Once there, he falls in love with a tough, stoic alien woman who was trained by the villains of the story, teaching her to express emotion and develop an identity outside of that of a warrior. There’s also a deep-voiced, often unintentionally hilarious Hulk of an alien; a plant-creature who is the most Zen of the lot; and a tiny, foul-mouthed alien who gets away with being kind of terrible because, in any other story, he would be the cuddly sidekick." Ego wants Star-Lord—penetrates Star-Lord, leaves a part of himself inside Star-Lord—the way Scorpius does Crichton. Both had mothers pass from cancer. The series starts as a jail-break, and its main character development is that of Crichton/Star-Lord becoming a leader. Aeryn and Gamora are both abuse victims, women hardened to suppress their feelings through military training. D'Argo and Drax are enforcers who run hot. Zhaan and Groot are both intelligent, mobile flora.
 
-What's the song Ego & his Earthly lover listen to? Is it not also Penelope's song? Is it not a variant on the song of Frank & Eveline in *Dubliners*?
+What's the song Ego & his Earthly lover listen to? Is it not also Penelope's song? Is it not a variant on the song of Frank & Eveline in *Dubliners*? The Ones Who Wait; the ones who walk the widow's walk; "the women on the pier."[^1]
 
 _There's a port on a western bay_
 _And it serves a hundred ships a day_
@@ -61,3 +61,5 @@ _She saw its ragin' glory_
 _He said, "Brandy, you're a fine girl" (you're a fine girl)_
 _"What a good wife you would be" (such a fine girl)_
 _"But my life, my lover, my lady is the sea"_
+
+[^1]: Wormhole to [[IV. Divers]]

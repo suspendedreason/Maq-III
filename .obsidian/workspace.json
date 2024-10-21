@@ -16,7 +16,9 @@
                 "file": "93401.md",
                 "mode": "source",
                 "source": false
-              }
+              },
+              "icon": "lucide-file",
+              "title": "93401"
             }
           },
           {
@@ -28,7 +30,9 @@
                 "file": "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
                 "mode": "source",
                 "source": false
-              }
+              },
+              "icon": "lucide-file",
+              "title": "4. Rockies, Rustlers, & Mountain Rangers"
             }
           },
           {
@@ -37,10 +41,24 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "93401.md",
+                "file": "Big Now/Big Now (Guardians of the Galaxy, vol 2).md",
                 "mode": "source",
                 "source": false
-              }
+              },
+              "icon": "lucide-file",
+              "title": "Big Now (Guardians of the Galaxy, vol 2)"
+            }
+          },
+          {
+            "id": "1388ab4b8a0db965",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.7.4"
+              },
+              "icon": "lucide-file",
+              "title": "Release Notes 1.7.4"
             }
           },
           {
@@ -52,7 +70,9 @@
                 "file": "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
                 "mode": "source",
                 "source": false
-              }
+              },
+              "icon": "lucide-file",
+              "title": "4. Rockies, Rustlers, & Mountain Rangers"
             }
           },
           {
@@ -64,11 +84,13 @@
                 "file": "Pseudojournos/Great American Road Trip/1. Tribute to the Susquehanna.md",
                 "mode": "source",
                 "source": false
-              }
+              },
+              "icon": "lucide-file",
+              "title": "1. Tribute to the Susquehanna"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -88,7 +110,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical"
-              }
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
             }
           },
           {
@@ -100,7 +124,9 @@
                 "file": "Book of Cycles/Inserts/(Insert) Flying & Crashing.md",
                 "mode": "source",
                 "source": false
-              }
+              },
+              "icon": "lucide-file",
+              "title": "(Insert) Flying & Crashing"
             }
           },
           {
@@ -115,7 +141,9 @@
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical"
-              }
+              },
+              "icon": "lucide-search",
+              "title": "Search"
             }
           },
           {
@@ -123,7 +151,9 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {}
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
             }
           }
         ],
@@ -155,7 +185,9 @@
                 "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
-              }
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 93401"
             }
           },
           {
@@ -166,7 +198,9 @@
               "state": {
                 "sortOrder": "frequency",
                 "useHierarchy": true
-              }
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
             }
           },
           {
@@ -176,7 +210,9 @@
               "type": "outline",
               "state": {
                 "file": "93401.md"
-              }
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 93401"
             }
           }
         ],
@@ -188,7 +224,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "khoj:Khoj": false,
       "graph:Open graph view": false,
       "switcher:Open quick switcher": false,
       "canvas:Create new canvas": false,
@@ -197,8 +232,10 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "95778f2aa24db79e",
+  "active": "1388ab4b8a0db965",
   "lastOpenFiles": [
+    "Book of Games/Encyclopedia/cargocult.md",
+    "93401.md",
     "Pseudojournos/Great American Road Trip/5. Bracing & Strange.md",
     "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
     "4.5 Idaho.md",
@@ -207,7 +244,6 @@
     "Big Now/Big Now (Idyllwild FWB Fest Report).md",
     "Big Now/Big Now (Super Gods).md",
     "Big Now/Big Now (Guardians of the Galaxy, vol 2).md",
-    "93401.md",
     "1519 (Tenochitlan).md",
     "April Showers.md",
     "Pseudojournos/Great American Road Trip/1. Tribute to the Susquehanna.md",
@@ -227,7 +263,6 @@
     "Big Now/Apocalypse/Big Now (AI).md",
     "Book of Right-On/I. A Kite Unspools.md",
     "Book of Games/8. Pseudojourno III (SoHo).md",
-    "Book of Games/Gaming For Artists/Duveen and Berenson, Salesman & Authenticator.md",
     "Pseudojournos/Great American Road Trip",
     "Book of Games/Gaming For Artists",
     "Assets/Recordings/Recording 20240809124942.webm",
