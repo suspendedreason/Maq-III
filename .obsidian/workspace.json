@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lucky Dragon 5.md",
+                "file": "Book of Gardens/6.5 Aquaman.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lucky Dragon 5"
+              "title": "6.5 Aquaman"
             }
           },
           {
@@ -151,7 +151,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "cuya",
+                "query": "abbey",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -172,7 +172,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -192,7 +193,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Lucky Dragon 5.md",
+                "file": "Book of Gardens/6.5 Aquaman.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -202,7 +203,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Lucky Dragon 5"
+              "title": "Backlinks for 6.5 Aquaman"
             }
           },
           {
@@ -224,10 +225,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Lucky Dragon 5.md"
+                "file": "Book of Gardens/6.5 Aquaman.md"
               },
               "icon": "lucide-list",
-              "title": "Outline of Lucky Dragon 5"
+              "title": "Outline of 6.5 Aquaman"
             }
           }
         ],
@@ -235,7 +236,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -249,16 +251,19 @@
   },
   "active": "0065329c94aae0f8",
   "lastOpenFiles": [
-    "1519 (Tenochitlan).md",
+    "The Martyrdom of Ariel.md",
+    "Book of Journeys/Mad Max.md",
+    "The Leynerverse.md",
+    "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
+    "Lucky Dragon 5.md",
+    "Book of Divination/1519 (Tenochitlan).md",
     "Book of Gardens/6.5 Aquaman.md",
     "Book of Gardens/6. Hybrids.md",
     "Book of Streams/2. Source, Spring, Delta.md",
     "Book of Games/Encyclopedia/cargocult.md",
     "93401.md",
     "Pseudojournos/Great American Road Trip/5. Bracing & Strange.md",
-    "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
     "Pseudojournos/Great American Road Trip/4.5 Idaho.md",
-    "The Leynerverse.md",
     "Book of Cycles/Waste.md",
     "Big Now/Big Now (Idyllwild FWB Fest Report).md",
     "Big Now/Big Now (Super Gods).md",
@@ -266,9 +271,6 @@
     "April Showers.md",
     "Pseudojournos/Great American Road Trip/1. Tribute to the Susquehanna.md",
     "Meta.md",
-    "The Martyrdom of Ariel.md",
-    "Mad Max.md",
-    "Lucky Dragon 5.md",
     "Super Gods.md",
     "Pseudojournos/Great American Road Trip/3. Flatland Fairytale.md",
     "Pseudojournos/Great American Road Trip/2. Paris in a Prairie.md",

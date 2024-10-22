@@ -2,7 +2,11 @@
 tags:
   - desert
   - nomads
-Related entries:
+Related entries: 
+Campaigns:
+  - Wild West
+  - Recaps
+  - Desert Journeys
 ---
 ## OG film watch notes
 

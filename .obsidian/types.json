@@ -4,6 +4,7 @@
     "cssclasses": "multitext",
     "tags": "tags",
     "Related entries": "multitext",
-    "Book candidates": "multitext"
+    "Book candidates": "multitext",
+    "Campaigns": "multitext"
   }
 }
