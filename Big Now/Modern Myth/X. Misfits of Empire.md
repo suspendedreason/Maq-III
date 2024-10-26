@@ -1,6 +1,6 @@
 ---
 Related entries:
-  - "[[Big Now (Super Gods)]]"
+  - "[[2. Metahumans & Super Gods]]"
   - "[[Farscape]]"
 Book candidates:
   - Journeys

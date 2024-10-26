@@ -1,0 +1,1 @@
+Connected to the idea of frontier and [[Book of the Wilderness/Intro|Intro]].

@@ -504,7 +504,7 @@ What’s that?
 
 Sounds like a race war to me
 
-Yeah, yeah… All politics are family feuds
+Yeah, yeah… All politics are family [[The Fall of Jordan B. Peterson|feuds]]
 
 Yeah, there’s, that, there was a thing a few years back where two of the major British hedge funds they were like, taking each others’ opposite positions, and they were like, if you went back five generations they were on either side of the Napoleon fight, war, like, general descendents… 
 

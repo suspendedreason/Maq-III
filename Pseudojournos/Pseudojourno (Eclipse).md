@@ -56,7 +56,7 @@ _As we lost altitude, the snows disappeared; our ears popped; the trees changed,
 
 *
 
-We listen to _Dune_ on audiobook. Muad'Dib, too, sees a premonition of apocalypse. He sees all the light going out. 
+We listen to _[[Dune]]_ on audiobook. Muad'Dib, too, sees a premonition of apocalypse. He sees all the light going out. 
 
 What had Dillard written? "It had been like dying," she'd said.
 > From all the hills came screams. A piece of sky beside the crescent sun was detaching. It was a loosened circle of evening sky, suddenly lighted from the back. It was an abrupt black body out of nowhere; it was a flat disk; it was almost over the sun. That is when there were screams. At once this disk of sky slid over the sun like a lid. The sky snapped over the sun like a lens cover. The hatch in the brain slammed. Abruptly it was dark night, on the land and in the sky. In the night sky was a tiny ring of light. The hole where the sun belongs is very small. A thin ring of light marked its place. There was no sound... There were stars. It was all over.

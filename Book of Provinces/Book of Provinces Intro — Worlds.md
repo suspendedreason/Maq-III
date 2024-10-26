@@ -48,7 +48,7 @@ The shared conceptual structure allows a synchronization of social members, arou
   
 Certainty is habitable. The Underworld is k-punks depressive ontology made physical landscape: everything green made grey, structure turned to dust by some lens-shattering—world-shattering—event. And what is a garden except structured nature, nature made predictable, manipulated and controlled? What is agriculture but structured nature, nature made predictable, manipulated and controlled? In the Underworld, the pleasures of grapes and wine turns to dust, tasteless and dissatisfying in the mouth. 
 
-Memes themselves are a decentralized world-making, surfaced by algorithms of attention and resonance—imperfect, but not bad when positioned next to systems of top-down control. So: "Me explaining that Earth went from being a survival-based MMORPG to a game filled with microtransactions that constnatly screws over most of its dedicated fan base." (Image: _Dune_ Actress Zendaya making a skeptical face, captioned "My history professor.")
+Memes themselves are a decentralized world-making, surfaced by algorithms of attention and resonance—imperfect, but not bad when positioned next to systems of top-down control. So: "Me explaining that Earth went from being a survival-based MMORPG to a game filled with microtransactions that constnatly screws over most of its dedicated fan base." (Image: _[[Dune]]_ Actress Zendaya making a skeptical face, captioned "My history professor.")
 
 *
 

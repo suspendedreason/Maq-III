@@ -1,3 +1,12 @@
+---
+tags:
+  - frontier
+  - extrinsic-vs-intrinsic
+Related entries:
+  - "[[intrinsic]]"
+  - "[[Dune]]"
+Notes: "The idea of wilderness connects to related concepts like: desert, frontier, pioneers, Wild West, Afghanistan, the War on Terror, Frank Herbert's Dune, the Donner Party."
+---
 From Latin "foris," (adv) outside, out of doors; out of "foris" (n) doorway, gateway, entrance; into "foreign," outside a country's boundry, and "forest," beyond the fenced-in park, an outside wood
 
 RP Harrison on Dante, in Forests: 
@@ -16,7 +25,9 @@ Dante must go down in order to go up—in other words, escape a local maxima by 
 
 *
 
-**
+"Contemporary frontier narratives establish oppositions between the moment of the frontier—sharp, clear-cut, "authentic"—and a dull, decadent or corrupting version of 'civilisation'" (Geoff King, 2000)
+
+*
 
 Bewilder: to puzzle, perplex, confuse, from archaic "wilder," to lead astray, to lure intro wilds.
 

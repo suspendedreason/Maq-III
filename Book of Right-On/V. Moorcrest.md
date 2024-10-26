@@ -31,7 +31,7 @@ Krishnamurti's Journals: "He always had this strange lack of distance between hi
 
 > In 1921 Krishnamurti fell in love with Helen Knothe, a 17-year-old American whose family associated with the Theosophists. The experience was tempered by the realisation that his work and expected life-mission precluded what would otherwise be considered normal relationships and by the mid-1920s the two of them had drifted apart.[41]
 
-Consider writing up Krishnamurti as a connection to _Dune_. https://en.wikipedia.org/wiki/Maitreya_(Theosophy)
+Consider writing up Krishnamurti as a connection to _[[Dune]]_. https://en.wikipedia.org/wiki/Maitreya_(Theosophy)
 
 ---
 

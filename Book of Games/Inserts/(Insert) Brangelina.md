@@ -5,6 +5,9 @@ tags:
   - fame
   - celebrity
   - big-now
+  - modern-myth
+  - decadence
+  - mimetic-models
 ---
 _Excerpted from Angelica Jade Bastién for VULTURE, 2022. NB: Use as a way to start talking about byproduct, zero-sumness_
 
