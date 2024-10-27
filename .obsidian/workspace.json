@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Big Now/Modern Myth/2. Metahumans & Super Gods.md",
+                "file": "93401.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2. Metahumans & Super Gods"
+              "title": "93401"
             }
           },
           {
@@ -168,7 +168,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "2fa415d0c22b7c07",
@@ -184,7 +185,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Big Now/Modern Myth/2. Metahumans & Super Gods.md",
+                "file": "93401.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -194,7 +195,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 2. Metahumans & Super Gods"
+              "title": "Backlinks for 93401"
             }
           },
           {
@@ -216,10 +217,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Big Now/Modern Myth/2. Metahumans & Super Gods.md"
+                "file": "93401.md"
               },
               "icon": "lucide-list",
-              "title": "Outline of 2. Metahumans & Super Gods"
+              "title": "Outline of 93401"
             }
           }
         ],
@@ -242,8 +243,8 @@
   },
   "active": "95778f2aa24db79e",
   "lastOpenFiles": [
-    "Big Now/Modern Myth/Y. To-do, notes, meta.md",
     "Big Now/Modern Myth/2. Metahumans & Super Gods.md",
+    "Big Now/Modern Myth/Y. To-do, notes, meta.md",
     "Big Now/Modern Myth/1. Intro.md",
     "Big Now/Modern Myth/(Insert) Speedball.md",
     "Meta.md",
