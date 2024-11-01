@@ -13,12 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "93401.md",
+                "file": "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "93401"
+              "title": "4. Rockies, Rustlers, & Mountain Rangers"
+            }
+          },
+          {
+            "id": "b5485d3083d010a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "The Man Who Shot Liberty Valance.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The Man Who Shot Liberty Valance"
             }
           },
           {
@@ -77,7 +91,8 @@
               "title": "1. Tribute to the Susquehanna"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "53140a7597200127",
@@ -142,7 +157,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "file",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -168,8 +183,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "2fa415d0c22b7c07",
@@ -185,7 +199,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "93401.md",
+                "file": "The Man Who Shot Liberty Valance.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -195,7 +209,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 93401"
+              "title": "Backlinks for The Man Who Shot Liberty Valance"
             }
           },
           {
@@ -217,10 +231,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "93401.md"
+                "file": "The Man Who Shot Liberty Valance.md"
               },
               "icon": "lucide-list",
-              "title": "Outline of 93401"
+              "title": "Outline of The Man Who Shot Liberty Valance"
             }
           }
         ],
@@ -241,16 +255,17 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "95778f2aa24db79e",
+  "active": "b5485d3083d010a6",
   "lastOpenFiles": [
-    "Book of Cycles/Waste.md",
+    "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
+    "The Man Who Shot Liberty Valance.md",
     "93401.md",
+    "Book of Cycles/Waste.md",
     "Big Now/Modern Myth/2. Metahumans & Super Gods.md",
     "Big Now/Modern Myth/Y. To-do, notes, meta.md",
     "Big Now/Modern Myth/1. Intro.md",
     "Big Now/Modern Myth/(Insert) Speedball.md",
     "Meta.md",
-    "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
     "Book of Gardens/(Insert) Pasadena, Garden City.md",
     "Big Now/Modern Myth/3. Gunslingers & False Fronts.md",
     "Book of the Wilderness/Wild West.md",
@@ -269,7 +284,6 @@
     "Book of Streams/The Sea/1. Intro (To The Sea).md",
     "Book of Streams/The Sea",
     "Book of Games/11. Pseudojourno I (Ridgewood).md",
-    "Book of Provinces/Book of Provinces Intro — Worlds.md",
     "Big Now/Modern Myth",
     "Assets/da Vinci ornithopter.png",
     "Pasted image 20241016143510.png",
