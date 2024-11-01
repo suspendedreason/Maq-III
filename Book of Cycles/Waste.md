@@ -30,5 +30,11 @@ And poverty (one might say: hunger) is the great recycler. "Waves of gleaners si
 
 Evolution does the dirtywork—every available mineral incorporated—so that one organism's shit becomes another organism's meal. Microbes break down fecal matter, and the soil is fertilized by buffalo chips. The grass is always greener over the septic tank.
 
+*
+
+Excrement & urine, previously byproducts of a consumption process, become expressive signatures of the consumer—markers of his territory.
+
+*
+
 [^1]: _Prometheus Rising_ by Robert Anton Wilson. H/t Ultimape.
 [^2]:  Biologist Joan Strassman, interview. H/t Ultimape.
