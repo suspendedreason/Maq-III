@@ -1,3 +1,0 @@
-Kirsten Day, _Cowboy Classics_: "the film’s concern with the role mythologizing plays in the advancement of civilization and in politics most strongly evokes the subtle questioning of imperial propaganda that many scholars discern in the Aeneid: that is, each work glorifies the heroic past that forms the foundation of its respective civilization, while at the same time questioning how society draws on and uses that past, thereby calling attention to what has been lost in the process"
-
-Doniphon: Mightier than men, such as men are now
