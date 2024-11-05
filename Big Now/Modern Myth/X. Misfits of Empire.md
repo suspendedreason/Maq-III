@@ -11,6 +11,8 @@ tags:
   - myth
   - film
   - outer-space
+  - guardians-of-the-galaxy
+  - mcu
 ---
 As in a _Farscape_ episode, or cinema's _Flash Gordon_, revolution begins in the prison cell. With those excluded from the social order. With the misfits and malcontents of empire.
 
