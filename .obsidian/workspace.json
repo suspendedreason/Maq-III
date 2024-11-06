@@ -6,6 +6,7 @@
       {
         "id": "080e8f92ea755040",
         "type": "tabs",
+        "dimension": 18.248175182481752,
         "children": [
           {
             "id": "95778f2aa24db79e",
@@ -82,6 +83,7 @@
       {
         "id": "53140a7597200127",
         "type": "tabs",
+        "dimension": 81.75182481751825,
         "children": [
           {
             "id": "8cf6be3c681c2428",
@@ -241,9 +243,9 @@
   },
   "active": "8cf6be3c681c2428",
   "lastOpenFiles": [
-    "Book of Cycles/1. Intro.md",
     "Book of Gardens/2. Walls.md",
     "Big Now/Modern Myth/3. A Western Diary.md",
+    "Book of Cycles/1. Intro.md",
     "Big Now/Modern Myth/Y. To-do, notes, meta.md",
     "93401.md",
     "Big Now/Modern Myth/X. Misfits of Empire.md",
