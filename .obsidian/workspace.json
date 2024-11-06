@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Big Now/Modern Myth/3. A Western Diary.md",
+                "file": "Book of Gardens/2. Walls.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3. A Western Diary"
+              "title": "2. Walls"
             }
           },
           {
@@ -89,12 +89,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Cycles/1. Intro.md",
+                "file": "Big Now/Modern Myth/3. A Western Diary.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1. Intro"
+              "title": "3. A Western Diary"
             }
           }
         ]
@@ -239,15 +239,16 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "95778f2aa24db79e",
+  "active": "8cf6be3c681c2428",
   "lastOpenFiles": [
-    "Big Now/Modern Myth/Y. To-do, notes, meta.md",
+    "Book of Cycles/1. Intro.md",
+    "Book of Gardens/2. Walls.md",
     "Big Now/Modern Myth/3. A Western Diary.md",
+    "Big Now/Modern Myth/Y. To-do, notes, meta.md",
     "93401.md",
     "Big Now/Modern Myth/X. Misfits of Empire.md",
     "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
     "Biographies/(Insert) Earl McGrath’s scene.md",
-    "Book of Cycles/1. Intro.md",
     "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
     "Pseudojournos/Pseudojourno (Chicagogo and a New New Yawk).md",
     "Big Now/Modern Myth/Westerns.md",
@@ -266,7 +267,6 @@
     "Book of Streams/The Sea/Water Metaphors.md",
     "Book of Streams/The Sea/The Fall of Jordan B. Peterson.md",
     "Book of Gardens/6.5 Aquaman.md",
-    "Pseudojournos/Pseudojourno (Reggio Transcript).md",
     "Book of Streams/The Sea",
     "Big Now/Modern Myth",
     "Assets/da Vinci ornithopter.png",
