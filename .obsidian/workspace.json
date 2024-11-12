@@ -91,12 +91,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Big Now/Modern Myth/3. A Western Diary.md",
+                "file": "Pseudojournos/Great American Road Trip/2. Paris in a Prairie.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3. A Western Diary"
+              "title": "2. Paris in a Prairie"
             }
           }
         ]
@@ -144,7 +144,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"star wars\"",
+                "query": "three dots",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -165,7 +165,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -243,8 +244,8 @@
   },
   "active": "8cf6be3c681c2428",
   "lastOpenFiles": [
-    "Book of Gardens/2. Walls.md",
     "Big Now/Modern Myth/3. A Western Diary.md",
+    "Book of Gardens/2. Walls.md",
     "Book of Cycles/1. Intro.md",
     "Big Now/Modern Myth/Y. To-do, notes, meta.md",
     "93401.md",
