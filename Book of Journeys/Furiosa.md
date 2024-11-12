@@ -37,4 +37,4 @@ She takes him back, to the Citadel. She takes him to the place where she sat wit
 
 *
 
-The geometric vision of _Furiosa_ director George Miller: Raiders and settlers, citadel and wilderness, metal and flesh. Machines organic and inorganic. Power means speed and distance; power is fuel plus engine—for the metal machines (two-wheelers, four-wheelers, eighteen-wheelers), that fuel is gas; for the flesh machines, that fuel is either hope (religious hope, as in Valhalla myths) or vengeance.
+The [[geometric vision]] of _Furiosa_ director George Miller: Raiders and settlers, citadel and wilderness, metal and flesh. Machines organic and inorganic. Power means speed and distance; power is fuel plus engine—for the metal machines (two-wheelers, four-wheelers, eighteen-wheelers), that fuel is gas; for the flesh machines, that fuel is either hope (religious hope, as in Valhalla myths) or vengeance.
