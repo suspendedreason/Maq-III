@@ -144,7 +144,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "three dots",
+                "query": "rogan",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -242,7 +242,7 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "8cf6be3c681c2428",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
     "Big Now/Modern Myth/3. A Western Diary.md",
     "Book of Gardens/2. Walls.md",
