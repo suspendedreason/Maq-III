@@ -1,7 +1,6 @@
 ---
 Campaigns: Apocalypse
 ---
-
 Perhaps this is the last great book of men. Perhaps the not-men of tomorrow will insist that they are men, but you and I reader of my now, you and I know what men are. Even if books are still made by men who call themselves men,  they will not be men.
 
 This is a [_beacon of hope, shining in the darkness, guiding us on our journey*_] [_treasure trove of knowledge and wisdom*_] [_warning to future generations*_] [_cautionary tale*_] [_record of our triumphs and failures*_] [_testament to the enduring strength of the human spirit, even in the darkest of times*_].
@@ -17,7 +16,7 @@ The ideology of our lip service—and perhaps of act as well—laid bare by the 
 
 Some think that we will be replaced, and this is catastrophic. Some think[^7] that we will be replaced and this is, well, fine—one more extinction in the long process of life mutating, structure forming and dissipating.
 
-Quiaochu Yuan—UC Berkeley math PhD, TPOT celeb, recovering rationalist, outspoken Yudkowsky critic, and a top contributor to popular question-and-answer forum MathOverflow—writes a public letter to the "women of his future," titled "fuck me / kill me / marry me"[^5]:
+Kissinger: "Was it possible that human history might go the way of the Incas, faced with a Spanish culture incomprehensible and even awe-inspiring to them?" Or Quiaochu Yuan—UC Berkeley math PhD, TPOT celeb, recovering rationalist, outspoken Yudkowsky critic, and a top contributor to popular question-and-answer forum MathOverflow—writes a public letter to the "women of his future," titled "fuck me / kill me / marry me"[^5]:
 
 > I have spent most of the last decade assuming, rightly or wrongly, sanely or insanely, that none of us will live to see our grandchildren. ever since i saw alphago's pitiless eyes as it mercilessly choked out lee sedol on live television in 2016 i have assumed that the inexorable logic of technological progress will, one way or another, consume our entire future unless some miraculous effort is made to avert it.
 >
