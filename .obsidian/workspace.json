@@ -105,12 +105,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Geometric vision.md",
+                "file": "93401.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Geometric vision"
+              "title": "93401"
             }
           }
         ],
@@ -159,7 +159,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "drunk dialectic",
+                "query": "\" war \"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -257,14 +257,15 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "092c36f858c48bcd",
+  "active": "b2e874482b3d7751",
   "lastOpenFiles": [
-    "Assets/Images/geo-viz-bugs.png",
     "Big Now/Modern Myth/1. Intro.md",
+    "Big Now/Modern Myth/3. A Western Diary.md",
+    "Big Now/Apocalypse/Big Now (Dystopia).md",
     "Geometric vision.md",
+    "Assets/Images/geo-viz-bugs.png",
     "Book of Journeys/Furiosa.md",
     "Pseudojournos/Great American Road Trip/2. Paris in a Prairie.md",
-    "Big Now/Modern Myth/3. A Western Diary.md",
     "Book of Gardens/2. Walls.md",
     "Book of Cycles/1. Intro.md",
     "Big Now/Modern Myth/Y. To-do, notes, meta.md",
