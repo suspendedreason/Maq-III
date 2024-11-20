@@ -20,7 +20,7 @@ Where Ys was airy, watery, filled with fire, Newsom described Have One On Me as 
 
 ## Cover
 
-> She is a lifelong insomniac — she says that she goes to bed “somewhere in the 4 a.m. to 8 a.m. window” — and often spends the wee hours looking for antiques online. Her taste leans toward Victoriana and Deco and taxidermy; she has a particular fondness for the opulent Orientalism of the interiors at Hearst Castle, William Randolph Hearst’s estate in San Simeon, Calif.
+> She is a lifelong insomniac — she says that she goes to bed “somewhere in the 4 a.m. to 8 a.m. window” — and often spends the wee hours looking for antiques online. Her taste leans toward Victoriana and Deco and taxidermy; she has a particular fondness for the opulent Orientalism of the interiors at [[Hearst Castle]], William Randolph Hearst’s estate in San Simeon, Calif.
 > 
 > For the cover photo of “Have One on Me,” Newsom dragged many of her belongings into her living room — a stuffed peacock,[^4] a leopard-print ottoman, tchotchkes and clothes and rugs and partitions — and arranged them on and around her couch, which sits in front of a wall-hung 18th-century tapestry. It’s a cabinet of curiosities, with Newsom mounted in the middle: stretched out on the sofa wearing a strapless dress and a flapper headband, peering back at the viewer, sphinxlike, with mascara-ringed eyes.
 

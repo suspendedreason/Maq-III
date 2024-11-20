@@ -1,0 +1,7 @@
+- [[Wild West]]
+- [[3. A Western Diary]]
+- [[California Dreamin']]
+- [[Book of Coins]]
+- [[4. Rockies, Rustlers, & Mountain Rangers]]
+- [[4.5 Idaho]]
+- [[5. Bracing & Strange]]

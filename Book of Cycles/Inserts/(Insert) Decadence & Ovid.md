@@ -1,3 +1,9 @@
+---
+tags:
+  - decadence
+---
+
+
 from Theodore Ziolkowski, Ovidian Waves (2020)
 
 > Robert Graves observed that “whenever a golden age of stable government, full churches, and expanding wealth dawns among the Western nations, Virgil always returns to supreme favour.” Conversely, in times of political and cultural upheaval Ovid, who has been widely recognized as the “ur-exile” and whose works exemplify change and metamorphosis, has offered comfort to readers and models to writers. In the twentieth century this alternation has proceeded in three principal waves. The century began under the aegis of Virgil, the nineteenth centenary of whose birth had been celebrated to international acclaim in 1882. Yet even before World War I shattered the confidence and splendor of the grand era of imperialism, which paid lip service to Virgilian pietas and amor patriae, doubts and uncertainties were evident, conveyed by images from Ovid... Perhaps the earliest advocate of Ovid was Ezra Pound, himself a voluntary exile from the United States...  
