@@ -1,3 +1,6 @@
 - [[(Insert) Pasadena, Garden City]]
 - [[7. Florigelium (Burbank)]]
 - [[Marvel Parsons, Strange Angel]]
+- [[93401]]
+- [[Madonna Inn]]
+- [[Hearst Castle]]
