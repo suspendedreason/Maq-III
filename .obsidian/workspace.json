@@ -159,7 +159,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "decaden",
+                "query": "\"steve jobs\"",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -257,7 +257,7 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "07638289068ad640",
+  "active": "092c36f858c48bcd",
   "lastOpenFiles": [
     "Book of Cycles/1. Intro.md",
     "Book of Cycles/Inserts/(Insert) Decadence & Ovid.md",
