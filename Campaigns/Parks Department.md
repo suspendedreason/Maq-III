@@ -1,5 +1,5 @@
 - [[Pseudojourno (Prospect Park Spring)]]
 - [[Pseudojourno (Prospect Park Fall)]]
 - [[Pseudojourno (Inwood Hill Park)]]
-- Highland Park (i.e. East New York—but emph on "High" land)
+- [[Pseudojourno (Highland Park)]] (i.e. East New York—but emph on "High" land)
 - [[Pseudojourno (Greenacre & Paley)]]
