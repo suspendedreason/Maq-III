@@ -34,6 +34,8 @@ Notes: 'Significant "gardens need walls" themes. Deals with coordination, confli
 	2. 1492
 	3. Fire Ecology
 
+# Intro
+
 *December research interest: Hindu cosmos. Frontier vs. court politics. Hybridity. Fire ecology & indigenous fire practices. The films of James Cameron. Cycles of rebirth. The snake of chaos. The great flood. Evolution & extinction. The arrow of complexity & cooperation. Entropy & energy. Assimilation & accommodation. Wind, wombs, war.* 
 
 [[Monomyth]] a tale of an ecosystem, a cycle of order disrupted by anomalous event and circumstance—its protagonist an outsider who is himself anomalous and therefore [[11. Fit|fit]] for strange times—whose rising-to-occasion allows re-annealing, the discovery of a new, stable equilibrium. [[6. Process Philosophy|No reality in things but in processes]]. Consider the worker bee—made obsolete by changing conditions—his wings folded while he waits for reassignment, collects unemployment. But it’s the slack in the system that allows creative adaptation—resources on hand to re-formulate around the new—redundance to exaptation—and me? Perhaps dispensable, like the rest of my ilk—master of a dying medium, waiting some future would-be purpose.
