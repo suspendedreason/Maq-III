@@ -129,6 +129,8 @@ The gate left open wide, out to open pastures and tall grasses—but still girdl
 
 Ursula shedding her body, transcendent, transhuman.
 
+The Organ Grinder's Monkey becomes the Organ Grinder.
+
 
 ## Sawdust & Diamonds
 
