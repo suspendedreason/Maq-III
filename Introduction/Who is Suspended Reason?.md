@@ -18,6 +18,14 @@ _Nathan Goldman, Fullstop Mag 2018_
 
 ---
 
+_Luke Heronbone, Dissensus 2021_
+
+> I'm reading a bit more of Sus' Brooklyn Artifact. I'm interested in the way his writing is so violently repellent. That is the quality that makes me come back to it. It is definitely very well written. You can't fault the control and the surfaces. There's something genuinely powerfully grotesque about it too, repellent is really the perfect word because it's so hard to get close to, you don't want to get close to it, it's appalling. But why that is is maybe harder to answer.
+> 
+> It does share some qualities with Craner's early work but it doesn't have the charm. It's almost spitefully charmless.There is the same provincial fascination with glamour, the rich, the beautiful, the powerful and the same ability to create smooth, hard prose surfaces to mirror that glamour.
+
+---
+
 _Dan James, peer review of "Notes on the Inexact Sciences" 2022_
 
 > as I read through it I began to long for a conventional paper... has little in the way of structure and fails to develop persuasive arguments... an unashamed romp through myriad quotations and references, with varying degrees of relevance
