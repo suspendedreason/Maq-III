@@ -105,12 +105,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Biographies/Clinton Ignatov.md",
+                "file": "Book of Provinces/Center, Periphery.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Clinton Ignatov"
+              "title": "Center, Periphery"
             }
           }
         ],
@@ -159,7 +159,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "hoel",
+                "query": "periph",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -259,6 +259,8 @@
   },
   "active": "1351ba19c5b8b901",
   "lastOpenFiles": [
+    "Book of Gardens/2. Walls.md",
+    "Biographies/Clinton Ignatov.md",
     "Assets/Images/ThompsonD'ArcyW1860-1948.png",
     "Introduction/Who is Suspended Reason?.md",
     "Book of Right-On/II. Ys.md",
@@ -284,7 +286,6 @@
     "Central California Travel Guide/Madonna Inn.md",
     "Book of Cycles/The Tower.md",
     "Book of Divination/Tarot/The Tower.md",
-    "Book of Games/Encyclopedia/distinction.md",
     "Central California Travel Guide",
     "Assets/Images/geo-viz-bugs.png",
     "Book of Streams/The Sea",
