@@ -21,17 +21,26 @@ _==At each stage, the current chapter's subject is treated as a framing device f
 	2. Origins of Life in Clay
 	3. Life as Machine for Making Minerals
 2. Early Life
-	1. Multicellularity (Symbiosis as Suicide)
-	2. Oxygen Holocaust
-3. Plants
+	1. Basic functionality and form of a prokaryote. 
+		1. Boundaries, energy acquisition, etc.
+			1. _cf factory in a fortress_
+	2. Multicellularity
+		1. Symbiosis as suicide
+		2. Endosymbiosis
+			1. *cf garden walls*
+		3. Energy partnerships
+		4. Trade and specialization
+			1. *cf heterogeneity, builds*
+	3. Oxygen Holocaust
+4. Plants
 	1. Pioneer Species
 	2. Turf Wars
 	3. Sex as Suicide
-4. Animals
+5. Animals
 	1. Field of Mars
 	2. Armor, Weapons Arms Race
 	3. Ungulates, Bovines (Symbiosis as Slavery)
-5. Anthropology
+6. Anthropology
 	1. Indigenous Waves
 	2. 1492
 	3. Fire Ecology
