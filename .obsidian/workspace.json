@@ -105,12 +105,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Book of Provinces/Center, Periphery.md",
+                "file": "AMNH (American Natural History Museum).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Center, Periphery"
+              "title": "AMNH (American Natural History Museum)"
             }
           }
         ],
@@ -159,7 +159,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "periph",
+                "query": "==",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -259,12 +259,15 @@
   },
   "active": "1351ba19c5b8b901",
   "lastOpenFiles": [
+    "Book of Gardens/8. Foreign & Familiar (Sundry).md",
+    "AMNH (American Natural History Museum).md",
+    "Book of Cycles/Cycling in a Tiered World.md",
+    "Book of Provinces/Center, Periphery.md",
     "Book of Gardens/2. Walls.md",
     "Biographies/Clinton Ignatov.md",
     "Assets/Images/ThompsonD'ArcyW1860-1948.png",
     "Introduction/Who is Suspended Reason?.md",
     "Book of Right-On/II. Ys.md",
-    "AMNH (American Natural History Museum).md",
     "Pseudojournos/Great American Road Trip/1. Tribute to the Susquehanna.md",
     "Pseudojournos/Great American Road Trip/2. Paris in a Prairie.md",
     "Big Now/Modern Myth/4. Alien.md",
@@ -283,9 +286,6 @@
     "Book of Streams/5. Turbulence along the Channel.md",
     "Campaigns/The West.md",
     "Campaigns/California Dreamin'.md",
-    "Central California Travel Guide/Madonna Inn.md",
-    "Book of Cycles/The Tower.md",
-    "Book of Divination/Tarot/The Tower.md",
     "Central California Travel Guide",
     "Assets/Images/geo-viz-bugs.png",
     "Book of Streams/The Sea",
