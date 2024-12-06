@@ -19,6 +19,8 @@ _==At each stage, the current chapter's subject is treated as a framing device f
 1. Mineral Evolution
 	1. Origins of Mineral Evolution
 	2. Origins of Life in Clay
+		1. Lightning and pores; life & negentropy
+			1. *energy + envelope = life*
 	3. Life as Machine for Making Minerals
 2. Early Life
 	1. Basic functionality and form of a prokaryote. 
@@ -33,17 +35,31 @@ _==At each stage, the current chapter's subject is treated as a framing device f
 			1. *cf heterogeneity, builds*
 	3. Oxygen Holocaust
 4. Plants
-	1. Pioneer Species
-	2. Turf Wars
-	3. Sex as Suicide
-5. Animals
+	1. Sunfarming
+	2. Pioneer Species
+	3. Turf Wars
+	4. Plants Domesticated Man
+	5. Sex as Suicide
+		1. Rot, for _Empty Set_
+6. Animals
 	1. Field of Mars
 	2. Armor, Weapons Arms Race
 	3. Ungulates, Bovines (Symbiosis as Slavery)
-6. Anthropology
-	1. Indigenous Waves
-	2. 1492
-	3. Fire Ecology
+	4. Mutual Domestication (Pets & Neoteny)
+		1. *cf Decadence vs. the Barbarians*
+7. Anthropology? (this section feels tacked on, or somehow arbitrary and messy, in terms of thematic fit)
+	1. Near-Eastern People
+	2. Indigenous Waves
+	3. ?
+	4. First Encounters?
+	5. Fire Ecology
+8. Telos discussion
+	1. Undifferentiated beginnings
+		1. Brahma, Vishnu, Shiva?
+		2. Om, Naad
+			1. *cf the scale & the prism*
+	2. Complexification via Conflict
+	3. Complexification via Coordination
 
 # Intro
 
