@@ -50,6 +50,10 @@ Brooklyn's Garden, they called Flatbush
 
 The period homes of Ditmas are mostly gablefront, but some have gambrel roofs, and a few even are timber-framed, in the old German-Dutch style—great black posts and beams against a cream backdrop.
 
+Here the streets are named things like Buckingham, Marlborough, Rugby, Argyle, Westminster, Stratford, Albemarle and Dorchester. Or as Paul Fussell parodies, in _Class_:
+
+> ..the appeal of Anglophilia to even the middle class should never be underestimated. I say this on the evidence of a correspondence I once had with a friend of mine, a developer or mass house contractor who built whole new towns at once. Having run out of names for his treets, he solicited my help... He asked me to supply him with an alphabetical list of classy—that is, British—street names that would attract the eminently middle-class buyers of his house. Knowing how important this was for the self-respect and even mental health of his clients, I sent him a list immediately, which started like this: Albemarle, Berkeley, Cavendish, Devonshire, Exeter, Fanshawe, etc... 
+
 There are no pedestrian smiles, no greeting rites among walkers in this town. Just pretend you don't see them, and carry along...  
 
 ## Lending libraries
