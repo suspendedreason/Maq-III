@@ -1,0 +1,2 @@
+- The history of human, biological, and material affairs are inaccurately described as "drifting"; there is an "arrow," a direction of evolution
+- 
