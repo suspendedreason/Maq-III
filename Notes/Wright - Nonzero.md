@@ -36,7 +36,8 @@ Book candidates:
 	- People have evolved "an innate tendency to monitor the contributions of others... In all cultures workplaces feature gossip about who is a slouch and who is a team player"
 - "At the heart of every modern capitalist economy... is the principle of exchange. One hand washes the other, and both are better off than they would be alone—the very definition of a well-played non-zero-sum game."
 - Kant, "Idea for a Universal History with a Cosmopolitan Purpose": "Through the desire for honor, power or property, it drives [man] to seek status among his fellows, whom he cannot _bear_ yet cannot _bear to leave_."
-	- The quest for status leads us "from barbarism to culture" as man's talents are developed and "his taste cultivated"
+	- The quest for status leads us "from barbarism to culture" as man's talents are developed and "his taste cultivated" (Kant)
+	- Villagers desired foreign garments and objects in part for their exoticism, _which offered Bourdieusean distinction_
 
 # Chapter Three: Add Technology and Bake for Five Millennia
 
@@ -49,7 +50,12 @@ Book candidates:
 	- An _umealiq_ who has had a good whaling year will invite other _umealiq_ to a great feast, and load them up with surplus meat and blubber. "Like insurance policyholders, the region's boat owners are playing a non-zero-sum game, finding in large numbers security against misfortune."
 - The Northwest Coast Indians had a sophisticated economy, organized by central planning
 	- This is partly a result of the area's natural abundance—salmon so dense "you could walk across their backs," and the "incomparable candlefish—so oily that supposedly you can stick a wick in it and use it to light a room"
+		- The highest hunter-gatherer social complexity emerges typically "in particularly lush spots along rivers, lakes, and oceans"
 		- Whereas "One reason the !Kung and the Shoshone are so culturally simple is that they live in barren lands. This means, for example, that they must move often to keep fed, and so can't accumulate the weighty status symbols taht the more sedentary Northwesterners spent their time crafting."
+		- But it's not just abundance—it's an abundance that allows for population density, because dense populations are more interconnected.
+			- Adam Smith argued that the two crucial contributions to complex economies & division of labor are (1) cheap transportation (2) cheap communication. In other words, connectivity—the flow of material and information through a system. Population density (plus a body of water, e.g. a river to send rafts down) gives you this.
+				- _i.e. more connection allows more division...!_
+			- "the New World lagged behind the Old World in population by several millennia—which is roughly how far the New World lagged behind the Old World in reaching early technological thresholds, such as agriculture, and early political thresholds, such as the chiefdom"
 	- NW Coast Indians were organized into chiefdoms with a Big Man at the top
 		- "Needless to say, the Big Man skimmed a little off the top. He lived in a nicer-than-average house and owned a nicer-than-average wardrobe... I'll just note that skimming a little off the top isn't exactly unheard of in a modern economy. Investment banking isn't charity work."
 			- Big Men also motivated by status
@@ -59,6 +65,8 @@ Book candidates:
 				- This risk was diffused "even across 'tribal' and linguistic boundaries" write Johnson & Earle in 1987's _The Evolution of Human Societies: From Foraging Group to Agrarian State_
 		- Potlatches were held with public giving, in part "to assemble an audience for large-scale altruism between villages, thus ensuring that the debt was rcorded in the public mind"
 - Elman Service proposed a cultural taxonomy of four grades demarcated by political and economic organization: band, tribe, chiefdom, state
+	- suprafamilial threshold; supravillage threshold
+	- Eacj threshold comes with a loss of autonomy
 	- Level of organization is flexible and may shift seasonally
 		- "Among the Northwest Coast Indians, the strength of supravillage leadership firmed up during wars and loosened in peacetime."
 	- "Crossing [the threshold from familial to] centralized suprafamilial political unit was assuredly no easy task. Affection and trust by nature come more easily, and less conditionally, within families than between them."
@@ -68,3 +76,20 @@ Book candidates:
 	- Big Man's job is to convince and persuade a population that cooperation is in their interest. "And in thus mobilizing. productive coalition of scores, even hundreds, of followers for a project whose payoff is distant and vague, the Big Man carries politics to a level beyond that of the Shoshone rabbit boss."
 		- "Central among the Big Man's political challenges is to keep different families united in a single polity."
 	- The Big Man (quotes from Allen Johnson)is "usually a good speaker, convincing to his listeners"; he "has an excellent memory for kinship relations and for past transactions in societies where there is no writing." He is primarily "a peacemaker whenever possible, arranging compensatory payments and fines in order to avoid direct violent retribution from groups who feel they have been injured"—though if war breaks out, "he leads his followers into battle."
+- Middle Paleolithic technology largely consists of blades, spear-points, harpoons. Upper Paleolithic technologies include hooks (for fish), nets (for hunting and fishing), traps and snares, racks for smoking meat, and mortars and pestles for grinding (e.g. seeds)
+	- Other local and regional innovations:
+		- the !Kung's "one-liter ostrich-egg canteens," "four-liter antelope sacs," "bone arrowheads coated with beetle pupae poison paste"
+		- aboriginal use of kangaroo incisors as chisels
+		- Andaman Islanders' usse of bivalve shells for woodworking
+		- Greenland Eskimo scavenged iron from meteorites
+		- the Australians of the Great Sandy Desert made webbed sand-shoes
+
+# Chapter Four: The Invisible Brain
+
+"All thought draws life from contacts and exchanges." (Fernand Braudel)
+
+- "guiding any invisible hand there must be an 'invisible brain'. Its neurons are people. The more neurons there are in regular and easy contact, the better the brain works—the more finely it can divide economic labor, the more diverse the resulting products."
+	- "the Northwest Coast Indians outproduced and outinvented the Shoshone not because they had better brains... but because they _were_ a better brain"
+- Local brains connected to other distant brains, creating regional brains... And much of it guided by "human vanity, powered by the status competition that is part of all known societies." 
+	- _Socially positive-sum byproducts of locally fixed-sum competitions lead societies to perpetuate such games... To host and encourage and propogate them._
+- Isolated islands (_cf gardens need walls_) like Australia or Tasmania were often far more technologically impoverished. Larger, denser, more connected populations lead to more complexity and technological evolution.
