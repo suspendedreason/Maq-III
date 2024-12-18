@@ -15,7 +15,7 @@ Word is you’ve blown embouchure round Sahil n Sauerteig. I was in the great br
 
 Me, I’m a Lynn Margulis guy by way of introduction, so "stoned ape" sounds a lot like "endosymbiote," and the illicit science of self-improvement which alchemists call transhuman, and Viennese analysts term alchemy. Prophets always seem to end up stoned—which is a great cope if you’re primed for a pile-on or just like getting loaded. If you push past limits of popular wisdom, you can’t expect congrats! But here I am anyway, saying as much (though the best lack all authority).
 
-I've read that Parsons, packing Marvelous solid-fuel rockets, got his alpha from the Third Law: For every action… JPL’s come a long way since Arroyo Seco, and you from Mr. Carpenter’s Eastern seminar! Was that the prick, the perturbation, the paradigm break? “Divine flow” is different from wu wei, but we’ll take it. (Don’t mind me, catching up to god's glory of Everything Blooming & Buzzing At Once—can barely tell back- from foreground.) All I know is that when I reached “Gray Havens” on the living room sofa in early-dawn light, I was moved to tears, the journey so affecting me.
+I've read that Parsons, packing Marvelous solid-fuel rockets, got his alpha from the Third Law: _For every action…_ JPL’s come a long way since Arroyo Seco, and you from Mr. Carpenter’s Eastern seminar! Was that the prick, the perturbation, the paradigm break? “Divine flow” is different from wu wei, but we’ll take it. (Don’t mind me, catching up to god's glory of Everything Blooming & Buzzing At Once—can barely tell back- from foreground.) All I know is that when I reached “Gray Havens” on the living room sofa in early-dawn light, I was moved to tears, the journey so affecting me.
 
 Any WIPs you might pass on to wanderjahrs?
 —Spendo
@@ -69,6 +69,11 @@ Thu, Nov 2, 2023, 10:19 PM
 to Suspended
 
 Many thanks for the first link, the book on CIA and religion - which also thankfully turns out not to overlap too much with my own project but only provide a helpful guide-wire. Eager to track it down in  the Stanford stacks soon.
+
 Right now I’m reading the eye-opening The Molecular Vision of Life (Oxford 1993) an account of Rockefeller Foundation microbiology as a “social control” strategy within their larger “new science of man.”
+
 I.O.U. some WIP about the crux when the new science of man explicitly becomes a religion, a planned Great Awakening inspired directly by Vico and centering on the composition of a new New Testament that resembles or just is the Wake. But wait that’s actually like the whole dissertation. I owe you just some stuff about Henry Murray and his idea of World Religion. 
-I forwarded your Gardens essay to Pogue. I was bowled over when looking thru it, haven’t read it systematically yet.  CAD
+
+I forwarded your Gardens essay to Pogue. I was bowled over when looking thru it, haven’t read it systematically yet.  
+
+CAD
