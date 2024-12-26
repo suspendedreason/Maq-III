@@ -14,9 +14,28 @@ tags:
   - the-space-age
   - the-west
   - california
+  - surfing-uncertainty
+  - van-dyke-parks
 Campaigns:
   - "[[California Dreamin']]"
 ---
+> Columinated ruins domino... 
+> Beyond belief a broken man too tough to cry...
+> Surf's up
+> Aboard a tidal wave
+> Come about hard and join
+> The young and often spring you gave
+> I heard the word
+> Wonderful thing
+> A children's song
+> Child, child, child, child, child
+> A child is the father of the man
+> 
+> —Van Dyke Parks, lyrics for Brian Wilson's "Surf's Up"
+
+
+### The Dolphins
+
 1966: Fred Neil—whose songs reached ears mainly through others' voices—pens "The Dolphins." Tim Buckley would cover it seven years later, two years before dying of a heroin overdose in Santa Monica, CA, aged twenty-eight. Neil himself would live—barely—to see Medicare eligibility, but died nonetheless in obscurity, his legacy defined largely by a rendition Harry Nilsson did, for the 1969 film _Midnight Cowboy_—a film which ends with Dustin Hoffman's death of despair under Florida palm trees—of Neil's "Everybody's Talkin." Nilsson was good at this, giving exposure to the obscure through his cover songs, as he did with Randy Newman on 1970's _Nilsson Sings Newman_. (And Newman, despite a career of sardonic wit and social satire, would be remembered chiefly for the straight-faced, sappy "You've Got A Friend In Me," on the _Toy Story_ soundtrack.)  
   
 "This old world ain't never change the way it's been," begins "The Dolphins"—"and all the ways of war can't change it back again." Neil seemed constantly to search for an original, lost and pastoral pacifism; "Everybody's Talkin" takes, for a theme, the retreat from urban noise, the peace of inner echoes and sea breezes. Cetaceans and pastoralism went hand-in-hand, for the flower children of the late midcentury: Joni's green activism would lead her to duet with Neil, on "Dolphins," in '76, and a year later, the "Save the Whales" campaign was launched, their bumpersticker sales still going strong at time of writing. Nevermind that dolphins, by all appearances, could be as violent and cruel as hobo sapiens.  
@@ -26,3 +45,66 @@ The psychonaut John C. Lilly was studying dolphins in the Virgin Islands—attem
 Iam sitting with Ian "Mvuent" Aloysius, last of the music bloggers, last of the jungle musicians, in a Chicago Tiki Bar named Three Dots and a Dash (... -, Morse Code for "V," and "V" for Victory). It's all very Pacific Islands themed, the bar started by a World War 2 vet who served on the Pacific front. Mvuent's sipping a Concrete Bleach, a flaming pineapple drink with a name straight out of Ballard. What do we make, I ask him, of these pastoral originalisms? These notions of Falls from a primordial unconscious? Our projection of peace—mental peace, literal peace—onto dolphins, onto Eden, onto these prior and primitive forms of life?  
   
 And Neil? Would abandon human audience, take his six-string out to Florida lagoons, to play for the dolphins directly.
+
+
+### The Sea
+
+And the sea, the sea—in these films, in _Gidget_ and _Beach Party_—an embodiment of nature's rhythms: the tidal in and out, the formation and crashing of waves: procreative rhythms, killing rhythms. That which is beyond and greater than and engulfs the social; the wilderness outside the garden.^[Not so far from Melville's sea: that which cannot be tamed or domesticated, because unlike land, it "admits no marks"—cannot be inscribed, cannot be etched or carved into, built upon, assembled into structure. And if land may be written on, and the water may not, the shoreline sand—made of stone, yes, but ridged like seawaves—is something in between: a mark may stay, yes, but only hours or days, before the currents and gases, the liquid tides, wash it away again.] And its symbol is the conch shell: put it to your ear, and hear the waves as they break. Whispering, hypnotic; mysterious alluring. The powerful force which draws the surfpoets to the shore, instills in them a Romantic, almost religious devotion. (To which sex, like Circe or sirens, stands as mere distraction.)
+
+An almost sexual rhythm, in and out, waves cresting and crashing. The wet of the water and the salt of the sweat. Sex both suicide and death, the end of innocence, of individuality—independence obliterated, by coupledom, children—the end of that unattached and floating state of surf which is half libertarian and half zen.
+
+### The Sirens & Sex
+
+And the sirens on the shoreline, playing the game "Come closer, but not too close." Luring the men in, then dancing away—safeguarding their purity. Rhonda's bend'n'snap routine, in *Beach Party*—drawing eyes off the waves, causing wipeouts and collisons. Postures to accentuate curves, performances of nonperformance, a feigned indifference. "Oh, this old thing?"
+
+Canny themselves, and hungry for it: "Sex gorgeous hunks of male... Almost enough for second helpings."^[_Gidget_] (Then they strip down, bare their bodies—"We'll have them drooling"—but the "hunks of male" keep focus on the water, cannot be lured from their boards, even as their "glands are working overtime.")
+
+An anthropologist float-planes in, from Micronesia to the beaches of Malibu, from cannibals (like Melville's *Typee*) to the Cali coast. He is writing a book titled _The Behavior Patterns of the Young Adult and its Relation to Primitive Tribes_. His research materials include Mead's _Coming of Age In Samoa_ plus studies on puberty rites and Aztec fertility ceremonies. 
+
+He watches couples surf tandem on their soft-tops. Bronzeoiled bodies adorned with goldnecklaces. Watches a boy rub sunscreen into the inner and upper thighs of a chick, splayed out on a beach towel, in a two-piece bikini that showers her belly. (Bikini, from bikini atoll: A sunburn from a nuclear blast.)
+
+He watches their luaus, the surfboards stood upright in the sand, in a ring around a bonfire—like the palisade fence of a Wampanoag village. He likens their rock'n'roll music to a "Haitian voodoo ceremony"—the bodies shaking, jerking, spastically twisting—or to a "Samoan puberty dance," or the "mating dance of a whooping crane"—their ecstatic celebrations ended with an exhausted [[Cycling in a Tiered World|collapse]] into sand. 
+
+## The Scientist & the Sublime
+
+The Professor is our Doctor Frankenstein, our scientist, our Romantic poet seeking the sublime. He describes himself as an explorer, searching for "contact." Like Gidget, he is an infiltrator of the surf subculture, an outsider who must learn a new dialect, a new set of aesthetic and moral principles, and the sport at their center.
+
+
+## The Man, & Dropping Out
+
+Almost Ayn Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy, flexing the philosophy: "The way we see it round here, the Kahuna and me, nobody owes anybody anything. Not if they play it smart, not if they don't let themselves get involved."
+
+Woman as siren, distraction from the hypnagogy of the waves. As involvement, the pairing that leads inexorably to children—to responsibility, duty, all the burdens of the straightworld. 
+
+And yet, as the Hollywood ethics committee repeatedly reminds us, these men are unmoored. "A man needs goals," Gidget  burden or responsibility; ungrounded, just following the sun. Floating like a jellyfish, the ocean's embodiment of the Tao Te Ching.
+
+
+## Mainstreaming & Miki Dora
+
+In the wake of the _Beach Party_ and _Gidget_ films (and their endless sequels and TV spinoffs), Malibu Beach and its "Pit" became the most famous break in the world. And the oldtimers were displaced, moved on. Jamie Brisick on Miki Dora:  
+  
+> If you took James Dean’s cool, Muhammad Ali’s poetics, Harry Houdini’s slipperiness, James Bond’s jet-setting, George Carlin’s irony and Kwai Chang Caine’s Zen, and rolled them into one man with a longboard under his arm, you’d come up with something like Miki Dora, surfing’s mythical antihero, otherwise known as the Black Knight of Malibu...
+
+With surf's popularization, Dora rejected his Malibu haunt, flashing his ass to spectators at the '67 Invitational before setting off on 
+
+> ...what can only be called the greatest surf odyssey of the 20th century. Funded primarily through bogus credit cards, forged checks and the kindness of bewitched, often deep-pocketed friends, Dora gallivanted about the globe riding the best waves... And the longer he stayed away, the more his legend grew. Throughout the ’70s, ’80s and ’90s, Dora sightings flooded back to the States, always shrouded in romance and mystique — Dora the gypsy hopping trains in Budapest, Dora the nomad on the backs of camels in Kenya, Dora the bon vivant skiing in the French Alps, Dora the jewel thief hunting diamonds in Namibia, Dora the bullshit artist at the casino in Monte Carlo, Dora the hustler on the golf course in Biarritz," [all the time his] surfboard... his magic carpet and his wits... his wings.
+
+And _Gidget_'s Kahuna? His real-life influence was Terry "Tubesteak" Tracey, who left behind the insurance biz for a palm frond shack on the beach. An "anti-authoritarian sage in Wayfarer shades and Madras shorts"; a "burly bohemian" holding court when Kathy Kohner walked by on the Malibu sands. Kathy's father would model his novel on his daughter's diary, to be adapted to silver screen. 
+
+(Always holding court, giving nicknames to the regulars. A gravitational center; a Prospero's Island. Tubesteak's most famous antic? Dressing up as Father Junipero Serra, and riding a donkey down the shoreline sands.)
+
+### Café Frankenstein
+
+And the teens' haunt in _Beach Party_? Their third space, their watering hole? "Big Daddy's"—a fictionalized Café Frankenstein, run by a Beat poet in a Chinese hat and a goatee (Lord Byron's goatee, from _Gidget_), who leads local girls in meditation.
+
+The real Café Frankenstein? A Fifties haunt, on Laguna Beach, begun by a painter, a singer, and a television writer. The writer George Clayton Johnson, of *The Twilight Zone*; the singer Dave Myers, who left folk behind to become band leader for a Del-Fi surf act. And the painter? Burt Shonberg, an Army vet, whose style by self-description was either surrealist or magical realist. He'd traveled widely, and lived in Ibiza, and was inclined to quoting from the Tibetan Book of the Dead ("Be not attracted to, nor repelled by, anything. Let it all be news.") The subjects of his art including Aztec headdress, the Apollo landings, the creation of the cosmos, and of course, Frankenstein's monster.
+  
+The shop sold books and sandals alongside espresso (sometimes spiked with brandy). A stained glass window showing Frankenstein's Monster stood near the entrance—the monster's face a geometric vision of shadow and light, set against a colorful backdrop. Undercover cops frequented the joint, which was subject to several stings, and "Squaresville opposition to the hep establishment reached its hysterical apex when a local Church group protested against the window art on the grounds that stained glass was an art form exclusive to churches." ^[_Frankensteinia_ blog] 
+  
+The cafe sold in 1960—a year after _Gidget_—and the building demolished in 1962—the year before _Beach Party_.  
+  
+*  
+  
+
+  
+Big Daddy's owner, Cappy: "They got so much energy, they don't know what to do with it. They need a reason, a cause. That's why I hired him, Big Daddy. He'll give em a reason, he'll give em a cause." The Professor: "What cause? He's asleep." Cappy: "He'll give em a sleeping cause, what's the difference? Gee he's a real weirdo. I found him on the beach one day walking around. He had a couple of pigeons or seagulls on his shoulders, and all these kids were gathered around him, waiting to hear the word." Professor: "What word?" Cappy: "We don't know yet."

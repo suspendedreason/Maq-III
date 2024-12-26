@@ -144,7 +144,7 @@ The kook is the person who knows what they’re
 
 The opposite. The kook is the power
 
-Kook is a surf term for poser, but. Surfing and skateboarding in California in the 70s have the same origins, so it kinda comes through
+Kook is a [[California Tiki, Polynesian Pop|surf]] term for poser, but. Surfing and skateboarding in California in the 70s have the same origins, so it kinda comes through
 
 But
 
