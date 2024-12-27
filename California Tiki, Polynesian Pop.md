@@ -76,7 +76,7 @@ Almost Ayn Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy, flexing the
 
 Woman as siren, distraction from the hypnagogy of the waves. As involvement, the pairing that leads inexorably to children—to responsibility, duty, all the burdens of the straightworld. 
 
-And yet, as the Hollywood ethics committee repeatedly reminds us, these men are unmoored. "A man needs goals," Gidget  burden or responsibility; ungrounded, just following the sun. Floating like a jellyfish, the ocean's embodiment of the Tao Te Ching.
+And yet, as the Hollywood ethics committee repeatedly reminds us, these men are unmoored. Ungrounded, just following the sun. Floating like a jellyfish, the ocean's embodiment of the _Tao Te Ching_. "A man needs goals," Gidget tells us—and the surfbums—on repeat, throughout the film—and she, as a vortex of sexual power, is the force which brings these men back to the straightworld, gets Moondoggy back in school and the Kahuna back in the work force. 
 
 
 ## Mainstreaming & Miki Dora
@@ -102,9 +102,45 @@ The real Café Frankenstein? A Fifties haunt, on Laguna Beach, begun by a painte
 The shop sold books and sandals alongside espresso (sometimes spiked with brandy). A stained glass window showing Frankenstein's Monster stood near the entrance—the monster's face a geometric vision of shadow and light, set against a colorful backdrop. Undercover cops frequented the joint, which was subject to several stings, and "Squaresville opposition to the hep establishment reached its hysterical apex when a local Church group protested against the window art on the grounds that stained glass was an art form exclusive to churches." ^[_Frankensteinia_ blog] 
   
 The cafe sold in 1960—a year after _Gidget_—and the building demolished in 1962—the year before _Beach Party_.  
-  
-*  
-  
 
+### Big Daddy
   
-Big Daddy's owner, Cappy: "They got so much energy, they don't know what to do with it. They need a reason, a cause. That's why I hired him, Big Daddy. He'll give em a reason, he'll give em a cause." The Professor: "What cause? He's asleep." Cappy: "He'll give em a sleeping cause, what's the difference? Gee he's a real weirdo. I found him on the beach one day walking around. He had a couple of pigeons or seagulls on his shoulders, and all these kids were gathered around him, waiting to hear the word." Professor: "What word?" Cappy: "We don't know yet."
+Cappy, Beatnik owner of Big Daddy's, in his powow with the Professor: "[The kids've] got so much energy, they don't know what to do with it. They need a reason, a cause. That's why I hired him, Big Daddy. He'll give em a reason, he'll give em a cause." 
+
+The Professor, looking toward Big Daddy, napping in the corner: "What cause? He's asleep." Cappy: "He'll give em a sleeping cause, what's the difference? Gee he's a real weirdo. I found him on the beach one day walking around. He had a couple of pigeons or seagulls on his shoulders, and all these kids were gathered around him, waiting to hear the word." (Professor: "What word?" Cappy: "We don't know yet.")
+
+### Bali Hai
+
+- fantasy, Eden, walled gardens, desert mirages and oases
+
+### WW2
+
+- The soldiers like the heroes of a romance, or Conrad's _Heart of Darkness_: haunted by their contact with the void, reality/wilderness, the intrinsic conflicts which lie outside and ultimately surround the precarious membrane of extrinsic court politics and social reality
+	- Frontiers, Westerns
+- the American GI in the Pacific, in Vietnam—these go on to be portrayed as romantic figures who leave home and have an experience in the jungle and then they bring it back. It haunts them and it haunts their society when they return; they are vectors for contagion of the Outside. Tiki is a recontextualization of this haunting, a nostalgic fantasy that floats above a heart of darkness
+- from Jason Henderson & Adam Foshko, California Tiki:
+	- many of the servicemen engaged in the fight against Japan had also been stationed in Bora Bora and Hawaii and sampled firsthand the Polynesian lifestyle and culture... the culture became a touchstone for many of them—something that they all shared, something they would want to take with them. They had all been part of a great adventure, an experience that changed them, possibly the greatest of their lives.
+- That Polynesian pop and the early tiki bars like Don The Beachcomber were an antidote for The Man in the Gray Flannel Suit, the WW2 vet Don Draper type who spends his days in offices sipping hard liquor cutting deals with execs.
+	- A pressure valve where they can escape into a nostalgia for the Great Adventure of their youth, a fantasy of their own pasts filled with exotic women and music and the campy monstrosity of tiki
+
+## Exotica
+
+- AKA pagan pop
+- ties to foreign-and-familiar, James Horner on [[The Way of Water]] soundtrack
+
+### Romance
+
+Romance: a genre interested in the edge of the map, in crossing mountain ranges, in desert islands—in wandering and wondering—in nature in all its grand and terrible beauty. Herodotus the first writer of romance.
+
+
+### SoCal
+
+My understanding is that a lot of this is a distinctly Southern California cultural invention. Slotting in with all the tropical gardens: the bird of paradise flowers, the banana trees, the elephant ears that lined LA suburban front yards
+
+It coincides with the 60s/70s rise of SoCal theme parks—Western themed parks like Knotts Berry Farms, or the eclectic (Space Age + Frontierland + fairy tale) Disneyland
+
+With all the SoCal Space Age diners shaped like satellites and UFOS
+
+That there is this surprising combination of Polynesian exoticism/orientalism with Wild West history (all the Westerns being churned out of Hollywood) and the Space Age, and it's all swirling around
+
+SoCal fantasyland, a completel cultural escape, the Kitsch Valley
