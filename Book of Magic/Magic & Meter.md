@@ -15,6 +15,10 @@ Related entries:
   - "[[Water & Watts]]"
   - "[[discursive warfare]]"
 ---
+![[terry-tao-stages.png]]
+
+_Pictured: Terry Tao's three stages of mathematical development._
+
 Humdrum, to say that the struggles of our age remain much the same as past ages. [[Discursive warfare]] unending; epistemic tides, evershifting. The old dialectic, an oscillation forever correcting itself, staying in tune with the times.^[The fitness landscape: ever-shifting: anti-inductive adaptive response to existing conditions, human niche-construction in action—changes the low-hanging fruit, causes [[sticky heuristic|heuristic drift]], decouples old concomitances, makes false idols of treasured surrogates.]
 
 That LessWrong-style rationalism, and TPOT-coopted postrationalism, might dance to the old cue sheet, unwitting. These movements coming into an increasing self-awareness—a social adolescence in conversation with the times past’n’present. You remember the epiphanic flashes, the way a screaming bolt shoots across the sky, in a flash that pings off darklurked structure—a revelation, as quickly forgotten. (But leaves a trace, a sense of space in the silver gelatin.)
