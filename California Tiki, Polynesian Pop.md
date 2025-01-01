@@ -33,7 +33,6 @@ Campaigns:
 > 
 > —Van Dyke Parks, lyrics for Brian Wilson's "Surf's Up"
 
-
 ### The Dolphins
 
 1966: Fred Neil—whose songs reached ears mainly through others' voices—pens "The Dolphins." Tim Buckley would cover it seven years later, two years before dying of a heroin overdose in Santa Monica, CA, aged twenty-eight. Neil himself would live—barely—to see Medicare eligibility, but died nonetheless in obscurity, his legacy defined largely by a rendition Harry Nilsson did, for the 1969 film _Midnight Cowboy_—a film which ends with Dustin Hoffman's death of despair under Florida palm trees—of Neil's "Everybody's Talkin." Nilsson was good at this, giving exposure to the obscure through his cover songs, as he did with Randy Newman on 1970's _Nilsson Sings Newman_. (And Newman, despite a career of sardonic wit and social satire, would be remembered chiefly for the straight-faced, sappy "You've Got A Friend In Me," on the _Toy Story_ soundtrack.)  
