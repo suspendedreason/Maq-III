@@ -121,6 +121,7 @@ The Professor, looking toward Big Daddy, napping in the corner: "What cause? He'
 	- many of the servicemen engaged in the fight against Japan had also been stationed in Bora Bora and Hawaii and sampled firsthand the Polynesian lifestyle and culture... the culture became a touchstone for many of them—something that they all shared, something they would want to take with them. They had all been part of a great adventure, an experience that changed them, possibly the greatest of their lives.
 - That Polynesian pop and the early tiki bars like Don The Beachcomber were an antidote for The Man in the Gray Flannel Suit, the WW2 vet Don Draper type who spends his days in offices sipping hard liquor cutting deals with execs.
 	- A pressure valve where they can escape into a nostalgia for the Great Adventure of their youth, a fantasy of their own pasts filled with exotic women and music and the campy monstrosity of tiki
+- And the horrors of war are the horrors of nature.
 
 ## Exotica
 
