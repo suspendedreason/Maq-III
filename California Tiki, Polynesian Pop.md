@@ -62,7 +62,7 @@ An anthropologist float-planes in, from Micronesia to the beaches of Malibu, fro
 
 He watches couples surf tandem on their soft-tops. Bronzeoiled bodies adorned with goldnecklaces. Watches a boy rub sunscreen into the inner and upper thighs of a chick, splayed out on a beach towel, in a two-piece bikini that showers her belly. (Bikini, from bikini atoll: A sunburn from a nuclear blast.)
 
-He watches their luaus, the surfboards stood upright in the sand, in a ring around a bonfire—like the palisade fence of a Wampanoag village. He likens their rock'n'roll music to a "Haitian voodoo ceremony"—the bodies shaking, jerking, spastically twisting—or to a "Samoan puberty dance," or the "mating dance of a whooping crane"—their ecstatic celebrations ended with an exhausted [[Cycling in a Tiered World|collapse]] into sand. 
+He watches their luaus, the surfboards stood upright in the sand, in a ring around a bonfire—like the palisade fence of a Wampanoag village. He likens their rock'n'roll music to a "Haitian voodoo ceremony"—the bodies shaking, jerking, spastically twisting (Wop-bopa-loo-bop-lop-bam-boom)—or to a "Samoan puberty dance," or the "mating dance of a whooping crane"—their ecstatic celebrations ended with an exhausted [[Cycling in a Tiered World|collapse]] into sand.  
 
 ## The Scientist & the Sublime
 
@@ -144,3 +144,28 @@ With all the SoCal Space Age diners shaped like satellites and UFOS
 That there is this surprising combination of Polynesian exoticism/orientalism with Wild West history (all the Westerns being churned out of Hollywood) and the Space Age, and it's all swirling around
 
 SoCal fantasyland, a completel cultural escape, the Kitsch Valley
+
+## Queen of the Savages
+
+```
+My girl is the queen of the savages
+She don't know the modern world
+And its ravages
+Instead of money she's
+Got yams and cabbages
+She lives in a dome
+I don't care if I never get home
+My girl is the queen of the jungle folk
+You should see the things
+We see when we smoke
+We think all of life is a funny joke
+She's sharp as a tack
+I don't care if I never get back
+My girl is the queen of ten villages
+We live on the fruits
+Of her pillages
+She eats other queens,
+She's very religious
+She doesn't use a fork
+I don't think I'll go back to New York
+```
