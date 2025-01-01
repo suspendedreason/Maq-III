@@ -45,4 +45,12 @@ Both sides could rally round forbidden knowledge as abstract ideal. (Both did—
 
 And both sides agreed: we were purging the old gods. The conflict? Whether to continue with antibiotics. To the poet-spellcasters, there was an “invisible dimension” (Eliade, Campbell) which could not be named, and not be optimized, but which demanded attention. "Reality is what has been concealed from us for so long."^[Jim Morrison] The managerial sun-god who profited, and held power, from the suppression of such a dimension: counseled eyes wide shut, manufactured consent. While to the scientists, this dimension did not exist, a territory that did not show up on their maps. Which made them pawns of power, in the eyes of the poets.
 
-Perhaps the poet is a member of the preterite: she feels the light does not shine on her equally. Or she is close enough to the precariate to pity their plight. Perhaps he has journeyed beyond the walls of the garden, seen things which defy the classifications of the garden's Sun King. (Sin king, sinking.) He was a scientist, first: an encounter with the sublime or the psychedelic has changed him—into a Romantic poet. 
+Perhaps the poet is a member of the preterite: she feels the light does not shine on her equally. Or she is close enough to the precariate to pity their plight. Perhaps he has journeyed beyond the walls of the garden, seen things which defy the classifications of the garden's Sun King. (Sin king, sinking.) He was a scientist, first: an encounter with the sublime^[Wormhole to [[California Tiki, Polynesian Pop]]] or the psychedelic has changed him—into a Romantic poet. 
+
+*
+
+Ed Bradley: "Some of your songs did stop people cold. And they saw them as anthems, as protest songs. It was important to them; it sparked a movement."
+
+> [Destiny] is a feeling you have that you know something about yourself nobody else does. The picture you have in your mind of what you're about will come true. That's kind of a thing you have to keep to your own self, because it's a fragile feeling, you put it out there someone will kill it.
+
+*
