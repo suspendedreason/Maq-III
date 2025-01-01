@@ -310,6 +310,7 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 		- And John Cage was a fan, with '85's _ASLSP_ and “Nowth upon Nacht“
 - Wake: the traces and ripples of a passing object. Wake: a funereal vigil. Wake: the entrance of consciousness, a new beginning. A watchful consciousness in circular motion: springing forward, falling back. A shockwave behind motion that inhibits passage. A clearing cut through obstacle, by motion, that enables passage.
 - [Emma Nevada](https://noehill.com/nevada_county_california/cal0628.asp) 
+- https://www.youtube.com/watch?v=PMd04jxPMnQ
 ### The Things I Say
 
 Lucia Joyce in Paris, France (as opposed to Paris, Texas...). Lucia, like Newsom, maybe have lost a child; in neither case do we know; all we have are hints. (All we ever have are hints, but some are more conclusive.)
