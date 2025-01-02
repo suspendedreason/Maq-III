@@ -51,6 +51,12 @@ Perhaps the poet is a member of the preterite: she feels the light does not shin
 
 Ed Bradley: "Some of your songs did stop people cold. And they saw them as anthems, as protest songs. It was important to them; it sparked a movement."
 
+Dylan to reply:
+
 > [Destiny] is a feeling you have that you know something about yourself nobody else does. The picture you have in your mind of what you're about will come true. That's kind of a thing you have to keep to your own self, because it's a fragile feeling, you put it out there someone will kill it.
+
+And in another interview:
+> Life isn't about finding yourself. Or about finding anything. Life is about creating yourself. Creating things.
+
 
 *
