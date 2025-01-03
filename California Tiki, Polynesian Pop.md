@@ -2,6 +2,7 @@
 Related entries:
   - "[[The Way of Water]]"
   - "[[3. A Western Diary]]"
+  - "[[To The Thin Red Line]]"
 tags:
   - romance
   - surfing
@@ -18,6 +19,7 @@ tags:
   - van-dyke-parks
 Campaigns:
   - "[[California Dreamin']]"
+Notes: See also The Sublime, Herakles slays his children, Joseph Banks in Tahiti, PTA's The Master, Conrad's Heart of Darkness, Malick's Thin Red Line. Leaving the garden, finding another garden, and returning.
 ---
 > Columinated ruins domino... 
 > Beyond belief a broken man too tough to cry...
@@ -35,7 +37,7 @@ Campaigns:
 
 ### The Dolphins
 
-1966: Fred Neil—whose songs reached ears mainly through others' voices—pens "The Dolphins." Tim Buckley would cover it seven years later, two years before dying of a heroin overdose in Santa Monica, CA, aged twenty-eight. Neil himself would live—barely—to see Medicare eligibility, but died nonetheless in obscurity, his legacy defined largely by a rendition Harry Nilsson did, for the 1969 film _Midnight Cowboy_—a film which ends with Dustin Hoffman's death of despair under Florida palm trees—of Neil's "Everybody's Talkin." Nilsson was good at this, giving exposure to the obscure through his cover songs, as he did with Randy Newman on 1970's _Nilsson Sings Newman_. (And Newman, despite a career of sardonic wit and social satire, would be remembered chiefly for the straight-faced, sappy "You've Got A Friend In Me," on the _Toy Story_ soundtrack.)  
+1966: Fred Neil—whose songs reached ears mainly through others' voices—pens "The Dolphins." Tim Buckley would cover it seven years later, two years before dying of a heroin overdose in Santa Monica, CA, aged twenty-eight; his musical legacy now primarily resting on  the 7th take of "Song to a Siren," from a posthumous *Works In Progress*. Neil himself would live—barely—to see Medicare eligibility, but died nonetheless in obscurity, his legacy defined largely by a rendition Harry Nilsson did, for the 1969 film _Midnight Cowboy_—a film which ends with Dustin Hoffman's death of despair under Florida palm trees—of Neil's "Everybody's Talkin." *Escape to the tropics. Leave the citylization behind.* Nilsson was good at this, giving exposure to the obscure through his cover songs, as he did with Randy Newman on 1970's _Nilsson Sings Newman_. (And Newman, despite a career of sardonic wit and social satire, would be remembered chiefly for the straight-faced, sappy "You've Got A Friend In Me," on the _Toy Story_ soundtrack.)  
   
 "This old world ain't never change the way it's been," begins "The Dolphins"—"and all the ways of war can't change it back again." Neil seemed constantly to search for an original, lost and pastoral pacifism; "Everybody's Talkin" takes, for a theme, the retreat from urban noise, the peace of inner echoes and sea breezes. Cetaceans and pastoralism went hand-in-hand, for the flower children of the late midcentury: Joni's green activism would lead her to duet with Neil, on "Dolphins," in '76, and a year later, the "Save the Whales" campaign was launched, their bumpersticker sales still going strong at time of writing. Nevermind that dolphins, by all appearances, could be as violent and cruel as hobo sapiens.  
   
@@ -43,8 +45,60 @@ The psychonaut John C. Lilly was studying dolphins in the Virgin Islands—attem
   
 Iam sitting with Ian "Mvuent" Aloysius, last of the music bloggers, last of the jungle musicians, in a Chicago Tiki Bar named Three Dots and a Dash (... -, Morse Code for "V," and "V" for Victory). It's all very Pacific Islands themed, the bar started by a World War 2 vet who served on the Pacific front. Mvuent's sipping a Concrete Bleach, a flaming pineapple drink with a name straight out of Ballard. What do we make, I ask him, of these pastoral originalisms? These notions of Falls from a primordial unconscious? Our projection of peace—mental peace, literal peace—onto dolphins, onto Eden, onto these prior and primitive forms of life?  
   
-And Neil? Would abandon human audience, take his six-string out to Florida lagoons, to play for the dolphins directly.
+And Neil? Would abandon human audience, take his six-string out to Florida lagoons, and just play to the dolphins directly.
 
+### WW2
+
+- The soldiers like the heroes of a romance, or Conrad's _Heart of Darkness_: haunted by their contact with the void, reality/wilderness, the intrinsic conflicts which lie outside and ultimately surround the precarious membrane of extrinsic court politics and social reality
+	- Frontiers, Westerns
+- the American GI in the Pacific, in Vietnam—these go on to be portrayed as romantic figures who leave home and have an experience in the jungle and then they bring it back. It haunts them and it haunts their society when they return; they are vectors for contagion of the Outside. Tiki is a recontextualization of this haunting, a nostalgic fantasy that floats above a heart of darkness
+- from Jason Henderson & Adam Foshko, California Tiki:
+	- many of the servicemen engaged in the fight against Japan had also been stationed in Bora Bora and Hawaii and sampled firsthand the Polynesian lifestyle and culture... the culture became a touchstone for many of them—something that they all shared, something they would want to take with them. They had all been part of a great adventure, an experience that changed them, possibly the greatest of their lives.
+- That Polynesian pop and the early tiki bars like Don The Beachcomber were an antidote for The Man in the Gray Flannel Suit, the WW2 vet Don Draper type who spends his days in offices sipping hard liquor cutting deals with execs.
+	- A pressure valve where they can escape into a nostalgia for the Great Adventure of their youth, a fantasy of their own pasts filled with exotic women and music and the campy monstrosity of tiki
+- And the horrors of war are the horrors of nature.
+
+## Paganesian Pop
+
+> My girl is the queen of the savages
+> She don't know the modern world
+> And its ravages
+> Instead of money she's
+> Got yams and cabbages
+> She lives in a dome
+> I don't care if I never get home
+> My girl is the queen of the jungle folk
+> You should see the things
+> We see when we smoke
+> We think all of life is a funny joke
+> She's sharp as a tack
+> I don't care if I never get back
+> My girl is the queen of ten villages
+> We live on the fruits
+> Of her pillages
+> She eats other queens,
+> She's very religious
+> She doesn't use a fork
+> I don't think I'll go back to New York
+
+- At the center of this fantasy, Bali Hai
+	- fantasy, Eden, walled gardens, desert mirages and oases
+- exotica AKA pagan pop
+- ties to foreign-and-familiar, James Horner on [[The Way of Water]] soundtrack
+
+### Romance
+
+Romance: a genre interested in the edge of the map, in crossing mountain ranges, in desert islands—in wandering and wondering—in nature in all its grand and terrible beauty. Herodotus the first writer of romance.
+
+Often takes place on the sea. To the Carribean. The paradises of Tahiti. Or a Northwest Passage. A polar expedition. The ship stuck in ice. The captain's log. Perhaps the rats carry plagues.
+
+### Tahiti
+
+### The Scientist & the Sublime
+
+_Beach Party_: the beginnings of a franchise, unsuspected. [How many films/TV shows inspired?] An anthropologist fresh off Polynesia turns his eyes to L.A. beaches.
+
+Professor Sutwell is our Doctor Frankenstein, our scientist, our Romantic poet seeking the sublime. He describes himself as an explorer, searching for "contact." Like Gidget, he is an infiltrator of the surf subculture, an outsider who must learn a new dialect, a new set of aesthetic and moral principles, and the sport at their center.
 
 ### The Sea
 
@@ -63,11 +117,6 @@ An anthropologist float-planes in, from Micronesia to the beaches of Malibu, fro
 He watches couples surf tandem on their soft-tops. Bronzeoiled bodies adorned with goldnecklaces. Watches a boy rub sunscreen into the inner and upper thighs of a chick, splayed out on a beach towel, in a two-piece bikini that showers her belly. (Bikini, from bikini atoll: A sunburn from a nuclear blast.)
 
 He watches their luaus, the surfboards stood upright in the sand, in a ring around a bonfire—like the palisade fence of a Wampanoag village. He likens their rock'n'roll music to a "Haitian voodoo ceremony"—the bodies shaking, jerking, spastically twisting (Wop-bopa-loo-bop-lop-bam-boom)—or to a "Samoan puberty dance," or the "mating dance of a whooping crane"—their ecstatic celebrations ended with an exhausted [[Cycling in a Tiered World|collapse]] into sand.  
-
-## The Scientist & the Sublime
-
-The Professor is our Doctor Frankenstein, our scientist, our Romantic poet seeking the sublime. He describes himself as an explorer, searching for "contact." Like Gidget, he is an infiltrator of the surf subculture, an outsider who must learn a new dialect, a new set of aesthetic and moral principles, and the sport at their center.
-
 
 ## The Man, & Dropping Out
 
@@ -108,29 +157,9 @@ Cappy, Beatnik owner of Big Daddy's, in his powow with the Professor: "[The kids
 
 The Professor, looking toward Big Daddy, napping in the corner: "What cause? He's asleep." Cappy: "He'll give em a sleeping cause, what's the difference? Gee he's a real weirdo. I found him on the beach one day walking around. He had a couple of pigeons or seagulls on his shoulders, and all these kids were gathered around him, waiting to hear the word." (Professor: "What word?" Cappy: "We don't know yet.")
 
-### Bali Hai
 
-- fantasy, Eden, walled gardens, desert mirages and oases
 
-### WW2
 
-- The soldiers like the heroes of a romance, or Conrad's _Heart of Darkness_: haunted by their contact with the void, reality/wilderness, the intrinsic conflicts which lie outside and ultimately surround the precarious membrane of extrinsic court politics and social reality
-	- Frontiers, Westerns
-- the American GI in the Pacific, in Vietnam—these go on to be portrayed as romantic figures who leave home and have an experience in the jungle and then they bring it back. It haunts them and it haunts their society when they return; they are vectors for contagion of the Outside. Tiki is a recontextualization of this haunting, a nostalgic fantasy that floats above a heart of darkness
-- from Jason Henderson & Adam Foshko, California Tiki:
-	- many of the servicemen engaged in the fight against Japan had also been stationed in Bora Bora and Hawaii and sampled firsthand the Polynesian lifestyle and culture... the culture became a touchstone for many of them—something that they all shared, something they would want to take with them. They had all been part of a great adventure, an experience that changed them, possibly the greatest of their lives.
-- That Polynesian pop and the early tiki bars like Don The Beachcomber were an antidote for The Man in the Gray Flannel Suit, the WW2 vet Don Draper type who spends his days in offices sipping hard liquor cutting deals with execs.
-	- A pressure valve where they can escape into a nostalgia for the Great Adventure of their youth, a fantasy of their own pasts filled with exotic women and music and the campy monstrosity of tiki
-- And the horrors of war are the horrors of nature.
-
-## Exotica
-
-- AKA pagan pop
-- ties to foreign-and-familiar, James Horner on [[The Way of Water]] soundtrack
-
-### Romance
-
-Romance: a genre interested in the edge of the map, in crossing mountain ranges, in desert islands—in wandering and wondering—in nature in all its grand and terrible beauty. Herodotus the first writer of romance.
 
 
 ### SoCal
@@ -144,28 +173,3 @@ With all the SoCal Space Age diners shaped like satellites and UFOS
 That there is this surprising combination of Polynesian exoticism/orientalism with Wild West history (all the Westerns being churned out of Hollywood) and the Space Age, and it's all swirling around
 
 SoCal fantasyland, a completel cultural escape, the Kitsch Valley
-
-## Queen of the Savages
-
-```
-My girl is the queen of the savages
-She don't know the modern world
-And its ravages
-Instead of money she's
-Got yams and cabbages
-She lives in a dome
-I don't care if I never get home
-My girl is the queen of the jungle folk
-You should see the things
-We see when we smoke
-We think all of life is a funny joke
-She's sharp as a tack
-I don't care if I never get back
-My girl is the queen of ten villages
-We live on the fruits
-Of her pillages
-She eats other queens,
-She's very religious
-She doesn't use a fork
-I don't think I'll go back to New York
-```
