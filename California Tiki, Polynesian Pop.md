@@ -47,6 +47,12 @@ Iam sitting with Ian "Mvuent" Aloysius, last of the music bloggers, last of the 
   
 And Neil? Would abandon human audience, take his six-string out to Florida lagoons, and just play to the dolphins directly.
 
+## Tahiti
+
+1769: Joseph Banks, botanist for Captain Cook, arrives with the Endeavour on the shores of Tahiti. Tapáne, the islanders called him, and Cooke _Toote_.
+
+Banks had engagement waiting, overseas—whether it had been formally made, or was strongly implied, a woman waited. For now, Banks figured, he would get it "out of his system." (A phrase not yet in circulation—although the notion of an animal or plant being a organized system had been established for a century, and medical treatments of purgatives and emetics were similarly common; Lewis & Clark would take 600 of "Rush's Thunderbolts"—pills of mercurous chloride and jalap—on their journey as a cure-all—taken so often, in fact, that we can still determine the location of their campsites from the soils' elevated mercury levels)
+
 ### WW2
 
 - The soldiers like the heroes of a romance, or Conrad's _Heart of Darkness_: haunted by their contact with the void, reality/wilderness, the intrinsic conflicts which lie outside and ultimately surround the precarious membrane of extrinsic court politics and social reality
