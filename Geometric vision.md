@@ -1,5 +1,6 @@
 ---
 Related entries:
+  - "[[(Insert) Shuttering of Daraku Rome Laboratory]]"
 ---
 
 
