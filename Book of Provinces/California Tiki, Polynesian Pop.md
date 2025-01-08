@@ -53,6 +53,8 @@ And Neil? Would abandon human audience, take his six-string out to Florida lagoo
 
 Banks had engagement waiting, overseas—whether it had been formally made, or was strongly implied, a woman waited. For now, Banks figured, he would get it "out of his system." (A phrase not yet in circulation—although the notion of an animal or plant being a organized system had been established for a century, and medical treatments of purgatives and emetics were similarly common; Lewis & Clark would take 600 of "Rush's Thunderbolts"—pills of mercurous chloride and jalap—on their journey as a cure-all—taken so often, in fact, that we can still determine the location of their campsites from the soils' elevated mercury levels)
 
+[Finish up re Banks in Tahiti, from _Age of Wonder_]
+
 ### WW2
 
 1945: MacArthur—Supreme Commander for the Allied Powers—gives his address to the American people. "The skies no longer rain death... I speak for the thousands of silent lips, forever stilled among the jungles and the beaches and the deep waters of the Pacific." But then the Big Chief gave a warning: "Military alliances, balances of power, leagues of nations, all in turn failed, leaving the only path to be by way of the crucible of war. We have had our last chance... Armageddon will be at our door. The problem basically is theological and involves a spiritual recrudescence and improvement of human character..."
@@ -71,9 +73,9 @@ And the expectation? To be a man in a gray flannel suit, to join the Midtown mor
 
 ### Bali Hai
 
-1951: Harry Truman, the only human being in history to order the deployment of a nuclear bomb, is shown on _Life_ magazine in a Hawaiian shirt
+1951: Harry Truman, the only human being in history to order the deployment of a nuclear bomb, is shown on _Life_ magazine in a Hawaiian shirt with bird-print. Something about the wavelengths of light: the gray flannel suit versus the brights of exotica.
 
-And tiki bar? Not mere camp, but a romantic reimagining, a nostalgic fantasy that floats above a heart of darkness, a recontextualization of the time spent abroad. For the Man in the Gray Flannel Suit, the Don Draper type who spends his days in offices, sipping hard liquor, cutting deals, writing copy. A pressure valve: exotic women, fantastical music, and the pseudospook of Tiki.
+And tiki bar? Not mere camp, but a romantic reimagining, a nostalgic fantasy that floats above a heart of darkness, a recontextualization of the time spent abroad. For the Man in the Gray Flannel Suit, the Don Draper type who spends his days in offices, sipping hard liquor, cutting deals, writing copy. A pressure valve: exotic women, fantastical music, and the pseudospook of Tiki. 
 
 At the center of this fantasy, Bali Hai—a "distant, tranquil place," a utopia "that could be seen on the horizon but never visited." ^[Henderson & Foshko] A turquoise Eden; a desert mirage of a palm-tree oasis.
 
@@ -88,7 +90,7 @@ In this he echoes Tom Rath, protagonist of Sloan Wilson's 1955 bestseller, _The 
 
 > I really don't know what I was looking for when I got back from the war but it seemed as though all I could see was a lot of bright young men in gray flannel suits rushing around New York in a frantic parade to nowhere. They seemed to me to be pursuing neither ideals nor happiness—they were pursuing a routine. For a long while I thought I was on the sidelines watching that parade, and it was quite a shock to glance down and see that I too was wearing a gray flannel suit. 
 
-And the native girls? In Hollywood trope, the "confessor confidant" for an American protagonist, the "Wahini in Waiting" through which island life "literally had legs." Fertile symbol for a possible [[6. Hybrids|hybridity]]. (And both _South Pacific_ and _Donovan's Reef_ interrogate Americans' discomfort with miscegenation.) "She was the antidote to Puritanism—the embodiment of freedom but still somehow innocent and unspoiled."^[Henderson & Foshko. And Hugh Hefner was a regular at the Beverly Hills Trader Vic's.] Tens, if not hundreds, of thousands of babies were born overseas of anonymous American servicemen, in the latter years of the war.
+And the native girls? In Hollywood trope, the "confessor confidant" for an American protagonist, the "Wahini in Waiting" through which island life "literally had legs." Sexual tension in the attraction to a forbidden other. Fertile symbol for a possible [[6. Hybrids|hybridity]].^[Both _South Pacific_ and _Donovan's Reef_—as well as two other Michener works, _Sayonara_ and _Until They Wait_—interrogate either Americans' discomfort with miscegenation, or the temporary romances between occupying soldiers and occupied locals.] "She was the antidote to Puritanism—the embodiment of freedom but still somehow innocent and unspoiled."^[Henderson & Foshko. And Hugh Hefner was a regular at the Beverly Hills Trader Vic's.] Tens, if not hundreds, of thousands of babies were born overseas of anonymous American servicemen, in the latter years of the war.
 
 The fictional Private Witt, in _Thin Red Line_^[wormhole to Malick], would go AWOL among the Melanesians—gone native, as they say, and playing out a common pattern in American history: the Western, leaving the West behind, defecting to indigenous tribes, hoping to live in the nobility of the savage. Like Ballard's Kerans: stepping backwards in time, a "second Adam searching for the forgotten paradises of the reborn sun." And what—or who—was Tiki anyway? A Māori concept, part of the cosmology: Tiki the name of the first man—a Polynesian Adam. Carved in wood and stone, or worn in pendant round the neck: a symbol of the ancestors, now used in America as aquarium decor in dentist's offices.
 
@@ -98,7 +100,7 @@ Not mere camp: a veritable subculture, or at least a genre of experience—a par
 
 Henderson & Foshko trace it to literary influences: Thor Heyerdahl's _Kon-Tiki_ [wormhole to _Sun Ra_ discussion], James Michener's _Tales of the South Pacific_. Texts which ignited "the fires of an entire generation." Heyerdahl's journey—a demonstration of the possibility of seaward migration between Polynesia and South America—would end in a Tahiti, much transformed by European contact, from the time of Joseph Banks. Bali Hai was Michener's concept.
 
-Music, though, would be its greatest progeny, millions of records sold til the Vietnam War darkened America's relationship to the Orient, which was really (to a Pacific Coast mind) an extreme Occident. Les Baxter. Martin Denny. Arthur Lyman. Jazz music, structurally—but with the trappings of paganism. The right balance of [[8. Foreign & Familiar (Sundry)|foreign & familiar]]. Not too alien to no longer register as alien.^[[Wormhole to the discussion of Horner's _Avatar_ soundtrack.]] A tropical ersatz, "the mood music of place, but no place familiar," both soothing and simulating.^[Hip Wax, 1996] Birdsong and cat snarl, kaʻekeʻeke, bongos gongs and conga, vibraphones and conch shell trumpets, Tahitian logs and Chinese bell trees. 
+Music, though, would be its greatest progeny, millions of records sold til the Vietnam War darkened America's relationship to the Orient, which was really (to a Pacific Coast mind) an extreme Occident.^[Henderson & Foshko also cite the growing interest in authenticity, among the Boomers—and cite Sven Kirsten's speculation that the Tiki was coming to be seen as "politically incorrect and in bad taste." For them, it would be buckskin moccasins and fringe—the domestic noble savage, instead of the foreign.] Les Baxter. Martin Denny. Arthur Lyman. Jazz music, structurally—but with the trappings of paganism. The right balance of [[8. Foreign & Familiar (Sundry)|foreign & familiar]]. Not too alien to no longer register as alien.^[Wormhole to the discussion of Horner's _Avatar_ soundtrack.] A tropical ersatz, "the mood music of place, but no place familiar," both soothing and simulating.^[Hip Wax, 1996] Soft island breezes, bringing strange melodies. Birdsong and cat snarl, kaʻekeʻeke, bongos gongs and conga, vibraphones and conch shell trumpets, Tahitian logs and Chinese bell trees. 
 
 Baxter, Denny, Lyman: these were the big names, commanding massive orchestras. But these are but a few names that have survived the trial of decades. Among their comrades lost to the sea of time: Michael Magne, Elisabeth Waldo, Yma Sumac,^[Henderson & Foshko: "...Sumac remained a star throughout the Exotica period, playing Carnegie Hall and the Hollywood Bowl. The government of Peru even backed up the claim that she was descended from the last Incan emperor, making her a princess of sorts. Her inherent mystery was such a commonplace subject that Walter Winchell theorized in 1951 she was actually a Brooklynite originally called Amy Camus, and everything else was made up." As Zimmerman would become Dylan, and another Jew—Elliott Adnopoz, son of a Brooklyn dentist—would rename himself Ramblin' Jack and join on Zimmerman's Rolling Thunder Revue.] Tak Shindo, Sondi Sodsai, Sabu Martinez, Tito Puente, Carl Stevens, Rex Kona & his Mandarins, Paul Page & the Island Aires. Frank Hunter, Mike Simpson, Ted Abuletta, Eden Ahbez, Augie Colon, Paul Conrad & Paul Page, Axel Stordahl, the Gene Rains Group, Ihilani & her South Pacificaires, Bill Jaffee & his Islanders, Don Tiare & his Orchestra Exotique, Bob Romeo his Flute & the Jungle Sextet, the South Sea Seranaders.^[(And Tahitian records, once ubiquitous in California, are now all but forgotten: The Bonaires, Chango & the Polynesians, Gaston Gilbert, Carlos Rubio, Toti's Tahitians, Nat Mara & his Tahitians, The Royal Polynesians, Eddie Lund Presents, Charles Mauu his Coconut Uke & Roche's Tahitians.)]
 
@@ -114,15 +116,17 @@ Romance: a genre interested in the edge of the map. In crossing mountain ranges.
 
 In wandering and wondering. In the captain's log. In the rats onboard, carrying plague (contagion and contact). In science and the sublime: in the carnivorous plant: in nature, in all its grand and terrible beauty. Herodotus: the first writer of romance, though the Greeks and Romans had a veritable tradition: [Insert Moore on Romance]
 
+[Robinsonade, round out reading on _Seven Beauties of Science Fiction_]
+
 ### SoCal
 
-Tiki was a distinctly Southern California cultural invention, nestling in with year-round sunshine and the tropical gardens: the bird of paradise flowers, the banana trees, the elephant ears that lined LA suburban yards, in garden beds that housed tiki torches for backyard luaus. (Hawaiian leis a Pan-Pacific echo of the [[(Insert) Pasadena, Garden City|Pasadena]] Rose Parade.) And coinciding with the 60s/70s rise of SoCal amusements parks—Western themed parks like Knotts Berry Farms, or the eclectic (Space Age + Frontierland + fairy tale) Disneyland, or Santa Monica's Pacific Ocean Park (or "pee-oh-pee," with an auditorium that hosted the Beach Boys, an enchanted forest, a mirror maze, a flight to Mars, a safari, a House of Tomorrow featuring Elektro—star of the [[1939 World's Fair]]—plus the centrifugal Whirl Pool^[wormhole to [[Cycling in a Tiered World]]], a model of the USS Nautilus submarine's atomic reactor, and the Mystery Island Banana Train, modeled after tropical banana plantations^[Wormhole to [[Book of Bananas & Glass]]]. (Employees from Hollywood special effects and set design were often brought on board as consultants for amusement parks.)
+Tiki was a distinctly Southern California cultural invention, nestling in with year-round sunshine and the tropical gardens: the bird of paradise flowers, the banana trees, the elephant ears that lined LA suburban yards, in garden beds that housed tiki torches for backyard luaus. (Hawaiian leis a Pan-Pacific echo of the [[(Insert) Pasadena, Garden City|Pasadena]] Rose Parade.) And coinciding with the 60s/70s rise of SoCal amusements parks—Western themed parks like Knotts Berry Farms, or the eclectic (Space Age + Frontierland + fairy tale) Disneyland, or Santa Monica's Pacific Ocean Park (or "pee-oh-pee," with an auditorium that hosted the Beach Boys, an enchanted forest, a mirror maze, a flight to Mars, a safari, a House of Tomorrow featuring Elektro—star of the [[1939 World's Fair]]—plus the centrifugal Whirl Pool^[wormhole to [[Cycling in a Tiered World]]], a model of the USS Nautilus submarine's atomic reactor, and the Mystery Island Banana Train, modeled after tropical banana plantations^[Wormhole to [[Book of Bananas & Glass]]]. (Employees from Hollywood special effects and set design were often brought on board as consultants for amusement parks. And Disney in turn would open the Enchanted Tiki Room in '63, next to Adventureland's Tahitian Terrace—with talking animatronic macaws, tiki drummers, totem poles, and Dole Whip soft-serve.)
 
 (Fast food, too, nurtured by SoCal car culture—Otto von Stroheim, in "Discovering California: the Cradle of Polynesian Pop," describes a "nascent fast food scene" including TAco Bell, A&W, Fosters Freeze, and the Golden Arches of McDonalds—and the Googie diners shaped like sattelites and space ships and UFOs.)
 
 Tiki bars were born in Hollywood: Don the Beachcomber, the Kon Tiki Ports, Trader Vic's with its Filipino barstaff and Mai Tai innovations.^[The classic bar design: an A-frame construction, jungle foliage, masks and weapons on the walls, an artificial river—a threshold which customers cross over by way of bridge to enter the establishment.] A Hollywood in the middle of a Western boom, shot in the Simi Valley and San Fernando hills. Then spread to San Francisco, the primary port for cruise lines operating in the South Pacific, and from which Pan American Airways had started running a Hawaii clipper in 1936.
 
-The Space Age, the Western, the South Pacific: somehow all of these were interchangeable, blended in with each other. Fantasies of not-this, romances of the other. SoCal a fantasyland, a total escape, the Valley of Camp. Lalaland: The city which produced and exported these fantasies for a nation.
+The Space Age, the _Flintstones_, the Western, the South Pacific—even Christmas: somehow all of these were interchangeable, blended in with each other, so that the Robinsonade _Gilligan's Island_ could be canceled to make room for _Gunsmoke_. Arthur Lyman recorded a Christmas record, _Mele Kalikimaka_, and Les Baxter the astro-lounge _Space Escapade_. Fantasies of not-this; romances of the other. SoCal a fantasyland, a total escape, the Valley of Camp. Lalaland: The city which produced and exported these fantasies for a nation.
 
 Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. And the most powerful exporter was Hollywood. Surf culture, too, was begining to crest, and SoCal was the wave's tidal epicenter. 1959's _Gidget_, and 1963's _Beach Party_, each spawned a progeny of sequels and remakes: nearly twenty films or series in twenty-odd years.
 
@@ -145,6 +149,8 @@ _Beach Party_: the beginnings of a franchise, unsuspected. [How many films/TV sh
 Professor Sutwell is our Doctor Frankenstein, our Margaret Mead, our Joseph Banks—our scientist, studying alterity; our Romantic poet, seeking sublime. What foreign contagion been blown by tradewinds to the American shores? What hath been brought back from the Pacific by the Fathers, and infected a nation's Sons and Daughters? Banks had observed surfers in Tahiti; other European observers had made note of similar practices on the West African coast.
 
 Sutwell describes himself as an explorer, searching for "contact." Like Gidget, he is an infiltrator of the surf subculture, an outsider who must learn a new dialect, a new set of aesthetic and moral principles, and the sport at their center. 
+
+There is always, in these films, a circle of surfboards around the fire, like a palisade fence—calling to mind early European illustrations of East Coast indigenous villages. Perhaps a "dame" (in Hammerstein's language) was made from sand on the shoreline, her hair from kelp, her breasts prominent, as in _Beach Party_ or PTA's _The Master_ (GIs not just far from home but ship-locked and celibate). 
 
 And _Gidget_'s Kahuna? Big Man for the Malibu tribe, a drop-out who chases the sun, and seeks to get away from his memories of "that Korea jazz"? His real-life influence was Terry "Tubesteak" Tracey, who left behind the insurance biz for a palm frond surf shack on the beach. An "anti-authoritarian sage in Wayfarer shades and Madras shorts"^[Elaine Woo, LA Times obit]; a "burly bohemian" holding court when Kathy Kohner walked by on the Malibu sands. Kathy's father would model his novel on his daughter's diary, to be adapted to silver screen. 
 
@@ -170,7 +176,7 @@ He watches their luaus, the surfboards stood upright in the sand, in a ring arou
 
 Almost Ayn Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy,^[And this author, living in the shadow of his parents pop culture, would spend childhood hours gazing into the massive aquarium at Moondoggy's Surf Shop, in his downtown California hometown.] flexing the philosophy: "The way we see it round here, the Kahuna and me, nobody owes anybody anything. Not if they play it smart, not if they don't let themselves get involved." Henderson & Foshko: "To join Kahuna's beach is to trade in the pressures of the establishment for an idyllic existence that asks very little of escapee."
 
-A constant refrain, this—the American man gone native in Polynesia, or dropping out of the gray flannel life for Pacific paradise. In television series: 1957's _Captain David Grief_, 1959's _Adventures in Paradise_, and 1962's _The Beachcomber_.  Gary Cooper playing an American beachcomber who stays too long in on the shores of Samoa
+A constant refrain, this—the American man gone native in Polynesia, or dropping out of the gray flannel life for Pacific paradise. 1958's _Enchanted Island_, a Technicolor adaptation of Melville's _Typee_, in which American sailors literally jump ship (floating civilization) to live among cannibals. 1957's _Captain David Grief_, 1959's _Adventures in Paradise_, and 1962's _The Beachcomber_. The 1953 United Artists drama _Return to Paradise_ (also a Michener adaptation) in which Gary Cooper plays an American beachcomber who stays too long in on the shores of Samoa. (Beachcomber: One who wanders the coastline, waiting almost passively for debris which washes up on the beach.) Or Sometimes, "staying too long" means going native; sometimes it means corrupting the natives, as in 1951's _The Bird of Paradise_.
 
 Woman as siren, distraction from the hypnagogy of the waves. As involvement, the pairing that leads inexorably to children—to responsibility, duty, all the burdens of the straightworld. 
 
@@ -206,11 +212,12 @@ The Professor, looking toward Big Daddy, napping in the corner: "What cause? He'
 
 2021: In the midst of the COVID pandemic, a TikTok trend circulates, citing a primordial "diving reflex" triggered by splashing cold water on the face—a cure, the influencers claim, for the anxiety and depression of modern life.
 
+[Recap final chapter, "Tiki Resurgence" of Foshko & Henderson]
 
 
+### Queen of the Savages
 
-
-
+Stephen Merrit, _69 Love Songs_:
 > My girl is the queen of the savages
 > She don't know the modern world
 > And its ravages
@@ -231,3 +238,10 @@ The Professor, looking toward Big Daddy, napping in the corner: "What cause? He'
 > She's very religious
 > She doesn't use a fork
 > I don't think I'll go back to New York
+
+
+### Runoff
+
+- The White Man's Garden of Eden. An escape from technology; an answer to inhibited times. 
+	- A Paradise Lost: a national pasttime quickly become a mass embarrassment, Hawaiian shirts and Tiki torches hidden in the basement
+- 
