@@ -61,7 +61,7 @@ Sixteen million American men were enlisted or drafted into the war. Almost four 
 
 The veterans like the heroes of a romance, or Conrad's _Heart of Darkness_. Haunted by their contact with the void, with the wilderness that lay outside the polite and mannered garden of civilization. The intrinsic conflicts which lie outside and ultimately surround the precarious membrane of extrinsic court politics and social reality inside the walls. These were the sorts of experiences that Western migrants had undergone on the American frontier, a hundred years prior. Now the West was a limitless ocean, and the Amerindian a Jap.
 
-A strange bracketed period, a war. David Jones would title his Great War memoir _In Parenthesis_. A kind of antistructure, a state of exception, when the usual norms are suspended. When murder, mass murder, is not only legal but lauded. Forests and jungles are often the site of antistructures. _The fictional forest outside Athens, where much of A Midsummer Night’s Dream takes place, is described as being in no particular place except "away from."_ Away from the city, promising identity transformation, the reversal of existing order. (In Östlund's film _Triangle of Sadness_, the wealthy castaway survivors of a luxury cruise find the class hierarchy inverted; crewmember Abigal, who previously served the passengers, is the only one with survival skills, and becomes a matriarchal tyrant, swapping food for sexual favors.)
+A strange bracketed period, a war. David Jones would title his Great War memoir _In Parenthesis_. A kind of antistructure, a state of exception, when the usual norms are suspended. When murder, mass murder, is not only legal but lauded. Forests and jungles are often the site of antistructures. _The fictional forest outside Athens, where much of A Midsummer Night’s Dream takes place, is described as being in no particular place except "away from."_ Strange couplings, enabled by magic—like the magic of Bloody Mary, in _South Pacific_, or the magic of Puck that marries Hermia to Lysandre.^[It's in the Neverneverland of a Waikiki Welcome that Barry and Lena of _[[Book of Bananas & Glass|Punch-Drunk Love]]_ unite.] Away from the city, promising identity transformation, the reversal of existing order. (In Östlund's film _Triangle of Sadness_, the wealthy castaway survivors of a luxury cruise find the class hierarchy inverted; crewmember Abigal, who previously served the passengers, is the only one with survival skills, and becomes a matriarchal tyrant, swapping food for sexual favors.)
 
 How not to bring it back? The eternal question of the Romance. Once you've met the monsters at the edge of the map, how do you keep them from following you home? (Herakles, hallucinating—driven mad by Hera—slays his children, believing them enemies, in a mythic portrayal of post-traumatic stress.)
 
@@ -86,15 +86,13 @@ In this he echoes Tom Rath, protagonist of Sloan Wilson's 1955 bestseller, _The 
 
 > I really don't know what I was looking for when I got back from the war but it seemed as though all I could see was a lot of bright young men in gray flannel suits rushing around New York in a frantic parade to nowhere. They seemed to me to be pursuing neither ideals nor happiness—they were pursuing a routine. For a long while I thought I was on the sidelines watching that parade, and it was quite a shock to glance down and see that I too was wearing a gray flannel suit. 
 
-And the native girls? In Hollywood trope, the "confessor confidant" for an American protagonist, the "Wahini in Waiting" through which island life "literally had legs." Fertile symbol for a possible hybridity. "She was the antidote to Puritanism—the embodiment of freedom but still somehow innocent and unspoiled."^[Henderson & Foshko. And Hugh Hefner was a regular at the Beverly Hills Trader Vic's.] Tens, if not hundreds, of thousands of babies were born overseas of anonymous American servicemen, in the latter years of the war.
+And the native girls? In Hollywood trope, the "confessor confidant" for an American protagonist, the "Wahini in Waiting" through which island life "literally had legs." Fertile symbol for a possible [[6. Hybrids|hybridity]]. "She was the antidote to Puritanism—the embodiment of freedom but still somehow innocent and unspoiled."^[Henderson & Foshko. And Hugh Hefner was a regular at the Beverly Hills Trader Vic's.] Tens, if not hundreds, of thousands of babies were born overseas of anonymous American servicemen, in the latter years of the war.
 
 The fictional Private Witt, in _Thin Red Line_^[wormhole to Malick], would go AWOL among the Melanesians—gone native, as they say, and playing out a common pattern in American history: the Western, leaving the West behind, defecting to indigenous tribes, hoping to live in the nobility of the savage. Like Ballard's Kerans: stepping backwards in time, a "second Adam searching for the forgotten paradises of the reborn sun." And what—or who—was Tiki anyway? A Māori concept, part of the cosmology: Tiki the name of the first man—a Polynesian Adam. Carved in wood and stone, or worn in pendant round the neck: a symbol of the ancestors, now used in America as aquarium decor in dentist's offices.
 
-### In V
-
 ## Paganesian Pop: Baxter, Denny
 
-Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. A style of drink—themes and variations on the original "rum rhapsodies" of Don the Beachcomber's, which in 1996, Beachbum Berry would canonize in _The Grog Log_ and _Sippin' Safari_.^[Rum not even Polynesian but Carribean: "Paganesian" perhaps a preferable term to Polynesian; the fantasy more a matter of "not this" than any specific "that."] A moment in musical cinema: Elvis in Hawaii; And a musical genre—a subgenre of jazz, arguably—in its own right. 
+Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. A style of drink—themes and variations on the original "rum rhapsodies" of Don the Beachcomber's, which in 1996, Beachbum Berry would canonize in _The Grog Log_ and _Sippin' Safari_.^[Rum not even Polynesian but Carribean: "Paganesian" perhaps a preferable term to Polynesian; the fantasy more a matter of "not this" than any specific "that."] A moment in musical cinema: Elvis in Hawaii^[Presley, like the [[4. Rockies, Rustlers, & Mountain Rangers#^fc4f05|Dakotas' Pettigrew]] having a stake in the new state —being financially invested in Hawaiian resorts and restaurants—and thus becoming its promoter and ambassador.]; And a musical genre—a subgenre of jazz, arguably—in its own right. 
 
 Henderson & Foshko trace it to literary influences: Thor Heyerdahl's _Kon-Tiki_ [wormhole to _Sun Ra_ discussion], James Michener's _Tales of the South Pacific_. Texts which ignited "the fires of an entire generation." Heyerdahl's journey—a demonstration of the possibility of seaward migration between Polynesia and South America—would end in a Tahiti, much transformed by European contact, from the time of Joseph Banks. Bali Hai was Michener's concept.
 
@@ -106,7 +104,7 @@ Baxter, Denny, Lyman: these were the big names, commanding massive orchestras. B
 - Denny had played as a musician at Don the Beachcomber's Hawaiian location, then moving to the Shell Bar at the Hawaiian Village Hotel. Henderson & Foshko: "When the band heard frogs calling during one of their rehearsals, they began to imitate the[m]." And Arthur Lyman, bandmember in Denny's quartet, would record his highwater mark _Taboo_ (1958) at the same hotel, the LP's liner notes boasting that its ocean sounds were "real Pacific salt water waves," and its "Native cries" were "well, weird but real." 
 - Baxter's _Ritual of the Savage_ taking the listener from "Busy Port" through "Jungle River Boat" and past the threshold of the "Stone God" into the "Quiet Village."
 
-Surf music followed, the electric guitars and vocal mics hooked up to wet reverb units that sent the sound through 
+Surf music followed, as buying power began to shift from Greatest Generation to Baby Boomer. The electric guitars and vocal mics hooked up to shimmering wet reverb units. The exotic, being "anywhere but here" could be imported from all over. Dick Dale's great hit, "Misirlou," based on a Mediterranean folk song (covered by Denny, Lyman, and the Beach Boys; featured in Tarantino's _Pulp Fiction_, often crediting for reviving the subgenre).
 
 ### Romance
 
@@ -126,6 +124,18 @@ The Space Age, the Western, the South Pacific: somehow all of these were interch
 
 Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. And the most powerful exporter was Hollywood. Surf culture, too, was begining to crest, and SoCal was the wave's tidal epicenter. 1959's _Gidget_, and 1963's _Beach Party_, each spawned a progeny of sequels and remakes: nearly twenty films or series in twenty-odd years.
 
+### Venice West
+
+And in Venice Beach? The Beatniks gathering, smoking tea, dreaming of another way of being: something rawer, more intuitive, more in touch with man's animal side. Something Dionysian. Free love. Intoxication. Some antidote to Puritanism.
+
+[Quotes from Paul Wyld]
+
+As, in Harvard, Timothy Leary was beginning to experiment with psychedelics. All these ways of dreaming alterity. 
+
+And Orientalism again playing a role: Ginsberg's Zen Buddhism, Big Sur's Esalen. 
+
+The post-Beatnik Greenwich folk revival, in its obsession with authenticity and tradition, would seek a similar time-travel, a similar transport from the machine-like qualities of midcentury capital.
+
 ### The Scientist & the Sublime
 
 _Beach Party_: the beginnings of a franchise, unsuspected. [How many films/TV shows inspired?] An anthropologist fresh off Polynesia turns his eyes to L.A. beaches.
@@ -133,6 +143,10 @@ _Beach Party_: the beginnings of a franchise, unsuspected. [How many films/TV sh
 Professor Sutwell is our Doctor Frankenstein, our Margaret Mead, our Joseph Banks—our scientist, studying alterity; our Romantic poet, seeking sublime. What foreign contagion been blown by tradewinds to the American shores? What hath been brought back from the Pacific by the Fathers, and infected a nation's Sons and Daughters? Banks had observed surfers in Tahiti; other European observers had made note of similar practices on the West African coast.
 
 Sutwell describes himself as an explorer, searching for "contact." Like Gidget, he is an infiltrator of the surf subculture, an outsider who must learn a new dialect, a new set of aesthetic and moral principles, and the sport at their center. 
+
+And _Gidget_'s Kahuna? Big Man for the Malibu tribe, a drop-out who chases the sun, and seeks to get away from his memories of "that Korea jazz"? His real-life influence was Terry "Tubesteak" Tracey, who left behind the insurance biz for a palm frond surf shack on the beach. An "anti-authoritarian sage in Wayfarer shades and Madras shorts"^[Elaine Woo, LA Times obit]; a "burly bohemian" holding court when Kathy Kohner walked by on the Malibu sands. Kathy's father would model his novel on his daughter's diary, to be adapted to silver screen. 
+
+(Always holding court, giving nicknames to the regulars. A gravitational center; a Prospero's Island. Tubesteak's most famous antic? Dressing up as Father Junipero Serra, and riding a donkey down the shoreline sands.)
 
 ### Sirens, Sea, & Sex
 
@@ -152,7 +166,7 @@ He watches their luaus, the surfboards stood upright in the sand, in a ring arou
 
 ## The Man, & Dropping Out
 
-Almost Ayn Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy, flexing the philosophy: "The way we see it round here, the Kahuna and me, nobody owes anybody anything. Not if they play it smart, not if they don't let themselves get involved."
+Almost Ayn Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy,^[And this author, living in the shadow of his parents pop culture, would spend childhood hours gazing into the massive aquarium at Moondoggy's Surf Shop, in his downtown California hometown.] flexing the philosophy: "The way we see it round here, the Kahuna and me, nobody owes anybody anything. Not if they play it smart, not if they don't let themselves get involved." Henderson & Foshko: "To join Kahuna's beach is to trade in the pressures of the establishment for an idyllic existence that asks very little of escapee."
 
 Woman as siren, distraction from the hypnagogy of the waves. As involvement, the pairing that leads inexorably to children—to responsibility, duty, all the burdens of the straightworld. 
 
@@ -160,17 +174,13 @@ And yet, as the Hollywood ethics committee repeatedly reminds us, these men are 
 
 ## Mainstreaming & Miki Dora
 
-In the wake of the _Beach Party_ and _Gidget_ films (and their endless sequels and TV spinoffs), Malibu Beach and its "Pit" became the most famous break in the world. And the oldtimers were displaced, moved on. Jamie Brisick on Miki Dora:  
+In the wake of the _Beach Party_ and _Gidget_ films (and their endless sequels and TV spinoffs^[_Gidget Goes Hawaiian_, _Gidget Goes to Rome_; _Muscle Beach Party_, _Bikini Beach_, _Pajama Party_, _Beach Blanket Bingo_, _How to Stuff A Wild Bikini_]), Malibu Beach and its "Pit" became the most famous break in the world. And the oldtimers were displaced, moved on. Jamie Brisick on Miki Dora:  
   
 > If you took James Dean’s cool, Muhammad Ali’s poetics, Harry Houdini’s slipperiness, James Bond’s jet-setting, George Carlin’s irony and Kwai Chang Caine’s Zen, and rolled them into one man with a longboard under his arm, you’d come up with something like Miki Dora, surfing’s mythical antihero, otherwise known as the Black Knight of Malibu...
 
 With surf's popularization, Dora rejected his Malibu haunt, flashing his ass to spectators at the '67 Invitational before setting off on 
 
 > ...what can only be called the greatest surf odyssey of the 20th century. Funded primarily through bogus credit cards, forged checks and the kindness of bewitched, often deep-pocketed friends, Dora gallivanted about the globe riding the best waves... And the longer he stayed away, the more his legend grew. Throughout the ’70s, ’80s and ’90s, Dora sightings flooded back to the States, always shrouded in romance and mystique — Dora the gypsy hopping trains in Budapest, Dora the nomad on the backs of camels in Kenya, Dora the bon vivant skiing in the French Alps, Dora the jewel thief hunting diamonds in Namibia, Dora the bullshit artist at the casino in Monte Carlo, Dora the hustler on the golf course in Biarritz," [all the time his] surfboard... his magic carpet and his wits... his wings.
-
-And _Gidget_'s Kahuna? His real-life influence was Terry "Tubesteak" Tracey, who left behind the insurance biz for a palm frond shack on the beach. An "anti-authoritarian sage in Wayfarer shades and Madras shorts"; a "burly bohemian" holding court when Kathy Kohner walked by on the Malibu sands. Kathy's father would model his novel on his daughter's diary, to be adapted to silver screen. 
-
-(Always holding court, giving nicknames to the regulars. A gravitational center; a Prospero's Island. Tubesteak's most famous antic? Dressing up as Father Junipero Serra, and riding a donkey down the shoreline sands.)
 
 ### Café Frankenstein
 
