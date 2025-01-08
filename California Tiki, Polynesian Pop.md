@@ -57,50 +57,39 @@ Banks had engagement waiting, overseas—whether it had been formally made, or w
 
 1945: MacArthur—Supreme Commander for the Allied Powers—gives his address to the American people. "The skies no longer rain death... I speak for the thousands of silent lips, forever stilled among the jungles and the beaches and the deep waters of the Pacific." But then the Big Chief gave a warning: "Military alliances, balances of power, leagues of nations, all in turn failed, leaving the only path to be by way of the crucible of war. We have had our last chance... Armageddon will be at our door. The problem basically is theological and involves a spiritual recrudescence and improvement of human character..."
 
-The soldiers like the heroes of a romance, or Conrad's _Heart of Darkness_: haunted by their contact with the void, reality/wilderness, the intrinsic conflicts which lie outside and ultimately surround the precarious membrane of extrinsic court politics and social reality
-	- Frontiers, Westerns
-- the American GI in the Pacific, in Vietnam—these go on to be portrayed as romantic figures who leave home and have an experience in the jungle and then they bring it back. It haunts them and it haunts their society when they return; they are vectors for contagion of the Outside. Tiki is a recontextualization of this haunting, a nostalgic fantasy that floats above a heart of darkness
-- from Jason Henderson & Adam Foshko, California Tiki:
-	- many of the servicemen engaged in the fight against Japan had also been stationed in Bora Bora and Hawaii and sampled firsthand the Polynesian lifestyle and culture... the culture became a touchstone for many of them—something that they all shared, something they would want to take with them. They had all been part of a great adventure, an experience that changed them, possibly the greatest of their lives.
-- That Polynesian pop and the early tiki bars like Don The Beachcomber were an antidote for The Man in the Gray Flannel Suit, the WW2 vet Don Draper type who spends his days in offices sipping hard liquor cutting deals with execs.
-	- A pressure valve where they can escape into a nostalgia for the Great Adventure of their youth, a fantasy of their own pasts filled with exotic women and music and the campy monstrosity of tiki
-- And the horrors of war are the horrors of nature.
+Sixteen million American men were enlisted or drafted into the war. Almost four million of them were still engaged in the Pacific at war's end. Nearly a billion square feet of perforated steel Marston Mats had been produced for makeshift airstrips, as part of the island-hopping campaign; they were often covered in crush coral from the Pacific beaches.
 
-## Paganesian Pop
+The veterans like the heroes of a romance, or Conrad's _Heart of Darkness_. Haunted by their contact with the void, with the wilderness that lay outside the polite and mannered garden of civilization. The intrinsic conflicts which lie outside and ultimately surround the precarious membrane of extrinsic court politics and social reality inside the walls. These were the sorts of experiences that Western migrants had undergone on the American frontier, a hundred years prior. Now the West was a limitless ocean, and the Amerindian a Jap.
 
-> My girl is the queen of the savages
-> She don't know the modern world
-> And its ravages
-> Instead of money she's
-> Got yams and cabbages
-> She lives in a dome
-> I don't care if I never get home
-> My girl is the queen of the jungle folk
-> You should see the things
-> We see when we smoke
-> We think all of life is a funny joke
-> She's sharp as a tack
-> I don't care if I never get back
-> My girl is the queen of ten villages
-> We live on the fruits
-> Of her pillages
-> She eats other queens,
-> She's very religious
-> She doesn't use a fork
-> I don't think I'll go back to New York
+How not to bring it back? The eternal question of the Romance. Once you've met the monsters at the edge of the map, how do you keep them from following you home? (Herakles, hallucinating—driven mad by Hera—slays his children, believing them enemies, in a mythic portrayal of post-traumatic stress.)
 
-- At the center of this fantasy, Bali Hai
-	- fantasy, Eden, walled gardens, desert mirages and oases
+A haunting. Or a vector for contagion. The way that Columbus—perhaps; the fact is contested, the topic too politically charged and the record too ambiguous for clarity—brought syphilis to Europe, from his contact in the Carribean. 
+
+And the expectation? To be a man in a gray flannel suit, to join the Midtown morning commute. A tidy, seamless and suburban existence: to care, again, about games of appearances, about hemlines and speech and manners and all these niceties denuded by war. And the horrors of war are the horrors of nature. That which society exorcises, restrains, conceals.
+
+Jason Henderson & Adam Foshko, _California Tiki, Polynesian Pop_:
+> many of the servicemen engaged in the fight against Japan had also been stationed in Bora Bora and Hawaii and sampled firsthand the Polynesian lifestyle and culture... the culture became a touchstone for many of them—something that they all shared, something they would want to take with them. They had all been part of a great adventure, an experience that changed them, possibly the greatest of their lives.
+
+The tiki bar not mere camp, but a romantic reimagining, a nostalgic fantasy that floats above a heart of darkness, a recontextualization of the time spent abroad. For the Man in the Gray Flannel Suit, the Don Draper type who spends his days in offices, sipping hard liquor, cutting deals, writing copy. A pressure valve: exotic women, fantastical music, and the pseudospook of Tiki.
+
+At the center of this fantasy, Bali Hai—a "distant, tranquil place," a utopia "that could be seen on the horizon but never visited." ^[Henderson & Foshko] A turquoise Eden; a desert mirage of a palm-tree oasis.
+
+## Paganesian Pop: Baxter, Denny
+
+
+Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. A style of drink (which in 1996, Beachbum Berry would canonize in his photocopied _Grog Log_). A moment in musical cinema: Elvis in Hawaii; And a musical genre—a subgenre of jazz, arguably—in its own right. 
+
+Henderson & Foshko trace it to literary influences: Thor Heyerdahl's _Kon-Tiki_ [wormhole to _Sun Ra_ discussion], James Michener's _Tales of the South Pacific_. Texts which ignited "the fires of an entire generation." Heyerdahl's journey—a demonstration of the possibility of seaward migration between Polynesia and South America—would end in a Tahiti, much transformed by European contact, from the time of Joseph Banks. Bali Hai was Michener's concept.
+
 - exotica AKA pagan pop
 - ties to foreign-and-familiar, James Horner on [[The Way of Water]] soundtrack
 
 ### Romance
 
-Romance: a genre interested in the edge of the map, in crossing mountain ranges, in desert islands—in wandering and wondering—in nature in all its grand and terrible beauty. Herodotus the first writer of romance.
+Romance: a genre interested in the edge of the map. In crossing mountain ranges. In desert islands. In wandering and wondering. In nature, in all its grand and terrible beauty. Herodotus: the first writer of romance, though the Greeks and Romans had a veritable tradition: [Insert Moore on Romance]
 
 Often takes place on the sea. To the Carribean. The paradises of Tahiti. Or a Northwest Passage. A polar expedition. The ship stuck in ice. The captain's log. Perhaps the rats carry plagues.
 
-### Tahiti
 
 ### The Scientist & the Sublime
 
@@ -172,12 +161,38 @@ The Professor, looking toward Big Daddy, napping in the corner: "What cause? He'
 
 ### SoCal
 
-My understanding is that a lot of this is a distinctly Southern California cultural invention. Slotting in with all the tropical gardens: the bird of paradise flowers, the banana trees, the elephant ears that lined LA suburban front yards
+Tiki was a distinctly Southern California cultural invention, nestling in with year-round sunshine and the tropical gardens: the bird of paradise flowers, the banana trees, the elephant ears that lined LA suburban front yards. (Hawaiian leis a Pan-Pacific echo of the [[(Insert) Pasadena, Garden City|Pasadena]] Rose Parade.) And coinciding with the 60s/70s rise of SoCal amusements parks—Western themed parks like Knotts Berry Farms, or the eclectic (Space Age + Frontierland + fairy tale) Disneyland, or Santa Monica's Pacific Ocean Park (with an auditorium that hosted the Beach Boys, an enchanted forest, a mirror maze, a flight to Mars, a safari, a House of Tomorrow featuring Elektro—star of the [[1939 World's Fair]], the centrifugal Whirl Pool, a model of the USS Nautilus submarine's atomic reactor, and the Mystery Island Banana Train, modeled after tropical banana plantations.
 
-It coincides with the 60s/70s rise of SoCal theme parks—Western themed parks like Knotts Berry Farms, or the eclectic (Space Age + Frontierland + fairy tale) Disneyland
+(Fast food, too, nurtured by SoCal car culture—Otto von Stroheim, in "Discovering California: the Cradle of Polynesian Pop," describes a "nascent fast food scene" including TAco Bell, A&W, Fosters Freeze, and the Golden Arches of McDonalds—and the Googie diners shaped like sattelites and space ships.)
+
+Tiki bars born in Hollywood: Don the Beachcomber, Trader Vic's, the Kon Tiki Ports. A Hollywood in the middle of a Western boom, shot in the Simi Valley and San Fernando hills. Then spread to San Francisco, the primary port for cruise lines operating in the South Pacific, 
+
 
 With all the SoCal Space Age diners shaped like satellites and UFOS
 
 That there is this surprising combination of Polynesian exoticism/orientalism with Wild West history (all the Westerns being churned out of Hollywood) and the Space Age, and it's all swirling around
 
 SoCal fantasyland, a completel cultural escape, the Kitsch Valley
+
+
+
+> My girl is the queen of the savages
+> She don't know the modern world
+> And its ravages
+> Instead of money she's
+> Got yams and cabbages
+> She lives in a dome
+> I don't care if I never get home
+> My girl is the queen of the jungle folk
+> You should see the things
+> We see when we smoke
+> We think all of life is a funny joke
+> She's sharp as a tack
+> I don't care if I never get back
+> My girl is the queen of ten villages
+> We live on the fruits
+> Of her pillages
+> She eats other queens,
+> She's very religious
+> She doesn't use a fork
+> I don't think I'll go back to New York
