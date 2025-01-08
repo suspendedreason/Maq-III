@@ -67,43 +67,62 @@ A haunting. Or a vector for contagion. The way that Columbus—perhaps; the fact
 
 And the expectation? To be a man in a gray flannel suit, to join the Midtown morning commute. A tidy, seamless and suburban existence: to care, again, about games of appearances, about hemlines and speech and manners and all these niceties denuded by war. And the horrors of war are the horrors of nature. That which society exorcises, restrains, conceals.
 
-Jason Henderson & Adam Foshko, _California Tiki, Polynesian Pop_:
-> many of the servicemen engaged in the fight against Japan had also been stationed in Bora Bora and Hawaii and sampled firsthand the Polynesian lifestyle and culture... the culture became a touchstone for many of them—something that they all shared, something they would want to take with them. They had all been part of a great adventure, an experience that changed them, possibly the greatest of their lives.
-
 The tiki bar not mere camp, but a romantic reimagining, a nostalgic fantasy that floats above a heart of darkness, a recontextualization of the time spent abroad. For the Man in the Gray Flannel Suit, the Don Draper type who spends his days in offices, sipping hard liquor, cutting deals, writing copy. A pressure valve: exotic women, fantastical music, and the pseudospook of Tiki.
 
 At the center of this fantasy, Bali Hai—a "distant, tranquil place," a utopia "that could be seen on the horizon but never visited." ^[Henderson & Foshko] A turquoise Eden; a desert mirage of a palm-tree oasis.
 
+Jason Henderson & Adam Foshko, _California Tiki, Polynesian Pop_:
+> many of the servicemen engaged in the fight against Japan had also been stationed in Bora Bora and Hawaii and sampled firsthand the Polynesian lifestyle and culture... the culture became a touchstone for many of them—something that they all shared, something they would want to take with them. They had all been part of a great adventure, an experience that changed them, possibly the greatest of their lives.
+
+The simplicity of "primitive" or premodern life among the palm fronds no doubt particularly appealing when you are a cog in a massive million-person metal convoy under bombardment. But a common experience, one that is brought back, one that changes the Westerner. Kenneth Liberman, ethnomethodologist and student of Harold Garfinkel, recounts:
+
+> [I] went off as a 19 year old to teach high school in the Phillipines... I noticed in this very poor village, I was teaching English, that people seemed happier than the people in Beverly Hills, and it blew me away. And I came back home... and as I walked around town, around the West Side of Los Angeles, all these people had this nervous tic, always looking for what more they could get... Like a nervous disease they had, and they weren't happy.^[2013 interview for AIEMCA]
+
+And the native girls? In Hollywood trope, the "confessor confidant" for an American protagonist, the "Wahini in Waiting" through which island life "literally had legs." Fertile symbol for a possible hybridity. "She was the antidote to Puritanism—the embodiment of freedom but still somehow innocent and unspoiled."^[Henderson & Foshko]
+
+The fictional Private Witt, in _Thin Red Line_^[wormhole to Malick], would go AWOL among the Melanesians—gone native, as they say, and playing out a common pattern in American history: the Western, leaving the West behind, defecting to indigenous tribes, hoping to live in the nobility of the savage. Like Ballard's Kerans: stepping backwards in time, a "second Adam searching for the forgotten paradises of the reborn sun." And what—or who—was Tiki anyway? A Māori concept, part of the cosmology: Tiki the name of the first man—a Polynesian Adam. Carved in wood and stone, or worn in pendant round the neck: a symbol of the ancestors, now used in America as aquarium decor in dentist's offices.
+
 ## Paganesian Pop: Baxter, Denny
 
-
-Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. A style of drink (which in 1996, Beachbum Berry would canonize in his photocopied _Grog Log_). A moment in musical cinema: Elvis in Hawaii; And a musical genre—a subgenre of jazz, arguably—in its own right. 
+Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. A style of drink—themes and variations on the original "rum rhapsodies" of Don the Beachcomber's, which in 1996, Beachbum Berry would canonize in _The Grog Log_ and _Sippin' Safari_.^[Rum not even Polynesian but Carribean: "Paganesian" perhaps a preferable term to Polynesian; the fantasy more a matter of "not this" than any specific "that."] A moment in musical cinema: Elvis in Hawaii; And a musical genre—a subgenre of jazz, arguably—in its own right. 
 
 Henderson & Foshko trace it to literary influences: Thor Heyerdahl's _Kon-Tiki_ [wormhole to _Sun Ra_ discussion], James Michener's _Tales of the South Pacific_. Texts which ignited "the fires of an entire generation." Heyerdahl's journey—a demonstration of the possibility of seaward migration between Polynesia and South America—would end in a Tahiti, much transformed by European contact, from the time of Joseph Banks. Bali Hai was Michener's concept.
 
-- exotica AKA pagan pop
+- exotica AKA pagan pop: Baxter, Denny
+	- Jame Michener wrote liner notes for Denny's _Hypnotique_
 - ties to foreign-and-familiar, James Horner on [[The Way of Water]] soundtrack
 
 ### Romance
 
-Romance: a genre interested in the edge of the map. In crossing mountain ranges. In desert islands. In wandering and wondering. In nature, in all its grand and terrible beauty. Herodotus: the first writer of romance, though the Greeks and Romans had a veritable tradition: [Insert Moore on Romance]
+Romance: a genre interested in the edge of the map. In crossing mountain ranges. In the Seven Seas and their desert islands. In the tropics of Tahiti. In the Northwest passage. A Polar expedition. A ship stuck in ice.
 
-Often takes place on the sea. To the Carribean. The paradises of Tahiti. Or a Northwest Passage. A polar expedition. The ship stuck in ice. The captain's log. Perhaps the rats carry plagues.
+In wandering and wondering. In the captain's log. In the rats onboard, carrying plague (contagion and contact). In science and the sublime: in the carnivorous plant: in nature, in all its grand and terrible beauty. Herodotus: the first writer of romance, though the Greeks and Romans had a veritable tradition: [Insert Moore on Romance]
 
+### SoCal
+
+Tiki was a distinctly Southern California cultural invention, nestling in with year-round sunshine and the tropical gardens: the bird of paradise flowers, the banana trees, the elephant ears that lined LA suburban yards, in garden beds that housed tiki torches for backyard luaus. (Hawaiian leis a Pan-Pacific echo of the [[(Insert) Pasadena, Garden City|Pasadena]] Rose Parade.) And coinciding with the 60s/70s rise of SoCal amusements parks—Western themed parks like Knotts Berry Farms, or the eclectic (Space Age + Frontierland + fairy tale) Disneyland, or Santa Monica's Pacific Ocean Park (or "pee-oh-pee," with an auditorium that hosted the Beach Boys, an enchanted forest, a mirror maze, a flight to Mars, a safari, a House of Tomorrow featuring Elektro—star of the [[1939 World's Fair]]—plus the centrifugal Whirl Pool^[wormhole to [[Cycling in a Tiered World]]], a model of the USS Nautilus submarine's atomic reactor, and the Mystery Island Banana Train, modeled after tropical banana plantations^[Wormhole to [[Book of Bananas & Glass]]].
+
+(Fast food, too, nurtured by SoCal car culture—Otto von Stroheim, in "Discovering California: the Cradle of Polynesian Pop," describes a "nascent fast food scene" including TAco Bell, A&W, Fosters Freeze, and the Golden Arches of McDonalds—and the Googie diners shaped like sattelites and space ships and UFOs.)
+
+Tiki bars were born in Hollywood: Don the Beachcomber, the Kon Tiki Ports, Trader Vic's with its Filipino barstaff and Mai Tai innovations. A Hollywood in the middle of a Western boom, shot in the Simi Valley and San Fernando hills. Then spread to San Francisco, the primary port for cruise lines operating in the South Pacific, and from which Pan American Airways had started running a Hawaii clipper in 1936.
+
+The Space Age, the Western, the South Pacific: somehow all of these were interchangeable, blended in with each other. Fantasies of not-this, romances of the other. SoCal a fantasyland, a total escape, the Valley of Camp. Lalaland: The city which produced and exported these fantasies for a nation.
+
+Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. And the most powerful exporter was Hollywood. Surf culture, too, was begining to crest, and SoCal was the wave's tidal epicenter. 1959's _Gidget_, and 1963's _Beach Party_, each spawned a progeny of sequels and remakes: nearly twenty films or series in twenty-odd years.
 
 ### The Scientist & the Sublime
 
 _Beach Party_: the beginnings of a franchise, unsuspected. [How many films/TV shows inspired?] An anthropologist fresh off Polynesia turns his eyes to L.A. beaches.
 
-Professor Sutwell is our Doctor Frankenstein, our scientist, our Romantic poet seeking the sublime. He describes himself as an explorer, searching for "contact." Like Gidget, he is an infiltrator of the surf subculture, an outsider who must learn a new dialect, a new set of aesthetic and moral principles, and the sport at their center.
+Professor Sutwell is our Doctor Frankenstein, our Margaret Mead, our Joseph Banks—our scientist, studying alterity; our Romantic poet, seeking sublime. What foreign contagion has infiltrated American shores? What hath been brought back from the Pacific by the Fathers, and infected a nation's Sons and Daughters? Banks had observed surfers in Tahiti; other European observers had made note of similar practices on the West African coast.
 
-### The Sea
+Sutwell describes himself as an explorer, searching for "contact." Like Gidget, he is an infiltrator of the surf subculture, an outsider who must learn a new dialect, a new set of aesthetic and moral principles, and the sport at their center. 
+
+### Sirens, Sea, & Sex
 
 And the sea, the sea—in these films, in _Gidget_ and _Beach Party_—an embodiment of nature's rhythms: the tidal in and out, the formation and crashing of waves: procreative rhythms, killing rhythms. That which is beyond and greater than and engulfs the social; the wilderness outside the garden.^[Not so far from Melville's sea: that which cannot be tamed or domesticated, because unlike land, it "admits no marks"—cannot be inscribed, cannot be etched or carved into, built upon, assembled into structure. And if land may be written on, and the water may not, the shoreline sand—made of stone, yes, but ridged like seawaves—is something in between: a mark may stay, yes, but only hours or days, before the currents and gases, the liquid tides, wash it away again.] And its symbol is the conch shell: put it to your ear, and hear the waves as they break. Whispering, hypnotic; mysterious alluring. The powerful force which draws the surfpoets to the shore, instills in them a Romantic, almost religious devotion. (To which sex, like Circe or sirens, stands as mere distraction.)
 
 An almost sexual rhythm, in and out, waves cresting and crashing. The wet of the water and the salt of the sweat. Sex both suicide and death, the end of innocence, of individuality—independence obliterated, by coupledom, children—the end of that unattached and floating state of surf which is half libertarian and half zen.
-
-### The Sirens & Sex
 
 And the sirens on the shoreline, playing the game "Come closer, but not too close." Luring the men in, then dancing away—safeguarding their purity. Rhonda's bend'n'snap routine, in *Beach Party*—drawing eyes off the waves, causing wipeouts and collisons. Postures to accentuate curves, performances of nonperformance, a feigned indifference. "Oh, this old thing?"
 
@@ -122,7 +141,6 @@ Almost Ayn Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy, flexing the
 Woman as siren, distraction from the hypnagogy of the waves. As involvement, the pairing that leads inexorably to children—to responsibility, duty, all the burdens of the straightworld. 
 
 And yet, as the Hollywood ethics committee repeatedly reminds us, these men are unmoored. Ungrounded, just following the sun. Floating like a jellyfish, the ocean's embodiment of the _Tao Te Ching_. "A man needs goals," Gidget tells us—and the surfbums—on repeat, throughout the film—and she, as a vortex of sexual power, is the force which brings these men back to the straightworld, gets Moondoggy back in school and the Kahuna back in the work force. 
-
 
 ## Mainstreaming & Miki Dora
 
@@ -156,23 +174,6 @@ The Professor, looking toward Big Daddy, napping in the corner: "What cause? He'
 
 
 
-
-
-
-### SoCal
-
-Tiki was a distinctly Southern California cultural invention, nestling in with year-round sunshine and the tropical gardens: the bird of paradise flowers, the banana trees, the elephant ears that lined LA suburban front yards. (Hawaiian leis a Pan-Pacific echo of the [[(Insert) Pasadena, Garden City|Pasadena]] Rose Parade.) And coinciding with the 60s/70s rise of SoCal amusements parks—Western themed parks like Knotts Berry Farms, or the eclectic (Space Age + Frontierland + fairy tale) Disneyland, or Santa Monica's Pacific Ocean Park (with an auditorium that hosted the Beach Boys, an enchanted forest, a mirror maze, a flight to Mars, a safari, a House of Tomorrow featuring Elektro—star of the [[1939 World's Fair]], the centrifugal Whirl Pool, a model of the USS Nautilus submarine's atomic reactor, and the Mystery Island Banana Train, modeled after tropical banana plantations.
-
-(Fast food, too, nurtured by SoCal car culture—Otto von Stroheim, in "Discovering California: the Cradle of Polynesian Pop," describes a "nascent fast food scene" including TAco Bell, A&W, Fosters Freeze, and the Golden Arches of McDonalds—and the Googie diners shaped like sattelites and space ships.)
-
-Tiki bars born in Hollywood: Don the Beachcomber, Trader Vic's, the Kon Tiki Ports. A Hollywood in the middle of a Western boom, shot in the Simi Valley and San Fernando hills. Then spread to San Francisco, the primary port for cruise lines operating in the South Pacific, 
-
-
-With all the SoCal Space Age diners shaped like satellites and UFOS
-
-That there is this surprising combination of Polynesian exoticism/orientalism with Wild West history (all the Westerns being churned out of Hollywood) and the Space Age, and it's all swirling around
-
-SoCal fantasyland, a completel cultural escape, the Kitsch Valley
 
 
 
