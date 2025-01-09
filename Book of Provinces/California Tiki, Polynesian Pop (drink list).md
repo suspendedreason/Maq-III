@@ -1,3 +1,7 @@
+---
+Related entries: "[[California Tiki, Polynesian Pop]]"
+---
+
 ### Trader Vic Bergeron's 1944 Mai Tai
 
 - 2oz 17-year J. Wray & Nephew Rum
@@ -7,6 +11,17 @@
 - 0.5oz French Garnier Orgeat Syrup
 
 ...poured over shaved ice, shaken, and garnished with mint spring plus spent lime shell.
+
+### Trader Vic. Bergeron's 1947 Fog Cutter
+
+- 2 oz light rum
+- 1 oz brandy
+- 0.5 oz gin
+- 0.5 oz orgeat
+- 1.5 oz fresh squeezed lemon juice
+- 1.5 oz orange juice
+
+Shake ingredients with 12oz crushed ice and several ice cubes. Pour into mug, float 0.5 oz dry sherry, and garnish with mint sprig.
 
 ### Don the Beachcomber's 1937 Zombie
 
