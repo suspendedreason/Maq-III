@@ -12,7 +12,7 @@ The conversion experience when teenage Banks decided to became a botanist: "Afte
 
 The night before he left he went to the opera. He was betrothed, either formally or by unspoken understanding, to a young woman named Harriet Blosset. 
 
-"If he survives, with what delight we shall peruse his Journals, his Fauna, his Flora!" (naturalist Gilbert White). Souvenirs brought back; a 'Captain's Log' for the 'armchair traveler.'^[The poet William Cowper found his imagination "so captivated upon these occasions" of armchair traveling, while reading Cook's account of his second Pacific expedition, "that I seem to partake with the navigators... I lose my anchor; my main-sail is rent into shreds; I kill a shark, and by signs converse with a Patagonian, and all this without moving from my fireside."]
+"If he survives, with what delight we shall peruse his Journals, his Fauna, his Flora!" (naturalist Gilbert White). Souvenirs brought back; a 'Captain's Log' for the 'armchair traveler.'^[The poet William Cowper found his imagination "so captivated upon these occasions" of armchair traveling, while reading Cook's account of his second Pacific expedition, "that I seem to partake with the navigators... I lose my anchor; my main-sail is rent into shreds; I kill a shark, and by signs converse with a Patagonian, and all this without moving from my fireside." Later Cowper would dedicate a poem to Cook and Banks, describing Banks thus: "He travels and expatiates, as the bee / From flower to flower, so he lands from land to land; / The manners, customs, policy of all / Pay contribution to the store he gleans; / He sucks intelligence in every clime, / And spreads the honey of his deep research / At his return, a rich repast for me. / He travels and I too. I tread his deck, / Ascend his topmast, through his peering eyes..."]
 
 ## Voyage
 
@@ -157,13 +157,27 @@ He also noted how happy the Tahitians were despite their material poverty:
 
 > Far enough removd from the anxieties attending upon riches, or even the possession of what we Europeans call common necessaries: anxieties intended maybe by Providence to counterbalance the pleasure arising from the Possession of wishd for attainments, consequently increasing with increasing wealth, and in some measure keeping up the balance of happiness between the rich and the poor.
 
-
-### Reception in London
+## Influence of Tahiti in Europe
 
 Parkinson's posthumous Tahitian journal recounted how the Tahitians climbed coconut trees with a rope tied tween their ankles, how they kindled fires, how they wove baskets, how they dyed clothes, their noseflutes and how the girls wore gardenias behind their ears. (Parkinson himself had proudly had his arms tattooed with a blue-purple design.)
 
+He writes a few small things on Tahiti, based on his journals, but never gets around to publishing the journals in their totality, the way he always hoped to. But what is published—by Banks, or from the posthumous journals of his botanical illustrator Sydney Parkinson, or by others on the expedition and on other e.g. French expeditions to Tahiti—changes European culture forever.  
+  
+Many of Rousseau's ideas about primitive society surge in popularity and support. It is a bit like the effect of Margaret Mead's _Coming of Age in Samoa_ on 1920s America. Diderot's _Supplement to the Voyage of Bougainville_ (1777) offers Tahiti as a model for reforming European sexual relations, incl relaxing marriage, free love among the young, and physical pleasure during sex.  
 
-### Banks is grounded
+In retrospect, his _Endeavour_ voyage launched the Age of Wonder, Holmes writes. 
+
+Cook is killed by natives, on his third Pacific expedition, in Hawaii's Kealakekua Bay. His body is dismembered and distributed piece by piece among the local chieftains.
+
+## Omai
+
+Cook's second Pacific expedition brings back a Tahitian man named Omai in 1774, who Banks become close friends with, taking him to dine with the Royal Society and Society of Philosophers, eventually being presented to King George III. He learned to ride and shoot and court and play chess, and laughed at the Duchess of Devonshire's hairstyle. Cook brought him back to Tahiti in 1777, and though only three years had passed he "never fully reintegrated into Tahitian society," instead "doing Banks's job in reverse, explaining European culture to the sceptical Tahitians," selling cooking pots and pistols. A man of both worlds and thus a man of none. A bridge, an in-between, tainted by contact.
+
+> When a hugely expensive pantomime entitled _Omai, or a Trip Round the World_ was successfully staged at Drury Lane in 1785, the island had started its long decline into a source of popular entertainment. The extravagant sets and titillating costumes, all designed by Loutherbourg, foreshadowed a world of grass-skirt cliché that would eventually lead to Hollywood. Shrewdly capitalising on this new-found fashion, Madame Charlotte Hayes staged in London a notorious nude "Tahitian Review," in which "a dozen beautiful Nymphs... performed the celebrated rites of Venus, as practised at Tahiti." It was said that wealthy clients could then "anthropologically" sample the native girls (who were all of course London cockneys).
+
+And Tahiti? A Paradise Lost, destroyed by disease, alcohol, Christian missionaries. Darwin visited in 1835 after the Galapagos and wrote "Otaheite, that fallen Paradise!"
+
+## Banks is grounded
 
 Cook was commissioned by the Admiralty for a second Pacific expedition, and Banks planned a sixteen-man team to accompany him, but at the last minute the Admiralty changed its mind and withdrew Banks's authorisation to join the expedition:
 
@@ -171,4 +185,14 @@ Cook was commissioned by the Admiralty for a second Pacific expedition, and Bank
 
 Banks sets about curating a museum of his South Pacific discoveries, with three themed rooms: an Armoury, dedicated to the human male, with weapons and sailing equipment. A room that was female-themed, with domestic collections of clothes and cloth, ornaments and jewellery, plus 1300 new species of plant. And a third room with animals, insects, fish, reptiles, birs, preserved in spirits and also drawn in illustrations by Parkinson. "A glimpse into an entirely new and wonderful world" (Holmes). 
 
+"The daring young botanist and explorer was slowly turning into a landlocked collector and administrator." Society, and the women in his life, conspire to civilize and settle him. (Man as nomad; woman as society.) He ends things with Sarah Wells (on "good terms," Solander reported) and marries a wealthy society heiress and talented hostess Dorothea Hugessen. "Together the two women [sister Sophia and wife Dorothea] succeeded in managing the more chaotic side of Banks's social life with great success."
 
+He becomes an honored member of the Royal Society, the Society of Antiquaries, the Society of Dilettanti, and advises King George at Kew Gardens. Soon he is appointed to positions of power within these organizations. But all this becomes burdensome and locks him in when really he wishes to travel, writing (even as President of the Royal Society, at the young age of 35) to a young man traveling to Naples that "I envy your situation within two miles of an erupting Volcano... I read your Letters with that kind of Fidgetty Anxiety which continuously upbraids for not being in a similar situation. I envy you, I pity myself, I blame myself & then begin to tumble over my Dried Plants in hopes to put such wishes out of my head. Which now I am tied by the leg to an Arm Chair, I must with diligence suppress." He becomes precisely the armchair traveler which he had supplied with stories in his youth. 
+
+The Society moves to a "commanding position overlooking the Thames"—the old river on which he'd had his first conversion, two decades prior. It was "a palace of science, to and from which travellers would come and go to the ends of the earth," but Banks was never with them. Knighted instead, for his work at the royal gardens. 50,000 trees and shrubs he established at Kew, introducing magnolias and monkey-puzzle trees and sequoias, as well as the Venus fly trap. ^[Sam Coleridge—the great Romantic poet—solicited bhang (hashish) from Joseph Banks—famed botanist for Cook’s Endeavour expedition to Tahiti & later president of the Royal Society—as a treatment for his friend Tom’s intestinal maladies—Tom as in Tom Wedgwood, son of Josiah Wedgwood—as in the iconic Wedgwood pottery—and brother of Emma (nee Wedgwood) Darwin—mother of Charles, who would visit Tahiti on his way back from the Galapagos. The ‘18th century’ is tiny. How many family-social networks are that dense today? Or are we just out on the periphery, clueless to the action? _> “I write now to ask a little favor of you. There is a preparation of the Indian Hemp, called Bhang, or àang, or Banghee — the same Drug, which the Malays take, & under it’s influence become most pot-valiant Drawcansirs, run a muck, &c. My friend, T. Wedgewood, is exceedingly desirous to obtain a small specimen of it: from what he has heard of it, he conceives it possible that it may afford some alleviation to his most hopeless malady — which is a dreadful inirritability of the intestinal Canal. Now I know that Sir Joseph Banks has a quantity of it — and if you should see him sḥortly, & could procure a small quantity of it — (you may mention, if you choose, for whom you want it — & Sir Joseph was an intimate”_]
+
+In his middle and  old age he becomes very respectable if chair-ridden. His body may have been chairbound, but his spirit was increasingly airborne." He presides over a massive network of scientists, writing letters and becoming a talent-spotter, a kind of rhizome hero shaping and directing Romantic science "which now flowered and flourished like one of his most exotic specimens." 
+
+> His library and herbarium were open to all; his daily ten o'clock planning breakfasts at Soho Square were famous; his house parties at his new country estate at Spring Grove in Surrey, purchased especially for the purpose, were often like international conferences.
+
+Holmes called his _Endeavour Voyage_ journal as "one of the great unfinished masterpieces of Romanticism, as mysterious in its own way as Coleridge's "Kubla Khan," with which it bears some curious similarities, as an account of a sacred place which has been partly lost, and to which there is no return.
