@@ -60,3 +60,5 @@ And in another interview:
 
 
 *
+
+- I was 19 when I first heard Curt Oren say, "The world is squishier than it seems." [Curt's New Hat]
