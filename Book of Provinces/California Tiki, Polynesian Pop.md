@@ -43,9 +43,9 @@ Notes: See also The Sublime, Herakles slays his children, Joseph Banks in Tahiti
   
 The psychonaut John C. Lilly was studying dolphins in the Virgin Islands—attempting human-animal communication; giving them LSD, giving himself LSD, spending time in isolation tanks. Imagine him in an old, faded photograph, white-bearded, with a salt'n'pepper Ginsberg and a balding Tim Leary. They are happy. They are awake. Lilly's work became the basis of _Altered States_, whose Columbia professor protagonist experiments with altered consciousness, undergoes Amanita muscaria ceremonies, sees an Ozymandian vision of himself petrified and eroded by blown sand.^[Including experiments with sensory deprivation tanks, themselves preceded in 1799 by the experiments of chemist Humphry Davy, age 20, who stepped into a glass box filled with nitrous oxide, and felt its sweet taste on his tongue, as his hearing sharpened, and he seemed to detect a "vast and distant hum, perhaps the vibration of the universe itself"—before he lost connection with the external world, and "entered a self-enveloping realm of the senses" [Mike Jay, Public Domain Review]. Samuel Taylor Coleridge would soon join him, sipping from oiled green silk bags; he would describe the sensation as like "returning from the snow into a warm room."] He begins regressing into some primordial state, not just his ego but his body dissolving, becoming a kind of energy vortex. These regressions to a primordial form themselves echoed J.G. Ballard's _Drowned World_, in which rising temperatures, ocean levels, and solar radiation cause the scientist Kerans to devolve into some earlier, 'Jurassic', reptilian brain, heading south, south, south, a "second Adam searching for the forgotten paradises of the reborn sun."  
   
-Iam sitting with Ian "Mvuent" Aloysius, last of the music bloggers, last of the jungle musicians, in a Chicago Tiki Bar named Three Dots and a Dash (... -, Morse Code for "V," and "V" for Victory). It's all very Pacific Islands themed, the bar started by a World War 2 vet who served on the Pacific front. Mvuent's sipping a Concrete Bleach, a flaming pineapple drink with a name straight out of Ballard. What do we make, I ask him, of these pastoral originalisms? These notions of Falls from a primordial unconscious? Our projection of peace—mental peace, literal peace—onto dolphins, onto Eden, onto these prior and primitive forms of life?  
+Iam sitting with Ian "Mvuent" Aloysius, last of the music bloggers, last of the jungle musicians, in a Chicago Tiki Bar named Three Dots and a Dash (... -, Morse Code for "V," and "V" for Victory). It's all very Pacific Islands themed, serving drinks begun by a World War vet from the Pacific front. Mvuent's sipping a Concrete Bleach, a flaming pineapple drink with a name straight out of Ballard. What do we make, I ask him, of these pastoral originalisms? These notions of Falls from a primordial unconscious? Our projection of peace—mental peace, literal peace—onto dolphins, onto Eden, onto these prior and primitive forms of life?  
   
-And Neil? Would abandon human audience, take his six-string out to Florida lagoons, and just play to the dolphins directly.
+And Neil? Would abandon human audience, take his six-string out to Florida lagoons, and just play to the dolphins directly. Solitude and separation—an exit from society—a Robinsonade.
 
 ## Tahiti
 
@@ -53,7 +53,13 @@ And Neil? Would abandon human audience, take his six-string out to Florida lagoo
 
 Banks had engagement waiting, overseas—whether it had been formally made, or was strongly implied, a woman waited. For now, Banks figured, he would get it "out of his system." (A phrase not yet in circulation—although the notion of an animal or plant being a organized system had been established for a century, and medical treatments of purgatives and emetics were similarly common; Lewis & Clark would take 600 of "Rush's Thunderbolts"—pills of mercurous chloride and jalap—on their journey as a cure-all—taken so often, in fact, that we can still determine the location of their campsites from the soils' elevated mercury levels)
 
-[Finish up re Banks in Tahiti, from _Age of Wonder_]
+[Finish up re Banks in Tahiti, from _Age of Wonder_] : [[Holmes - Age of Wonder]]
+
+[Rousseau]
+
+### Reptilian brain 
+
+Banks/Coleridge/Wedgwood/Darwin connection... Darwin in the Galapagos... Master & Commander... Iguanas, like dinosaurs... Triune brain hypothesis
 
 ### WW2
 
@@ -70,6 +76,10 @@ How not to bring it back? The eternal question of the Romance. Once you've met t
 A haunting. Or a vector for contagion. The way that Columbus—perhaps; the fact is contested, the topic too politically charged and the record too ambiguous for clarity—brought syphilis to Europe, from his contact in the Carribean. 
 
 And the expectation? To be a man in a gray flannel suit, to join the Midtown morning commute, member of the Greatest Generation. A tidy, seamless and suburban existence: to care, again, about games of appearances, about hemlines and speech and manners and all these niceties denuded by war. And the horrors of war are the horrors of nature. That which society exorcises, restrains, conceals.
+
+### Mead in Samoa
+
+1928: [Fresh off a World War, Margaret Mead had brought back from Samoa a story like Banks's, that had the same effect it had in the 20s of 'confirming' Rousseau's vision of the noble savage]
 
 ### Bali Hai
 
@@ -124,7 +134,9 @@ Tiki was a distinctly Southern California cultural invention, nestling in with y
 
 (Fast food, too, nurtured by SoCal car culture—Otto von Stroheim, in "Discovering California: the Cradle of Polynesian Pop," describes a "nascent fast food scene" including TAco Bell, A&W, Fosters Freeze, and the Golden Arches of McDonalds—and the Googie diners shaped like sattelites and space ships and UFOs.)
 
-Tiki bars were born in Hollywood: Don the Beachcomber, the Kon Tiki Ports, Trader Vic's^[Nominal inspiration for Trader Joe's grocery chain] with its Filipino barstaff and Mai Tai innovations.^[The classic bar design: an A-frame construction, exotic woods, bamboo, jungle foliage, rattan, masks and weapons on the walls, dioramas, pufferfish lamps, and an artificial river—a threshold which customers cross over by way of bridge to enter the establishment. ] A Hollywood in the middle of a Western boom, shot in the Simi Valley and San Fernando hills. Then spread to San Francisco, the primary port for cruise lines operating in the South Pacific, and from which Pan American Airways had started running a Hawaii clipper in 1936.
+Tiki bars were born in Hollywood: Don's Beachcomber, the Kon Tiki Ports, Trader Vic's^[Nominal inspiration for Trader Joe's grocery chain] with its Filipino barstaff and Mai Tai innovations.^[The classic bar design: an A-frame construction, exotic woods, bamboo, jungle foliage, rattan, masks and weapons on the walls, dioramas, pufferfish lamps, and an artificial river—a threshold which customers cross over by way of bridge to enter the establishment. ] A Hollywood in the middle of a Western boom, shot in the Simi Valley and San Fernando hills. Then spread to San Francisco, the primary port for cruise lines operating in the South Pacific, and from which Pan American Airways had started running a Hawaii clipper in 1936.
+
+The drink with Mvuent Aloysius? Three Dots and a Dash: a lost recipe from Donn the Beachcomber, rediscovered in an old bartender's notebook (not far from a captain's log...) by Beachbum Berry, preeminent historian of Tiki mixology. And Donn the Beachcomber was not Donn but Ernie Gantt, fantastically rechristened, with as much Hollywood fable to him as historical fact. He had served in the Air Force, true, but in Europe—not the Pacific—and a decade after opening his bar. He claimed to have island-hopped his way across the South Pacific, in his youth, but the stories are contested.
 
 The Space Age, the _Flintstones_, the Western, the South Pacific—even Christmas: somehow all of these were interchangeable, blended in with each other, so that the Robinsonade _Gilligan's Island_ could be canceled to make room for _Gunsmoke_. Arthur Lyman recorded a Christmas record, _Mele Kalikimaka_, and Les Baxter the astro-lounge _Space Escapade_. Fantasies of not-this; romances of the other. SoCal a fantasyland, a total escape, the Valley of Camp. Lalaland: The city which produced and exported these fantasies for a nation.
 
@@ -136,17 +148,30 @@ And in Venice Beach? The Beatniks gathering, smoking tea, dreaming of another wa
 
 [Quotes from Paul Wyld]
 
+Bliss it was in that dawn, primitives of a future and unknown age. 
+
+[Ford on Beats]
+
+[The modern & the primitive often went together, the past being a source of alterity for dialectically advancing the present: Modernism & Primativism]
+
 As, in Harvard, Timothy Leary was beginning to experiment with psychedelics. All these ways of dreaming alterity. 
 
 And Orientalism again playing a role: Ginsberg's Zen Buddhism, Big Sur's Esalen. 
 
 The post-Beatnik Greenwich folk revival, in its obsession with authenticity and tradition, would seek a similar time-travel, a similar transport from the machine-like qualities of midcentury capital.
 
+[Jim Morrison]
+
+### Romantic anthropology,  shamanism, psychedelia
+
+- connection with the garden to wilderness arc
+- connection to Beats, source of alterity to bring back, souvenirs of breaking through to the otherside
+
 ### The Scientist & the Sublime
 
 _Beach Party_: the beginnings of a franchise, unsuspected. [How many films/TV shows inspired?] An anthropologist fresh off Polynesia turns his eyes to L.A. beaches.
 
-Professor Sutwell is our Doctor Frankenstein, our Margaret Mead, our Joseph Banks—our scientist, studying alterity; our Romantic poet, seeking sublime. What foreign contagion been blown by tradewinds to the American shores? What hath been brought back from the Pacific by the Fathers, and infected a nation's Sons and Daughters? Banks had observed surfers in Tahiti; other European observers had made note of similar practices on the West African coast.
+Professor Sutwell is our Doctor Frankenstein, our Margaret Mead, our Joseph Banks—our scientist, studying alterity; our Romantic poet, seeking sublime. What foreign contagion been blown by tradewinds to the American shores? What hath been brought back from the Pacific by the Fathers, and infected a nation's Sons and Daughters? Banks had observed surfers in Tahiti; other European observers had made note of similar practices on the West African coast. [Transit of Venus]
 
 Sutwell describes himself as an explorer, searching for "contact." Like Gidget, he is an infiltrator of the surf subculture, an outsider who must learn a new dialect, a new set of aesthetic and moral principles, and the sport at their center. 
 
@@ -178,6 +203,8 @@ Almost Ayn Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy,^[And this a
 
 A constant refrain, this—the American man gone native in Polynesia, or dropping out of the gray flannel life for Pacific paradise. 1958's _Enchanted Island_, a Technicolor adaptation of Melville's _Typee_, in which American sailors literally jump ship (floating civilization) to live among cannibals. 1957's _Captain David Grief_, 1959's _Adventures in Paradise_, and 1962's _The Beachcomber_. The 1953 United Artists drama _Return to Paradise_ (also a Michener adaptation) in which Gary Cooper plays an American beachcomber who stays too long in on the shores of Samoa. (Beachcomber: One who wanders the coastline, waiting almost passively for debris which washes up on the beach.) Or Sometimes, "staying too long" means going native; sometimes it means corrupting the natives, as in 1951's _The Bird of Paradise_.
 
+[Man as nomad]
+
 Woman as siren, distraction from the hypnagogy of the waves. As involvement, the pairing that leads inexorably to children—to responsibility, duty, all the burdens of the straightworld. 
 
 And yet, as the Hollywood ethics committee repeatedly reminds us, these men are unmoored. Ungrounded, just following the sun. Floating like a jellyfish, the ocean's embodiment of the _Tao Te Ching_. "A man needs goals," Gidget tells us—and the surfbums—on repeat, throughout the film—and she, as a vortex of sexual power, is the force which brings these men back to the straightworld, gets Moondoggy back in school and the Kahuna back in the work force. 
@@ -207,6 +234,24 @@ The cafe sold in 1960—a year after _Gidget_—and the building demolished in 1
 Cappy, Beatnik owner of Big Daddy's, in his powow with the Professor: "[The kids've] got so much energy, they don't know what to do with it. They need a reason, a cause. That's why I hired him, Big Daddy. He'll give em a reason, he'll give em a cause." 
 
 The Professor, looking toward Big Daddy, napping in the corner: "What cause? He's asleep." Cappy: "He'll give em a sleeping cause, what's the difference? Gee he's a real weirdo. I found him on the beach one day walking around. He had a couple of pigeons or seagulls on his shoulders, and all these kids were gathered around him, waiting to hear the word." (Professor: "What word?" Cappy: "We don't know yet.")
+
+### Romanticism: Wond'ring & Wand'ring
+
+- encounters with natural Other
+- captain's log, souvenirs (as the epiphanies Davy, James brought back were—"the smell of turpentine"—souvenirs)
+- Nosferatu & Pocahontas as inverse narratives 
+- scale, vastness, sublime
+- scale of landscape in Westerns; silent figure, solitary figure
+
+### Robinsonade
+
+- leaving intrinsic for extrinsic games
+- rebuilding, survival narratives, apocalyptica, zombie films, survival radio
+
+### Leave Words
+
+- Cowboys (silence --> glam trajectory)
+- counterculture as the unsaid; occult as the unseeno
 
 ### Present Day
 
