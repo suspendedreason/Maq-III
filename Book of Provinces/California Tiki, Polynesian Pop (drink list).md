@@ -49,6 +49,20 @@ Blend the mixture with 3/4 cup of crushed ice at high speed for 3-6 seconds. Gar
 
 Shake and serve over crushed ice; garnish with cinnamon stick.
 
+### Don the Beachcomber's 1946 Three Dots & a Dash
+
+- 1.5 oz Rhum Agricole (amber Martinique rum)
+- 0.5 oz Demerara Rum
+- 0.5 oz Honey Syrup
+- 0.5 oz Orange Juice
+- 0.5 oz lime Juice
+- 0.25 oz Falernum
+- 0.25 oz Pimento liqueur (allspice dram)
+- 1 dash Angostura
+- 6 oz crushed ice
+
+Blend for 3-5 seconds. Garnish with 3 skewered cherries (three dots and a dash).
+
 ### Harry Yee's 1957 Blue Hawaii
 
 - 0.75 oz vodka
