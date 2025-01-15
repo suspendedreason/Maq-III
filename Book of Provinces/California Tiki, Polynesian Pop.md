@@ -21,7 +21,7 @@ Campaigns:
   - "[[California Dreamin']]"
 Notes: See also The Sublime, Herakles slays his children, Joseph Banks in Tahiti, PTA's The Master, Conrad's Heart of Darkness, Malick's Thin Red Line. Leaving the garden, finding another garden, and returning.
 ---
-> Columinated ruins domino... 
+> - [ ] Columinated ruins domino... 
 > Beyond belief a broken man too tough to cry...
 > Surf's up
 > Aboard a tidal wave
@@ -79,7 +79,12 @@ And the expectation? To be a man in a gray flannel suit, to join the Midtown mor
 
 ### Mead in Samoa
 
+> Heaven is another name for
+> Kuai, Island of Love^[Elvis, _Blue Hawaii_]
+
 1928: [Fresh off a World War, Margaret Mead had brought back from Samoa a story like Banks's, that had the same effect it had in the 20s of 'confirming' Rousseau's vision of the noble savage]
+
+Sex at dawn.
 
 ### Bali Hai
 
