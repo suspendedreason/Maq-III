@@ -46,7 +46,10 @@ tags:
 > 
 > —Van Dyke Parks, lyrics for Brian Wilson's "Surf's Up"
 
-### The Dolphins
+
+```table-of-contents
+```
+### i. The Dolphins
 
 1966: Fred Neil—whose songs reached ears mainly through others' voices—pens "The Dolphins." Tim Buckley would cover it seven years later, two years before dying of a heroin overdose in Santa Monica, CA, aged twenty-eight; his musical legacy now primarily resting on  the 7th take of "Song to a Siren," from a posthumous *Works In Progress*. Neil himself would live—barely—to see Medicare eligibility, but died nonetheless in obscurity: his own legacy defined by Harry Nilsson's rendition of Neil's "Everybody's Talkin," for 1969's _Midnight Cowboy_.^[Nilsson was good at this, giving exposure to the obscure through his cover songs, as he did with Randy Newman on 1970's _Nilsson Sings Newman_. (And Newman, despite a career of sardonic wit and social satire, would be remembered chiefly for the sappy & straight-faced "You've Got A Friend In Me," for the _Toy Story_ soundtrack.)] A film which ends with a death of despair, mid-flight from frozen urban squalor to the tropical relief of Florida palm trees, as the rolling guitar line of "Everybody's Talkin" plays.^[Guitarist Al Casey's fingerwork was part of the fabric of midcentury musical fantasy: the pop-Westerns of Lee Hazelwood, the country record of Johnny Cash and Glen Campbell, the raga of Ravi Shankar, the racetracks of Elvis's *Speedway*, the audio aphrodisiacs of the Mystic Moods Orchestra, the surf fantasias of the Beach Boys' Pet Sounds and "Surf's Up"—even Randy Newman's Van Dyke Parks-produced debut.] *Escape to the Source... Dissolve in a warm pond... Leave the gridded citylization behind.*
   
@@ -56,7 +59,7 @@ Scientist and psychonaut John C. Lilly spent the Sixties studying dolphins in th
   
 Iam sitting with Ian "Mvuent" Aloysius—last of the music bloggers, last of the jungle musicians—in a Chicago Tiki Bar named Three Dots and a Dash (... -, Morse Code for "V," and "V" for Victory). It's all very Pacific Islands themed, serving drinks concocted by an island-hopping, beachcombing World War vet from the South Seas. Ian sips a Concrete Bleach, a flaming pineapple drink with a name straight out of Ballard. What do we make, I ask him, of these regressions, these equatorial pilgrims? These longings for the pastoral or primordial? Of the connection between the tropics and prehistory? Of our projections, onto primitives, of psychic and social peace? "Back to the garden," as Joni sang on "Woodstock"—back to the tropical isle. But what happens when all you find on the isle are reptiles?   
 
-## Tahiti
+### ii. The Transit of Venus
 
 1769: Joseph Banks, botanist for Captain Cook, arrives with the _Endeavour_ on the sweet-smelling shores of Tahiti. "He had been told that this was the location of Paradise: a wonderful idea, although he did not quite believe it."^[Richard Holmes, _Age of Wonder_] _Tapáne_, the islanders called him, and Cook _Toote_.
 
@@ -84,7 +87,7 @@ Accounts are published of the _Endeavour_'s visit to Tahiti which captivate Euro
 
 1803: Samuel Taylor Coleridge attempts, by writing, to solicit the bhang, a cannabis product, from Joseph Banks, who is now head of the Royal Botanical Gardens. Not for himself, the solicitation, but for his friend Tom Wedgwood, son of Josiah Wedgwood, the famed potter. Tom was suffering intestinal maladies, perhaps brought on by his pioneering photographic experiments with silver nitrate.^[Wedgwood was friends and collaborators with the chemist Humphry Davy, and appears to have influenced James Watt, future inventor of the steam engine, and the builder of Davy's nitrous tanks.] _I write now to ask a little favor of you. There is a preparation of the Indian Hemp, called Bhang, or àang, or Banghee—the same Drug, which the Malays take..._ Tom was a patron to Coleridge, providing the poet with a generous annuity. And he was brother-in-law, via sister Emma, of Charles Darwin, who would visit Tahiti in 1835, on his return trip from the Galápagos, and call it a "fallen paradise."
 
-### Reptilian brain 
+### iii. Lizard King, Lizard Brain 
 
 > At first flash of Eden
 > We race down to the sea
@@ -96,13 +99,13 @@ Accounts are published of the _Endeavour_'s visit to Tahiti which captivate Euro
 
 2009: Herzog's _Bad Lieutenant_ features the titular lieutenant hopped up on narcotics, hallucinating iguanas amidst post-lapsarian drowned world of post-Katrina New Orleans. Recalling, in _Fear and Loathing in Las Vegas_, the LSD visions of a lounge full of reptiles, dinosaurs in Hawaiian shirts drinking fruity cocktails, exercising their lizard-brain libidos and entering into orgiastic copulation. "I was right in the middle of a fucking reptile zoo, and somebody was giving booze to these goddamn things. Won't be long now before they tear us to shreds."
 
-At the Galápagos Darwin had seen islands full of iguanas, basking in the sun. He found them hideous, "stupid and slow," half-torpid, full of languor. 
+At the Galápagos Darwin had seen islands full of iguanas, basking in the sun. He found them hideous, "stupid and slow," half-torpid, full of languor.  At night, being cold-blooded, they lose their body heat, becoming almost paralyzed or half-dead—until the following morning, when the rising sun returns to re-animate them.
 
-At night, being cold-blooded, they lose their body heat at night, becoming paralyzed—almost as if dead—until the following morning, when the sun returns.
+David Icke, the popular conspiracy theorist, would spend the 1990s arguing that an inter-dimensional reptilian race had seized hold of the highest seats of human power (the American presidency, Sumerian kings, Egyptian pharoas, Rockefellers and Rothschilds, the British royal family), manipulating international politics and governments. Icke's views had been influenced by theosophical concepts of Lemuria, the human-serpent hybrids of occultist Maurice Doreal, and the Zulu shaman Vusamazulu Credo Mutwa—with whom he coauthored a series of books titled _The Reptilian Agenda_.
 
+Cold-bloodedness: perhaps a way of talking about sociopathy, the unemotional calculation of self-interest. And the "lizard brain"? Having wormed its way into popular parlance, a way of talking about the primal desires of the unconscious. Legacy of the triune brain hypothesis, which theorized a cognitive nesting, an embedded, evolved reptilian brain in charge of our primal instincts which lay beneath the rational mammalian neocortex.^[Our last common ancestor, with the lizard? A synapside in the Carboniferous, 350 million years ago, when swampy fern forests covered the earth.] Much like the (contested) notion that hiccups originate in the phrenic nerve of aquatic ancestors, a way of closing the lungs against water.
 
-
-The "lizard brain" a popular meme, a way of talking about the primal desires of the unconscious. Legacy of the triune brain hypothesis, which theorized a cognitive nesting, an embedded, evolved reptilian brain in charge of our primal instincts which lay beneath the rational mammalian neocortex. (Our last common ancestor, with the lizard? A synapside in the Carboniferous, 350 million years ago, when swampy fern forests covered the earth.)
+Jim Morrison, in the midst of his own acid trip—and attempting, with his music and poetry, a pagan insurgence against the rational world—would declare himself King of the Lizards. Morrison the son of an Admiral Morrison, who had flown missions in the South Pacific at the end of World War 2, and was presently overseeing a major task force in Vietnam. "Shadows of the trees / Witnessing the wild breeze..."^[The Doors, "Not to Touch the Earth"]
 
 > He went down South and crossed the border
 > Left the chaos and disorder...
@@ -124,23 +127,29 @@ The "lizard brain" a popular meme, a way of talking about the primal desires of 
 > 
 > —Jim Morrison, "The Celebration Of The Lizard"
 
-### WW2
+### Interlude
 
-1945: MacArthur—Supreme Commander for the Allied Powers—gives his address to the American people. "The skies no longer rain death... I speak for the thousands of silent lips, forever stilled among the jungles and the beaches and the deep waters of the Pacific." But then the Big Chief gave a warning: "Military alliances, balances of power, leagues of nations, all in turn failed, leaving the only path to be by way of the crucible of war. We have had our last chance... Armageddon will be at our door. The problem basically is theological and involves a spiritual recrudescence and improvement of human character..."
+"Bomb them back to the Stone Age," USAF general Curtis LeMay was reputed to advise, as to the handling of North Vietnam. (Though he forever contested the attribution.) And Einstein, whose breakthroughs in physics now contributed to the nuclear arsenal, had (equally apocraphyally) said that, while he knew not what weapons a third world war might be fought with, he was sure that soldiers in World War IV would battle with sticks and stones.
 
-Sixteen million American men were enlisted or drafted into the war. Almost four million of them were still engaged in the Pacific at war's end. Nearly a billion square feet of perforated steel Marston Mats had been produced for makeshift airstrips, as part of the island-hopping campaign; they were often covered in crush coral from the Pacific beaches.
+### iv. War in the Pacific
 
-The veterans like the heroes of a romance, or Conrad's _Heart of Darkness_. Haunted by their contact with the void, with the wilderness that lay outside the polite and mannered garden of civilization. The intrinsic conflicts which lie outside and ultimately surround the precarious membrane of extrinsic court politics and social reality inside the walls. These were the sorts of experiences that Western migrants had undergone on the American frontier, a hundred years prior. Now the West was a limitless ocean, and the Amerindian a Jap.
+1945: MacArthur—Supreme Commander for all Allied Powers—gives his address to the American people. "The skies no longer rain death... I speak for the thousands of silent lips, forever stilled among the jungles and the beaches and the deep waters of the Pacific." But then the Big Chief shifted tone from relief to a warning. Nuclear weapons had changed the meaning of war forever. Mankind would have to adapt or die. "Military alliances, balances of power, leagues of nations, all in turn failed, leaving the only path to be by way of the crucible of war. We have had our last chance... Armageddon will be at our door. The problem basically is theological and involves a spiritual recrudescence and improvement of human character..." An ongoing experiment: Can we handle our weapons technology?^[Dan Carlin, "Destroyer of Worlds"]
 
-A strange bracketed period, a war. David Jones would title his Great War memoir _In Parenthesis_. A kind of antistructure, a state of exception, when the usual norms are suspended. When murder, mass murder, is not only legal but lauded. Forests and jungles are often the site of antistructures. _The fictional forest outside Athens, where much of A Midsummer Night’s Dream takes place, is described as being in no particular place except "away from."_ Strange couplings, enabled by magic—like the magic of Bloody Mary, in _South Pacific_, or the magic of Puck that marries Hermia to Lysandre.^[It's in the Neverneverland of a Waikiki Welcome that Barry and Lena of _[[Book of Bananas & Glass|Punch-Drunk Love]]_ unite.] Away from the city, promising identity transformation, the reversal of existing order. (In Östlund's film _Triangle of Sadness_, the wealthy castaway survivors of a luxury cruise find the class hierarchy inverted; crewmember Abigal, who previously served the passengers, is the only one with survival skills, and becomes a matriarchal tyrant, swapping food for sexual favors.)
+Sixteen million American men had enlisted or been drafted into the war. Almost four million of them were still engaged in the Pacific at war's end. A billion square feet of perforated steel Marston Mats had been produced for makeshift airstrips, as part of the island-hopping campaign; they were often covered in crush coral from the Pacific beaches: Metal to tame the jungle overgrowth, to pave the beach. (_Sous les pavés, la plage!_, as one slogan for the May '68 youth riots would read. And Mitchell, just eighteen months later and fresh off a plane from Hawaii, would sing "They paved paradise, put up a parking lot.")
 
-How not to bring it back? The eternal question of the Romance. Once you've met the monsters at the edge of the map, how do you keep them from following you home? (Herakles, hallucinating—driven mad by Hera—slays his children, believing them enemies, in a mythic portrayal of post-traumatic stress.)
+The returning veterans like the heroes of a romance, like Conrad's _Heart of Darkness_. Haunted by their contact with the void, with the wilderness that lies outside the polite and mannered garden of civilization. Something more real, more natural, than the highly mannered court politics, the social reality, of suburban (or Parisian) society. These were the sorts of experiences that Western migrants had undergone on the American frontier, a hundred years prior. Now the West was a limitless ocean, a stretching horizon and a rising sun. The Amerindian? A squint-eyed Jap.
+
+New religious movements often emerge at the end of wars. A search for an island of the sacred, in the sea of the profane. The desire for "anything but this"—anything other than the way of being and thinking which brought about war in the first place. And the American director Paul Thomas Anderson, noticing this, would direct 2008's _The Master_, which features the animalistic and instinctual Freddy Quell in his relationship with the L. Ron Hubbard-esque [wormhole to [[Marvel Parsons, Strange Angel]] ] prophet Lancaster Dodd. 
+
+A strange and bracketed time, a war. David Jones would title his Great War memoir _In Parenthesis_. A kind of antistructure, a state of exception, when the usual norms are suspended. When murder, mass murder, is not only legal but lauded. Forests and jungles are often the site of antistructures. _The fictional forest outside Athens, where much of A Midsummer Night’s Dream takes place, is described as being in no particular place except "away from."_^["Another Green World"] Strange couplings, enabled by magic—like the magic of Bloody Mary, in _South Pacific_, or the magic of Puck that marries Hermia to Lysandre.^[It's in the Neverneverland of a Waikiki Welcome that Barry and Lena of _[[Book of Bananas & Glass|Punch-Drunk Love]]_ unite.] Away from the city, promising identity transformation, the reversal of existing order. (In Östlund's film _Triangle of Sadness_, the wealthy castaway survivors of a luxury cruise find the class hierarchy inverted; Filipino cleaning-woman Abigail, who had previously served the passengers, is the only one with survival skills, and becomes a matriarchal tyrant, swapping food for sexual favors.)
+
+How not to bring it back? Once you've met the monster at the edge of the map—or met the monster that is yourself—how do you keep it from following you home? (Herakles, hallucinating—driven mad by Hera—slays his children, believing them enemies, in a mythic portrayal of post-traumatic stress.)
+
+And the expectation on return? To be a man in a gray flannel suit, to join the Midtown morning commute, member of the Greatest Generation. A tidy, seamless and suburban existence: to care, again, about games of appearances, about hemlines and speech and manners and all these niceties denuded by war. And the horrors of war are the horrors of nature. That which society exorcises, restrains, conceals.
 
 A haunting. Or a vector for contagion. The way that Columbus—perhaps; the fact is contested, the topic too politically charged and the record too ambiguous for clarity—brought syphilis to Europe, from his contact in the Carribean. 
 
-And the expectation? To be a man in a gray flannel suit, to join the Midtown morning commute, member of the Greatest Generation. A tidy, seamless and suburban existence: to care, again, about games of appearances, about hemlines and speech and manners and all these niceties denuded by war. And the horrors of war are the horrors of nature. That which society exorcises, restrains, conceals.
-
-### Romantic fantasia
+### v. A Romantic Fantasia
 
 1894: The young composer Ralph Vaughan Williams—son of Margaret Wedgwood, and great-grandson to Darwin—words to music, the beginning of a practice of writing songs for voice and piano such as 1905's _Songs of Travel_, a song cycle based on the poems of Robert Louis Stevenson. The British critic J.A. Maitland would describe Williams's 1910 fantasia as lifting "one into some unknown region," in which "one is never sure whether one is listening to something very old or very new."  Williams would go on to study under Ravel, and then serve in the First World War; 1921's _A Pastoral Symphony_ mourned the ravaged Continental countryside. His last opera was a musical treatment of Bunyan's _Pilgrim's Progress_, a story of an everyman who sets out from the sinful, fallen City of Destruction to search for spiritual salvation.
 
@@ -148,14 +157,27 @@ The Romanticism and early Modernism of Ravel was part of a broader European inte
 
 There were themes from the Mediterranean, which stood to Northwestern Europe much like the Carribbean to America. And from ancient Egypt—the past being a foreign country. Space and time were connected in this way: One could, in sailing across the ocean, also sail back through time, witnessing forms of primitive social organization long forgotten—and only speculated at—by post-Enlightenment Europe.
 
-### Mead in Samoa
+### vi. Mead in Samoa
 
 > Heaven is another name for
 > Kuai, Island of Love^[Elvis, _Blue Hawaii_]
 
 1928: [Fresh off a World War, Margaret Mead had brought back from Samoa a story like Banks's, that had the same effect it had in the 20s of 'confirming' Rousseau's vision of the noble savage]
 
-Sex at dawn.  La Nouvelle Cythère
+La Nouvelle Cythère, the French had called Tahiti. And Mead's "bombshell" hand-in-hand with a revolution in American thought. Historian F.L. Allen, writing in the early 1930s, to bat:
+
+> Like all revolutions, this one was stimulated by foreign propoganda. It came, however, not from Moscow, but from Vienna. Sigmund Freud had published his first book of psychoanalysis at the end of the nineteenth century, and he and Jung had lectured to American psychologists as early as 1909, but it was not until after the war that the Freudian gospel began to circulate to a marked extent among the American lay public.
+
+Concepts like drive, libido, and sublimation had been distorted into a quasi-religious framework, in which man's true nature had at last been unveiled, and could thereby liberate man from the restrictive sexual norms archaic Victorianism. Allen describes the ideological atmosphere:
+
+> Sex, it appeared, was the central and pervasive force which moved mankind. Almost every human motive was attributable to it: if you were patriotic or liked the violin, you were in the grip of sex—in a sublimated form. The first requirement of mental health was to have an uninhibited sex life. If you would be well and happy, you must obey your libido.
+
+
+Sex at dawn.  
+
+To find, in indigeneity, a "natural" way, without the artificial constructs of culture. A cynic might ask: is an anthill, then, unnatural? But modernity, the neo-Romantics would argue, was unnatural in much the way that a high-sugar diet is unnatural. A lifestyle to which our bodies, evolved products of an ancestral world, are poorly suited.
+
+The problem was that indigenous life offered no clear answers. Instead, anthropologists were faced with an overwhelming heterogeneity. Mead's next assignment was to New Guinea, where she met and worked side-by-side with her future husband, the Jungian anthropologist Gregory Bateson. (In the Second World War, Bateson would work on the Pacific Front, for the Office of Strategic Services—learning 
 
 ### Bali Hai
 
@@ -180,7 +202,7 @@ And the native girls? In Hollywood trope, the "confessor confidant" for an Ameri
 
 The fictional Private Witt, in _Thin Red Line_^[wormhole to Malick], would go AWOL among the Melanesians—gone native, as they say, and playing out a common pattern in American history: the Western, leaving the West behind, defecting to indigenous tribes, hoping to live in the nobility of the savage. As punishment, he would serve as stretcher-bearer [cf R.V.W.] Like Ballard's Kerans: stepping backwards in time, a "second Adam searching for the forgotten paradises of the reborn sun." And what—or who—was Tiki anyway? A Māori concept, part of the cosmology: Tiki the name of the first man—a Polynesian Adam. Carved in wood and stone, or worn in pendant round the neck: a symbol of the ancestors, now used in America as aquarium decor in dentist's offices.
 
-## Paganesian Pop: Baxter, Denny
+### Paganesian Pop: Baxter, Denny
 
 Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. Sweet scent of florals, pineapple, overripe fruit. A style of drink—themes and variations on the original "rum rhapsodies" of Don the Beachcomber's, which in 1996, Beachbum Berry would canonize in _The Grog Log_ and _Sippin' Safari_.^[Rum not even Polynesian but Carribean: "Paganesian" perhaps a preferable term to Polynesian; the fantasy more a matter of "not this" than any specific "that."] A moment in musical cinema: Elvis in Hawaii^[Presley, like the [[4. Rockies, Rustlers, & Mountain Rangers#^fc4f05|Dakotas' Pettigrew]] having a stake in the new state —being financially invested in Hawaiian resorts and restaurants—and thus becoming its promoter and ambassador.]; And a musical genre—or subgenre of Latin, arguably^[perhaps of Afro-Carribean jazz]—in its own right. 
 
@@ -273,7 +295,7 @@ He watches couples surf tandem on their soft-tops. Bronzeoiled bodies adorned wi
 
 He watches their luaus, the surfboards stood upright in the sand, in a ring around a bonfire—like the palisade fence of a Wampanoag village. He likens their rock'n'roll music to a "Haitian voodoo ceremony"—the bodies shaking, jerking, spastically twisting (Wop-bopa-loo-bop-lop-bam-boom)—or to a "Samoan puberty dance," or the "mating dance of a whooping crane"—their ecstatic celebrations ended with an exhausted [[Cycling in a Tiered World|collapse]] into sand.  
 
-## The Man, & Dropping Out
+### The Man, & Dropping Out
 
 Almost Ayn Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy,^[And this author, living in the shadow of his parents pop culture, would spend childhood hours gazing into the massive aquarium at Moondoggy's Surf Shop, in his downtown California hometown.] flexing the philosophy: "The way we see it round here, the Kahuna and me, nobody owes anybody anything. Not if they play it smart, not if they don't let themselves get involved." Henderson & Foshko: "To join Kahuna's beach is to trade in the pressures of the establishment for an idyllic existence that asks very little of escapee."
 
@@ -285,7 +307,7 @@ Woman as siren, distraction from the hypnagogy of the waves. As involvement, the
 
 And yet, as the Hollywood ethics committee repeatedly reminds us, these men are unmoored. Ungrounded, just following the sun. Floating like a jellyfish, the ocean's embodiment of the _Tao Te Ching_. "A man needs goals," Gidget tells us—and the surfbums—on repeat, throughout the film—and she, as a vortex of sexual power, is the force which brings these men back to the straightworld, gets Moondoggy back in school and the Kahuna back in the work force. 
 
-## Mainstreaming & Miki Dora
+### Mainstreaming & Miki Dora
 
 In the wake of the _Beach Party_ and _Gidget_ films (and their endless sequels and TV spinoffs^[_Gidget Goes Hawaiian_, _Gidget Goes to Rome_; _Muscle Beach Party_, _Bikini Beach_, _Pajama Party_, _Beach Blanket Bingo_, _How to Stuff A Wild Bikini_]), Malibu Beach and its "Pit" became the most famous break in the world. And the oldtimers were displaced, moved on. Jamie Brisick on Miki Dora:  
   
