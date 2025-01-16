@@ -1,5 +1,5 @@
 ---
-Related entries: "[[California Tiki, Polynesian Pop]]"
+Related entries: "[[Polynesian Pop]]"
 ---
 
 ### Trader Vic Bergeron's 1944 Mai Tai

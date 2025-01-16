@@ -1,1 +1,1 @@
-TODO: Create a wormhole between Gauguin section and [[California Tiki, Polynesian Pop]] (both Nosferatu-in-Tahiti theme & Bali Hai concept, "no paradise")
+TODO: Create a wormhole between Gauguin section and [[Polynesian Pop]] (both Nosferatu-in-Tahiti theme & Bali Hai concept, "no paradise")
