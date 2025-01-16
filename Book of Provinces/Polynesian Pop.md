@@ -80,15 +80,49 @@ Accounts are published of the _Endeavour_'s visit to Tahiti which captivate Euro
 
 > When a hugely expensive pantomime entitled _Omai, or a Trip Round the World_ was successfully staged at Drury Lane in 1785, the island had started its long decline into a source of popular entertainment. The extravagant sets and titillating costumes, all designed by Loutherbourg, foreshadowed a world of grass-skirt cliché that would eventually lead to Hollywood. Shrewdly capitalising on this new-found fashion, Madame Charlotte Hayes staged in London a notorious nude "Tahitian Review," in which "a dozen beautiful Nymphs... performed the celebrated rites of Venus, as practised at Tahiti." It was said that wealthy clients could then "anthropologically" sample the native girls (who were all of course London cockneys).
 
-### Reptilian brain 
+### Interlude
 
 1803: Samuel Taylor Coleridge attempts, by writing, to solicit the bhang, a cannabis product, from Joseph Banks, who is now head of the Royal Botanical Gardens. Not for himself, the solicitation, but for his friend Tom Wedgwood, son of Josiah Wedgwood, the famed potter. Tom was suffering intestinal maladies, perhaps brought on by his pioneering photographic experiments with silver nitrate.^[Wedgwood was friends and collaborators with the chemist Humphry Davy, and appears to have influenced James Watt, future inventor of the steam engine, and the builder of Davy's nitrous tanks.] _I write now to ask a little favor of you. There is a preparation of the Indian Hemp, called Bhang, or àang, or Banghee—the same Drug, which the Malays take..._ Tom was a patron to Coleridge, providing the poet with a generous annuity. And he was brother-in-law, via sister Emma, of Charles Darwin, who would visit Tahiti in 1835, on his return trip from the Galápagos, and call it a "fallen paradise."
 
- Iguanas, like dinosaurs... Triune brain hypothesis
+### Reptilian brain 
 
-### Romantic fantasia
+> At first flash of Eden
+> We race down to the sea
+> Standing there on freedom's shore
+> Waiting for the sun...
+> This is the strangest life I've ever known,
+> 
+> —The Doors, "Waiting for the Sun" (1970)
 
-1894: The young composer Ralph Vaughan Williams—son of Margaret Wedgwood, and great-grandson to Darwin—words to music, the beginning of a practice of writing songs for voice and piano such as 1905's _Songs of Travel_, a song cycle based on the poems of Robert Louis Stevenson. Williams would go on to study under Ravel, and then serve in the First World War. The British critic J.A. Maitland would describe his 1910 fantasia as lifting "one into some unknown region," in which "one is never sure whether one is listening to something very old or very new."
+2009: Herzog's _Bad Lieutenant_ features the titular lieutenant hopped up on narcotics, hallucinating iguanas amidst post-lapsarian drowned world of post-Katrina New Orleans. Recalling, in _Fear and Loathing in Las Vegas_, the LSD visions of a lounge full of reptiles, dinosaurs in Hawaiian shirts drinking fruity cocktails, exercising their lizard-brain libidos and entering into orgiastic copulation. "I was right in the middle of a fucking reptile zoo, and somebody was giving booze to these goddamn things. Won't be long now before they tear us to shreds."
+
+At the Galápagos Darwin had seen islands full of iguanas, basking in the sun. He found them hideous, "stupid and slow," half-torpid, full of languor. 
+
+At night, being cold-blooded, they lose their body heat at night, becoming paralyzed—almost as if dead—until the following morning, when the sun returns.
+
+
+
+The "lizard brain" a popular meme, a way of talking about the primal desires of the unconscious. Legacy of the triune brain hypothesis, which theorized a cognitive nesting, an embedded, evolved reptilian brain in charge of our primal instincts which lay beneath the rational mammalian neocortex. (Our last common ancestor, with the lizard? A synapside in the Carboniferous, 350 million years ago, when swampy fern forests covered the earth.)
+
+> He went down South and crossed the border
+> Left the chaos and disorder...
+> 
+> One morning he awoke in a green hotel
+> With a strange creature groaning beside him
+> Sweat oozed from its shiny skin...
+> 
+> Once I had a little game
+> I liked to crawl back in my brain...
+> I mean the game called "Go insane"...
+> 
+> Just close your eyes, forget your name
+> Forget the world, forget the people
+> And we'll erect a different steeple...
+> 
+> Release control, we're breaking through
+> Way back deep into the brain
+> 
+> —Jim Morrison, "The Celebration Of The Lizard"
 
 ### WW2
 
@@ -105,6 +139,14 @@ How not to bring it back? The eternal question of the Romance. Once you've met t
 A haunting. Or a vector for contagion. The way that Columbus—perhaps; the fact is contested, the topic too politically charged and the record too ambiguous for clarity—brought syphilis to Europe, from his contact in the Carribean. 
 
 And the expectation? To be a man in a gray flannel suit, to join the Midtown morning commute, member of the Greatest Generation. A tidy, seamless and suburban existence: to care, again, about games of appearances, about hemlines and speech and manners and all these niceties denuded by war. And the horrors of war are the horrors of nature. That which society exorcises, restrains, conceals.
+
+### Romantic fantasia
+
+1894: The young composer Ralph Vaughan Williams—son of Margaret Wedgwood, and great-grandson to Darwin—words to music, the beginning of a practice of writing songs for voice and piano such as 1905's _Songs of Travel_, a song cycle based on the poems of Robert Louis Stevenson. The British critic J.A. Maitland would describe Williams's 1910 fantasia as lifting "one into some unknown region," in which "one is never sure whether one is listening to something very old or very new."  Williams would go on to study under Ravel, and then serve in the First World War; 1921's _A Pastoral Symphony_ mourned the ravaged Continental countryside. His last opera was a musical treatment of Bunyan's _Pilgrim's Progress_, a story of an everyman who sets out from the sinful, fallen City of Destruction to search for spiritual salvation.
+
+The Romanticism and early Modernism of Ravel was part of a broader European interest in fantasy and otherness. Rimsky-Korsakov's _Scheherazade_ was based on _One Thousand and One Arabian Nights_. Debussy was influenced by Javanese gamelan encountered at the 1889 Paris Exposition, penning the Southeast Asian-themed _Pagodes_. Ravel had written his own Shéhérazade, and imitated Chinese motifs in 1925's "L'enfant et les sortilèges."
+
+There were themes from the Mediterranean, which stood to Northwestern Europe much like the Carribbean to America. And from ancient Egypt—the past being a foreign country. Space and time were connected in this way: One could, in sailing across the ocean, also sail back through time, witnessing forms of primitive social organization long forgotten—and only speculated at—by post-Enlightenment Europe.
 
 ### Mead in Samoa
 
