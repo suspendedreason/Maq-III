@@ -33,6 +33,22 @@ tags:
   - john-c-lilly
   - humphry-davy
   - the-sixties
+  - les-baxter
+  - martin-denny
+  - jim-morrison
+  - lizard-brain
+  - nuclear-weapons
+  - cold-war
+  - vietnam
+  - herman-melville
+  - paganism
+  - captain-cook
+  - southern-california
+  - los-angeles
+  - tiki
+  - donn-beach
+  - hollywood
+  - westerns
 ---
 ```table-of-contents
 ```
@@ -56,7 +72,7 @@ tags:
 
 1966: Fred Neil—whose songs reached ears mainly through others' voices—pens "The Dolphins." Tim Buckley would cover it seven years later, two years before dying of a heroin overdose in Santa Monica, CA, aged twenty-eight; his musical legacy now primarily resting on  the 7th take of "Song to a Siren," from a posthumous *Works In Progress*. Neil himself would live—barely—to see Medicare eligibility, but died nonetheless in obscurity: his own legacy defined by Harry Nilsson's rendition of Neil's "Everybody's Talkin," for 1969's _Midnight Cowboy_.^[Nilsson was good at this, giving exposure to the obscure through his cover songs, as he did with Randy Newman on 1970's _Nilsson Sings Newman_. (And Newman, despite a career of sardonic wit and social satire, would be remembered chiefly for the sappy & straight-faced "You've Got A Friend In Me," for the _Toy Story_ soundtrack.)] A film which ends with a death of despair, mid-flight from frozen urban squalor to the tropical relief of Florida palm trees, as the rolling guitar line of "Everybody's Talkin" plays.^[Guitarist Al Casey's fingerwork was part of the fabric of midcentury musical fantasy: the pop-Westerns of Lee Hazelwood, the country record of Johnny Cash and Glen Campbell, the raga of Ravi Shankar, the racetracks of Elvis's *Speedway*, the audio aphrodisiacs of the Mystic Moods Orchestra, the surf fantasias of the Beach Boys' Pet Sounds and "Surf's Up"—even Randy Newman's Van Dyke Parks-produced debut.] *Escape to the Source... Dissolve in a warm pond... Leave the gridded citylization behind.*
   
-"This old world ain't never change the way it's been," begins "The Dolphins"—"and all the ways of war can't change it back again." Neil seemed constantly to search for an original, lost Pacific pacifism: "Everybody's Talkin" takes, as its theme, the retreat from urban noise, the peace of inner echoes and sea breezes. The oceans and their marine life—in part thanks to the rise of public aquariums, and to theme parks like 1964's Sea World—were part of Sixties pastoralism, in a way they'd never figured into Roman arcadias. (The sea no longer a dangerous wilderness, but the pacific home of tranquil kelp beds, colorful coral reefs, the "octopus's garden.") So the flower children of the late midcentury embraced cetaceans, blue tones to complement the green activism that led Joni Mitchell to duet with Neil, in a live performance of "Dolphins," and launched 1977's "Save the Whales" campaign (the group's bumpersticker sales, by all appearance, still strong at time of writing). Nevermind that dolphins, by all appearances, could be as violent and cruel as hobo sapiens.  Just to watch them swimming—flying, really, under and over the awter—was to think of freedom, and a better way to be.
+"This old world ain't never change the way it's been," begins "The Dolphins"—"and all the ways of war can't change it back again." Neil seemed constantly to search for an original, lost Pacific pacifism: "Everybody's Talkin" takes, as its theme, the retreat from urban noise, the peace of inner echoes and sea breezes. The oceans and their marine life—in part thanks to the rise of public aquariums, and to theme parks like 1964's SeaWorld—were part of Sixties pastoralism, in a way they'd never figured into Roman arcadias. (The sea no longer a dangerous wilderness, but the pacific home of tranquil kelp beds, colorful coral reefs, the "octopus's garden.") So the flower children of the late midcentury embraced cetaceans, blue tones to complement the green activism that led Joni Mitchell to duet with Neil, in a live performance of "Dolphins," and launched 1977's "Save the Whales" campaign (the group's bumpersticker sales, by all appearance, still strong at time of writing). Nevermind that dolphins, by all appearances, could be as violent and cruel as hobo sapiens.  Just to watch them swimming—flying, really, under and over the awter—was to think of freedom, and a better way to be.
   
 Scientist and psychonaut John C. Lilly spent the Sixties studying dolphins in the Virgin Islands—attempting human-animal communication; giving them LSD, giving himself LSD, spending time in isolation tanks. Imagine him in an old, faded photograph, white-bearded, between a salt'n'pepper Ginsberg and a balding Timothy Leary. They are happy. They are awake. Lilly's life and work became the basis of 1980's _Altered States_, whose Columbia professor protagonist builds sensory deprivation tanks, experiments with altered consciousness, undergoes Amanita muscaria ceremonies, and has an Ozymandian vision of himself petrified and eroded by blown sand.^[Lilly's experiments with sensory deprivation tanks were preceded by the work, begun in 1799, by 20-year-old British chemist Humphry Davy, who stepped into a glass box—designed for the purpose by the engineer James Watt—which had been filled with nitrous oxide, and felt its sweet taste on his tongue, as his hearing sharpened, and he seemed to detect a "vast and distant hum, perhaps the vibration of the universe itself"—before he lost connection with the external world, and "entered a self-enveloping realm of the senses" (Mike Jay, Public Domain Review). Samuel Coleridge would soon join his friend Davy, the pair sipping from oiled green silk bags; the Romantic poet would describe the sensation as like "returning from the snow into a warm room."] He begins regressing to a primordial state, not just his ego but his physical form dissolving, until he becomes a sort of energy vortex. Regressions that echoed J.G. Ballard's prescient 1962 *Drowned World*, a novel in which rising temperatures, ocean levels, and solar radiation cause the scientist Kerans to devolve into some earlier, 'Jurassic' or reptilian brain—heading south, south, south, always south a "second Adam searching for the forgotten paradises of the reborn sun." And Fred Neil? Like Kerans would leave society, abandon human audiences, and take his six-string out on Florida lagoons, playing to the dolphins directly. 
   
@@ -86,11 +102,11 @@ Accounts are published of the _Endeavour_'s visit to Tahiti which captivate Euro
 
 > When a hugely expensive pantomime entitled _Omai, or a Trip Round the World_ was successfully staged at Drury Lane in 1785, the island had started its long decline into a source of popular entertainment. The extravagant sets and titillating costumes, all designed by Loutherbourg, foreshadowed a world of grass-skirt cliché that would eventually lead to Hollywood. Shrewdly capitalising on this new-found fashion, Madame Charlotte Hayes staged in London a notorious nude "Tahitian Review," in which "a dozen beautiful Nymphs... performed the celebrated rites of Venus, as practised at Tahiti." It was said that wealthy clients could then "anthropologically" sample the native girls (who were all of course London cockneys).
 
-### Interlude
+### iii. Interlude
 
 1803: Samuel Taylor Coleridge attempts, by writing, to solicit the bhang, a cannabis product, from Joseph Banks, who is now head of the Royal Botanical Gardens. Not for himself, the solicitation, but for his friend Tom Wedgwood, son of Josiah Wedgwood, the famed potter. Tom was suffering intestinal maladies, perhaps brought on by his pioneering photographic experiments with silver nitrate.^[Wedgwood was friends and collaborators with the chemist Humphry Davy, and appears to have influenced James Watt, future inventor of the steam engine, and the builder of Davy's nitrous tanks.] _I write now to ask a little favor of you. There is a preparation of the Indian Hemp, called Bhang, or àang, or Banghee—the same Drug, which the Malays take..._ Tom was a patron to Coleridge, providing the poet with a generous annuity. And he was brother-in-law, via sister Emma, of Charles Darwin, who would visit Tahiti in 1835, on his return trip from the Galápagos, and call it a "fallen paradise."
 
-### iii. Lizard King, Lizard Brain 
+### iv. Lizard King, Lizard Brain 
 
 > At first flash of Eden
 > We race down to the sea
@@ -108,7 +124,7 @@ David Icke, the popular conspiracy theorist, would spend the 1990s arguing that 
 
 Cold-bloodedness: perhaps a way of talking about sociopathy, the unemotional calculation of self-interest. And the "lizard brain"? Having wormed its way into popular parlance, a way of talking about the primal desires of the unconscious. Legacy of the triune brain hypothesis, which theorized a cognitive nesting, an embedded, evolved reptilian brain in charge of our primal instincts which lay beneath the rational mammalian neocortex.^[Our last common ancestor, with the lizard? A synapside in the Carboniferous, 350 million years ago, when swampy fern forests covered the earth.] Much like the (contested) notion that hiccups originate in the phrenic nerve of aquatic ancestors, a way of closing the lungs against water.
 
-Jim Morrison, in the midst of his own acid trip—and attempting, with his music and poetry, a pagan insurgence against the rational world—would declare himself King of the Lizards. Morrison the son of an Admiral Morrison, who had flown missions in the South Pacific at the end of World War 2, and was presently overseeing a major task force in Vietnam. "Shadows of the trees / Witnessing the wild breeze..."^[The Doors, "Not to Touch the Earth"]
+[[Wyld - Jim Morrison Secret Teacher of the Occult|Jim Morrison]], in the midst of his own acid trip—and attempting, with his music and poetry, a pagan insurgence against the rational world—would declare himself King of the Lizards. Morrison the son of an Admiral Morrison, who had flown missions in the South Pacific at the end of World War 2, and was presently overseeing a major task force in Vietnam. "Shadows of the trees / Witnessing the wild breeze..."^[The Doors, "Not to Touch the Earth"]
 
 > He went down South and crossed the border
 > Left the chaos and disorder...
@@ -130,11 +146,11 @@ Jim Morrison, in the midst of his own acid trip—and attempting, with his music
 > 
 > —Jim Morrison, "The Celebration Of The Lizard"
 
-### Interlude
+### v. Interlude
 
 "Bomb them back to the Stone Age," USAF general Curtis LeMay was reputed to advise, as to the handling of North Vietnam. (Though he forever contested the attribution.) And Einstein, whose breakthroughs in physics now contributed to the nuclear arsenal, had (equally apocraphyally) said that, while he knew not what weapons a third world war might be fought with, he was sure that soldiers in World War IV would battle with sticks and stones.
 
-### iv. War in the Pacific
+### vi. War in the Pacific
 
 1945: MacArthur—Supreme Commander for all Allied Powers—gives his address to the American people. "The skies no longer rain death... I speak for the thousands of silent lips, forever stilled among the jungles and the beaches and the deep waters of the Pacific." But then the Big Chief shifted tone from relief to a warning. Nuclear weapons had changed the meaning of war forever. Mankind would have to adapt or die. "Military alliances, balances of power, leagues of nations, all in turn failed, leaving the only path to be by way of the crucible of war. We have had our last chance... Armageddon will be at our door. The problem basically is theological and involves a spiritual recrudescence and improvement of human character..." An ongoing experiment: Can we handle our weapons technology?^[Dan Carlin, "Destroyer of Worlds"]
 
@@ -152,7 +168,7 @@ And the expectation on return? To be a man in a gray flannel suit, to join the M
 
 A haunting. Or a vector for contagion. The way that Columbus—perhaps; the fact is contested, the topic too politically charged and the record too ambiguous for clarity—brought syphilis to Europe, from his contact in the Carribean. 
 
-### v. A Romantic Fantasia
+### vii. A Romantic Fantasia
 
 1894: The young composer Ralph Vaughan Williams—son of Margaret Wedgwood, and great-grandson to Darwin—words to music, the beginning of a practice of writing songs for voice and piano such as 1905's _Songs of Travel_, a song cycle based on the poems of Robert Louis Stevenson. The British critic J.A. Maitland would describe Williams's 1910 fantasia as lifting "one into some unknown region," in which "one is never sure whether one is listening to something very old or very new."  Williams would go on to study under Ravel, and then serve in the First World War; 1921's _A Pastoral Symphony_ mourned the ravaged Continental countryside. His last opera was a musical treatment of Bunyan's _Pilgrim's Progress_, a story of an everyman who sets out from the sinful, fallen City of Destruction to search for spiritual salvation.
 
@@ -160,7 +176,7 @@ The Romanticism and early Modernism of Ravel was part of a broader European inte
 
 There were themes from the Mediterranean, which stood to Northwestern Europe much like the Carribbean to America. And from ancient Egypt—the past being a foreign country. Space and time were connected in this way: One could, in sailing across the ocean, also sail back through time, witnessing forms of primitive social organization long forgotten—and only speculated at—by post-Enlightenment Europe.
 
-### vi. Mead in Samoa
+### viii. Mead in Samoa
 
 > Heaven is another name for
 > Kuai, Island of Love^[Elvis, _Blue Hawaii_]
@@ -175,13 +191,13 @@ Concepts like drive, libido, and sublimation had been distorted into a quasi-rel
 
 > Sex, it appeared, was the central and pervasive force which moved mankind. Almost every human motive was attributable to it: if you were patriotic or liked the violin, you were in the grip of sex—in a sublimated form. The first requirement of mental health was to have an uninhibited sex life. If you would be well and happy, you must obey your libido.
 
-### Interlude (Gantt)
+### ix. Interlude (Gantt)
 
 1937: Ernie Gantt, having rechristened himself Donn the Beachcomber, mixes his first Zombie. Legend says he "whipped it up" on the spot, but nothing Gantt did was spontaneous. The drink was so strong that customers were limited to two per session. Other signature cocktails at Donn's: the Navy Grog, Dr. Funk, and Beachcomber's Gold. He coded his recipes, to prevent imitation—all the same, a stolen variant was served at the [[1939 World's Fair]] without credit. 
 
 Food at Donn's eaten with chopsticks—the celebrity guests just learning how—but who was in a rush, on those warm Pacific nights, a balmy seabreeze enchanting the veranda?
 
-### viii. Bali Hai
+### x. Bali Hai
 
 1951: Harry Truman, the only human in history to order the dropping of a nuclear bomb on other humans, is shown on _Life_ magazine in a Hawaiian shirt with bird-print. Something about the wavelengths of light: the gray flannel suit versus the brights of exotica. Melville's [[Polytheism, or, an Ecology of Practice|rainbow polytheism]].
 
@@ -206,11 +222,11 @@ The fictional Private Witt, in _Thin Red Line_^[wormhole to Malick], would go AW
 
 As punishment for his defection, he would serve as stretcher-bearer [cf R.V.W.] Like Ballard's Kerans: stepping backwards in time, a "second Adam searching for the forgotten paradises of the reborn sun." And what—or who—was Tiki anyway? A Māori concept, part of the cosmology: Tiki the name of the first man—a Polynesian Adam. Carved in wood and stone, or worn in pendant round the neck: a symbol of the ancestors, now used as aquarium decor in American dental offices.
 
-### Interlude (Bikini)
+### xi. Interlude (Bikini)
 
 1946: Louis Réard, just days after the detonation of a nuclear bomb over Bikini Atoll, introduces Paris a new two-piece bathing suit design. By the end of the 20th century, it is the best-selling suit style.
 
-### ix. Paganesian Pop: Baxter, Denny
+### xii. Paganesian Pop
 
 Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. Sweet scent of florals, tongue-sting of pineapple, thick atmosphere of overripe fruit. 
 
@@ -222,7 +238,7 @@ Not so much a literary movement, but with literary influences. Thor Heyerdahl's 
 
 So too with Melville's _Typee_, Robert Louis Stevenson, London's _South Sea Tales_ and Maugham's _Moon and Sixpence_. Shakespeare's _The Tempest_. Defoe's _Robinson Crusoe_ would inspire a Luis Buñuel film adaptation, plus 1954's _Miss Robin Crusoe_, 1960's _Swiss Family Robinson_, and the 1966 Disney comedy _Lt. Robin Crusoe, U.S.N._
 
-First and foremost, it was a musical genre—or subgenre of Latin, or else Afro-Carribean jazz with trappings of paganism—it was always debated. Millions of records sold til the Vietnam War darkened America's relationship to the Orient, which was really (to a Pacific Coast mind) an extreme Occident.^[Henderson & Foshko also cite the growing interest in authenticity, among the Boomers—and cite Sven Kirsten's speculation that the Tiki was coming to be seen as "politically incorrect and in bad taste." For them, it would be buckskin moccasins and fringe—the domestic noble savage, instead of the foreign.] The right balance of [[8. Foreign & Familiar (Sundry)|foreign & familiar]]. Not too alien to no longer register as alien.^[Wormhole to the discussion of Horner's _Avatar_ soundtrack.] A tropical ersatz, "the mood music of place, but no place familiar," both soothing and simulating.^[Hip Wax, 1996] Soft island breezes, bringing strange melodies. Birdsong and cat snarl, kaʻekeʻeke, bongos gongs and conga, vibraphones and conch shell trumpets, Tahitian logs and Chinese bell trees. 
+First and foremost, it was a musical genre—or subgenre of Latin, or else Afro-Carribean jazz with trappings of paganism—it was always debated. Millions of records sold til the Vietnam War darkened America's relationship to the Orient, which was really (to a Pacific Coast mind) an extreme Occident.^[Ford writes of American youths watching their country "committing war crimes under the swaying palms of their parents' oriental fantasies." Henderson & Foshko also cite the growing interest in authenticity, among the Boomers—and cite Sven Kirsten's speculation that the Tiki was coming to be seen as "politically incorrect and in bad taste." For them, it would be buckskin moccasins and fringe—the domestic noble savage, instead of the foreign.] The right balance of [[8. Foreign & Familiar (Sundry)|foreign & familiar]]. Not too alien to no longer register as alien.^[Wormhole to the discussion of Horner's _Avatar_ soundtrack.] A tropical ersatz, "the mood music of place, but no place familiar," both soothing and simulating.^[Hip Wax, 1996] Soft island breezes, bringing strange melodies. Birdsong and cat snarl, kaʻekeʻeke, bongos gongs and conga, vibraphones and conch shell trumpets, Tahitian logs and Chinese bell trees. 
 
 Les Baxter, the movement's great innovator, had been classically trained, had imported aspects of Modernist and Romantic classical music—Stravinsky, Debussy, Ravel—into his signature style, which was a hodge-podge or hybrid form, "movie music without the movie."^[Phil Ford, "Taboo: Time and Belief in Exotica." Ford continues, describing the formal gambits of Baxter's "pop-modernist ambitions": "pentatonic and modal scales, particularly the 'Spanish' phrygian, with its flattened seventh and second scale degrees; a stratified texture of ostinatos; planing strong chords undergrided with Latin percussion; and passages in parallel fourths and fifths..." as well as the "use of recurrent unifying motifs in the style of post-Lisztian orchestral art music..."]
 
@@ -232,7 +248,7 @@ Denny had played as a musician at Don the Beachcomber's Hawaiian location—then
 
 Baxter, Denny, Lyman: these were the big names, commanding massive orchestras. But these are but a few names that have survived the trial of decades. Among their comrades lost to the sea of time: Michael Magne, Elisabeth Waldo, Yma Sumac,^[Henderson & Foshko: "...Sumac remained a star throughout the Exotica period, playing Carnegie Hall and the Hollywood Bowl. The government of Peru even backed up the claim that she was descended from the last Incan emperor, making her a princess of sorts. Her inherent mystery was such a commonplace subject that Walter Winchell theorized in 1951 she was actually a Brooklynite named Amy Camus, and everything else was made up." As Zimmerman would become Dylan, and another Jew—Elliott Adnopoz, son of a Brooklyn dentist—would rename himself Ramblin' Jack and join on Zimmerman's Rolling Thunder Revue.] Tak Shindo, Sondi Sodsai, Sabu Martinez, Tito Puente, Carl Stevens, Frank Hunter, Mike Simpson, Ted Abuletta, Robert Drasnin, Preston Epps, Eden Ahbez, Augie Colon, Paul Conrad, Axel Stordahl, Jack "Mr. Bongo" Costanzo,  the Gene Rains Group, Ihilani & her South Pacificaires, Bill Jaffee & his Islanders, Don Tiare & his Orchestra Exotique, Bob Romeo his Flute & the Jungle Sextet, the South Sea Seranaders, Rex Kona & his Mandarins, Paul Page & the Island Aires.^[And Tahitian records, once ubiquitous in California, are now all but forgotten: The Bonaires, Chango & the Polynesians, Gaston Gilbert, Carlos Rubio, Toti's Tahitians, Nat Mara & his Tahitians, The Royal Polynesians, Eddie Lund Presents, Charles Mauu his Coconut Uke & Roche's Tahitians.]
 
-### x.
+### xiii. Devil's Paradise
 
 Above all, the music was moody and libidinal. Phil Ford, "Taboo": "The human objects of orientalist perceptions are unreasoning, instinctual, indolent, childish, cruel, sexual—the old colonial hand's half-wishful inversion of his own self-understanding." The "dark" and Dionysian, abandoned in the pursuit of Apollonian administrative ideals. But also the innocence of childhood, given up in pursuit of adulthood. 
 
@@ -240,125 +256,38 @@ These were the devil's temptations: lust, passion, instinct. And yet they were a
 
 The grass always seemed greener, yes, but might we have our civilization and dispose of it too? Imbibe the pagan fruits? Move with pagan energies? A vacation from our problems, a fantasy—in the 50s, exotica a bit like carnival, a pressure valve, a daydream—modern technologies like the hi-fi set and the film projector allowing us a reprieve from modernity. 
 
-But were longings so easily quenched, or did they only create more desires? Some are content with armchair travels; there are others for whom such books are gateways to the actual Amazon. Film after Hollywood film depicted the figurative soldier on civilizational AWOL—surfers, beachcombers, drop-outs, men running from their old lives, and responsibility—only to inevitably be persuaded—usually by a woman—to return to his station. 
+But were longings so easily quenched, or did they only create more desires? Some are content with armchair travels; there are others for whom such books are gateways to the actual Amazon. Film after Hollywood film depicted the figurative soldier on civilizational AWOL—surfers, beachcombers, drop-outs, men running from their old lives, and responsibility—only to inevitably be persuaded—usually by a woman—to return to his station.^[Wormhole to _Gidget_ discussion in [[Surfin' Safari]]]
 
 In the 60s, some Americans would start asking whether the grass really was greener. Wonder whether pagan energies might not just act as a destination for psychic vacationing, but be integrated into everyday life.
 
-### Interlude (Second Age of Wonder)
+### xiv. Interlude (Second Age of Wonder)
 
 If the _Endeavour_'s 1769 journey to Tahiti had ushered in the first Age of Wonder, here was the second. [[Wond'ring, Wand'ring (The Scientist & The Sublime)|The beauty and terror of the larger world, of nature, of science.]] We wonder at the new, the unknown, the extraordinary, the unsuspected—hence its connection to wandering. War and global trade were bringing all the world's cultures within reach. Science had given us nuclear weaponry and existential threat. It had also brought outerspace within reach. The science-fiction and fantasy novels that began to flourish in the midcentury—these were romances, in every sense of the word.
 
-### xi. SoCal
+### xv. SoCal
 
-Tiki was a distinctly Southern California cultural invention, nestling in with year-round sunshine and the tropical gardens: the bird of paradise flowers, the banana trees, the elephant ears that lined LA suburban yards, in garden beds that housed tiki torches for backyard luaus. (Hawaiian leis a Pan-Pacific echo of the [[(Insert) Pasadena, Garden City|Pasadena]] Rose Parade.) And coinciding with the 60s/70s rise of SoCal amusements parks—Western themed parks like Knotts Berry Farms, or the eclectic (Space Age + Frontierland + fairy tale) Disneyland, or Santa Monica's Pacific Ocean Park (or "pee-oh-pee," with an auditorium that hosted the Beach Boys, an enchanted forest, a mirror maze, a flight to Mars, a safari, a House of Tomorrow featuring Elektro—star of the [[1939 World's Fair]]—plus the centrifugal Whirl Pool^[wormhole to [[Cycling in a Tiered World]]], a model of the USS Nautilus submarine's atomic reactor, and the Mystery Island Banana Train, modeled after tropical banana plantations^[Wormhole to [[Book of Bananas & Glass]]]. (Employees from Hollywood special effects and set design were often brought on board as consultants for amusement parks. And Disney in turn would open the Enchanted Tiki Room in '63, next to Adventureland's Tahitian Terrace—with talking animatronic macaws, tiki drummers, totem poles, and Dole Whip soft-serve.)
+Tiki was a distinctly Southern California cultural invention—nestling in with year-round sunshine and the tropical gardens—the bird of paradise flowers, the banana trees, the elephant ears, all planted in garden beds that soon housed tiki torches, lighting backyard luaus. Not so far a stretch—Angelanos already accustomed to thinking of themselves as a garden city, as a paradise; and Hawaiian leis a Pan-Pacific echo of the [[(Insert) Pasadena, Garden City|Pasadena]] Rose Parade. 
 
-(Fast food, too, nurtured by SoCal car culture—Otto von Stroheim, in "Discovering California: the Cradle of Polynesian Pop," describes a "nascent fast food scene" including TAco Bell, A&W, Fosters Freeze, and the Golden Arches of McDonalds—and the Googie diners shaped like sattelites and space ships and UFOs.)
+Part of a larger Californian taste for fantasy, and coinciding with the rise of SoCal amusements parks: Disneyland, yes, but also Western-themed parks like Knotts Berry Farms, or Santa Monica's Pacific Ocean Park (or "pee-oh-pee," with an auditorium that hosted the Beach Boys, an enchanted forest, a mirror maze, a flight to Mars, a safari, a House of Tomorrow featuring Elektro—star of the [[1939 World's Fair]]—plus the centrifugal Whirl Pool^[wormhole to [[Cycling in a Tiered World]]], a model of the USS Nautilus submarine's atomic reactor, and the Mystery Island Banana Train, modeled after tropical banana plantations^[Wormhole to [[Book of Bananas & Glass]]]. Employees from Hollywood special effects and set design were often brought on board as consultants for amusement parks; Les Baxter, his career in decline, would write the music for SeaWorld. And Disney in turn would open the Enchanted Tiki Room in '63, next to Adventureland's Tahitian Terrace—with talking animatronic macaws, tiki drummers, totem poles, and Dole Whip soft-serve.^[Fast food, too—like drive-in theaters—nurtured by SoCal teenage car culture—Otto von Stroheim, in "Discovering California: the Cradle of Polynesian Pop," describes a "nascent fast food scene" including Taco Bell, A&W, Fosters Freeze, and the Golden Arches of McDonalds—and the Googie diners shaped like sattelites and space ships and UFOs.]
 
-Tiki bars were born in Hollywood: Don's Beachcomber, the Kon Tiki Ports, Trader Vic's^[Nominal inspiration for Trader Joe's grocery chain] with its Filipino barstaff^[Ray Buhen, who grew up on Bohol, would found L.A.'s Tiki Ti, passed down now to its third generation.] and Mai Tai innovations.^[The classic bar design: an A-frame construction, exotic woods, bamboo, jungle foliage, rattan, masks and weapons on the walls, dioramas, pufferfish lamps, and an artificial river—a threshold which customers cross over by way of bridge to enter the establishment. ] A Hollywood in the middle of a Western boom, shot in the Simi Valley and San Fernando hills. Then spread to San Francisco, the primary port for cruise lines operating in the South Pacific, and from which Pan American Airways had started running a Hawaii clipper in 1936.
+The Tiki Bar was born in Hollywood: first Don the Beachcomber, in 1934, and soon after the Kon Tiki Port and Trader Vic's^[Nominal inspiration for Trader Joe's grocery chain] with its Filipino barstaff^[Ray Buhen, who grew up on Bohol, would found L.A.'s Tiki Ti, passed down now to its third generation.] and Mai Tai innovations.^[The classic bar design: an A-frame construction, exotic woods, bamboo, jungle foliage, rattan, masks and weapons on the walls, dioramas, pufferfish lamps, and an artificial river—a threshold which customers cross over by way of bridge to enter the establishment. ] Then the craze would spread to San Francisco, the primary port for cruise lines operating in the South Pacific, and from which Pan American Airways had started running a Hawaii clipper in 1936.
 
-The drink with Mvuent Aloysius? Three Dots and a Dash: a lost recipe from Donn the Beachcomber, rediscovered in an old bartender's notebook (not far from a captain's log...) by Beachbum Berry, preeminent historian of Tiki mixology. And Donn the Beachcomber was not Donn but Ernie Gantt, fantastically rechristened, with as much Hollywood fable to him as historical fact. He had served in the Air Force, true, but in Europe—not the Pacific—and a decade after opening his bar. He claimed to have island-hopped his way across the South Pacific, in his youth, but the stories are contested.
+(The drink with Mvuent Aloysius? Had been Three Dots and a Dash: a lost recipe from Donn Beach, rediscovered in an old bartender's notebook (not far from a captain's log...) by Beachbum Berry, preeminent historian of Tiki mixology. And Donn the Beachcomber was not Donn but Ernie Gantt, fantastically rechristened, with as much Hollywood fable to him as historical fact. He had served in the Air Force, true, but in Europe—not the Pacific—and a decade after opening his bar, Don the Beachcomber. He claimed to have island-hopped his way across the South Pacific in his youth, like Melville, but the stories are contested.)
 
-The Space Age, the _Flintstones_, the Western, the South Pacific—somehow all of these were interlinked, interchangeable, so that the Robinsonade _Gilligan's Island_ could be canceled to make room for _Gunsmoke_. 1964's _Robinson Crusoe on Mars_ would re-set the classic adventure tale in outer space. 1965's _Treasure of the Aztecs_ and _Pyramid of the Sun God_ would set a cowboy tale in Mexico. There were shared themes of colonial administrators, primitive peoples, life on the frontier. And Christmas—somehow even Christmas was tied up, part of the fantastical color—so that Arthur Lyman recorded a Christmas record, _Mele Kalikimaka_, and Les Baxter the astro-lounge _Space Escapade_. Fantasies of not-this; romances of the other. SoCal a fantasyland, a total escape, the Valley of Camp. Lalaland: The city which produced and exported these fantasies for a nation.
+It was a Hollywood in the middle of a Western boom, shoot-outs and stagecoach robberies staged in the Simi Valley and the San Fernando hills.^[Wormhole to [[3. A Western Diary]]] A Los Angeles with false-front general stores, space-age car washes, oriental eateries, and suburban dens converted into grottoes. 
 
-Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. And the most powerful exporter was Hollywood. Surf culture, too, was begining to crest, and SoCal was the wave's tidal epicenter. 1959's _Gidget_, and 1963's _Beach Party_, each spawned a progeny of sequels and remakes: nearly twenty films or series in twenty-odd years.
+The Space Age, the _Flintstones_, the Western, the South Pacific—somehow all of these were interlinked, interchangeable, nestling comfortably the way that Disneyland made neighbors of Adventureland, Tomorrowland, and Frontierland. So that the Robinsonade _Gilligan's Island_ could be canceled to make room for _Gunsmoke_, and Les Baxter could record the astro-lounge _Space Escape_. So that 1964's _Robinson Crusoe on Mars_ would re-set the classic Defoe romance in outer space, and 1965's _Treasure of the Aztecs_ would screen a cowboy tale set in pagan Mexico. There were shared themes to be sure: colonial administrators, treasure-hunting, resource extraction, primitive peoples, alien sex rites, life on the frontier. 
 
-Surf music followed, as buying power began to shift from Greatest Generation to Baby Boomer. The electric guitars and vocal mics hooked up to shimmering wet reverb units. The exotic, being "anywhere but here" could be imported from all over. Dick Dale's great hit, "Misirlou," based on a Mediterranean folk song (covered by Denny, Lyman, and the Beach Boys; featured in Tarantino's _Pulp Fiction_, often crediting for reviving the subgenre).
+And Christmas—somehow even Christmas was tied up, part of the fantastic color, the carnival atmosphere, a Christian holiday overwhelmed by pagan ornament—so that Arthur Lyman recorded a Christmas record, _Mele Kalikimaka_, which slotted in nicely with Western-themed "holiday twang" instrumentals, and carols performed on tropical lap steels, for consumers who had never seen a white Christmas. 
 
-# Surfin' Safari
-### xii. Venice West
+Fantasies of not-this; romances of the other. SoCal a fantasyland, a total escape, the Valley of Camp. Lalaland: The city which produced and exported these fantasies for a nation.
 
-And in Venice Beach? The Beatniks gathering, smoking tea, dreaming of another way of being: something rawer, more intuitive, more in touch with man's animal side. Something Dionysian. Free love. Intoxication. Some antidote to Puritanism.
+### xvi. Interlude (transition to surf)
 
-[Quotes from Paul Wyld]
+Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. And the most powerful exporter was Hollywood, with its South Seas adventures, its film-set dinner decor. But surf culture, too, was begining to crest, and Southern California? Was the wave's tidal epicenter. 1959's _Gidget_, and 1963's _Beach Party_, each spawned a progeny of sequels and remakes: nearly twenty films or series in twenty-odd years.
 
-Bliss it was in that dawn, primitives of a future and unknown age. 
+Surf rock would chase exotica out, buying power slowly shifting away from the Greatest Generation's lounge muzak to Boomers' rock'n'roll—the electric guitars and vocal mics now hooked up to shimmering wet reverb units. Denny and Lyman would cover Dick Dale's surf hit "Misirlou" (itself exotic—based on a Mediterranean folk melody). But by then they were playing catch-up.^[The song later featured in Tarantino's _Pulp Fiction_, whose soundtrack is often crediting for reviving surf rock] 
 
-[Ford on Beats]
-
-[The modern & the primitive often went together, the past being a source of alterity for dialectically advancing the present: Modernism & Primativism]
-
-As, in Harvard, Timothy Leary was beginning to experiment with psychedelics. All these ways of dreaming alterity. 
-
-And Orientalism again playing a role: Ginsberg's Zen Buddhism, Big Sur's Esalen. 
-
-The post-Beatnik Greenwich folk revival, in its obsession with authenticity and tradition, would seek a similar time-travel, a similar transport from the machine-like qualities of midcentury capital.
-
-[Jim Morrison]
-
-### Romantic anthropology,  shamanism, psychedelia
-
-- connection with the garden to wilderness arc
-- connection to Beats, source of alterity to bring back, souvenirs of breaking through to the otherside
-
-### xiii. The Anthropologist on the Beach
-
-_In the 50s and 60s, an island breeze swept across post-War America..._^[From a documentary on tiki culture—which documentary specifically the author has forgotten.]
-
-_Beach Party_: the beginnings of a franchise, unsuspected. An anthropologist fresh off Polynesia turns his eyes to L.A. beaches.
-
-Professor Sutwell is our Doctor Frankenstein, our Margaret Mead, our Joseph Banks—our scientist, studying alterity; our Romantic poet, seeking sublime. What foreign contagion been blown by tradewinds to the American shores? What hath been brought back from the Pacific by the Fathers, and infected a nation's Sons and Daughters? Banks had observed surfers in Tahiti; other European observers had made note of similar practices on the West African coast. [Transit of Venus]
-
-Sutwell describes himself as an explorer, searching for "contact." Like Gidget, he is an infiltrator of the surf subculture, an outsider who must learn a new dialect, a new set of aesthetic and moral principles, and the sport at their center. 
-
-There is always, in these films, a circle of surfboards around the fire, like a palisade fence—calling to mind early European illustrations of East Coast indigenous villages. Perhaps a "dame" (in Hammerstein's language) was made from sand on the shoreline, her hair from kelp, her breasts prominent, as in _Beach Party_ or PTA's _The Master_ (GIs not just far from home but ship-locked and celibate). 
-
-And _Gidget_'s Kahuna? Big Man for the Malibu tribe, a drop-out who chases the sun, and seeks to get away from his memories of "that Korea jazz"? His real-life influence was Terry "Tubesteak" Tracey, who left behind the insurance biz for a palm frond surf shack on the beach. An "anti-authoritarian sage in Wayfarer shades and Madras shorts"^[Elaine Woo, LA Times obit]; a "burly bohemian" holding court when Kathy Kohner walked by on the Malibu sands. Kathy's father would model his novel on his daughter's diary, to be adapted to silver screen. 
-
-(Always holding court, giving nicknames to the regulars. A gravitational center; a Prospero's Island. Tubesteak's most famous antic? Dressing up as Father Junipero Serra, and riding a donkey down the shoreline sands.)
-
-### xiv. Sirens, Sea, & Sex
-
-And the sea, the sea—in these films, in _Gidget_ and _Beach Party_—an embodiment of nature's rhythms: the tidal in and out, the formation and crashing of waves: procreative rhythms, killing rhythms. That which is beyond and greater than and engulfs the social; the wilderness outside the garden.^[Not so far from Melville's sea: that which cannot be tamed or domesticated, because unlike land, it "admits no marks"—cannot be inscribed, cannot be etched or carved into, built upon, assembled into structure. And if land may be written on, and the water may not, the shoreline sand—made of stone, yes, but ridged like seawaves—is something in between: a mark may stay, yes, but only hours or days, before the currents and gases, the liquid tides, wash it away again.] And its symbol is the conch shell: put it to your ear, and hear the waves as they break. Whispering, hypnotic; mysterious alluring. The powerful force which draws the surfpoets to the shore, instills in them a Romantic, almost religious devotion. (To which sex, like Circe or sirens, stands as mere distraction.)
-
-An almost sexual rhythm, in and out, waves cresting and crashing. The wet of the water and the salt of the sweat. Sex both suicide and death, the end of innocence, of individuality—independence obliterated, by coupledom, children—the end of that unattached and floating state of surf which is half libertarian and half zen.
-
-And the sirens on the shoreline, playing the game "Come closer, but not too close." Luring the men in, then dancing away—safeguarding their purity. Rhonda's bend'n'snap routine, in *Beach Party*—drawing eyes off the waves, causing wipeouts and collisons. Postures to accentuate curves, performances of nonperformance, a feigned indifference. "Oh, this old thing?"
-
-Canny themselves, and hungry for it: "Sex gorgeous hunks of male... Almost enough for second helpings."^[_Gidget_] Then they strip down, bare their bodies—"We'll have them drooling"—but the "hunks of male" keep focus on the water, cannot be lured from their boards, even as their "glands are working overtime." (The girls not yet sporting a bikini—still in a modest one-piece—although by 1965, with the ABC _Gidget_ television series, Sally Field would don a two-piece for her portrayal.)
-
-An anthropologist float-planes in, from Micronesia to the beaches of Malibu, from cannibals (like Melville's *Typee*) to the Cali coast. He is writing a book titled _The Behavior Patterns of the Young Adult and its Relation to Primitive Tribes_. His research materials include Mead's _Coming of Age In Samoa_ plus studies on puberty rites and Aztec fertility ceremonies. 
-
-He watches couples surf tandem on their soft-tops. Bronzeoiled bodies adorned with goldnecklaces. Watches a boy rub sunscreen into the inner and upper thighs of a chick, splayed out on a beach towel, in a two-piece bikini that showers her belly. (Bikini, from bikini atoll: A sunburn from a nuclear blast.)
-
-He watches their luaus, the surfboards stood upright in the sand, in a ring around a bonfire—like the palisade fence of a Wampanoag village. He likens their rock'n'roll music to a "Haitian voodoo ceremony"—the bodies shaking, jerking, spastically twisting (Wop-bopa-loo-bop-lop-bam-boom)—or to a "Samoan puberty dance," or the "mating dance of a whooping crane"—their ecstatic celebrations ended with an exhausted [[Cycling in a Tiered World|collapse]] into sand.  
-
-### xv. The Man, & Dropping Out
-
-Almost Ayn Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy,^[And this author, living in the shadow of his parents pop culture, would spend childhood hours gazing into the massive aquarium at Moondoggy's Surf Shop, in his downtown California hometown.] flexing the philosophy: "The way we see it round here, the Kahuna and me, nobody owes anybody anything. Not if they play it smart, not if they don't let themselves get involved." Henderson & Foshko: "To join Kahuna's beach is to trade in the pressures of the establishment for an idyllic existence that asks very little of escapee."
-
-A constant refrain, this—the American man gone native in Polynesia, or dropping out of the gray flannel life for Pacific paradise. 1958's _Enchanted Island_, a Technicolor adaptation of Melville's _Typee_, in which American sailors literally jump ship (floating civilization) to live among cannibals. 1957's _Captain David Grief_, 1959's _Adventures in Paradise_, and 1962's _The Beachcomber_. The 1953 United Artists drama _Return to Paradise_ (also a Michener adaptation) in which Gary Cooper plays an American beachcomber who stays too long in on the shores of Samoa. (Beachcomber: One who wanders the coastline, waiting almost passively for debris which washes up on the beach.) Or Sometimes, "staying too long" means going native; sometimes it means corrupting the natives, as in 1951's _The Bird of Paradise_.
-
-[Man as nomad]
-
-Woman as siren, distraction from the hypnagogy of the waves. As involvement, the pairing that leads inexorably to children—to responsibility, duty, all the burdens of the straightworld. 
-
-And yet, as the Hollywood ethics committee repeatedly reminds us, these men are unmoored. Ungrounded, just following the sun. Floating like a jellyfish, the ocean's embodiment of the _Tao Te Ching_. "A man needs goals," Gidget tells us—and the surfbums—on repeat, throughout the film—and she, as a vortex of sexual power, is the force which brings these men back to the straightworld, gets Moondoggy back in school and the Kahuna back in the work force. 
-
-### xvi. Mainstreaming & Miki Dora
-
-In the wake of the _Beach Party_ and _Gidget_ films (and their endless sequels and TV spinoffs^[_Gidget Goes Hawaiian_, _Gidget Goes to Rome_; _Muscle Beach Party_, _Bikini Beach_, _Pajama Party_, _Beach Blanket Bingo_, _How to Stuff A Wild Bikini_]), Malibu Beach and its "Pit" became the most famous break in the world. And the oldtimers were displaced, moved on. Jamie Brisick on Miki Dora:  
-  
-> If you took James Dean’s cool, Muhammad Ali’s poetics, Harry Houdini’s slipperiness, James Bond’s jet-setting, George Carlin’s irony and Kwai Chang Caine’s Zen, and rolled them into one man with a longboard under his arm, you’d come up with something like Miki Dora, surfing’s mythical antihero, otherwise known as the Black Knight of Malibu...
-
-With surf's popularization, Dora rejected his Malibu haunt, flashing his ass to spectators at the '67 Invitational before setting off on 
-
-> ...what can only be called the greatest surf odyssey of the 20th century. Funded primarily through bogus credit cards, forged checks and the kindness of bewitched, often deep-pocketed friends, Dora gallivanted about the globe riding the best waves... And the longer he stayed away, the more his legend grew. Throughout the ’70s, ’80s and ’90s, Dora sightings flooded back to the States, always shrouded in romance and mystique — Dora the gypsy hopping trains in Budapest, Dora the nomad on the backs of camels in Kenya, Dora the bon vivant skiing in the French Alps, Dora the jewel thief hunting diamonds in Namibia, Dora the bullshit artist at the casino in Monte Carlo, Dora the hustler on the golf course in Biarritz," [all the time his] surfboard... his magic carpet and his wits... his wings.
-
-### xvii. Café Frankenstein
-
-And the teens' haunt in _Beach Party_? Their third space, their watering hole? "Big Daddy's"—a fictionalized Café Frankenstein, run by a Beat poet in a Chinese hat and a goatee (Lord Byron's goatee, from _Gidget_), who leads local girls in meditation.
-
-The real Café Frankenstein? A Fifties haunt, on Laguna Beach, begun by a painter, a singer, and a television writer. The writer George Clayton Johnson, of *The Twilight Zone*; the singer Dave Myers, who left folk behind to become band leader for a Del-Fi surf act. And the painter? Burt Shonberg, an Army vet, whose style by self-description was either surrealist or magical realist. He'd traveled widely, and lived in Ibiza, and was inclined to quoting from the Tibetan Book of the Dead ("Be not attracted to, nor repelled by, anything. Let it all be news.") The subjects of his art including Aztec headdress, the Apollo landings, the creation of the cosmos, and of course, Frankenstein's monster.
-  
-The shop sold books and sandals alongside espresso (sometimes spiked with brandy). A stained glass window showing Frankenstein's Monster stood near the entrance—the monster's face a geometric vision of shadow and light, set against a colorful backdrop. Undercover cops frequented the joint, which was subject to several stings, and "Squaresville opposition to the hep establishment reached its hysterical apex when a local Church group protested against the window art on the grounds that stained glass was an art form exclusive to churches." ^[_Frankensteinia_ blog] 
-  
-The cafe sold in 1960—a year after _Gidget_—and the building demolished in 1962—the year before _Beach Party_.  
-
-### xviii. Big Daddy
-  
-Cappy, Beatnik owner of Big Daddy's, in his powow with the Professor: "[The kids've] got so much energy, they don't know what to do with it. They need a reason, a cause. That's why I hired him, Big Daddy. He'll give em a reason, he'll give em a cause." 
-
-The Professor, looking toward Big Daddy, napping in the corner: "What cause? He's asleep." Cappy: "He'll give em a sleeping cause, what's the difference? Gee he's a real weirdo. I found him on the beach one day walking around. He had a couple of pigeons or seagulls on his shoulders, and all these kids were gathered around him, waiting to hear the word." (Professor: "What word?" Cappy: "We don't know yet.")
 
 ### Leave Words
 
