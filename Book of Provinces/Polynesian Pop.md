@@ -162,7 +162,7 @@ There were themes from the Mediterranean, which stood to Northwestern Europe muc
 > Heaven is another name for
 > Kuai, Island of Love^[Elvis, _Blue Hawaii_]
 
-1928: [Fresh off a World War, Margaret Mead had brought back from Samoa a story like Banks's, that had the same effect it had in the 20s of 'confirming' Rousseau's vision of the noble savage]
+1928: Entre-deux-guerres, Margaret Mead brings back from fieldwork in Samoa a story much like Banks in Tahiti, and to similar effect. Western sexuality was neurotic, full of blockages and hangups, in contrast with a freer, easier Samoan sensibility. Casual sex was enjoyed by young men and women through their pubescence and early adult years. For forty years, _Coming of Age in Samoa_ was the most-read anthropology text in America; Mead became the most famous anthropologist in the world. Because of the Samoans' status as a primitive people, their sexuality could be used to reason about the "natural" state of human sexuality.
 
 La Nouvelle Cythère, the French had called Tahiti. And Mead's "bombshell" hand-in-hand with a revolution in American thought. Historian F.L. Allen, writing in the early 1930s, to bat:
 
@@ -172,16 +172,23 @@ Concepts like drive, libido, and sublimation had been distorted into a quasi-rel
 
 > Sex, it appeared, was the central and pervasive force which moved mankind. Almost every human motive was attributable to it: if you were patriotic or liked the violin, you were in the grip of sex—in a sublimated form. The first requirement of mental health was to have an uninhibited sex life. If you would be well and happy, you must obey your libido.
 
+### vii. Sex at Dawn
 
-Sex at dawn.  
+2010: _Sex at Dawn: The Prehistoric Origins of Modern Sexuality_ is published, arguing that natural human sexuality consists not of monogamous pair-bonds but promiscuous; that emotions like sexual envy and jealousy are socially constructed; and modern Western sexual practices are downstream of the Agricultural Revolution. Though hotly contested, and criticized by a number of scientific fields, the book is soon the most influential work on human sexuality of the century; while written as an attempt to overturn popular gospel, it becomes a popular gospel in its own right, fueling the rise in polyamory in the 2010s counterculture.
 
 To find, in indigeneity, a "natural" way, without the artificial constructs of culture. A cynic might ask: is an anthill, then, unnatural? But modernity, the neo-Romantics would argue, was unnatural in much the way that a high-sugar diet is unnatural. A lifestyle to which our bodies, evolved products of an ancestral world, are poorly suited.
 
-The problem was that indigenous life offered no clear answers. Instead, anthropologists were faced with an overwhelming heterogeneity. Mead's next assignment was to New Guinea, where she met and worked side-by-side with her future husband, the Jungian anthropologist Gregory Bateson. (In the Second World War, Bateson would work on the Pacific Front, for the Office of Strategic Services—learning 
+The problem was that indigenous life offered no clear answers. Instead, anthropologists were faced with an overwhelming heterogeneity. Mead's next assignment was to New Guinea, where she met and worked side-by-side with her future husband, the Jungian anthropologist Gregory Bateson (who himself would later work under John C. Lilly in the Virgin Islands).^[In the Second World War, Bateson would work for the Office of Strategic Services on Pacific Front operations, led by "red-hot Freudian" station chief Weston La Barre—concocting elaborate plans to prey on islander psychology; one involved dying Burma's Irrawaddy River yellow, hoping the color's mythological significance to local tribes would cause them to rebel against occupying Japanese.] She found a people, the Mumbanyo, so barbaric, so opposed to her values and sense of human dignity, that she left early in disgust. "The Manus people were everything the Samoans were not: rigid sexual standards were supervised by ancestor ‘Sir Ghosts’, whose skulls hung in the rafters of the village houses and kept people on their guard."^[Thomas Meaney,2014] Cannabilism, headhunting, incest, rape, and infanticide were all common; unwanted babies would simply be thrown in the river, or left out in the elements in view of the village, their cries ignored. 
 
-### Bali Hai
+Infanticide had also been common on Tahiti—Island of Love, Paradise in the Pacific. The custom was bound up in group sex practices, _Arreoy_, orgies in which only childless men and women were allowed, so thata  young woman who wished to still participate—or who could not find a man, among the group, who would accept responsibility for the child—would destroy her newborn. 
 
-1951: Harry Truman, the only human being in history to order the deployment of a nuclear bomb, is shown on _Life_ magazine in a Hawaiian shirt with bird-print. Something about the wavelengths of light: the gray flannel suit versus the brights of exotica.
+### Interlude (Gantt)
+
+1937: Ernie Gantt, having rechristened himself Donn the Beachcomber, mixes his first Zombie. Legend says he "whipped it up" on the spot, but nothing Gantt did was spontaneous. The drink was so strong that customers were limited to two per session. Other signature cocktails at Donn's: the Navy Grog, Dr. Funk, and Beachcomber's Gold. He coded his recipes, to prevent imitation—all the same, a stolen variant was served at the [[1939 World's Fair]] without credit. 
+
+### viii. Bali Hai
+
+1951: Harry Truman, the only human in history to order the dropping of a nuclear bomb on other humans, is shown on _Life_ magazine in a Hawaiian shirt with bird-print. Something about the wavelengths of light: the gray flannel suit versus the brights of exotica. Melville's [[Polytheism, or, an Ecology of Practice|rainbow polytheism]].
 
 And tiki bar? Not mere camp, but a romantic reimagining, a nostalgic fantasy that floats above a heart of darkness, a recontextualization of the time spent abroad. For the Man in the Gray Flannel Suit, the Don Draper type who spends his days in offices, sipping hard liquor, cutting deals, writing copy. A pressure valve: exotic women, fantastical music, and the pseudospook of Tiki. 
 
@@ -202,7 +209,7 @@ And the native girls? In Hollywood trope, the "confessor confidant" for an Ameri
 
 The fictional Private Witt, in _Thin Red Line_^[wormhole to Malick], would go AWOL among the Melanesians—gone native, as they say, and playing out a common pattern in American history: the Western, leaving the West behind, defecting to indigenous tribes, hoping to live in the nobility of the savage. As punishment, he would serve as stretcher-bearer [cf R.V.W.] Like Ballard's Kerans: stepping backwards in time, a "second Adam searching for the forgotten paradises of the reborn sun." And what—or who—was Tiki anyway? A Māori concept, part of the cosmology: Tiki the name of the first man—a Polynesian Adam. Carved in wood and stone, or worn in pendant round the neck: a symbol of the ancestors, now used in America as aquarium decor in dentist's offices.
 
-### Paganesian Pop: Baxter, Denny
+### ix. Paganesian Pop: Baxter, Denny
 
 Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. Sweet scent of florals, pineapple, overripe fruit. A style of drink—themes and variations on the original "rum rhapsodies" of Don the Beachcomber's, which in 1996, Beachbum Berry would canonize in _The Grog Log_ and _Sippin' Safari_.^[Rum not even Polynesian but Carribean: "Paganesian" perhaps a preferable term to Polynesian; the fantasy more a matter of "not this" than any specific "that."] A moment in musical cinema: Elvis in Hawaii^[Presley, like the [[4. Rockies, Rustlers, & Mountain Rangers#^fc4f05|Dakotas' Pettigrew]] having a stake in the new state —being financially invested in Hawaiian resorts and restaurants—and thus becoming its promoter and ambassador.]; And a musical genre—or subgenre of Latin, arguably^[perhaps of Afro-Carribean jazz]—in its own right. 
 
@@ -218,7 +225,7 @@ Baxter, Denny, Lyman: these were the big names, commanding massive orchestras. B
 
 Surf music followed, as buying power began to shift from Greatest Generation to Baby Boomer. The electric guitars and vocal mics hooked up to shimmering wet reverb units. The exotic, being "anywhere but here" could be imported from all over. Dick Dale's great hit, "Misirlou," based on a Mediterranean folk song (covered by Denny, Lyman, and the Beach Boys; featured in Tarantino's _Pulp Fiction_, often crediting for reviving the subgenre).
 
-### Romance
+### x. Romance
 
 Romance: a genre interested in the edge of the map. In crossing mountain ranges. In the Seven Seas and their desert islands. In the tropics of Tahiti. In the Northwest passage. A Polar expedition. A ship stuck in ice.
 
@@ -226,7 +233,7 @@ In wandering and wondering. In the captain's log. In the rats onboard, carrying 
 
 [Robinsonade, round out reading on _Seven Beauties of Science Fiction_]
 
-### SoCal
+### xi. SoCal
 
 Tiki was a distinctly Southern California cultural invention, nestling in with year-round sunshine and the tropical gardens: the bird of paradise flowers, the banana trees, the elephant ears that lined LA suburban yards, in garden beds that housed tiki torches for backyard luaus. (Hawaiian leis a Pan-Pacific echo of the [[(Insert) Pasadena, Garden City|Pasadena]] Rose Parade.) And coinciding with the 60s/70s rise of SoCal amusements parks—Western themed parks like Knotts Berry Farms, or the eclectic (Space Age + Frontierland + fairy tale) Disneyland, or Santa Monica's Pacific Ocean Park (or "pee-oh-pee," with an auditorium that hosted the Beach Boys, an enchanted forest, a mirror maze, a flight to Mars, a safari, a House of Tomorrow featuring Elektro—star of the [[1939 World's Fair]]—plus the centrifugal Whirl Pool^[wormhole to [[Cycling in a Tiered World]]], a model of the USS Nautilus submarine's atomic reactor, and the Mystery Island Banana Train, modeled after tropical banana plantations^[Wormhole to [[Book of Bananas & Glass]]]. (Employees from Hollywood special effects and set design were often brought on board as consultants for amusement parks. And Disney in turn would open the Enchanted Tiki Room in '63, next to Adventureland's Tahitian Terrace—with talking animatronic macaws, tiki drummers, totem poles, and Dole Whip soft-serve.)
 
@@ -240,7 +247,7 @@ The Space Age, the _Flintstones_, the Western, the South Pacific—even Christma
 
 Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. And the most powerful exporter was Hollywood. Surf culture, too, was begining to crest, and SoCal was the wave's tidal epicenter. 1959's _Gidget_, and 1963's _Beach Party_, each spawned a progeny of sequels and remakes: nearly twenty films or series in twenty-odd years.
 
-### Venice West
+### xii. Venice West
 
 And in Venice Beach? The Beatniks gathering, smoking tea, dreaming of another way of being: something rawer, more intuitive, more in touch with man's animal side. Something Dionysian. Free love. Intoxication. Some antidote to Puritanism.
 
@@ -265,7 +272,7 @@ The post-Beatnik Greenwich folk revival, in its obsession with authenticity and 
 - connection with the garden to wilderness arc
 - connection to Beats, source of alterity to bring back, souvenirs of breaking through to the otherside
 
-### The Scientist & the Sublime
+### xiii. The Scientist & the Sublime
 
 _Beach Party_: the beginnings of a franchise, unsuspected. [How many films/TV shows inspired?] An anthropologist fresh off Polynesia turns his eyes to L.A. beaches.
 
@@ -279,7 +286,7 @@ And _Gidget_'s Kahuna? Big Man for the Malibu tribe, a drop-out who chases the s
 
 (Always holding court, giving nicknames to the regulars. A gravitational center; a Prospero's Island. Tubesteak's most famous antic? Dressing up as Father Junipero Serra, and riding a donkey down the shoreline sands.)
 
-### Sirens, Sea, & Sex
+### xiv. Sirens, Sea, & Sex
 
 And the sea, the sea—in these films, in _Gidget_ and _Beach Party_—an embodiment of nature's rhythms: the tidal in and out, the formation and crashing of waves: procreative rhythms, killing rhythms. That which is beyond and greater than and engulfs the social; the wilderness outside the garden.^[Not so far from Melville's sea: that which cannot be tamed or domesticated, because unlike land, it "admits no marks"—cannot be inscribed, cannot be etched or carved into, built upon, assembled into structure. And if land may be written on, and the water may not, the shoreline sand—made of stone, yes, but ridged like seawaves—is something in between: a mark may stay, yes, but only hours or days, before the currents and gases, the liquid tides, wash it away again.] And its symbol is the conch shell: put it to your ear, and hear the waves as they break. Whispering, hypnotic; mysterious alluring. The powerful force which draws the surfpoets to the shore, instills in them a Romantic, almost religious devotion. (To which sex, like Circe or sirens, stands as mere distraction.)
 
@@ -287,7 +294,7 @@ An almost sexual rhythm, in and out, waves cresting and crashing. The wet of the
 
 And the sirens on the shoreline, playing the game "Come closer, but not too close." Luring the men in, then dancing away—safeguarding their purity. Rhonda's bend'n'snap routine, in *Beach Party*—drawing eyes off the waves, causing wipeouts and collisons. Postures to accentuate curves, performances of nonperformance, a feigned indifference. "Oh, this old thing?"
 
-Canny themselves, and hungry for it: "Sex gorgeous hunks of male... Almost enough for second helpings."^[_Gidget_] (Then they strip down, bare their bodies—"We'll have them drooling"—but the "hunks of male" keep focus on the water, cannot be lured from their boards, even as their "glands are working overtime.")
+Canny themselves, and hungry for it: "Sex gorgeous hunks of male... Almost enough for second helpings."^[_Gidget_] Then they strip down, bare their bodies—"We'll have them drooling"—but the "hunks of male" keep focus on the water, cannot be lured from their boards, even as their "glands are working overtime." (The girls not yet sporting a bikini—still in a modest one-piece—although by 1965, with the ABC _Gidget_ television series, Sally Field would don a two-piece for her portrayal.)
 
 An anthropologist float-planes in, from Micronesia to the beaches of Malibu, from cannibals (like Melville's *Typee*) to the Cali coast. He is writing a book titled _The Behavior Patterns of the Young Adult and its Relation to Primitive Tribes_. His research materials include Mead's _Coming of Age In Samoa_ plus studies on puberty rites and Aztec fertility ceremonies. 
 
@@ -295,7 +302,7 @@ He watches couples surf tandem on their soft-tops. Bronzeoiled bodies adorned wi
 
 He watches their luaus, the surfboards stood upright in the sand, in a ring around a bonfire—like the palisade fence of a Wampanoag village. He likens their rock'n'roll music to a "Haitian voodoo ceremony"—the bodies shaking, jerking, spastically twisting (Wop-bopa-loo-bop-lop-bam-boom)—or to a "Samoan puberty dance," or the "mating dance of a whooping crane"—their ecstatic celebrations ended with an exhausted [[Cycling in a Tiered World|collapse]] into sand.  
 
-### The Man, & Dropping Out
+### xv. The Man, & Dropping Out
 
 Almost Ayn Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy,^[And this author, living in the shadow of his parents pop culture, would spend childhood hours gazing into the massive aquarium at Moondoggy's Surf Shop, in his downtown California hometown.] flexing the philosophy: "The way we see it round here, the Kahuna and me, nobody owes anybody anything. Not if they play it smart, not if they don't let themselves get involved." Henderson & Foshko: "To join Kahuna's beach is to trade in the pressures of the establishment for an idyllic existence that asks very little of escapee."
 
@@ -307,7 +314,7 @@ Woman as siren, distraction from the hypnagogy of the waves. As involvement, the
 
 And yet, as the Hollywood ethics committee repeatedly reminds us, these men are unmoored. Ungrounded, just following the sun. Floating like a jellyfish, the ocean's embodiment of the _Tao Te Ching_. "A man needs goals," Gidget tells us—and the surfbums—on repeat, throughout the film—and she, as a vortex of sexual power, is the force which brings these men back to the straightworld, gets Moondoggy back in school and the Kahuna back in the work force. 
 
-### Mainstreaming & Miki Dora
+### xvi. Mainstreaming & Miki Dora
 
 In the wake of the _Beach Party_ and _Gidget_ films (and their endless sequels and TV spinoffs^[_Gidget Goes Hawaiian_, _Gidget Goes to Rome_; _Muscle Beach Party_, _Bikini Beach_, _Pajama Party_, _Beach Blanket Bingo_, _How to Stuff A Wild Bikini_]), Malibu Beach and its "Pit" became the most famous break in the world. And the oldtimers were displaced, moved on. Jamie Brisick on Miki Dora:  
   
@@ -317,7 +324,7 @@ With surf's popularization, Dora rejected his Malibu haunt, flashing his ass to 
 
 > ...what can only be called the greatest surf odyssey of the 20th century. Funded primarily through bogus credit cards, forged checks and the kindness of bewitched, often deep-pocketed friends, Dora gallivanted about the globe riding the best waves... And the longer he stayed away, the more his legend grew. Throughout the ’70s, ’80s and ’90s, Dora sightings flooded back to the States, always shrouded in romance and mystique — Dora the gypsy hopping trains in Budapest, Dora the nomad on the backs of camels in Kenya, Dora the bon vivant skiing in the French Alps, Dora the jewel thief hunting diamonds in Namibia, Dora the bullshit artist at the casino in Monte Carlo, Dora the hustler on the golf course in Biarritz," [all the time his] surfboard... his magic carpet and his wits... his wings.
 
-### Café Frankenstein
+### xvii. Café Frankenstein
 
 And the teens' haunt in _Beach Party_? Their third space, their watering hole? "Big Daddy's"—a fictionalized Café Frankenstein, run by a Beat poet in a Chinese hat and a goatee (Lord Byron's goatee, from _Gidget_), who leads local girls in meditation.
 
@@ -327,7 +334,7 @@ The shop sold books and sandals alongside espresso (sometimes spiked with brandy
   
 The cafe sold in 1960—a year after _Gidget_—and the building demolished in 1962—the year before _Beach Party_.  
 
-### Big Daddy
+### xviii. Big Daddy
   
 Cappy, Beatnik owner of Big Daddy's, in his powow with the Professor: "[The kids've] got so much energy, they don't know what to do with it. They need a reason, a cause. That's why I hired him, Big Daddy. He'll give em a reason, he'll give em a cause." 
 
@@ -351,7 +358,7 @@ The Professor, looking toward Big Daddy, napping in the corner: "What cause? He'
 - Cowboys (silence --> glam trajectory)
 - counterculture as the unsaid; occult as the unseeno
 
-### Present Day
+### xix. Present Day
 
 2021: In the midst of the COVID pandemic, a TikTok trend circulates, citing a primordial "diving reflex" triggered by splashing cold water on the face—a cure, the influencers claim, for the anxiety and depression of modern life.
 
