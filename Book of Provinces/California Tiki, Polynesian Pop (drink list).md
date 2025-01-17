@@ -1,5 +1,5 @@
 ---
-Related entries: "[[Polynesian Pop]]"
+Related entries: "[[Polynesian Pop, Surfin' Safari]]"
 ---
 
 ### Trader Vic Bergeron's 1944 Mai Tai

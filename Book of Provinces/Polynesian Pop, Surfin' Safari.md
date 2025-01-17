@@ -3,11 +3,13 @@ aliases:
   - California Tiki, Pagan Paradise
 Campaigns:
   - "[[California Dreamin']]"
-Notes: See also The Sublime, Herakles slays his children, Joseph Banks in Tahiti, PTA's The Master, Conrad's Heart of Darkness, Malick's Thin Red Line. Leaving the garden, finding another garden, and returning.
+Notes: "See also: The Sublime, Herakles slays his children, Joseph Banks in Tahiti, PTA's The Master, Conrad's Heart of Darkness, Malick's Thin Red Line. Leaving the garden, finding another garden, and returning."
 Related entries:
   - "[[The Way of Water]]"
   - "[[3. A Western Diary]]"
   - "[[To The Thin Red Line]]"
+  - "[[Wond'ring, Wand'ring (The Scientist & The Sublime)]]"
+  - "[[Another Green World]]"
 tags:
   - romance
   - surfing
@@ -32,6 +34,10 @@ tags:
   - humphry-davy
   - the-sixties
 ---
+```table-of-contents
+```
+# Polynesian Pop
+
 > Columinated ruins domino... 
 > Beyond belief a broken man too tough to cry...
 > Surf's up
@@ -46,9 +52,6 @@ tags:
 > 
 > —Van Dyke Parks, lyrics for Brian Wilson's "Surf's Up"
 
-
-```table-of-contents
-```
 ### i. The Dolphins
 
 1966: Fred Neil—whose songs reached ears mainly through others' voices—pens "The Dolphins." Tim Buckley would cover it seven years later, two years before dying of a heroin overdose in Santa Monica, CA, aged twenty-eight; his musical legacy now primarily resting on  the 7th take of "Song to a Siren," from a posthumous *Works In Progress*. Neil himself would live—barely—to see Medicare eligibility, but died nonetheless in obscurity: his own legacy defined by Harry Nilsson's rendition of Neil's "Everybody's Talkin," for 1969's _Midnight Cowboy_.^[Nilsson was good at this, giving exposure to the obscure through his cover songs, as he did with Randy Newman on 1970's _Nilsson Sings Newman_. (And Newman, despite a career of sardonic wit and social satire, would be remembered chiefly for the sappy & straight-faced "You've Got A Friend In Me," for the _Toy Story_ soundtrack.)] A film which ends with a death of despair, mid-flight from frozen urban squalor to the tropical relief of Florida palm trees, as the rolling guitar line of "Everybody's Talkin" plays.^[Guitarist Al Casey's fingerwork was part of the fabric of midcentury musical fantasy: the pop-Westerns of Lee Hazelwood, the country record of Johnny Cash and Glen Campbell, the raga of Ravi Shankar, the racetracks of Elvis's *Speedway*, the audio aphrodisiacs of the Mystic Moods Orchestra, the surf fantasias of the Beach Boys' Pet Sounds and "Surf's Up"—even Randy Newman's Van Dyke Parks-produced debut.] *Escape to the Source... Dissolve in a warm pond... Leave the gridded citylization behind.*
@@ -213,31 +216,37 @@ Not mere camp: a veritable subculture, or at least a genre of experience—a par
 
 A style of drink—themes and variations on the original "rum rhapsodies" and tropical elixirs of Don the Beachcomber's, which in 1996, Beachbum Berry would canonize in _The Grog Log_ and _Sippin' Safari_. (Rum not even Polynesian but Carribean: "Paganesian" perhaps a preferable term to Polynesian; the fantasy more a matter of "not this" than any specific "that.")
 
-A moment in musical cinema: _South Pacific_; _Cobra Woman_; Elvis in Hawaii, times three—Presley, like the [[4. Rockies, Rustlers, & Mountain Rangers#^fc4f05|Dakotas' Pettigrew]] having a stake in the new state, being financially invested in Hawaiian resorts and restaurants when he became its promoter and ambassador. 
+A moment in musical cinema: _South Pacific_; Elvis in Hawaii, times three—Presley, like the [[4. Rockies, Rustlers, & Mountain Rangers#^fc4f05|Dakotas' Pettigrew]] having a stake in the new state, being financially invested in Hawaiian resorts and restaurants when he became its promoter and ambassador. And paganism so often lumped together: Maria Montez—Queen of Technicolor, 1940s film star of South Seas adventures like _Cobra Woman_, _South of Tahiti_, and _White Savage_—would also play Sheherazade in _Arabian Nights_. ^[Her co-star in several of these films, Sabu Dastagir—who himself fought in the Pacific as a gunner on B-24 Liberators—would play Indian elephant drivers, an Iraqi thief, a Persian acrobat, and an island stowaway.]
 
 Not so much a literary movement, but with literary influences. Thor Heyerdahl's _Kon-Tiki_ [wormhole to _Sun Ra_ discussion], James Michener's _Tales of the South Pacific_. Texts which ignited the tiki-torch fires of a generation. Heyerdahl's journey—a demonstration of the possibility of seaward migration between Polynesia and South America—would end in a Tahiti, much transformed by European contact, from the time of Joseph Banks. And Bali Hai? Michener's concept, popularized in *South Pacific*.
 
-And a musical genre—or subgenre of Latin, arguably, or Afro-Carribean jazz—in its own right. 
+So too with Melville's _Typee_, Robert Louis Stevenson, London's _South Sea Tales_ and Maugham's _Moon and Sixpence_. Shakespeare's _The Tempest_. Defoe's _Robinson Crusoe_ would inspire a Luis Buñuel film adaptation, plus 1954's _Miss Robin Crusoe_, 1960's _Swiss Family Robinson_, and the 1966 Disney comedy _Lt. Robin Crusoe, U.S.N._
 
+First and foremost, it was a musical genre—or subgenre of Latin, or else Afro-Carribean jazz with trappings of paganism—it was always debated. Millions of records sold til the Vietnam War darkened America's relationship to the Orient, which was really (to a Pacific Coast mind) an extreme Occident.^[Henderson & Foshko also cite the growing interest in authenticity, among the Boomers—and cite Sven Kirsten's speculation that the Tiki was coming to be seen as "politically incorrect and in bad taste." For them, it would be buckskin moccasins and fringe—the domestic noble savage, instead of the foreign.] The right balance of [[8. Foreign & Familiar (Sundry)|foreign & familiar]]. Not too alien to no longer register as alien.^[Wormhole to the discussion of Horner's _Avatar_ soundtrack.] A tropical ersatz, "the mood music of place, but no place familiar," both soothing and simulating.^[Hip Wax, 1996] Soft island breezes, bringing strange melodies. Birdsong and cat snarl, kaʻekeʻeke, bongos gongs and conga, vibraphones and conch shell trumpets, Tahitian logs and Chinese bell trees. 
 
+Les Baxter, the movement's great innovator, had been classically trained, had imported aspects of Modernist and Romantic classical music—Stravinsky, Debussy, Ravel—into his signature style, which was a hodge-podge or hybrid form, "movie music without the movie."^[Phil Ford, "Taboo: Time and Belief in Exotica." Ford continues, describing the formal gambits of Baxter's "pop-modernist ambitions": "pentatonic and modal scales, particularly the 'Spanish' phrygian, with its flattened seventh and second scale degrees; a stratified texture of ostinatos; planing strong chords undergrided with Latin percussion; and passages in parallel fourths and fifths..." as well as the "use of recurrent unifying motifs in the style of post-Lisztian orchestral art music..."]
 
-Music, though, would be its greatest progeny, millions of records sold til the Vietnam War darkened America's relationship to the Orient, which was really (to a Pacific Coast mind) an extreme Occident.^[Henderson & Foshko also cite the growing interest in authenticity, among the Boomers—and cite Sven Kirsten's speculation that the Tiki was coming to be seen as "politically incorrect and in bad taste." For them, it would be buckskin moccasins and fringe—the domestic noble savage, instead of the foreign.] Les Baxter. Martin Denny. Arthur Lyman. Latin and jazz music, structurally—but with the trappings of paganism. The right balance of [[8. Foreign & Familiar (Sundry)|foreign & familiar]]. Not too alien to no longer register as alien.^[Wormhole to the discussion of Horner's _Avatar_ soundtrack.] A tropical ersatz, "the mood music of place, but no place familiar," both soothing and simulating.^[Hip Wax, 1996] Soft island breezes, bringing strange melodies. Birdsong and cat snarl, kaʻekeʻeke, bongos gongs and conga, vibraphones and conch shell trumpets, Tahitian logs and Chinese bell trees. 
+Baxter's _Ritual of the Savage_ takes the Western listener from "Busy Port" through "Jungle River Boat" and past the threshold guardian of the "Stone God" into the "Quiet Village"—and finally, show him the innermost sanctum: "The Ritual."
 
-Baxter, Denny, Lyman: these were the big names, commanding massive orchestras. But these are but a few names that have survived the trial of decades. Among their comrades lost to the sea of time: Michael Magne, Elisabeth Waldo, Yma Sumac,^[Henderson & Foshko: "...Sumac remained a star throughout the Exotica period, playing Carnegie Hall and the Hollywood Bowl. The government of Peru even backed up the claim that she was descended from the last Incan emperor, making her a princess of sorts. Her inherent mystery was such a commonplace subject that Walter Winchell theorized in 1951 she was actually a Brooklynite originally called Amy Camus, and everything else was made up." As Zimmerman would become Dylan, and another Jew—Elliott Adnopoz, son of a Brooklyn dentist—would rename himself Ramblin' Jack and join on Zimmerman's Rolling Thunder Revue.] Tak Shindo, Sondi Sodsai, Sabu Martinez, Tito Puente, Carl Stevens, Rex Kona & his Mandarins, Paul Page & the Island Aires. Frank Hunter, Mike Simpson, Ted Abuletta, Robert Drasnin, Preston Epps, Jack "Mr. Bongo" Costanzo, Eden Ahbez, Augie Colon, Paul Conrad & Paul Page, Axel Stordahl, the Gene Rains Group, Ihilani & her South Pacificaires, Bill Jaffee & his Islanders, Don Tiare & his Orchestra Exotique, Bob Romeo his Flute & the Jungle Sextet, the South Sea Seranaders.^[(And Tahitian records, once ubiquitous in California, are now all but forgotten: The Bonaires, Chango & the Polynesians, Gaston Gilbert, Carlos Rubio, Toti's Tahitians, Nat Mara & his Tahitians, The Royal Polynesians, Eddie Lund Presents, Charles Mauu his Coconut Uke & Roche's Tahitians.)]
+Denny had played as a musician at Don the Beachcomber's Hawaiian location—then switched to the Shell Bar at the Hawaiian Village Hotel. Henderson & Foshko: "When the band heard frogs calling during one of their rehearsals, they began to imitate the[m]." James Michener would write the liner notes for Denny's 1959 _Hypnotique_. And Arthur Lyman, bandmember in Denny's quartet? Would record his highwater mark _Taboo_ (1958) at the same hotel, the LP's liner notes boasting that its ocean sounds were "real Pacific salt water waves," and its "Native cries" were "well, weird but real." 
 
-- James Michener wrote liner notes for Denny's _Hypnotique_.
-- Denny had played as a musician at Don the Beachcomber's Hawaiian location, then moving to the Shell Bar at the Hawaiian Village Hotel. Henderson & Foshko: "When the band heard frogs calling during one of their rehearsals, they began to imitate the[m]." And Arthur Lyman, bandmember in Denny's quartet, would record his highwater mark _Taboo_ (1958) at the same hotel, the LP's liner notes boasting that its ocean sounds were "real Pacific salt water waves," and its "Native cries" were "well, weird but real." 
-- Baxter's _Ritual of the Savage_ taking the listener from "Busy Port" through "Jungle River Boat" and past the threshold of the "Stone God" into the "Quiet Village."
+Baxter, Denny, Lyman: these were the big names, commanding massive orchestras. But these are but a few names that have survived the trial of decades. Among their comrades lost to the sea of time: Michael Magne, Elisabeth Waldo, Yma Sumac,^[Henderson & Foshko: "...Sumac remained a star throughout the Exotica period, playing Carnegie Hall and the Hollywood Bowl. The government of Peru even backed up the claim that she was descended from the last Incan emperor, making her a princess of sorts. Her inherent mystery was such a commonplace subject that Walter Winchell theorized in 1951 she was actually a Brooklynite named Amy Camus, and everything else was made up." As Zimmerman would become Dylan, and another Jew—Elliott Adnopoz, son of a Brooklyn dentist—would rename himself Ramblin' Jack and join on Zimmerman's Rolling Thunder Revue.] Tak Shindo, Sondi Sodsai, Sabu Martinez, Tito Puente, Carl Stevens, Frank Hunter, Mike Simpson, Ted Abuletta, Robert Drasnin, Preston Epps, Eden Ahbez, Augie Colon, Paul Conrad, Axel Stordahl, Jack "Mr. Bongo" Costanzo,  the Gene Rains Group, Ihilani & her South Pacificaires, Bill Jaffee & his Islanders, Don Tiare & his Orchestra Exotique, Bob Romeo his Flute & the Jungle Sextet, the South Sea Seranaders, Rex Kona & his Mandarins, Paul Page & the Island Aires.^[And Tahitian records, once ubiquitous in California, are now all but forgotten: The Bonaires, Chango & the Polynesians, Gaston Gilbert, Carlos Rubio, Toti's Tahitians, Nat Mara & his Tahitians, The Royal Polynesians, Eddie Lund Presents, Charles Mauu his Coconut Uke & Roche's Tahitians.]
 
-Surf music followed, as buying power began to shift from Greatest Generation to Baby Boomer. The electric guitars and vocal mics hooked up to shimmering wet reverb units. The exotic, being "anywhere but here" could be imported from all over. Dick Dale's great hit, "Misirlou," based on a Mediterranean folk song (covered by Denny, Lyman, and the Beach Boys; featured in Tarantino's _Pulp Fiction_, often crediting for reviving the subgenre).
+### x.
 
-### x. Romance
+Above all, the music was moody and libidinal. Phil Ford, "Taboo": "The human objects of orientalist perceptions are unreasoning, instinctual, indolent, childish, cruel, sexual—the old colonial hand's half-wishful inversion of his own self-understanding." The "dark" and Dionysian, abandoned in the pursuit of Apollonian administrative ideals. But also the innocence of childhood, given up in pursuit of adulthood. 
 
-Romance: a genre interested in the edge of the map. In crossing mountain ranges. In the Seven Seas and their desert islands. In the tropics of Tahiti. In the Northwest passage. A Polar expedition. A ship stuck in ice.
+These were the devil's temptations: lust, passion, instinct. And yet they were also seemingly paradisal. What if all this civilization, all this self-restraint, shackled, rather than liberating, man? Rousseau's old query. 
 
-In wandering and wondering. In the captain's log. In the rats onboard, carrying plague (contagion and contact). In science and the sublime: in the carnivorous plant: in nature, in all its grand and terrible beauty. Herodotus: the first writer of romance, though the Greeks and Romans had a veritable tradition: [Insert Moore on Romance]
+The grass always seemed greener, yes, but might we have our civilization and dispose of it too? Imbibe the pagan fruits? Move with pagan energies? A vacation from our problems, a fantasy—in the 50s, exotica a bit like carnival, a pressure valve, a daydream—modern technologies like the hi-fi set and the film projector allowing us a reprieve from modernity. 
 
-[Robinsonade, round out reading on _Seven Beauties of Science Fiction_]
+But were longings so easily quenched, or did they only create more desires? Some are content with armchair travels; there are others for whom such books are gateways to the actual Amazon. Film after Hollywood film depicted the figurative soldier on civilizational AWOL—surfers, beachcombers, drop-outs, men running from their old lives, and responsibility—only to inevitably be persuaded—usually by a woman—to return to his station. 
+
+In the 60s, some Americans would start asking whether the grass really was greener. Wonder whether pagan energies might not just act as a destination for psychic vacationing, but be integrated into everyday life.
+
+### Interlude (Second Age of Wonder)
+
+If the _Endeavour_'s 1769 journey to Tahiti had ushered in the first Age of Wonder, here was the second. [[Wond'ring, Wand'ring (The Scientist & The Sublime)|The beauty and terror of the larger world, of nature, of science.]] We wonder at the new, the unknown, the extraordinary, the unsuspected—hence its connection to wandering. War and global trade were bringing all the world's cultures within reach. Science had given us nuclear weaponry and existential threat. It had also brought outerspace within reach. The science-fiction and fantasy novels that began to flourish in the midcentury—these were romances, in every sense of the word.
 
 ### xi. SoCal
 
@@ -249,10 +258,13 @@ Tiki bars were born in Hollywood: Don's Beachcomber, the Kon Tiki Ports, Trader 
 
 The drink with Mvuent Aloysius? Three Dots and a Dash: a lost recipe from Donn the Beachcomber, rediscovered in an old bartender's notebook (not far from a captain's log...) by Beachbum Berry, preeminent historian of Tiki mixology. And Donn the Beachcomber was not Donn but Ernie Gantt, fantastically rechristened, with as much Hollywood fable to him as historical fact. He had served in the Air Force, true, but in Europe—not the Pacific—and a decade after opening his bar. He claimed to have island-hopped his way across the South Pacific, in his youth, but the stories are contested.
 
-The Space Age, the _Flintstones_, the Western, the South Pacific—even Christmas: somehow all of these were interchangeable, blended in with each other, so that the Robinsonade _Gilligan's Island_ could be canceled to make room for _Gunsmoke_. Arthur Lyman recorded a Christmas record, _Mele Kalikimaka_, and Les Baxter the astro-lounge _Space Escapade_. Fantasies of not-this; romances of the other. SoCal a fantasyland, a total escape, the Valley of Camp. Lalaland: The city which produced and exported these fantasies for a nation.
+The Space Age, the _Flintstones_, the Western, the South Pacific—somehow all of these were interlinked, interchangeable, so that the Robinsonade _Gilligan's Island_ could be canceled to make room for _Gunsmoke_. 1964's _Robinson Crusoe on Mars_ would re-set the classic adventure tale in outer space. 1965's _Treasure of the Aztecs_ and _Pyramid of the Sun God_ would set a cowboy tale in Mexico. There were shared themes of colonial administrators, primitive peoples, life on the frontier. And Christmas—somehow even Christmas was tied up, part of the fantastical color—so that Arthur Lyman recorded a Christmas record, _Mele Kalikimaka_, and Les Baxter the astro-lounge _Space Escapade_. Fantasies of not-this; romances of the other. SoCal a fantasyland, a total escape, the Valley of Camp. Lalaland: The city which produced and exported these fantasies for a nation.
 
 Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. And the most powerful exporter was Hollywood. Surf culture, too, was begining to crest, and SoCal was the wave's tidal epicenter. 1959's _Gidget_, and 1963's _Beach Party_, each spawned a progeny of sequels and remakes: nearly twenty films or series in twenty-odd years.
 
+Surf music followed, as buying power began to shift from Greatest Generation to Baby Boomer. The electric guitars and vocal mics hooked up to shimmering wet reverb units. The exotic, being "anywhere but here" could be imported from all over. Dick Dale's great hit, "Misirlou," based on a Mediterranean folk song (covered by Denny, Lyman, and the Beach Boys; featured in Tarantino's _Pulp Fiction_, often crediting for reviving the subgenre).
+
+# Surfin' Safari
 ### xii. Venice West
 
 And in Venice Beach? The Beatniks gathering, smoking tea, dreaming of another way of being: something rawer, more intuitive, more in touch with man's animal side. Something Dionysian. Free love. Intoxication. Some antidote to Puritanism.
@@ -348,23 +360,12 @@ Cappy, Beatnik owner of Big Daddy's, in his powow with the Professor: "[The kids
 
 The Professor, looking toward Big Daddy, napping in the corner: "What cause? He's asleep." Cappy: "He'll give em a sleeping cause, what's the difference? Gee he's a real weirdo. I found him on the beach one day walking around. He had a couple of pigeons or seagulls on his shoulders, and all these kids were gathered around him, waiting to hear the word." (Professor: "What word?" Cappy: "We don't know yet.")
 
-### Romanticism: Wond'ring & Wand'ring
-
-- encounters with natural Other
-- captain's log, souvenirs (as the epiphanies Davy, James brought back were—"the smell of turpentine"—souvenirs)
-- Nosferatu & Pocahontas as inverse narratives 
-- scale, vastness, sublime
-- scale of landscape in Westerns; silent figure, solitary figure
-
-### Robinsonade
-
-- leaving intrinsic for extrinsic games
-- rebuilding, survival narratives, apocalyptica, zombie films, survival radio
-
 ### Leave Words
 
 - Cowboys (silence --> glam trajectory)
 - counterculture as the unsaid; occult as the unseeno
+
+Phil Ford: "The wordlessness of exotica vocalise itself is the sign of a passion beyond words"
 
 ### xx. Sex at Dawn
 
