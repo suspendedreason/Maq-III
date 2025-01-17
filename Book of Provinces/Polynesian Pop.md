@@ -209,6 +209,10 @@ And the native girls? In Hollywood trope, the "confessor confidant" for an Ameri
 
 The fictional Private Witt, in _Thin Red Line_^[wormhole to Malick], would go AWOL among the Melanesians—gone native, as they say, and playing out a common pattern in American history: the Westerner, leaving the West behind, defecting to indigenous tribes, hoping to live in the nobility of the savage. As punishment, he would serve as stretcher-bearer [cf R.V.W.] Like Ballard's Kerans: stepping backwards in time, a "second Adam searching for the forgotten paradises of the reborn sun." And what—or who—was Tiki anyway? A Māori concept, part of the cosmology: Tiki the name of the first man—a Polynesian Adam. Carved in wood and stone, or worn in pendant round the neck: a symbol of the ancestors, now used as aquarium decor in American dental offices.
 
+### Interlude (Bikini)
+
+1946: Louis Réard, just days after the detonation of a nuclear bomb over Bikini Atoll, introduces Paris a new two-piece suit design.
+
 ### ix. Paganesian Pop: Baxter, Denny
 
 Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. Sweet scent of florals, pineapple, overripe fruit. A style of drink—themes and variations on the original "rum rhapsodies" of Don the Beachcomber's, which in 1996, Beachbum Berry would canonize in _The Grog Log_ and _Sippin' Safari_.^[Rum not even Polynesian but Carribean: "Paganesian" perhaps a preferable term to Polynesian; the fantasy more a matter of "not this" than any specific "that."] A moment in musical cinema: Elvis in Hawaii^[Presley, like the [[4. Rockies, Rustlers, & Mountain Rangers#^fc4f05|Dakotas' Pettigrew]] having a stake in the new state —being financially invested in Hawaiian resorts and restaurants—and thus becoming its promoter and ambassador.]; And a musical genre—or subgenre of Latin, arguably^[perhaps of Afro-Carribean jazz]—in its own right. 
