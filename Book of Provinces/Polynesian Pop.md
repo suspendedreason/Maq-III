@@ -172,19 +172,11 @@ Concepts like drive, libido, and sublimation had been distorted into a quasi-rel
 
 > Sex, it appeared, was the central and pervasive force which moved mankind. Almost every human motive was attributable to it: if you were patriotic or liked the violin, you were in the grip of sex—in a sublimated form. The first requirement of mental health was to have an uninhibited sex life. If you would be well and happy, you must obey your libido.
 
-### vii. Sex at Dawn
-
-2010: _Sex at Dawn: The Prehistoric Origins of Modern Sexuality_ is published, arguing that natural human sexuality consists not of monogamous pair-bonds but promiscuous; that emotions like sexual envy and jealousy are socially constructed; and modern Western sexual practices are downstream of the Agricultural Revolution. Though hotly contested, and criticized by a number of scientific fields, the book is soon the most influential work on human sexuality of the century; while written as an attempt to overturn popular gospel, it becomes a popular gospel in its own right, fueling the rise in polyamory in the 2010s counterculture.
-
-To find, in indigeneity, a "natural" way, without the artificial constructs of culture. A cynic might ask: is an anthill, then, unnatural? But modernity, the neo-Romantics would argue, was unnatural in much the way that a high-sugar diet is unnatural. A lifestyle to which our bodies, evolved products of an ancestral world, are poorly suited.
-
-The problem was that indigenous life offered no clear answers. Instead, anthropologists were faced with an overwhelming heterogeneity. Mead's next assignment was to New Guinea, where she met and worked side-by-side with her future husband, the Jungian anthropologist Gregory Bateson (who himself would later work under John C. Lilly in the Virgin Islands).^[In the Second World War, Bateson would work for the Office of Strategic Services on Pacific Front operations, led by "red-hot Freudian" station chief Weston La Barre—concocting elaborate plans to prey on islander psychology; one involved dying Burma's Irrawaddy River yellow, hoping the color's mythological significance to local tribes would cause them to rebel against occupying Japanese.] She found a people, the Mumbanyo, so barbaric, so opposed to her values and sense of human dignity, that she left early in disgust. "The Manus people were everything the Samoans were not: rigid sexual standards were supervised by ancestor ‘Sir Ghosts’, whose skulls hung in the rafters of the village houses and kept people on their guard."^[Thomas Meaney,2014] Cannabilism, headhunting, incest, rape, and infanticide were all common; unwanted babies would simply be thrown in the river, or left out in the elements in view of the village, their cries ignored. 
-
-Infanticide had also been common on Tahiti—Island of Love, Paradise in the Pacific. The custom was bound up in group sex practices, _Arreoy_, orgies in which only childless men and women were allowed, so thata  young woman who wished to still participate—or who could not find a man, among the group, who would accept responsibility for the child—would destroy her newborn. 
-
 ### Interlude (Gantt)
 
 1937: Ernie Gantt, having rechristened himself Donn the Beachcomber, mixes his first Zombie. Legend says he "whipped it up" on the spot, but nothing Gantt did was spontaneous. The drink was so strong that customers were limited to two per session. Other signature cocktails at Donn's: the Navy Grog, Dr. Funk, and Beachcomber's Gold. He coded his recipes, to prevent imitation—all the same, a stolen variant was served at the [[1939 World's Fair]] without credit. 
+
+Food at Donn's eaten with chopsticks—the celebrity guests just learning how—but who was in a rush, on those warm Pacific nights, a balmy seabreeze enchanting the veranda?
 
 ### viii. Bali Hai
 
@@ -201,23 +193,33 @@ The simplicity of "primitive" or premodern life among the palm fronds no doubt p
 
 > [I] went off as a 19 year old to teach high school in the Phillipines... I noticed in this very poor village, I was teaching English, that people seemed happier than the people in Beverly Hills, and it blew me away. And I came back home... and as I walked around town, around the West Side of Los Angeles, [I noticed] all these people had this nervous tic, always looking for what more they could get... Like a nervous disease they had, and they weren't happy.^[2013 interview for AIEMCA]
 
-In this he echoes Tom Rath, protagonist of Sloan Wilson's 1955 bestseller, _The Man in the Gray Flannel Suit_ (an inspiration for the 2010s HBO series _Mad Men_). 
+In this he echoes Tom Rath, protagonist of Sloan Wilson's 1955 bestseller, _The Man in the Gray Flannel Suit_ (which would become a popular film in 1956, and an inspiration for the 2007 HBO series _Mad Men_). 
 
 > I really don't know what I was looking for when I got back from the war but it seemed as though all I could see was a lot of bright young men in gray flannel suits rushing around New York in a frantic parade to nowhere. They seemed to me to be pursuing neither ideals nor happiness—they were pursuing a routine. For a long while I thought I was on the sidelines watching that parade, and it was quite a shock to glance down and see that I too was wearing a gray flannel suit. 
 
 And the native girls? In Hollywood trope, the "confessor confidant" for an American protagonist, the "Wahini in Waiting" through which island life "literally had legs." Sexual tension in the attraction to a forbidden other. Fertile symbol for a possible [[6. Hybrids|hybridity]].^[Both _South Pacific_ and _Donovan's Reef_—as well as two other Michener works, _Sayonara_ and _Until They Wait_—interrogate either Americans' discomfort with miscegenation, or the temporary romances between occupying soldiers and occupied locals.] "She was the antidote to Puritanism—the embodiment of freedom but still somehow innocent and unspoiled."^[Henderson & Foshko. And Hugh Hefner was a regular at the Beverly Hills Trader Vic's.] Tens, if not hundreds, of thousands of babies were born overseas of anonymous American servicemen, in the latter years of the war.
 
-The fictional Private Witt, in _Thin Red Line_^[wormhole to Malick], would go AWOL among the Melanesians—gone native, as they say, and playing out a common pattern in American history: the Westerner, leaving the West behind, defecting to indigenous tribes, hoping to live in the nobility of the savage. As punishment, he would serve as stretcher-bearer [cf R.V.W.] Like Ballard's Kerans: stepping backwards in time, a "second Adam searching for the forgotten paradises of the reborn sun." And what—or who—was Tiki anyway? A Māori concept, part of the cosmology: Tiki the name of the first man—a Polynesian Adam. Carved in wood and stone, or worn in pendant round the neck: a symbol of the ancestors, now used as aquarium decor in American dental offices.
+The fictional Private Witt, in _Thin Red Line_^[wormhole to Malick], would go AWOL among the Melanesians—gone native, as they say. And playing out a common pattern in American history: the Westerner, leaving the West behind—defecting to indigenous tribes, hoping to live in the nobility of the savage. There was an asymmetry in these defections: American colonists had noted it as early as the 17th century. 
+
+As punishment for his defection, he would serve as stretcher-bearer [cf R.V.W.] Like Ballard's Kerans: stepping backwards in time, a "second Adam searching for the forgotten paradises of the reborn sun." And what—or who—was Tiki anyway? A Māori concept, part of the cosmology: Tiki the name of the first man—a Polynesian Adam. Carved in wood and stone, or worn in pendant round the neck: a symbol of the ancestors, now used as aquarium decor in American dental offices.
 
 ### Interlude (Bikini)
 
-1946: Louis Réard, just days after the detonation of a nuclear bomb over Bikini Atoll, introduces Paris a new two-piece suit design.
+1946: Louis Réard, just days after the detonation of a nuclear bomb over Bikini Atoll, introduces Paris a new two-piece bathing suit design. By the end of the 20th century, it is the best-selling suit style.
 
 ### ix. Paganesian Pop: Baxter, Denny
 
-Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. Sweet scent of florals, pineapple, overripe fruit. A style of drink—themes and variations on the original "rum rhapsodies" of Don the Beachcomber's, which in 1996, Beachbum Berry would canonize in _The Grog Log_ and _Sippin' Safari_.^[Rum not even Polynesian but Carribean: "Paganesian" perhaps a preferable term to Polynesian; the fantasy more a matter of "not this" than any specific "that."] A moment in musical cinema: Elvis in Hawaii^[Presley, like the [[4. Rockies, Rustlers, & Mountain Rangers#^fc4f05|Dakotas' Pettigrew]] having a stake in the new state —being financially invested in Hawaiian resorts and restaurants—and thus becoming its promoter and ambassador.]; And a musical genre—or subgenre of Latin, arguably^[perhaps of Afro-Carribean jazz]—in its own right. 
+Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. Sweet scent of florals, tongue-sting of pineapple, thick atmosphere of overripe fruit. 
 
-Henderson & Foshko trace it to literary influences: Thor Heyerdahl's _Kon-Tiki_ [wormhole to _Sun Ra_ discussion], James Michener's _Tales of the South Pacific_. Texts which ignited "the fires of an entire generation." Heyerdahl's journey—a demonstration of the possibility of seaward migration between Polynesia and South America—would end in a Tahiti, much transformed by European contact, from the time of Joseph Banks. Bali Hai was Michener's concept.
+A style of drink—themes and variations on the original "rum rhapsodies" and tropical elixirs of Don the Beachcomber's, which in 1996, Beachbum Berry would canonize in _The Grog Log_ and _Sippin' Safari_. (Rum not even Polynesian but Carribean: "Paganesian" perhaps a preferable term to Polynesian; the fantasy more a matter of "not this" than any specific "that.")
+
+A moment in musical cinema: _South Pacific_; _Cobra Woman_; Elvis in Hawaii, times three—Presley, like the [[4. Rockies, Rustlers, & Mountain Rangers#^fc4f05|Dakotas' Pettigrew]] having a stake in the new state, being financially invested in Hawaiian resorts and restaurants when he became its promoter and ambassador. 
+
+Not so much a literary movement, but with literary influences. Thor Heyerdahl's _Kon-Tiki_ [wormhole to _Sun Ra_ discussion], James Michener's _Tales of the South Pacific_. Texts which ignited the tiki-torch fires of a generation. Heyerdahl's journey—a demonstration of the possibility of seaward migration between Polynesia and South America—would end in a Tahiti, much transformed by European contact, from the time of Joseph Banks. And Bali Hai? Michener's concept, popularized in *South Pacific*.
+
+And a musical genre—or subgenre of Latin, arguably, or Afro-Carribean jazz—in its own right. 
+
+
 
 Music, though, would be its greatest progeny, millions of records sold til the Vietnam War darkened America's relationship to the Orient, which was really (to a Pacific Coast mind) an extreme Occident.^[Henderson & Foshko also cite the growing interest in authenticity, among the Boomers—and cite Sven Kirsten's speculation that the Tiki was coming to be seen as "politically incorrect and in bad taste." For them, it would be buckskin moccasins and fringe—the domestic noble savage, instead of the foreign.] Les Baxter. Martin Denny. Arthur Lyman. Latin and jazz music, structurally—but with the trappings of paganism. The right balance of [[8. Foreign & Familiar (Sundry)|foreign & familiar]]. Not too alien to no longer register as alien.^[Wormhole to the discussion of Horner's _Avatar_ soundtrack.] A tropical ersatz, "the mood music of place, but no place familiar," both soothing and simulating.^[Hip Wax, 1996] Soft island breezes, bringing strange melodies. Birdsong and cat snarl, kaʻekeʻeke, bongos gongs and conga, vibraphones and conch shell trumpets, Tahitian logs and Chinese bell trees. 
 
@@ -243,7 +245,7 @@ Tiki was a distinctly Southern California cultural invention, nestling in with y
 
 (Fast food, too, nurtured by SoCal car culture—Otto von Stroheim, in "Discovering California: the Cradle of Polynesian Pop," describes a "nascent fast food scene" including TAco Bell, A&W, Fosters Freeze, and the Golden Arches of McDonalds—and the Googie diners shaped like sattelites and space ships and UFOs.)
 
-Tiki bars were born in Hollywood: Don's Beachcomber, the Kon Tiki Ports, Trader Vic's^[Nominal inspiration for Trader Joe's grocery chain] with its Filipino barstaff and Mai Tai innovations.^[The classic bar design: an A-frame construction, exotic woods, bamboo, jungle foliage, rattan, masks and weapons on the walls, dioramas, pufferfish lamps, and an artificial river—a threshold which customers cross over by way of bridge to enter the establishment. ] A Hollywood in the middle of a Western boom, shot in the Simi Valley and San Fernando hills. Then spread to San Francisco, the primary port for cruise lines operating in the South Pacific, and from which Pan American Airways had started running a Hawaii clipper in 1936.
+Tiki bars were born in Hollywood: Don's Beachcomber, the Kon Tiki Ports, Trader Vic's^[Nominal inspiration for Trader Joe's grocery chain] with its Filipino barstaff^[Ray Buhen, who grew up on Bohol, would found L.A.'s Tiki Ti, passed down now to its third generation.] and Mai Tai innovations.^[The classic bar design: an A-frame construction, exotic woods, bamboo, jungle foliage, rattan, masks and weapons on the walls, dioramas, pufferfish lamps, and an artificial river—a threshold which customers cross over by way of bridge to enter the establishment. ] A Hollywood in the middle of a Western boom, shot in the Simi Valley and San Fernando hills. Then spread to San Francisco, the primary port for cruise lines operating in the South Pacific, and from which Pan American Airways had started running a Hawaii clipper in 1936.
 
 The drink with Mvuent Aloysius? Three Dots and a Dash: a lost recipe from Donn the Beachcomber, rediscovered in an old bartender's notebook (not far from a captain's log...) by Beachbum Berry, preeminent historian of Tiki mixology. And Donn the Beachcomber was not Donn but Ernie Gantt, fantastically rechristened, with as much Hollywood fable to him as historical fact. He had served in the Air Force, true, but in Europe—not the Pacific—and a decade after opening his bar. He claimed to have island-hopped his way across the South Pacific, in his youth, but the stories are contested.
 
@@ -276,9 +278,11 @@ The post-Beatnik Greenwich folk revival, in its obsession with authenticity and 
 - connection with the garden to wilderness arc
 - connection to Beats, source of alterity to bring back, souvenirs of breaking through to the otherside
 
-### xiii. The Scientist & the Sublime
+### xiii. The Anthropologist on the Beach
 
-_Beach Party_: the beginnings of a franchise, unsuspected. [How many films/TV shows inspired?] An anthropologist fresh off Polynesia turns his eyes to L.A. beaches.
+_In the 50s and 60s, an island breeze swept across post-War America..._^[From a documentary on tiki culture—which documentary specifically the author has forgotten.]
+
+_Beach Party_: the beginnings of a franchise, unsuspected. An anthropologist fresh off Polynesia turns his eyes to L.A. beaches.
 
 Professor Sutwell is our Doctor Frankenstein, our Margaret Mead, our Joseph Banks—our scientist, studying alterity; our Romantic poet, seeking sublime. What foreign contagion been blown by tradewinds to the American shores? What hath been brought back from the Pacific by the Fathers, and infected a nation's Sons and Daughters? Banks had observed surfers in Tahiti; other European observers had made note of similar practices on the West African coast. [Transit of Venus]
 
@@ -361,6 +365,16 @@ The Professor, looking toward Big Daddy, napping in the corner: "What cause? He'
 
 - Cowboys (silence --> glam trajectory)
 - counterculture as the unsaid; occult as the unseeno
+
+### xx. Sex at Dawn
+
+2010: _Sex at Dawn: The Prehistoric Origins of Modern Sexuality_ is published, arguing that natural human sexuality consists not of monogamous pair-bonds but promiscuous; that emotions like sexual envy and jealousy are socially constructed; and modern Western sexual practices are downstream of the Agricultural Revolution. Though hotly contested, and criticized by a number of scientific fields, the book is soon the most influential work on human sexuality of the century; while written as an attempt to overturn popular gospel, it becomes a popular gospel in its own right, fueling the rise in polyamory in the 2010s counterculture.
+
+To find, in indigeneity, a "natural" way, without the artificial constructs of culture. A cynic might ask: is an anthill, then, unnatural? But modernity, the neo-Romantics would argue, was unnatural in much the way that a high-sugar diet is unnatural. A lifestyle to which our bodies, evolved products of an ancestral world, are poorly suited.
+
+The problem was that indigenous life offered no clear answers. Instead, anthropologists were faced with an overwhelming heterogeneity. Mead's next assignment was to New Guinea, where she met and worked side-by-side with her future husband, the Jungian anthropologist Gregory Bateson (who himself would later work under John C. Lilly in the Virgin Islands).^[In the Second World War, Bateson would work for the Office of Strategic Services on Pacific Front operations, led by "red-hot Freudian" station chief Weston La Barre—concocting elaborate plans to prey on islander psychology; one involved dying Burma's Irrawaddy River yellow, hoping the color's mythological significance to local tribes would cause them to rebel against occupying Japanese.] She found a people, the Mumbanyo, so barbaric, so opposed to her values and sense of human dignity, that she left early in disgust. "The Manus people were everything the Samoans were not: rigid sexual standards were supervised by ancestor ‘Sir Ghosts’, whose skulls hung in the rafters of the village houses and kept people on their guard."^[Thomas Meaney,2014] Cannabilism, headhunting, incest, rape, and infanticide were all common; unwanted babies would simply be thrown in the river, or left out in the elements in view of the village, their cries ignored. 
+
+Infanticide had also been common on Tahiti—Island of Love, Paradise in the Pacific. The custom was bound up in group sex practices, _Arreoy_, orgies in which only childless men and women were allowed, so thata  young woman who wished to still participate—or who could not find a man, among the group, who would accept responsibility for the child—would destroy her newborn. 
 
 ### xix. Present Day
 
