@@ -1,1 +1,1 @@
-TODO: Create a wormhole between Gauguin section and [[Polynesian Pop, Surfin' Safari]] (both Nosferatu-in-Tahiti theme & Bali Hai concept, "no paradise")
+TODO: Create a wormhole between Gauguin section and [[Pagan Energy]] (both Nosferatu-in-Tahiti theme & Bali Hai concept, "no paradise")

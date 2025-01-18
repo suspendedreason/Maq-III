@@ -10,6 +10,7 @@ Related entries:
   - "[[To The Thin Red Line]]"
   - "[[Wond'ring, Wand'ring (The Scientist & The Sublime)]]"
   - "[[Another Green World]]"
+  - "[[Surfin' Safari]]"
 tags:
   - romance
   - surfing
@@ -49,6 +50,7 @@ tags:
   - donn-beach
   - hollywood
   - westerns
+  - tahiti
 ---
 ```table-of-contents
 ```
@@ -98,9 +100,9 @@ After three months, the voyage continues. Two marines from the _Endeavour_ aba
 
 When they reach London, Banks breaks off his engagement with Harriet Blosset. "It was obvious now that, whatever else, his experiences had left Banks utterly unfit for a quiet, regular, married life."^[Holmes] Banks becomes infamous for the cancelled engagement and his sexual behaviors post-Tahiti. There are rumors of an illegitimate child, that he and the Lord Sandwich are cavorting with unmarried young women on Sandwich's estate, perhaps re-enacting Tahitian rites and orgy. Banks's sister pressures him to become "enlightened with the Bright Sunshine of the Gospel," and encourages his marriage. Society, and the women in his life, conspire to civilize and settle him. "The daring young botanist and explorer was slowly turning into a landlocked collector and administrator."^[Holmes] He dons a suit of respectability, ascends through the hierarchies of several scientific society, and never travels again. 
 
-Accounts are published of the _Endeavour_'s visit to Tahiti which captivate Europe. Rousseau's ideas enjoy renewed support. Diderot's _Supplement to the Voyage of Bougainville_ (1777) offers Tahiti as a model for reforming European sexual relations, incl relaxing marriage, free love among the young, and physical pleasure during sex.  Theatrical and musical performances commemorate the journey: 
+Accounts are published of the _Endeavour_'s visit to Tahiti which captivate European armchair travelers. Rousseau's ideas enjoy renewed support. [TODO: Read Rousseau's original writings.] Diderot's _Supplement to the Voyage of Bougainville_ (1777) offers Tahiti as a model for reforming European sexual relations, incl relaxing marriage, free love among the young, and physical pleasure during sex.  Theatrical and musical performances commemorate the journey: 
 
-> When a hugely expensive pantomime entitled _Omai, or a Trip Round the World_ was successfully staged at Drury Lane in 1785, the island had started its long decline into a source of popular entertainment. The extravagant sets and titillating costumes, all designed by Loutherbourg, foreshadowed a world of grass-skirt cliché that would eventually lead to Hollywood. Shrewdly capitalising on this new-found fashion, Madame Charlotte Hayes staged in London a notorious nude "Tahitian Review," in which "a dozen beautiful Nymphs... performed the celebrated rites of Venus, as practised at Tahiti." It was said that wealthy clients could then "anthropologically" sample the native girls (who were all of course London cockneys).
+> When a hugely expensive pantomime entitled _Omai, or a Trip Round the World_ was successfully staged at Drury Lane in 1785, the island had started its long decline into a source of popular entertainment. The extravagant sets and titillating costumes, all designed by Loutherbourg, foreshadowed a world of grass-skirt cliché that would eventually lead to Hollywood. Shrewdly capitalising on this new-found fashion, Madame Charlotte Hayes staged in London a notorious nude "Tahitian Review," in which "a dozen beautiful Nymphs... performed the celebrated rites of Venus, as practised at Tahiti." It was said that wealthy clients could then "anthropologically" sample the native girls (who were all of course London cockneys).^[Holmes, _Age of Wonder_. The practice of prostituting lower-class dancers was also common in French ballet around this time.]
 
 ### iii. Interlude
 
@@ -343,4 +345,10 @@ Stephen Merrit, _69 Love Songs_:
 
 - The White Man's Garden of Eden. An escape from technology; an answer to inhibited times. 
 	- A Paradise Lost: a national pasttime quickly become a mass embarrassment, Hawaiian shirts and Tiki torches hidden in the basement
-- 
+- Work in the dark side of these islands—slowly unveil it as the essay takes place, all the light fantasy giving way
+	- Michael Rockefeller, collecting native art in New Guinea, would disappear in 1961
+	- 2014: Carl Hoffman publishes _Savage Harvest: A Tale of Cannibals, Colonialism, and Michael Rockefeller's Tragic Quest for Primitive Art_, recounting conversations with indigenous men in the area that Rockefeller had been killed and his brains eaten.
+	- Devoured by the jungle that lures you in (cf Sumac's "Lure of the Unknown Love")
+	- Which is what the jungle would become, for the Vietnam generation. Not a light excursion of temporarily losing yourself, but total consuming disintegrating madness. Joseph Conrad shit.
+	- Cook is killed by natives, on his third Pacific expedition, in Hawaii's Kealakekua Bay. His body is dismembered and distributed piece by piece among the local chieftains.
+	- While circumnavigating the island, Banks and Cook found: At the entrance to a Tahitian longhouse, were fifteen human under-jaw bones, appearing "quite fresh, not one at all damagd even by the loss of a Tooth." War trophies, with hints of cannibalism, and the lack of missing teeth suggesting capture and sacrificial slaughter. They find a wicker man made from basketwork and covered in feathers.

@@ -1,5 +1,5 @@
 ---
-Related entries: "[[Polynesian Pop, Surfin' Safari]]"
+Related entries: "[[Pagan Energy]]"
 ---
 
 ### Trader Vic Bergeron's 1944 Mai Tai

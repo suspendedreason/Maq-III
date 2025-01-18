@@ -1,17 +1,17 @@
 ---
 Related entries:
-  - "[[Polynesian Pop, Surfin' Safari]]"
+  - "[[Pagan Energy]]"
   - "[[Another Green World]]"
   - "[[Wond'ring, Wand'ring (The Scientist & The Sublime)]]"
 Notes: |-
   This piece was originally part of the longer Pagan Energies (Polynesian Pop) text. Since that piece seemed to wrap nicely at the end of the tiki era, and the start of the surf era, I have moved the last third of Pagan Energies here to stand somewhat more on their own.
 
-  This text's core is the notion of surfing's late 50s/early 60s drop-out culture, and the treatment of this culture in films like Gidget and Beach Party, with sex anthropologists studying surfers' primitive rites, and women attempting to lure surfers back into the domestic fold.
+  This text's core is the notion of surfing's late 50s/early 60s drop-out culture, and the treatment of this culture in films like Gidget and Beach Party, with sex anthropologists studying surfers' primitive rites, and women attempting to lure surfers back into the domestic fold. These sections, however, are incoherently written: they must be reorganized and shuffled around so that films and plot dynamics and themes are introduced in a sensical manner.
 
   However, there are several promising directions to take it: 
   - A history of Venice West (drawing on my October 2024 travel notes & photos, as well as Paul Wyld's treatment of Jim Morrison). 
   - Theories of surfing and tie-ins with surfing uncertainty, surf aesthetics
-  - The Miki Dora biography I have purchased, and William Finnegan's Barbarian Days
+  - The Miki Dora biography I have purchased, and William Finnegan's Barbarian Days, and Jamie Brisick
 tags:
   - surfing
 ---
@@ -21,11 +21,13 @@ tags:
 
 And in Venice Beach? The Beatniks gathering, smoking tea, dreaming of another way of being: something rawer, more intuitive, more in touch with man's animal side. Something Dionysian. Free love. Intoxication. Some antidote to Puritanism.
 
+Though not as established a surf hotspot as Malibu, several miles to the north, George Freeth, an early surfer, gave surfing instructions in the early 20th century at Abbot-Kinney's "Venice of America."
+
 [Quotes from Paul Wyld: [[Wyld - Jim Morrison Secret Teacher of the Occult]]]
 
 Bliss it was in that dawn, primitives of a future and unknown age. 
 
-[Phil Ford on Beats]
+[Phil Ford on Beats: primitives of a future culture unknown]
 
 [The modern & the primitive often went together, the past being a source of alterity for dialectically advancing the present: Modernism & Primativism]
 
@@ -33,14 +35,11 @@ As, in Harvard, Timothy Leary was beginning to experiment with psychedelics. All
 
 And Orientalism again playing a role: Ginsberg's Zen Buddhism, Big Sur's Esalen. 
 
+Beats would become the 60s counterculture, with many of the same orientalisms, and the longings for the true and weird America
+
 The post-Beatnik Greenwich folk revival, in its obsession with authenticity and tradition, would seek a similar time-travel, a similar transport from the machine-like qualities of midcentury capital.
 
-[Jim Morrison]
-
-### Romantic anthropology,  shamanism, psychedelia
-
-- connection with the garden to wilderness arc
-- connection to Beats, source of alterity to bring back, souvenirs of breaking through to the otherside
+[Jim Morrison: GKeep notes re: "Break on Through to the other side"]
 
 ### ii. The Anthropologist on the Beach
 
@@ -48,7 +47,7 @@ _In the 50s and 60s, an island breeze swept across post-War America..._^[From a 
 
 _Beach Party_: the beginnings of a franchise, unsuspected. An anthropologist fresh off Polynesia turns his eyes to L.A. beaches.
 
-Professor Sutwell is our Doctor Frankenstein, our Margaret Mead, our Joseph Banks—our scientist, studying alterity; our Romantic poet, seeking sublime. What foreign contagion been blown by tradewinds to the American shores? What hath been brought back from the Pacific by the Fathers, and infected a nation's Sons and Daughters? Banks had observed surfers in Tahiti; other European observers had made note of similar practices on the West African coast. [Transit of Venus]
+Professor Sutwell is our Doctor Frankenstein, our Margaret Mead, our Joseph Banks—our scientist, studying alterity. What foreign contagion been blown by tradewinds to the American shores? What hath been brought back from the Pacific by the Fathers, and infected a nation's Sons and Daughters? Banks had observed surfers in Tahiti; other European observers had made note of similar practices on the West African coast; though now, Americans learned of it chiefly through Hawaii.^[Mark Twain and Jack London both tried out surfing in the late 19th century]
 
 Sutwell describes himself as an explorer, searching for "contact." Like Gidget, he is an infiltrator of the surf subculture, an outsider who must learn a new dialect, a new set of aesthetic and moral principles, and the sport at their center. 
 
@@ -80,11 +79,13 @@ Almost Ayn Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy,^[And this a
 
 A constant refrain, this—the American man gone native in Polynesia, or dropping out of the gray flannel life for Pacific paradise. 1958's _Enchanted Island_, a Technicolor adaptation of Melville's _Typee_, in which American sailors literally jump ship (floating civilization) to live among cannibals. 1957's _Captain David Grief_, 1959's _Adventures in Paradise_, and 1962's _The Beachcomber_. The 1953 United Artists drama _Return to Paradise_ (also a Michener adaptation) in which Gary Cooper plays an American beachcomber who stays too long in on the shores of Samoa. (Beachcomber: One who wanders the coastline, waiting almost passively for debris which washes up on the beach.) Or Sometimes, "staying too long" means going native; sometimes it means corrupting the natives, as in 1951's _The Bird of Paradise_.
 
-[Man as nomad]
+> Je crois qu’un homme est un nomade. Il est fait pour se promener, pour aller voir de l’autre côté de la colline. Je parle de l’homme, du mâle. Je crois vraiment ça. Et je crois que par essence la femme l’arrête. Alors l’homme s’arrête près d’une femme et puis la femme a envie qu’on lui ponde un oeuf, toujours, toutes les femmes du monde ont envie qu’on lui ponde un oeuf, et je comprends ça. Et puis on pond l’oeuf. Alors l’homme il est bien bon – mais il est gentil, il calcule infiniment moins que la femme. Je ne dis pas que la femme est méchante, je dis que l’homme est con. Voilà ce que je dis. Et l’homme, il reste près de cet oeuf. Et alors il faut de la paille en dessous. Alors on met de la paille. L’homme il va chercher de la paille pour mettre en dessous de l’oeuf. Et puis un jour il pleut. Alors là, il va chercher de la paille, et il fait un toit. Et puis après il y a des courants d’air, alors il bâtit des murs. Et puis après il reste là. Et l’homme est un nomade. Et toute sa vie l’homme – je crois – un homme normal, rêve de foutre le camp… vers des espèces d’aventures quelles qu’elles soient, même si le gars est fonctionnaire depuis quarante ans ; quand on le voit un soir et qu’il essaie de se libérer un peu, il vous dit : « J’aurais voulu être pilote, j’aurais voulu être machin. » Tous les hommes ont envie de faire quelque chose. Et les hommes ne sont malheureux que dans la mesure où ils n’assument pas les rêves qu’ils ont. Alors que la femme a un rêve, c’est de garder le gars. C’est pas méchant, c’est un ennemi.
 
 Woman as siren, distraction from the hypnagogy of the waves. As involvement, the pairing that leads inexorably to children—to responsibility, duty, all the burdens of the straightworld. 
 
 And yet, as the Hollywood ethics committee repeatedly reminds us, these men are unmoored. Ungrounded, just following the sun. Floating like a jellyfish, the ocean's embodiment of the _Tao Te Ching_. "A man needs goals," Gidget tells us—and the surfbums—on repeat, throughout the film—and she, as a vortex of sexual power, is the force which brings these men back to the straightworld, gets Moondoggy back in school and the Kahuna back in the work force. 
+
+(In this, we are still in the 17th century: Even as Crusoe lives out armchair travelers' fantasies, we are repeatedly warned against his foolishness, his wretchedness—told of the superiority of a modest, tranquil, quasi-middleclass life.)
 
 ### xvi. Mainstreaming & Miki Dora
 
@@ -125,3 +126,5 @@ Dwight GArner:
 > There’s an informing moment in “Barbarian Days,” William Finnegan’s memoir about his lifelong surfing obsession, when he and a friend are bumming around Australia in the late 1970s, looking for perfect waves. In a junk shop the author discovers “a few hundred” back issues of The New Yorker, and buys them for a penny apiece. It’s a score. Mr. Finnegan, then in his 20s, was in the middle of the open-ended surfing odyssey that forms the heart of this book. He also traveled through Asia and Africa and the South Pacific. He lived in tents and cars and cheap apartments, and took odd jobs in order to eat and buy surfboards. This was pilgrimage rather than vacation; he didn’t return to America for years. To pass the time on the road, he and his friend, both burgeoning writers, began to read aloud from this tall stack of New Yorkers. Out in the middle of nowhere, the essays and articles sounded different. “The writing was still strong, the stories still funny,” Mr. Finnegan comments. “But pretension and flab came up fluorescent in this merciless scan, and certain writers suddenly seemed like hothouse poseurs. They became unintentionally hilarious.” Some of this stuff does not pass what Mr. Finnegan calls “the outback test.”
 
 Finnegan's father producer for _Hawaii Five-O_
+
+https://www.are.na/suspended-reason/surf-theory-surf-aesthetic
