@@ -16,7 +16,6 @@ Related entries:
   - "[[discursive warfare]]"
 ---
 ![[terry-tao-stages.png]]
-
 _Pictured: Terry Tao's three stages of mathematical development._
 
 Humdrum, to say that the struggles of our age remain much the same as past ages. [[Discursive warfare]] unending; epistemic tides, evershifting. The old dialectic, an oscillation forever correcting itself, staying in tune with the times.^[The fitness landscape: ever-shifting: anti-inductive adaptive response to existing conditions, human niche-construction in action—changes the low-hanging fruit, causes [[sticky heuristic|heuristic drift]], decouples old concomitances, makes false idols of treasured surrogates.]

@@ -345,6 +345,7 @@ Stephen Merrit, _69 Love Songs_:
 
 - The White Man's Garden of Eden. An escape from technology; an answer to inhibited times. 
 	- A Paradise Lost: a national pasttime quickly become a mass embarrassment, Hawaiian shirts and Tiki torches hidden in the basement
+- Like a zoo, exotica was a staging of nature
 - Work in the dark side of these islands—slowly unveil it as the essay takes place, all the light fantasy giving way
 	- Michael Rockefeller, collecting native art in New Guinea, would disappear in 1961
 	- 2014: Carl Hoffman publishes _Savage Harvest: A Tale of Cannibals, Colonialism, and Michael Rockefeller's Tragic Quest for Primitive Art_, recounting conversations with indigenous men in the area that Rockefeller had been killed and his brains eaten.
