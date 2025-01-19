@@ -61,3 +61,7 @@ And in another interview:
 *
 
 - I was 19 when I first heard Curt Oren say, "The world is squishier than it seems." [Curt's New Hat]
+- As Kings claim kinship to the Sun God, Hermeticism like Christianity vies to lay claim to sunlight, with its Golden Dawning Revelations in the East.
+- A culture tries to apply some goddam hygiene to its epistemology, to its language, but there are losses along the way and then you start noticing them, the social body starts getting sore, and you say, OK "There are more things in heaven and earth [High Modernism] / than are dreamt of in your philosophy.
+- And if you're hip to work at the Santa Fe Institute on complex adaptive systems maybe you start thinking, OK, "Primitive man believed the world was full of unseen forces," might these deities and forces be anthropomorphized theories of the natural world? Of ecological and social dynamics? Might the idea of "sin" be an anthropomorphized (the "Father" punishes his "children") theory of short-term and ultimately self-defeating tactics, e.g. blood feuds, envy, adultery. We can talk about these things in rationalistic, game-theoretic language—defecting and tit-for-tat—but maybe we don't need to.
+- 
