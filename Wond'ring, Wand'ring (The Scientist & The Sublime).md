@@ -4,6 +4,8 @@ Related entries:
   - "[[Another Green World]]"
   - "[[Surfin' Safari]]"
 Notes: Picks up where "Polynesian Pop" leaves off.
+Book candidates:
+  - Journeys
 ---
 Romance: a genre interested in the edge of the map. In crossing mountain ranges. In the Seven Seas and their desert islands. In the tropics of Tahiti. In the Northwest passage. A Polar expedition. A ship stuck in ice.
 

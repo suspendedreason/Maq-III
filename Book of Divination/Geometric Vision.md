@@ -2,8 +2,6 @@
 Related entries:
   - "[[(Insert) Shuttering of Daraku Rome Laboratory]]"
 ---
-
-
 This is all I have to offer in the way of visual aid—a few fuzzy campics of stained glass—distorted by glare, and my shadowy reflection. Staring at them now, I can barely re-enter that way of seeing which they inspired in-person. But I left the exhibit with a phrase ringing through my head: "geometric vision"—and the desire—somehow—to emulate its visual form in writing.
 
 [Insert sketch reproductions of House of the Owls stained glass]

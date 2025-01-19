@@ -9,11 +9,23 @@ tags:
   - seeing-like-a-state
   - scott-alexander
   - slate-star-codex
+  - heuristics
+  - memetics
+  - leave-words
+  - discursive-warfare
+  - dialectic
+  - poet-stutterer
+  - demonology
+  - paganism
+  - psychedelics
+  - wandering
+  - the-occult
 Related entries:
   - "[[4. Rectangle Vision (Legibility)]]"
   - "[[Water Metaphors]]"
   - "[[Water & Watts]]"
   - "[[discursive warfare]]"
+  - "[[The Lizard King]]"
 ---
 ![[terry-tao-stages.png]]
 _Pictured: Terry Tao's three stages of mathematical development._
@@ -56,7 +68,6 @@ Dylan to reply:
 
 And in another interview:
 > Life isn't about finding yourself. Or about finding anything. Life is about creating yourself. Creating things.
-
 
 *
 

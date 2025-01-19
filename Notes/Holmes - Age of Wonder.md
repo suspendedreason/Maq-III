@@ -107,7 +107,7 @@ Half of Banks's close friends on the ship die. The expedition's astronomer. Sydn
 
 By the time he reaches London in 1771, Banks "was shattered and disoriented. The bucolic memories of Tahiti were more than two years old, and instead he was haunted by the recent horrible deaths of many friends and shipmates."
 
-"Now I am Mad, Mad, Mad. My poor brain whirls round with innumerable sensations." He needs grass he says, needs to touch grass.^[Wormhole to discussion in [[Wyld - Jim Morrison Secret Teacher of the Occult]] on grass, Whitman's Leaves of Grass, contact with the ground]
+"Now I am Mad, Mad, Mad. My poor brain whirls round with innumerable sensations." He needs grass he says, needs to touch grass.^[Wormhole to discussion in [[The Lizard King#^f14038]] on grass, Whitman's Leaves of Grass, contact with the ground]
   
 He breaks off his engagement with Harriet Blosset.  
   

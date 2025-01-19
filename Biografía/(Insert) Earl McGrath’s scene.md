@@ -5,7 +5,7 @@ Members:
 	- Igor Stravinsky’s god-daughter
 	- Babitz saw herself as the un-Joan, “low-high, pop-trash” bohemian compared to Didion’s middle-class striverism.
 	- hopped up on Percodan, Demerol, Mogadons, LSD, mescaline, speed
-	- claims in her body count Jim Morrison, Jackson Brown, Don Henley, Ed Ruscha, Ken Price, Joseph Heller, Stephen Stills, Harrison Ford, Warren Beatty, Steve Martin, Fran Lebowitz, Dan Wakefield, Griffin Dunne
+	- claims in her body count [[The Lizard King|Jim Morrison]], Jackson Brown, Don Henley, Ed Ruscha, Ken Price, Joseph Heller, Stephen Stills, Harrison Ford, Warren Beatty, Steve Martin, Fran Lebowitz, Dan Wakefield, Griffin Dunne
 	- “These breasts have conquered the world,” she told interviewer Lili Anolik—like Phyllis and Aristotle
 	- By her 30s she had “gained weight and [her] legs were scuffed with alcoholic black and blue stains… the sludge of gray-green-no sun pallor, the look with broken pink-eyed blood veins from someone who drinks”
 	- How does it end for Babitz? Her body covered in burns, her brain overtaken by Huntington’s, living alone in a Hoarder’s apartment

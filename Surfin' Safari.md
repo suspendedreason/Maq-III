@@ -23,7 +23,7 @@ And in Venice Beach? The Beatniks gathering, smoking tea, dreaming of another wa
 
 Though not as established a surf hotspot as Malibu, several miles to the north, George Freeth, an early surfer, gave surfing instructions in the early 20th century at Abbot-Kinney's "Venice of America."
 
-[Quotes from Paul Wyld: [[Wyld - Jim Morrison Secret Teacher of the Occult]]]
+[Quotes from Paul Wyld: [[The Lizard King]]]
 
 Bliss it was in that dawn, primitives of a future and unknown age. 
 
