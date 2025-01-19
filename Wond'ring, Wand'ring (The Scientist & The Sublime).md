@@ -11,7 +11,8 @@ Romance: a genre interested in the edge of the map. In crossing mountain ranges.
 
 In wandering and wondering. In the captain's log. In the rats onboard, carrying plague (contagion and contact). In science and the sublime: in the carnivorous plant: in nature, in all its grand and terrible beauty. Herodotus: the first writer of romance, though the Greeks and Romans had a veritable tradition: [Insert Steven Moore on Romance]
 
-[Robinsonade, round out reading on _Seven Beauties of Science Fiction_]
+from Erik Davis:
+> We don’t use the term “seeker” much these days, which is kind of a shame. As the religious historian Leigh Schmidt illuminates in his book _Restless Souls_, the modern sense of “seeker” emerges at the end of the nineteenth century, as liberal Protestantism gets so loose that it arguably ceases being Christianity, and becomes Transcendentalism, or New Thought, or Theosophy, or, increasingly, something undefined and personal, roving and uprooted from homegrown traditions, open to ideas and symbols and practices from around the world, particularly the East, and especially keen on cultivating direct experience of the sacred. The seeker sensibility would bloom significantly in the postwar world. The Beats took it up in the fifties, as did many of their beatnik followers, and so too the far more numerous hippies and travelers and self-realizers and proto-New Agers of the late ‘60s and ‘70s, many of whom would self-identify as “seekers.”
 
 ### Romanticism: Wond'ring & Wand'ring
 
