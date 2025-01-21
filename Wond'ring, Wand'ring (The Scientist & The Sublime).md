@@ -32,3 +32,33 @@ from Erik Davis:
 
 - connection with the garden to wilderness arc
 - connection to Beats, source of alterity to bring back, souvenirs of breaking through to the otherside
+
+## Swiss Family Robinson
+
+Father: It would have been so much better if we'd just stayed in Bern. 
+
+Mother: I'm not so sure of it, not with Napoleon Bonaparte trying to grab up more and more. Fritz and Ernst might both be in war, maybe even you.
+
+Father: It would have been better to stay and face things [in Europe] rather than just running away. 
+
+Mother: Is it running away to try to find a new life, in a new colony? To try to give our sons a chance to live, a chance to be free? Is that running away?
+
+Father: I keep thinking about all the men who work in those other offices along the Marktgasse. They go on working at the same old jobs and manage to find opportunities for their families, without running off to the other side of the world.
+
+—
+
+Fritz: “It's not that I wouldn't appreciate it, but it's just not for me. Cooped up in an office, counting someone else's money, doing the same thing day after day... If we get off this island, I'd like to do what we started out to do: go out to New Guinea, become part of the new colony, maybe take up some land in my own name." 
+
+Roberta: Why?" 
+
+Fritz: “Why? Because it's a good thing. You've got a chance to build with your two hands, it's the beginning of a new country."
+
+—
+
+Roberta makes flower leis for the family.
+
+Threatened by Asian pirates
+
+Mother: “It's been a good life for us here. Of course... There are some few things you've got to do without." 
+
+Father: “But it's surprising how unimportant they seem when you don't have people stopping by, feeling sorry for you."

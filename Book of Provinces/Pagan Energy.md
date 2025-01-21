@@ -347,6 +347,7 @@ Stephen Merrit, _69 Love Songs_:
 
 - The White Man's Garden of Eden. An escape from technology; an answer to inhibited times. 
 	- A Paradise Lost: a national pasttime quickly become a mass embarrassment, Hawaiian shirts and Tiki torches hidden in the basement
+- Tunga Hut: Loyal Order of the Drooling Bastards: customers who have drunken each of the drinks in Beach Bum Berry's Grog Log
 - Like a zoo, exotica was a staging of nature
 - Connection between twilight and dawn: in the twilight of Man is his new Dawn. Sun bleeding red on a hazy horizon. 
 	- Jim Morrison, the Lizard King himself: "The world we suggest is a new wild west. A sensuous, evil world. Strange and haunting, the path of the sun."
