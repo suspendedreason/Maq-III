@@ -64,6 +64,8 @@ In "The Kingfisher," Mary Oliver had written: "I think this is / the prettiest w
 
 The Kingfisher, so Rousseau tells us, does not think of these things: "When the wave snaps shut over his blue head, the water / remains water." This, of course, only & always a possibility in a world of speculation—we have no way of knowing—but neither do we, after all, know what happens after death. Nor whether laws formulated twenty centuries After Prophecy (a primitive time, we'll agree), and on a provincial backwater of the universe, will hold up across the spaceages. So the Heat Death of the Universe, the cold-iron (or really ) conclusion following naturally from premises is itself mere possibility, in a world of speculation, that has correlated with the whims of nature for but geologic instant. But we are getting ahead of ourselves. That is yet to come. The year is 2010. The album is _Have One On Me_. 
 
+The Fisher King: last in the line of British kings, guarding the Grail. Groin-wounded, impotent, waiting for renewal.
+
 ## Ribbon Bows
 
 "Ribbon Bows" came to her all at once in the morning, waking and walking downstairs. 
