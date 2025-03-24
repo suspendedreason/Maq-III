@@ -73,3 +73,10 @@ _Cryptophoric Deconstruction Studies (Secret DRL Reboot) Discord_
 [8:32 PM]francis kafka: LW is libertarian Habermas ya
 [8:33 PM]francis kafka: It's why they're all "classical liberals"
 [8:33 PM]恐ろしい🧚♀ 天使: the big difference between them is they're pagan whereas Habermas still insists on the necessity of Biblical denaturalization
+
+---
+
+_Warren, anonymous blog comment_
+
+> This is the only post I’ve ever read on your blog. I feel exhausted and annoyed. It strikes me as navel-gazing bullshit. Perhaps you should step back and ask yourself “Am I communicating clearly?” Nobody should have to work this hard to understand what you’re trying to say. Fancy words, complex sentence structures, and obscure analogies should only be used when absolutely necessary. I parsed it all. I figured it all out. But it wasn’t worth the time and aggravation. Go read some Hemingway. Learn from his example.
+
