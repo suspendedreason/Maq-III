@@ -1,0 +1,2 @@
+1. When was the first time you saw a bear? Were there bears around Nevada City or your childhood home, growing up?
+2. What does the word decadence mean to you? When did you start thinking about or through that concept?

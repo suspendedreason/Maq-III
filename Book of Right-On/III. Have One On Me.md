@@ -64,12 +64,12 @@ In "The Kingfisher," Mary Oliver had written: "I think this is / the prettiest w
 
 The Kingfisher, so Rousseau tells us, does not think of these things: "When the wave snaps shut over his blue head, the water / remains water." This, of course, only & always a possibility in a world of speculation—we have no way of knowing—but neither do we, after all, know what happens after death. Nor whether laws formulated twenty centuries After Prophecy (a primitive time, we'll agree), and on a provincial backwater of the universe, will hold up across the spaceages. So the Heat Death of the Universe, the cold-iron (or really ) conclusion following naturally from premises is itself mere possibility, in a world of speculation, that has correlated with the whims of nature for but geologic instant. But we are getting ahead of ourselves. That is yet to come. The year is 2010. The album is _Have One On Me_. 
 
-Swap the order of compound words, derive a second layer: Fisher King, Grail-guard, groin-wounded, last in the line of the British kings. An impotence, an infertility: a yielded wasteland. Dried riverbed. barren wheatrow. Dusted ryeblight. (On a record, like _Ys_, much concerned with fertility, with seeding sowing bearing reaping.) Arthur's Gawain, in his Grail-quest, would seek and heal this Kingsdoom—but Arthur himself^[A hybrid, Arthur, of the Pagan and Christian—a uniting of warring sides, stitched by love and some glue and some pliers.] was always a foil—himself heirless, childless, the kingdom declining, a late decadence, a late Roman Empire "beneath the bending cyprus." ("Good Intentions": "And the tilt of [a] strange nation / ...Waving the flag / Feeling it drag.") Decadence marked the final decades: sterility, self-destruction, profanity; infighting and court politics, adultery and civil war, a decay of spirit, the child of incest slaying an impotent father.
+Swap the order of compound words, derive a second layer: Fisher King, Grail-guard, groin-wounded, last in the line of the British kings. An impotence, an infertility: a yielded wasteland. Dried riverbed. barren wheatrow. Dusted ryeblight. (On a record, like _Ys_, much concerned with fertility, with seeding sowing bearing reaping.) Arthur's Gawain, in his Grail-quest, would seek and heal this Kingsdoom—but Arthur himself^[A hybrid, Arthur, of the Pagan and Christian—a uniting of warring realms, rivals bridged, sides stitched by love and some glue and some pliers.] was always a foil—himself heirless, childless, the kingdom declining, a late decadence, a late Roman Empire "beneath the bending cyprus." ("Good Intentions": "And the tilt of [a] strange nation / ...Waving the flag / Feeling it drag.") Decadence marked the final decades: sterility, self-destruction, profanity; infighting and court politics, adultery and civil war, a decay of spirit, the child of incest slaying an impotent father.
 
 Cristina Calatayud Ferrández, _Blessing All the Birds_:
 > In the Fisher King legend, it is only through a process of disenchantment that the Saviour can restore the kingdom... Therefore the Grail hero's role is simply to bring light to the situation, not to resolve it.
 
- The hero who brings light; who finds and holds up a mirror; who disenchants, and breaks illusions. Crash early crash often: so as to accelerate into fiery rebirth. And all that is needed is truth, brought and presented to one intent on looking away, on living in illusion.
+ The hero who brings light; who finds and holds up a mirror; who disenchants, and breaks illusions. Crash early crash often: so as to accelerate into fiery rebirth. And all that is needed is truth, brought and presented to one intent on looking away, on living in illusion. Chrétien de Troyes's 12th C _Conte du Graal_, depicts a failure to ask the simple question which might have broken the enchantment: "And the youth, he saw them pass, / But of the grail, dared not, alas, / Ask: whom, with it, one served?"
  
 (Eliot had treated the legend, in The Wasteland—not so distant from "drifting ashes," a boiling sky, bad air, bombcrater, a coiling serpent, a barren bearing.)
 
@@ -78,6 +78,34 @@ Cristina Calatayud Ferrández, _Blessing All the Birds_:
 > kingfisher, lie with the lion.
 
 (Nietzsche had treated the lion and the child, in _Zarathustra_: the lion's lordship a symbol of power, which in the procession of a soul to freedom, succeeds the camel—beast of burden—and is in turn succeeded by the innocence of the child: a "forgetfulness, a new beginning... a self-rolling wheel... a holy Yea.")
+
+And in an echo of _Avalon_, the dream-meeting between Uther & Igraine (a prolepsis in the form of analepsis, eternal recurrence in prophetic perfect tense):
+> I swear I know you. You know me.
+> Where have we met before?
+> Tell me true:
+> to whose authority
+> do you consign your soul?
+
+And barrenness all over this record:
+> I can bear a lot but not that pall
+
+(As Ferrández had pointed out, the doubleness of pallbearer and of bearing a child, so that birth and death are linked in a single proleptic moment, as if fate were already written.)
+
+Was Newsom the kingfisher, taking a birdbath, diving to her own renewing death?
+> And I saw that my blood
+> had no bounds,
+> spreading in a circle like an atom bomb,
+> soaking and felling
+> everything in its path,
+> and welling in my heart like a birdbath.
+
+For kingfishers are divers, first and foremost, in another premonition. What else do we know about Kingfishers?
+
+John Mackey, American composer: "beautiful, brilliantly colored feathers that look in sunlight as if they are on fire... Extremely shy birds and are rarely seen, but when they are, they are undeniably beautiful." A theme not just in Eliot (via inversion, _Wasteland_, but also in their own right in "Burnt Norton") but also Gerard Manley Hopkins, whose alliterative musicality Newsom's lyrics often echoed ("banks of air / that barrenly bore our rations"). "As kingfishers catch fire," was the titular first line of Hopkins—as kingfishers catch fire, "dragonflies dráw fláme / As tumbled over rim in roundy wells / Stones ring ; like each tucked string tells, each hung bell's / Bow swung finds tongue to fling out broad its name." There was that damnable bell again. 
+
+And in _Four Quartets_ (an ode to the proleptic-in-the-analeptic of archetypal recurrence: "Time present and time past Are both perhaps present in time future, And time future contained in time past.") another bell, which, with Time, has "buried the day," the "black cloud" carrying "the sun away." The "kingfisher's wing / Has answered light to light," and is now silent, and the light still, "At the still point of the turning world." And that which is only living? "Can only die." 
+
+And in Olson's "The Kingfishers"—often read as a response to Eliot's _Wasteland_—the kingfishers had become something "deformed and sterile,"^[Lynn E. Cohen, Hopkins Literary Festival 2009], a bird "whose feathers no longer serve any purpose." Sex and beauty, then, without reproduction: in a word, decadence.
 
 ## Ribbon Bows
 
