@@ -64,7 +64,20 @@ In "The Kingfisher," Mary Oliver had written: "I think this is / the prettiest w
 
 The Kingfisher, so Rousseau tells us, does not think of these things: "When the wave snaps shut over his blue head, the water / remains water." This, of course, only & always a possibility in a world of speculation—we have no way of knowing—but neither do we, after all, know what happens after death. Nor whether laws formulated twenty centuries After Prophecy (a primitive time, we'll agree), and on a provincial backwater of the universe, will hold up across the spaceages. So the Heat Death of the Universe, the cold-iron (or really ) conclusion following naturally from premises is itself mere possibility, in a world of speculation, that has correlated with the whims of nature for but geologic instant. But we are getting ahead of ourselves. That is yet to come. The year is 2010. The album is _Have One On Me_. 
 
-The Fisher King: last in the line of British kings, guarding the Grail. Groin-wounded, impotent, waiting for renewal.
+Swap the order of compound words, derive a second layer: Fisher King, Grail-guard, groin-wounded, last in the line of the British kings. An impotence, an infertility: a yielded wasteland. Dried riverbed. barren wheatrow. Dusted ryeblight. (On a record, like _Ys_, much concerned with fertility, with seeding sowing bearing reaping.) Arthur's Gawain, in his Grail-quest, would seek and heal this Kingsdoom—but Arthur himself^[A hybrid, Arthur, of the Pagan and Christian—a uniting of warring sides, stitched by love and some glue and some pliers.] was always a foil—himself heirless, childless, the kingdom declining, a late decadence, a late Roman Empire "beneath the bending cyprus." ("Good Intentions": "And the tilt of [a] strange nation / ...Waving the flag / Feeling it drag.") Decadence marked the final decades: sterility, self-destruction, profanity; infighting and court politics, adultery and civil war, a decay of spirit, the child of incest slaying an impotent father.
+
+Cristina Calatayud Ferrández, _Blessing All the Birds_:
+> In the Fisher King legend, it is only through a process of disenchantment that the Saviour can restore the kingdom... Therefore the Grail hero's role is simply to bring light to the situation, not to resolve it.
+
+ The hero who brings light; who finds and holds up a mirror; who disenchants, and breaks illusions. Crash early crash often: so as to accelerate into fiery rebirth. And all that is needed is truth, brought and presented to one intent on looking away, on living in illusion.
+ 
+(Eliot had treated the legend, in The Wasteland—not so distant from "drifting ashes," a boiling sky, bad air, bombcrater, a coiling serpent, a barren bearing.)
+
+> Trying to serve,
+> with the heart of a child;
+> kingfisher, lie with the lion.
+
+(Nietzsche had treated the lion and the child, in _Zarathustra_: the lion's lordship a symbol of power, which in the procession of a soul to freedom, succeeds the camel—beast of burden—and is in turn succeeded by the innocence of the child: a "forgetfulness, a new beginning... a self-rolling wheel... a holy Yea.")
 
 ## Ribbon Bows
 
