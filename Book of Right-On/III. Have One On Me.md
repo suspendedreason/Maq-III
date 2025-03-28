@@ -107,6 +107,12 @@ And in _Four Quartets_ (an ode to the proleptic-in-the-analeptic of archetypal r
 
 And in Olson's "The Kingfishers"—often read as a response to Eliot's _Wasteland_—the kingfishers had become something "deformed and sterile,"^[Lynn E. Cohen, Hopkins Literary Festival 2009], a bird "whose feathers no longer serve any purpose." Sex and beauty, then, without reproduction: in a word, decadence.
 
+*
+
+"Obstinate as obsidian"—Octavio Paz had discovered the cognate coupling, forty years earlier, in Spanish: "obstinada obsidiana," in three-page "Petrificada Petrificante."
+
+*
+
 ## Ribbon Bows
 
 "Ribbon Bows" came to her all at once in the morning, waking and walking downstairs. 
