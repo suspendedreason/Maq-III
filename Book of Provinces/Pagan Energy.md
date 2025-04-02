@@ -148,6 +148,8 @@ Jim Morrison, in the midst of his own acid trip—and attempting, with his music
 > 
 > —Jim Morrison, "The Celebration Of The Lizard"
 
+There was atavism in the air—Hunter S. Thompson's preferred word, "atavistic endeavour" a little coinage he was proud of—just as Kerouac would wax on and on about billion-year boulders in *Big Sur*, and Ginsberg's revelation in Harlem—a harbinger of _Howl_—revolved around the "ancient sky" (and Allen so young, the eaves so young by contrast).
+
 ### v. Interlude
 
 "Bomb them back to the Stone Age," USAF general Curtis LeMay was reputed to advise, as to the handling of North Vietnam. (Though he forever contested the attribution.) And Einstein, whose breakthroughs in physics now contributed to the nuclear arsenal, had (equally apocraphyally) said that, while he knew not what weapons a third world war might be fought with, he was sure that soldiers in World War IV would battle with sticks and stones.
