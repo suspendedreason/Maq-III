@@ -79,6 +79,8 @@ an infinite regress: a mise en abîme, into the abyss... an infinite recursion, 
 
 An endless knot, an Escher painting, a lemniscate, an ouroboros.
 
+The opening coo: an American mourning dove.
+
 ### Anecdotes
 
 "But what is this sample proving? / Anecdotes cannot say what time may do"—that line delivered so that the final notes rise, rather than fall, the way the previous verse fell, so that we anticipate improperly. We listeners have sampled the song from a single verse and projected forward, but there is no perfect prediction; no induction nor deduction, only abduction.
