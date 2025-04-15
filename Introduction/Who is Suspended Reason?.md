@@ -80,3 +80,9 @@ _Warren, anonymous blog comment_
 
 > This is the only post I’ve ever read on your blog. I feel exhausted and annoyed. It strikes me as navel-gazing bullshit. Perhaps you should step back and ask yourself “Am I communicating clearly?” Nobody should have to work this hard to understand what you’re trying to say. Fancy words, complex sentence structures, and obscure analogies should only be used when absolutely necessary. I parsed it all. I figured it all out. But it wasn’t worth the time and aggravation. Go read some Hemingway. Learn from his example.
 
+
+## Praise for S Reason
+
+*@Anthrolopagus, Twitter:*
+
+> shockingly readable; wide-ranging; curious and compassionate and beautiful and strange. One of the Internet God’s own prototypes. 
