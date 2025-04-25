@@ -325,6 +325,8 @@ The rarest of all birds, read the press release: a timepiece, the missing minute
 
 And Melville? Loved all men who dived.^[On RWE: "Any fish can swim near the surface, but it takes a great whale to go down stairs five miles or more; & if he don't attain the bottom, why, all the lead in Galena can't fashion the plumet that will.. I'm not talking of Mr Emerson now—but of the whole corps of thought-divers that have been diving & coming up again with bloodshot eyes since the world began." Was she thus the diver, below the depths in one of her non-research researchings? Or lost in the swells and currents of her instrument?]
 
+https://www.reddit.com/r/indieheads/comments/9kdgvl/all_the_birds_referenced_by_joanna_newsom/
+
 *
 
 [^1]: Joanna Newsom
