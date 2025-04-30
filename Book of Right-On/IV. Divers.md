@@ -51,7 +51,7 @@ A large diverse group of musicians & arrangers was brought in, a new mixture for
 
 She was strongly opinionated about the drum and guitar sounds, the piano pedal and sustain, the punch and "corona" of the harp
 
-Eighteen months of overdubbling. Six months mixing. Eleven times mastered and remastered. Birdsong mixes with Newsom's vocals, layered and multiplied chorally. Newsom, for the first time, is absent from her album art. 
+Eighteen months of overdubbling. Six months mixing. Eleven times mastered and remastered. Birdsong mixes with Newsom's vocals, layered and multiplied chorally. Newsom, for the first time, is absent from her album art.^[Spectograph invented WW2]
 
 Newsom had no way of listening to digital music in her home.
 
