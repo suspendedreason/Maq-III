@@ -309,6 +309,8 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 - Wake: the traces and ripples of a passing object. Wake: a funereal vigil. Wake: the entrance of consciousness, a new beginning. A watchful consciousness in circular motion: springing forward, falling back. A shockwave behind motion that inhibits passage. A clearing cut through obstacle, by motion, that enables passage.
 - [Emma Nevada](https://noehill.com/nevada_county_california/cal0628.asp) 
 - https://www.youtube.com/watch?v=PMd04jxPMnQ
+- https://www.npr.org/2015/10/24/448996970/joanna-newsom-on-nabokov-songwriting-and-music-journalism
+- http://www.fromamouth.com/milkymoon/viewtopic.php?f=23&t=986
 ### The Things I Say
 
 Lucia Joyce in Paris, France (as opposed to Paris, Texas...). Lucia, like Newsom, maybe have lost a child; in neither case do we know; all we have are hints. (All we ever have are hints, but some are more conclusive.)
