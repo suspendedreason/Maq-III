@@ -129,7 +129,7 @@ Lucia in : Some lines aimed at Joyce: “What happened to the man you were, / wh
 Michael Hicks:
 > My mind goes in a few directions as to why this little bar trick would console. First, the sheer topsy-turviness of it all reminds me of reversal. Streams flowing backwards and all that. Second, I’m drawn to the physics of the match, the heating of air like that in hot air balloons. The last direction, though, is to reflect on what draws the wine in. While already an old idea, vacuum technology developed during the age of industrialization, particularly in conjunction with steam engines to keep miners from drowning. Thomas Edison’s incandescent light bulb also relied on vacuum technology to protect its fragile filament. Others then began to explore how vacuum tubes could amplify sound. In a work so immersed in water, light, and sound waves as Divers, the vacuum clearly plays its part. And we shouldn’t forget another critical wave connected to vacuums: gravity.
 
-## Leaving the City
+### Leaving the City
 
 Re: "splintered light" Michael Hicks directs us to which brings us to Melville's polytheism (Book of Waters):
 > Whatever world of meanings and significances we apprehend around us is therefore already in part a product of prior poetic responses to what is divinely given from beyond ourselves a 'refracted light' which has been splintered from its pure white into a glorious array of colours only by being passed first through the prism of our humanity. We experience the world in accordance with the capacities invested in our nature, and far from being essentially passive and receptive, those capacities turn out to involve us necessarily in acts of construction, interpretation and 'sense making' from the very first. (Trevor Hart, "Theology and the Future of Creativity")
@@ -142,6 +142,17 @@ And feel the circus moving on... Do you feel like something's not real?
 Let the Spirit move you again"
 
 ### Same Old Man
+
+> Golden years ago, in a mill beside the sea,
+> There dwelt a little maiden, Who plighted her love to me,
+> The mill-wheel now is silent, the maid’s eyes closed be,
+> And all that now remains of her are the words she said to me:
+> Do not forget me, Oh do not forget me. Think sometime of me still
+> When the morning breaks, and the throstle awakes, Remember the maid of the mill.
+> Do not forget me, Oh do not forget me. Remember the maid, the Maid of the Mill.
+> —The Maid of the Mill
+
+A Stephen Adams song, late 19th century. Charles Hamilton Aide, a Greek Parisian, wrote the lyrics. One in a series of miller's daughters, millers and maids: Fletcher's Florimel, Schubert's song cycle.
 
 “Same ole man, sittin at the mill; mill turns round of its own free will. Yes I’m certainly glad to be home; New York City will keep turnin on its own.” The mill in question built in 1746 off the coast of Nantucket in the Dutch Style, one Nathaniel Wilbur—sailor, off-islander—claiming to have visited Holland and gained a knowledge of the methods by which they employed wind power for grinding grain. “Like fools” did locals contract and pool funds, our Wilbur disappearing upon touching mainland (death may be faked, if not evaded). Was the Mill built from oak beams, washed ashore from wrecked vessels? Or with timber grown across Dead Horse Valley? The record is unclear. Either way, Eliakim Swain appears to be our same ole miller, keeping at his post for decades until (deceased) the mill was sold to one Jared Gardner as firewood, such bad shape was it in, but Gardner (a carpenter by actual trade) restored it to working condition before its sale again in the post-bellum to Azorean miller John Francis Sylvia. 
 
@@ -167,7 +178,7 @@ It is water, though it's frozen
 The mill converts circular, cyclical motion into vertical motion of the saw, as it cuts through timber, which is converted into planks and sawdust.
 
 This record was written during her return to New York. And New York was home to something which, in her early twenties, she'd disdained: music and "artistry" that was "soulless, mindless, watered-down, image-obsessed, [and] artless." A fashion-chasing of "whatever was big in Williamsburg" Brooklyn, performances by "fraudulent vampires" (_Stop Smiling_, 2006).
-## Waltz of the 
+### Waltz of the 
 
 1849: A company of men, headed by Captain A. A. Townsend and a Reverend Pope, crosses the great plains and then the Sierras. They call themselves the Rough & Ready Company, in honor of their captain's service fighting Injuns under Zachary Taylor ("Ole Rough'n'Ready").
 
@@ -204,13 +215,13 @@ simulacreage portmanteau: a sory of illusory space
 
 American 101st Airborne
 
-## A Pin-Light Bent
+### A Pin-Light Bent
 
 > Although Artistotle was the first to talk about inverted images through pinholes, back in 400bc, the idea of the Camera Obscura as an invention, an object, was first mentioned in the ‘Book of Optics’, written by the Persian scientist Ibn al-Haytham in the 9thCentury. His invention was simple. It was a tiny hole that led into a dark room, where by he lit candles outside, documenting the light that passed through the pin hole. This experiment has alone powered centuries of scientific thought. The pinhole process became a standard method for generations of physicists after Haytham. Isaac Newton, for example, used it to conduct his famous prism experiment in which he analysed white light into basic colours.[^19]
 
 (From the pinhole came the pinhole camera, an early form of photography—a means of fixing a moment in time for posterity.)
 
-## Time as a Symptom
+### Time as a Symptom
 
 Joyce: “Joy! Again, around–a pause, a sound–a song: a way a lone a last a loved a long“.
 
