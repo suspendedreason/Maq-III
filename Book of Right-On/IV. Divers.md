@@ -32,6 +32,9 @@ Like Whitman: “I find I incorporate gneiss, coal, long-threaded moss, fruits, 
 
 *
 
+2015: Newsom listens to Bjork's Vulnicura, reads Simmons's Hyperion Cantos.
+
+
 
 Back came Mary Oliver, with that oscillation between rapture at nature, and thoughts of mortality. Had she ever gone away? "The ripe, floating caps / of the fly amanita / glow in the pinewoods. / I don't even think of the eventual corruption of my body." That's amanita muscaria, famously hallucinatory, beloved of the Vikings, perhaps even taken by Christ.
 
@@ -227,6 +230,19 @@ Joyce: “Joy! Again, around–a pause, a sound–a song: a way a lone a last a 
 
 (The last seconds of the song played backwards: "Somewhere far away / Making friends"
 
+Was "Bright star" a Keats reference? _Hyperion_ featured a plunging Saturn:
+
+Ere half this region-whisper had come down,
+Hyperion arose, and on the stars
+Lifted his curved lids, and kept them wide
+Until it ceas'd; and still he kept them wide:
+And still they were the same bright, patient stars.
+Then with a slow incline of his broad breast,
+Like to a diver in the pearly seas,
+Forward he stoop'd over the airy shore,
+And plung'd all noiseless into the deep night.
+
+Hyperion! Son of the Earth and the Sky! Father of the Sun, the Moon, and Eos, Dawn! He That Walks On High, The God Above.
 
 # Sapokanikan
 
