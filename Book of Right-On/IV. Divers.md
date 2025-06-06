@@ -1,10 +1,20 @@
 "...A dawn, unmarked, undone, undarked, a god... White star, white ship, Nightjar, transmit, transending the first scouts over. Back from the place beyond the dawn..."
 
-Poiesis of loss, sorta midcentury mournin; kids wiht tags round they necks, that parents'd index they bodies with if bombed, families out on the lawns in sittin chays with they kids, radios on, listenin ta dodgers playin ball. 
+_En promenade_ across West Village tobacco fields. A brief crack of light between two symmetric eternities of darkness. A slim margin between sea and sky and the land at shore. Winter had come to the Noreast. Icarus, we must remember, was first trapped in a tower.
 
-_En promenade_ across West Village tobacco fields. A brief crack of light between two symmetric eternities of darkness. A slim margin between sea and sky and the land at shore. Winter had come to the Noreast. Icarus, we must remember, was first trapped in a tower (an Oedipa Maas, in a glass city).
+She'd sung of divers before, but glancingly. "Emily," from _Ys_:
+> I dreamed you were skipping little stones across the surface of the water 
+> Frowning at the angle where they were lost, and slipped under forever
+> In a mud-cloud, mica-spangled, like the sky'd been breathing on a mirror
 
-She'd sung of divers before, but always glancingly: "I dreamed you were skipping little stones across the surface of the water  / Frowning at the angle where they were lost, and slipped under forever / In a mud-cloud, mica-spangled, like the sky'd been breathing on a mirror"
+And on _Ys Street Band_'s "Colleen":
+> I dream some nights of a funny sea,
+> As soft as a newly born baby.
+> It cries for me so pitifully!
+> And I dive for my child with a wildness in me,
+> And am so sweetly there received.
+
+And shifting bodies of water had been there from the beginning: The river of "Cosmia," the swimming hole of "Only Skin"; 
 
 Carl Wilson: "They plunge into the sea, plummet out of airplanes, dig into the dirt (or the archives), fall in and out of love, slip from the womb, belly-flop on battlefields, swoop down as myriad species of birds... and rise again as quantum particles flitting through dimensions—all of them, all of us, helplessly tumbling in the backdraft of ungovernable time, in who-can-say-which direction, leaving who-can-say-what trails?"
 
@@ -54,7 +64,7 @@ A large diverse group of musicians & arrangers was brought in, a new mixture for
 
 She was strongly opinionated about the drum and guitar sounds, the piano pedal and sustain, the punch and "corona" of the harp
 
-Eighteen months of overdubbling. Six months mixing. Eleven times mastered and remastered. Birdsong mixes with Newsom's vocals, layered and multiplied chorally. Newsom, for the first time, is absent from her album art.^[Spectograph invented WW2]
+Eighteen months of overdubbling. Six months mixing. Eleven times mastered and remastered. Birdsong mixes with Newsom's vocals, layered and multiplied chorally. Newsom, for the first time, is absent from her album art.^[Spectograph invented WW2] Or is she?
 
 Newsom had no way of listening to digital music in her home.
 
@@ -65,6 +75,8 @@ Marxophone, Neupert clavichord, Fender Rhodes, Baldwin Discoverer portable organ
 *
 
 #### Cover
+
+From Mender to Divers, ever record's cover—Newsom would tell Tavi Gevinson in 2015—had been a portrait of that record's narrator: Herself, "with certain aspects... concentrated or exaggerated... [or] removed" as irrelevant. This time, then, it was an aquarium tank: Not Man, but his Moments (Goffman); not the temporary body, but the substrate from & in which the body coalesces & eventually dissipates. Heavenly cloud, Godly light on the fringes, settling darkness among the brush & stone & wildflower.
 
 The landscape is built out of small plastic flowers, collected over the course of two years and built into a composite scene over two weeks. Keevers on the origins of his project: "I had seen a nature special which talked about how flowering plants originated in China and did not migrate easily to the other continents because, at the time, some millions of years ago, the continents were splitting apart. A botanist had stopped his car along a country road in China and pointed out about 150 species of flowering plants that only found their way to England and America through trade with China in the nineteenth century. I found the idea very poetic and inspiring. I think of the Wildflower series as that point in time, millions of years ago."[^18]
 
@@ -121,7 +133,7 @@ Michael Hicks on "Goose Eggs":
   
 Covalo B-17 №318, Goose in Top Gun
 
-The lyrics sporting so many raptors, warblers, fledglings, fowl—birds being the inventors of writing, Tsang-kié taking inspiration from bird tracks in fluvial sand, "by whose print we know what songs were heard there."[^8] We are earthbound, held here by gravity, anchored against the winds which blow across the earth. But the birds are not so bound; the air is their medium; they swim in it like the tide, transcend our natural laws.[^6 ]
+The lyrics sporting so many raptors, warblers, fledglings, fowl—birds being the inventors of song & writing, Tsang-kié taking inspiration from bird tracks in fluvial sand, "by whose print we know what songs were heard there."[^8] We are earthbound, held here by gravity, anchored against the winds which blow across the earth. But the birds are not so bound; the air is their medium; they swim in it like the tide, transcend our natural laws.[^6 ]
 
 Humpty Dumpty's eggshells scatter; break a work into parts for reassembly, mosaic constellated by tesserae grant admission to mystery rites. As for myself Iam diving for pearls, passages in interviews, encyclopedias, lyrical close-reads. Collecting them, stringing them together, a necklace of great price (and must be, the time I spend a-making). What odd combinations did Septimus string before plunge but how they sometimes worked. So Joanna sings like a bird when pressed: “I saw a painting the other day of this gypsy lady that had a skirt covered in pockets everywhere and there were little things in all her pockets. Sometimes I feel like that: I have little objects and everyone in a while I take them out of my pockets, lay them all in a row and I like the way they look next to each other…”
 
