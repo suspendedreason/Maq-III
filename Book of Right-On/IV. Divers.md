@@ -1,8 +1,12 @@
-"...A dawn, unmarked, undone, undarked, a god... White star, white ship, Nightjar, transmit, transending the first scouts over. Back from the place beyond the dawn..."
+> ...A dawn, unmarked, undone, undarked, a god... 
+> White star, white ship, Nightjar, transmit, tran-
+> Sending the first scouts over. 
+> Back from the place beyond the dawn..."
 
-_En promenade_ across West Village tobacco fields. A brief crack of light between two symmetric eternities of darkness. A slim margin between sea and sky and the land at shore. Winter had come to the Noreast. Icarus, we must remember, was first trapped in a tower.
+_En promenade_ across West Village tobacco fields. A brief crack of light between two symmetric eternities of darkness. Aura, Utro; Aušra, Ushas; Ora, Eos: Many names for dawn, but only one dawn, Héwsōs, in golden hues of rough-hewn prehistoric races.
+A slim margin between sea and sky and the land at shore. Winter had come to the Nor'east. Icarus, we must recall, was trapped in tower long before he fell.
 
-She'd sung of divers before, but glancingly. "Emily," from _Ys_:
+She'd sung of divers before, but glancingly. "Emily," from _Ys_, treats sinking stones:
 > I dreamed you were skipping little stones across the surface of the water 
 > Frowning at the angle where they were lost, and slipped under forever
 > In a mud-cloud, mica-spangled, like the sky'd been breathing on a mirror
@@ -14,15 +18,23 @@ And on _Ys Street Band_'s "Colleen":
 > And I dive for my child with a wildness in me,
 > And am so sweetly there received.
 
-And shifting bodies of water had been there from the beginning: The river of "Cosmia," the swimming hole of "Only Skin"; 
+The shifting bodies of water had been there from the beginning: Swimminghole and wavespray^["Only Skin"]. The creeks^["Soft as Chalk," "Good Day"] and riverbank (perhaps the Yuma's)^["In California," "Erin," "Emily"]; the clearsweet spring,^["Ribbon Bows"] the mudded flow^["'81"], the waters deep^["Jackrabbit"], the waters raging^["Cassiopeia"]; the fog^["Easy," "Flying a Kite," "Good Intentions"] and boat-sheared San Francisco Bay.^["Emily"]
 
-Carl Wilson: "They plunge into the sea, plummet out of airplanes, dig into the dirt (or the archives), fall in and out of love, slip from the womb, belly-flop on battlefields, swoop down as myriad species of birds... and rise again as quantum particles flitting through dimensions—all of them, all of us, helplessly tumbling in the backdraft of ungovernable time, in who-can-say-which direction, leaving who-can-say-what trails?"
+And birds, all the birds: The waxwing of "Autumn," the little white dove of "Only Skin" ("made with love, made with glue, and a glove, and some pliers"). loon^["Autumn] & lark"^["Emily"] & chimchooree^["Emily"], swan & sparrow^["Emily," "Sawdust & Diamonds"], goose^["Go Long" & "Baby Birch"] and grouse^["Emily"] and gull^["You and Me, Bess"], jay^["Go Long"] and kingfisher^["Kingfisher"], blackbirds^["Monkey & Bear"], hawks and cuckoos^["In California," via imitated birdsong], turkey^["Cassiopeia"] & vulture^["Jackrabbits"]. A superfan drew up a bestiary: the albatross of "Flying A Kite," the finch of "Only Skin."  
+
+The City itself would be a character. Sometimes named ("New York") and othertimes not. New York being, at a shorter timescale, a "lasagna city" (as manylayered Rome is called by guides). Much like a mill, a site of churning and accumulation: the cycling trends; the palimpsestic grid.
+
+"Each song is running a leg of the relay and then passing the baton to the next song, but they're all ultimately circumnavigating something."
+
+
+
+But now these were organizing themes: The fliers, the swimmers, and the great body of water. (And fish are really just birds of the sea, Anteros reminded me, working through drafts: Physicists do not distinguish between the layman's liquid & gas, but model wind & tidal currents with the same fluid formulae. Earth was gas planet; & men live their lives in its atmosphere's tides.)
+
+The fliers organic and contrived, feather-plumed or naked, men in machines & mythic beings. "They plunge into the sea, plummet out of airplanes, dig into the dirt (or the archives), fall in and out of love, slip from the womb, belly-flop on battlefields, swoop down as myriad species of birds... and rise again as quantum particles flitting through dimensions—all of them, all of us, helplessly tumbling in the backdraft of ungovernable time, in who-can-say-which direction, leaving who-can-say-what trails?"^[Carl Wilson, Slate]
 
 Her personal "aesthetic," her "vibe" had always been medieval, mythological, connected to nature & pastoral without the idealization of nostalgia—but now it felt modern too, myth bridging scientifiction. (As if she were a time traveler, or outside of time; as if she were a Swintonian vamp-thru-the0ages, leveling up, bridging time through perdurance.)
 
-On the pavement-covered scrapyards she'd become “a mistress of structure and time" (Nico Muhly)
-
-the album art a photograph of of sky-dyes suspended in an aquarium tank[^5 ] (The artist encountered flaneuring round New Yark), blue green orange yellow scarlet billows spreading
+On pavement-covered scrapyards she'd become "a mistress of structure and... time,"^[Nico Muhly] a tourguide Virgil through the ages.
 
 There are cycles to this thing. A mighty sun; a rosy-fingered moon; a golden-sandalled dawn. “A cave, a grave, a day: arise, ascend.” Brother Lazarus entombed is raised; the mother is the daughter of the mother. "The first aorist of the verb *to raise*"—or was it _springtime_? How did we get here? Milk-Eyed Mender Newsom's short-story Dubliners; Ys a 5-chaptered Portrait; Have One an 18-chapter trilogy; Divers a ring composition a la Wake.
 
@@ -79,6 +91,11 @@ Marxophone, Neupert clavichord, Fender Rhodes, Baldwin Discoverer portable organ
 From Mender to Divers, ever record's cover—Newsom would tell Tavi Gevinson in 2015—had been a portrait of that record's narrator: Herself, "with certain aspects... concentrated or exaggerated... [or] removed" as irrelevant. This time, then, it was an aquarium tank: Not Man, but his Moments (Goffman); not the temporary body, but the substrate from & in which the body coalesces & eventually dissipates. Heavenly cloud, Godly light on the fringes, settling darkness among the brush & stone & wildflower.
 
 The landscape is built out of small plastic flowers, collected over the course of two years and built into a composite scene over two weeks. Keevers on the origins of his project: "I had seen a nature special which talked about how flowering plants originated in China and did not migrate easily to the other continents because, at the time, some millions of years ago, the continents were splitting apart. A botanist had stopped his car along a country road in China and pointed out about 150 species of flowering plants that only found their way to England and America through trade with China in the nineteenth century. I found the idea very poetic and inspiring. I think of the Wildflower series as that point in time, millions of years ago."[^18]
+
+A site of changing weathers, moods
+
+the album art a photograph of of sky-dyes suspended in an aquarium tank[^5 ] (The artist encountered flaneuring round New Yark), blue green orange yellow scarlet billows spreading
+
 
 *
 
@@ -349,6 +366,7 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 		- (This in a steady stream of influences on popular song: Car Seat Head Rest's "The Drum," Tangerine Dream's _Finnegans Wake_, Japandroids _Near to the Wild Heart_, Crystal Castles' "Air War," Wilco's proto-Yankee Hotel Foxtrot _Here Comes Everybody_. John Lennon, patron saint of pop music, half a century prior, called his discovery of Joyce "like finding Daddy.") 
 		- And John Cage was a fan, with '85's _ASLSP_ and “Nowth upon Nacht“
 - Wake: the traces and ripples of a passing object. Wake: a funereal vigil. Wake: the entrance of consciousness, a new beginning. A watchful consciousness in circular motion: springing forward, falling back. A shockwave behind motion that inhibits passage. A clearing cut through obstacle, by motion, that enables passage.
+- An interviewer from Providence Journal strangely specifies their lunch spot as near "Fountain Avenue and L. Ron Hubbard Drive" in L.A.—a block from Scientology's Big Blue. Chosen for a reason?
 - [Emma Nevada](https://noehill.com/nevada_county_california/cal0628.asp) 
 - https://www.youtube.com/watch?v=PMd04jxPMnQ
 - https://www.npr.org/2015/10/24/448996970/joanna-newsom-on-nabokov-songwriting-and-music-journalism
