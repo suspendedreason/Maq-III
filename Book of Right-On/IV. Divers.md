@@ -42,6 +42,8 @@ As a babe she'd had a dream—an early memory—of staring dumbstruck up a stair
 
 She'd come to write music as if from a bomb shelter in some post-apocalyptic future, a scratchy radio and canned vegetables, pepper staples. (“And no one’s listening anyhow”—that in regards to expressed shame, remorse over “half the things I say,” but it “don’t make no difference, now”—the imagined situation, a self-isolation with no eventual presentation, allowing her to speak openly.)
 
+a "meticulous musical architect" now, no "naïf" [Jon Pareles].
+
 The record a careful sedimendation: Eight rounds of notes for the arrangers; six months spent mixing; eleven masterings; all these versions and variations, the demos and ungrown stems and fallen leaves, layers accumulating ground, time decomposing differences into integrated composition. Every instrument a quotation: the guitars from _First Light_, a borrowed synth, woodwinds mimicking birds at first sun-up. Always cutting and adding, arranging and re-arranging; a whole song cut from the final tracklisting, only a lyrical remnant remembering its presence ("I was wrong, it pains me to say... Love is not a symptom of time; time is a symptom of love"). One of the primary goals: to capture the prismatic, lush, spectral sonic presence of the harp, its "breath," the vibrations that ripple through the harpist's ribs and collarbone, every string vibrating on a single note's pluck, setting of second third and fourth harmonics, thrumming and shaking and shimmering and modulating constantly, a chain reaction, a given note encircled by endless concentric bands of shifting sound...
 
 Perhaps humming Eliphalet as they went—"Row, row, row your boat, gently down the stream / Merrily merrily merrily, life is but a dream." A rotating round, the voices layering and harmonizing, the next generation stacking atop the last. (One variant lyric-set reading: "Row your boat / underneath the stream / Haha, fooled you / I'm a submarine.")
@@ -101,17 +103,11 @@ the album art a photograph of of sky-dyes suspended in an aquarium tank[^5 ] (Th
 
 # Tracks
 
-## Divers
 
-an infinite regress: a mise en abîme, into the abyss... an infinite recursion, a la Las Meninas, or van Eyck's Arnolfini, or a fractal, or the Hagia Sophia inside the Hagia Sophia
 
-An endless knot, an Escher painting, a lemniscate, an ouroboros.
-
-The opening coo: an American mourning dove.
 
 ### Anecdotes
 
-"But what is this sample proving? / Anecdotes cannot say what time may do"—that line delivered so that the final notes rise, rather than fall, the way the previous verse fell, so that we anticipate improperly. We listeners have sampled the song from a single verse and projected forward, but there is no perfect prediction; no induction nor deduction, only abduction.
 
 "Anecdotes can't tell..."; the bleed between divination and magic, prophecy and spell-casting, in that one word told; Cassandra an approached asymptote, her mute lack of consequence a horrible fantasy, an impossible freedom from the anxiety of influence. "If a tree falls in a forest..." (the forest hears). _She watched the water ripple ripple ripple ripple light._ Some ripples, amplified by resonance, echo, can last a thousand years without absorption in the mainstream, the maelstrom, still reverberating; sound waves causing shifts in bodies of water.
 ### Pin-Light Bent
@@ -218,7 +214,7 @@ Like many caravans that head west in search of fortune, theirs is a company half
 
 The early mills and waterwheels, preceeding the towns of Nevada and Grass Valley proper, were sites of disputations with the local Amerindians. Holt's water mill, in May of 1850, was raided, Holt Sr. killed and Jr. escaping, severely injured, to the musket-armed camp of a Judge Walsh.[^11] A company of U.S. soldiers, and several hundred Deer Creek miners, soon arrived to defend the camp, and had soon "killed and run off all the Indians." [Look into: Are they Nisenan indians run off?]
 
-The companies of men that came west were emissaries of the future. They carried the future's armaments and custom's, and spoke the future's language. Like Columbus's "amphibious assault on the Arawaks,"[^20] they were here to obliterate the past, to wipe out the historical people's who lived there.
+The companies of men that came west were emissaries of the future. They carried the future's armaments and custom's, and spoke the future's language. Like Columbus's "amphibious assault on the Arawaks,"[^20] they were here to obliterate the past, to wipe out the historical people's who lived there. This is one meaning of "Waltz"'s "colonization."
 
 *
 
@@ -259,7 +255,7 @@ Joyce: “Joy! Again, around–a pause, a sound–a song: a way a lone a last a 
 
 (The last seconds of the song played backwards: "Somewhere far away / Making friends"
 
-Was "Bright star" a Keats reference? _Hyperion_ featured a plunging Saturn:
+Was "white star" a Keats reference? _Hyperion_ featured a plunging Saturn:
 
 Ere half this region-whisper had come down,
 Hyperion arose, and on the stars
