@@ -4,6 +4,8 @@ tags:
 ---
 > When making this record, I had the feeling of being a little kid coming home from church. I was in my tight, scratchy sailor dress and my tight, scratchy patent-leather shoes. It was the feeling of tearing it all off and running around outside in my underwear.
 
+> In Have One on Me, that narrator was “extremely feminine and into clothing and staying up late and going to parties.”
+
 So did Newsom testify, as the album in question had concluded with empty closets, unburdened hooks, and vacant drawers. So did the papers uncover: «Silly vicarious feelings, mostly... *Have One On Me*, was (and this is no secret, though reviewers seem hesitant to state it outright) a breakup album concerning the thoughtful, enigmatic songwriter Bill Callahan. Callahan, in turn, had turned around and written a breakup album about Newsom—*Sometimes I Wish We Were An Eagle*. That two of our most talented songwriters have offered accounts of the psychology of romantic collapse, and the albums sketch the same events from distinct points of view, is a gift to listeners.»
 
 There had been a shared life. It had been destroyed, and by fire. Dresses, as well as songs, persisted. And "gilded buttons": they had indeed adorned cartouche and tweed; so closets (which listeners thought Callahan's) would yield coats of bouclé, jacquard and cashmere. A paisley shirt was found in photographs, the couple on a velvet couch, a green-glass Becks in Newsom's hands. A print of Jo's high-heeled tootsies pressed on silent organ pedals, "X-Ray Waiting" stickered pinkly to its side. (A photograph! It is like a photograph of Penelope at her string-ed loom, warp-woof-wimble weaving time.)

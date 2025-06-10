@@ -86,6 +86,10 @@ Marxophone, Neupert clavichord, Fender Rhodes, Baldwin Discoverer portable organ
 
 "[Albini] records things the way I would like to remember them, with this warm nostalgia suffused throughout."
 
+Her friend Annabel Mehran dubbed the album's aesthetic pastoral futurism. 
+
+She tried to keep things hidden, a game with readers, so not to disappoint as "Sadie" seemed to.
+
 *
 
 #### Cover
@@ -98,6 +102,7 @@ A site of changing weathers, moods
 
 the album art a photograph of of sky-dyes suspended in an aquarium tank[^5 ] (The artist encountered flaneuring round New Yark), blue green orange yellow scarlet billows spreading
 
+> Newsom tells me that she wrote the album from a place of “agitation.” ...That agita, the intense preoccupation she alludes to above: She defines it in terms of another artist’s work. It’s the same sensation she got when she first saw the photograph by Kim Keever that eventually became her album cover, a dreamlike landscape that the photographer created by sculpting a miniature nature scene, submerging it in an aquarium, and letting colorful dyes disperse, cloudlike, through the water. The feeling the image evoked was like “drinking four cups of coffee. Every time I looked at it I felt fidgety,” Newsom exclaims, doing a shivery little shimmy in her seat to demonstrate. She now has the photo hanging on her wall at home, having exorcised the angst by completing the album. “It’s like a storm that blew through. It’s in the record now.” She also compares the feeling to the one she gets when watching a swallow fly “in that touchingly inefficient way, where their whole body is like this violent opening and closing of a book, sort of the bird equivalent of watching a newborn horse take its first few steps. They’re just wobbling.”
 
 *
 
@@ -205,7 +210,7 @@ It is water, though it's frozen
 
 The mill converts circular, cyclical motion into vertical motion of the saw, as it cuts through timber, which is converted into planks and sawdust.
 
-This record was written during her return to New York. And New York was home to something which, in her early twenties, she'd disdained: music and "artistry" that was "soulless, mindless, watered-down, image-obsessed, [and] artless." A fashion-chasing of "whatever was big in Williamsburg" Brooklyn, performances by "fraudulent vampires" (_Stop Smiling_, 2006).
+This record was written during her return to New York. And New York was home to something which, in her early twenties, she'd disdained: music and "artistry" that was "soulless, mindless, watered-down, image-obsessed, [and] artless." A fashion-chasing of "whatever was big in Williamsburg" Brooklyn, performances by "fraudulent vampires" (_Stop Smiling_, 2006). She did not like the fashion industry, although she loved "beautiful garments." "The thing I don’t like about fashion is that it changes so fast. I don’t like disposability. Whenever I have something I love, I want to have it and appreciate it forever. I don’t want to change it. I don’t want to get rid of it. I don’t want it to be suddenly unacceptable to wear it or have in my house," she told _Vogue_ in 2015. Mortality and trends, then, were linked.
 ### Waltz of the 
 
 1849: A company of men, headed by Captain A. A. Townsend and a Reverend Pope, crosses the great plains and then the Sierras. They call themselves the Rough & Ready Company, in honor of their captain's service fighting Injuns under Zachary Taylor ("Ole Rough'n'Ready").
