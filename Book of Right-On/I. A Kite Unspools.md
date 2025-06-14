@@ -127,6 +127,9 @@ Half a decade into the second millennium. Now the water, twenty years running; k
 	  - Had she danced once? The writeup says she'd like to "resume dance classes," and Lark Camp offered dance
 	  - Although one of her ambitions is to resume taking dance classes in the near future, she no longer has the acting bug that she had as a teen. “I used to be super into it in high school,” she says. “And there was a period of time where I thought that that was something that I might want to do. But it’s been so long since I’ve seen a movie and thought, ‘Oh, I would want to do that part.’ It just seems embarrassing to me now. When I saw the Lord of the Rings movies, I was like, ‘I would do that. I would ride a horse around in New Zealand.’ Of course, that comment’s going to get me in trouble. It’s playing right into the perception of me as like elfin, mystical whatever. But that’s why I wanted to do it. It was like, nerdy, awesome fun.”
   - _Never get so attached to a poem you / Forget a truth that lacks lyricism._
+  - Milk-Eyed Mender
+	  - In the early 2000s, her personal website listed the narwhal as her "favorite whale," a "hornéd, keening, lionhearted thing"
+	  - > The [songs] I didn't re-record [for M.E.M.] (with one or two exceptions) were songs that I can't perform anymore without feeling a little disingenuous, because the circumstances surrounding the songs have changed so dramatically. All my songs tend to be autobiographical, to a sometimes-awkward degree...
 
 ## Notes
 
