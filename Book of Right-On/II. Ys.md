@@ -85,13 +85,23 @@ Life would resemble art, then. And Debussy—her first love—in another strikin
 
 *
 
+### Cover
+
 Finally the record's cover, the artist's posture immortalized: in egg and oil alternately layered, the technique of old Flemish masters. The layering creates a richness, a depth and a shine. It is worth mentioning these last steps in the album's process from the beginning, because—though chosen last—they are what a listener sees first. They are the sight traveling faster than sound. They are midwives, helping us find our way back in.
 
 Newsom is seated in a oaken chair, made from the remnants of a felled life, gape-mouthed faces caved into its armrests. She is dressed in what Davis terms a maiden's dress, with billowing white shirt sleeves open like the pedals of a peony. Around her waist, a leather belt and gold buckle with a heart-shaped tip. Behind her a red velvet curtain, drawn back with a cord. The sky, through the window, is the mountain purple of evening.
 
-A crown of wheat and wildflowers (poppies, cornflowers) sits on her skull. Her flaxen hair is braided, in the Celtic way. The moles on her face are a constellation of stars. Morning glory vines grow through the cracks in the floorboards and bloom a lunar purple around her seat. A green beetle blends in with its leaves; a caterpillar climbs its stem; a bee pollinates its anthers. The vine tendrils wrap and twist around themselves, like a rope in tension, emerging into curlicue. On the windowsill, next to a single fallen leaf, a crow perches with a ripe cherry in its beak. A winding path recedes in the distance, from a bridge that crosses the creek, and climbs a wooded peak. A skull—what sort of skull? A bear's? A horse's? A black vase with poppies. Morning glories wrapping her wooden armchair, its arms swirling into wooden faces (perhaps of monkeys?). A nicked scythe in her left hand—nicked and where steel met stone. And her right? A pinned Cosmia moth, splayed behind glass, in a wooden frame, with its trademark stigmata (Davis: "protected, after a fashion, from the ravages of time"). 
+A crown of wheat and wildflowers ("Emily"'s poppies, "Cosmia"'s cornflowers) sits on her skull. Her flaxen hair is braided, in the Celtic way. The moles on her face are a constellation of stars. Morning glory vines grow through the cracks in the floorboards and bloom a lunar purple around her seat. A green beetle blends in with its leaves; a caterpillar climbs its stem; a bee pollinates its anthers. The vine tendrils wrap and twist around themselves, like a rope in tension, emerging into curlicue. On the windowsill, next to a single fallen leaf, a crow perches with a ripe cherry in its beak. A winding path recedes in the distance, from a bridge that crosses the creek, and climbs a wooded peak. A skull—what sort of skull? A bear's? A horse's? A black vase with poppies. Morning glories wrapping her wooden armchair, its arms swirling into wooden faces (perhaps of monkeys?). A nicked scythe in her left hand—nicked and where steel met stone. And her right? A pinned Cosmia moth, splayed behind glass, in a wooden frame, with its trademark stigmata (Davis: "protected, after a fashion, from the ravages of time"). 
 
 A Benjamin Vierling—California-based; his sister Rose a dancer—took the portrait. His goal, in all his portraits, to combine "the intimately personal and the universally timeless"—to portray the nuances individual's character, yet elevate that individual's "mythical persona to an archetypal level." In this he was influenced by Holbein's "dignified vision" and meticulous rendering. Vierling, moreover, believed that "nature provides a model of perfection that we are already a part of," and would illustrate a series of occult herbals in the 2010s.
+
+#### Notes on cover
+
+Has a contrail/airplane trail
+
+She cut her bangs for the portrait, a "challenge" for herself after so many years shyly behind the curtains.
+
+> "My clothing in that painting is like, totally my clothing, that I wear normally on the street and is completely normal, it's not a Rrenaissance constume, it's a cotton T-shirt with a folk shirt underneath cos it was cold. It's been interpreted as the weirdest stuff. The only thing in the whole painting that looks slightly constumey is that wreath, and that was specifically because of the flowers and plants in the wreath, and that was a symbolic message I wanted to send with each of those, and that was my choice... I think the choice to do a painting instead of a photo was that it afforded so much more opportunity for packing in information, and I thoght it was really appropriate and consistent with the content of the songs, to have a really symbolically rich piece of work on the cover. That everywhere you look, everything in that painting is supposed to mean something. And it's not really super-important that anyone know what it means, the same as it's not super-important to know what any of these songs are directly referring to, but I think it somehow magnifies the charge and the strength and the worth of the work, to have that meaning. Like filling every nook and cranny with information - the choice to do the painting like that was made from that perspective."
 
 ## Van Dyke Parks
 
@@ -156,7 +166,7 @@ re: "horns and thorns"—She drew horns on her ninth-grade yearbook photo.
 
 Odysseus was bound to a tree (a mast) and his ears filled with bees(wax) to prevent his following his desires... ("You ought not! No you ought not!")
 
-The system of strings, in the old theater wings, evoking Chesterton—"And we poor men stand under the steeple / Drawing the cords that can draw the people." Oh, that damnable bell—and it tolls for we.
+The system of strings, in the old theater wings, evoking Chesterton—"And we poor men stand under the steeple / Drawing the cords that can draw the people." Oh, that damnable bell—and it tolls for we. (When an interviewer mentioned the bells evoke Poe, she replied, "Definitely!")
 
 ## Only Skin
 
