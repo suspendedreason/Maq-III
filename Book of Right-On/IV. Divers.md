@@ -32,6 +32,8 @@ The fliers organic and contrived, feather-plumed or naked, men in machines & myt
 
 Ungovernable time would unify them. The stacking site of settlement, the dawn-sprung song of birds ephemeral, the slow geological time of bedrock. Time past, time present, time future, bleeding together like the strings of a harp. (Newsom: "The strings resonate almost indefinitely until they’re dampened... It creates something 3D about the music... You have to manage all these frequencies & how they interact.")
 
+Islands of time. Oceans of perspective. Crossed, bridged, hopped.
+
 *
 
 Her personal "aesthetic"—her "vibe," in the language of the day—had always been medieval, mythological, connected to nature & pastoral without the idealization of nostalgia—but now it felt modern too, myth bridging scientifiction. On pavement-covered scrapyards she'd become "a mistress of structure and... time,"^[Nico Muhly] a tourguide Virgil through the ages. A traveler through time or outside time; Orlando,^[V. Woolf] leveling up; Swintonian vamp-thru-ages^[J. Jarmusch], bridging time in perdurance.
@@ -57,6 +59,23 @@ Like Whitman: “I find I incorporate gneiss, coal, long-threaded moss, fruits, 
 *
 
 2015: Newsom listens to Bjork's Vulnicura, reads Simmons's Hyperion Cantos.
+
+HYPERION notes (through first book):
+- Opens with a Ballardian Jurassic, all reptilian swamp—and launches into a pilgrimage perhaps back through time, to some ancient or future source of terror. Travel as time travel.
+- Is a nested frametale a la _Canterbury Tales_, sometimes stacking five levels deep.
+- St Teilhard: religions of the Hegemony include neo-Teilhardianism and Zen Gnosticism
+- Labyrinthine worlds from some unknown ancient maker, which leaves no traces beyond the stone mazes through the planetary crusts
+- An ancient "sphinx," site of time-mischief and an archaeological dig
+- A pilgrim-poet who wrote his Cantos on toilet-paper like Pound, has his body sculpted/biomorphed for satyr decadence & insatiable lust. Who quotes Yeats ("Those innocents re-live their death / Their wounds open again"). Whose philosophy of poetry is that it is about truth, about "the Ding an Sich, the substance behind the shadow, weaving powerful concepts, similes, and connections the way an engineer would raise a skyscraper." 
+	- Who quotes Twain: "The difference between the right word and the almost right word is the difference between lightning and the lightning bug." Compare Jo: "The thing is, I don’t know why, but…I do have a real belief that the exact right word—in terms of conveying meaning as efficiently and correctly and concisely as possible—will also be the word that agrees in terms of rhyme, musical weight, syllabic weight, beauty, and elegance. I think that words are magical. All of that effort is all about uncovering the word that is just sitting there waiting for you and when you find it it’s like—the equivalent of watching your team get a touchdown. It’s just like WHOA. And you run in circles and say “Fuck yeah!”"
+- A planet, Hyperion, whose toponyms are dedicated to poets like Poe and Keats. Whose skies are filled with falling debris, frequent meteor showers, the tracery of their trails weaving stars together. "Their images burn the retina after a while and I look down at the river only to see the same optic echo there in the dark waters." And "the [Hyperion] sea is a rich lapis shot through with verdant undertones, a reversal of sky tones."
+- As the sky, so the waters: bio-phosphorescence swirling around a young, nude, woman swimmer—a lover—mirroring the stars in the sky [wormhole to Way of Water]
+- A strange Pagan-Christian epic, full of machine Gods, an AI sent back in time to kill Christ
+- A self-sacrificing priest who becomes Son of the Flames
+- A community infected by cruficix-parasites that reincarnate their bodies endlessly, but leave no memory of earlier forms
+- A Great Divide, a giant cleft in the planet Hyperion, where the wind, blowing in the craigs, sing a hymn to the setting sun.
+- Sad King Billy like a Bonnie Prince Billy, ruling over a Keatsian Kingdom
+- Abraham, who had to be willing to sacrifice his son, to be Father of Man. And compare the Cassiopeia/Andromeda themes, or the Titans that devour and replace each other, or devour their children. 
 
 
 
