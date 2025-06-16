@@ -85,6 +85,10 @@ Life would resemble art, then. And Debussy—her first love—in another strikin
 
 *
 
+Longer, almost epic forms, nearly short stories—needed because it would be "incredibly crass and vulgar" to pair the events under discussion with a conventional song form. 
+
+Recorded with Albini in a dark and candlelit room, just the two of them. No click track, to allow dynamicism in the push and pull of lines; and Parks accomodating, with "bonkers" scores, time changes, a whole orchestra chasing after her inner sense of organic time, as Parks conducted.
+
 ### Cover
 
 Finally the record's cover, the artist's posture immortalized: in egg and oil alternately layered, the technique of old Flemish masters. The layering creates a richness, a depth and a shine. It is worth mentioning these last steps in the album's process from the beginning, because—though chosen last—they are what a listener sees first. They are the sight traveling faster than sound. They are midwives, helping us find our way back in.
@@ -102,6 +106,8 @@ Has a contrail/airplane trail
 She cut her bangs for the portrait, a "challenge" for herself after so many years shyly behind the curtains.
 
 > "My clothing in that painting is like, totally my clothing, that I wear normally on the street and is completely normal, it's not a Rrenaissance constume, it's a cotton T-shirt with a folk shirt underneath cos it was cold. It's been interpreted as the weirdest stuff. The only thing in the whole painting that looks slightly constumey is that wreath, and that was specifically because of the flowers and plants in the wreath, and that was a symbolic message I wanted to send with each of those, and that was my choice... I think the choice to do a painting instead of a photo was that it afforded so much more opportunity for packing in information, and I thoght it was really appropriate and consistent with the content of the songs, to have a really symbolically rich piece of work on the cover. That everywhere you look, everything in that painting is supposed to mean something. And it's not really super-important that anyone know what it means, the same as it's not super-important to know what any of these songs are directly referring to, but I think it somehow magnifies the charge and the strength and the worth of the work, to have that meaning. Like filling every nook and cranny with information - the choice to do the painting like that was made from that perspective."
+
+> I had scenes I wanted to talk aobut - one of which was an idea of decadence, but also one of decay, like a little room with flowers everywhere, and bugs crawling over the flowers, and a skull, and poppies in the hair, which is like an opiated drugged reference, and the wheat which is fertility - there's all these references to physicality and death, and excess. And all contained in this very airless space - and the posture's extremely stiff, implying a corseted or breathless sense - hot summer air..
 
 ## Van Dyke Parks
 
@@ -141,6 +147,8 @@ Ursula shedding her body, transcendent, transhuman.
 
 The Organ Grinder's Monkey becomes the Organ Grinder.
 
+> one of the most important things for me when I was thinking about the story of the song, was that this monkey and bear had been in captivity in the beginning, and they had still been a dancing bear and an organ grinding monkey, but they had been in captivity, in the possession of a farmer - it's supposed to be slightly unclear exactly what the situation was. But I thought it was an interesting story to tell, of what happens when they get free, and they're still in captivity because they're wild animals and there's no place for them to be wild, and they're in search of self-gratification, the idea of decadence I was interested in. And it's basically a fucked-up love story, like, I was interested in the relationship between the monkey and the bear, and a few other things... I think the idea of performance in this song has more to do with the relationship between the monkey and the bear than anything else, like conditional love - the monkey's saying, if you just dance a little bit longer and if you keep those chains on, and if you keep that costume on, then under those conditions then I'll continue to love you.... One thing that is supposed to be clear is I'm hoping it'll reiterate again the idea of just searching and searching and searching for gratification, in the image of the bear, what's left of the bear after the bear removes itself from itself, dragging its coat through the water trying to catch minnows with its own fur as a net.
+
 
 ## Sawdust & Diamonds
 
@@ -150,6 +158,9 @@ From the top of the flight
 Of the wide, white stairs
 Through the rest of my life
 Do you wait for me there?
+
+Jo:
+> But certainly you're right interpreting the strings as marionette strings, that was intended, and the lights in the wings are supposed to be the wings of a theatre, not the wings of a bird... But that line set off more about spectatorship and scrutiny, and the collective gaze of these things, more than he idea of me playing harp in front of some people.
 
 somewhere, with your pliers and glue, you make your first incision
 
@@ -218,6 +229,12 @@ A skinlessness, a sensitization needed, to get an album written. Now she takes a
 ## Cosmia
 
 Partially written on her 2004 magical tour
+
+Recordsleeve, in repro'd scrawl: "for dear cassie, in june. love, j."
+
+The record's "pagan stories" a nod to Cosmia's bereaved friend, "for whom many parts of this record were written" (JN), with "reading and studying" done in her honor.
+
+Cassandra Elizabeth Schley-May. June 11 2004, at age 22, to a drunk-driver. She was engaged to Christopher Harbour. She danced African, Latin, Flamenco. She wrote poetry and music. She played piano, Christopher the flute. Massage therapist and yoga teacher. Spent her free time hiking and swimming the Yuba. Her memorial was held at St Josephs Cultural Center, and a potluck afterward at Jacobson Dude Ranch. Trees were planted in her memory.
 
 ## Parts in need of a home
 

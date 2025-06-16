@@ -5,6 +5,7 @@
 3. When did you first visit New York?
 4. What does the word decadence mean to you? When did you start thinking about or through that concept?
 	1. Previously, for The Wire: "Either the idea of decadence, or I guess a searching or longing or wnodering that is rooted in a desire for any self-gratification, selfishness, self-centredness, which is a sort of decadence I guess."
+		1. "the decadence of allowing myself to luxuriate in this longer song form"
 5. Do you remember when birds, and in particular the nightjar, started to become such dominant themes in _Divers_? 
 	1. You've mentioned the flight of swallows before. I've been similarly struck, especially watching them in canyons or European plazas, the way the use the negative space to swoop and feed.
 6. You're still hung up on divers and submersion, in the new album. You've talked about admiring, with Paul's films, how different each feels, different light, different world. What about the undersea is demanding your attention still?

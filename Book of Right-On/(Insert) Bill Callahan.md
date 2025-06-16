@@ -67,5 +67,5 @@ Jo on Bill:
 [^1]: David Meir Grossman, Tablet Mag 2022
 [^2]: In “Palimpsest and Pentimenti,” Newsom close-reader Michael Hicks—alluding to the tabula rasa and historical sedimentation themes of Divers, wrote: “Back in 2015, I was willing to bet that Joanna Newsom has at least been tempted to write a song with the word ‘palimpsest’ in it. The bet still stands!”
 [^3]: Also from "Only Skin": “Life is thundering blissful towards death / In a stampede / Of his fumbling green gentleness”
-[^4]: From “Baby’s Breath”: “There grows a weed looks like a flower / Looks like baby's breath on a mirror”—“The sacrifice was made / It was not an easy undertaking / The root’s grip sucked like a living grave”
+[^4]: From “Baby’s Breath”: “There grows a weed looks like a flower / Looks like baby's breath on a mirror”—“The sacrifice was made / It was not an easy undertaking / The root’s grip sucked like a living grave.” And "Baby's Breath" echoing the alliteration of "Baby Birch," a song clearly about the lost child.
 [^5]: Wormhole to GoFP
