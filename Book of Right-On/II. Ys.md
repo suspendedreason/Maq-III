@@ -185,7 +185,7 @@ In a frenzy coiling flush along the mussels/muscles beneath
 Press on me
 We are restless things
 
-a toothless hound-dog choking on a feather.
+a toothless hound-dog choking on a feather. [death-fellatio]
 
 
 While the river was twisting and braiding, the bait bobbed
@@ -193,6 +193,9 @@ and the string sobbed,
 as it cut through the hustling breeze.
 
 https://allthebirds.tumblr.com/post/4515331470/thats-an-awfully-real-gun-only-skin-and-the
+
+POCKETS: Guardian 2006:
+> Joanna Newsom readily admits to a little literary theft on her latest record: "I filched two characters that in my head had life to them, were so finely drawn that they became archetypal: Jason Compson in The Sound and the Fury, running with his hands in his pockets, foreshadowing greed and repression - he became a touchstone; and similarly in the song Emily there's a reference to Lolita. Not directly to the character but to the heavy, languorous energy, that listlessness and decadence, the rangy long limbs of her adolescence. He's giving her candy and fancy dresses to fill the hole he's creating in her heart."
 
 
 

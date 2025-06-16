@@ -52,7 +52,7 @@ Producer Noah Georgeson: "Nothing was to a click or a grid, and the edits were n
 
 > As I was writing this record, one thing that kept coming up formally or stylistically was recontextualizing quotes—fragments of a thing—either newspaper articles or quotes from novels or quotes from poetry. Some of them are not so much quotes but descriptions of paintings or works of art. The governing principle behind these quotes is this recontextualization. A collaging thing happens, even within one line or two quotes, [which] might be mashed together in a way that creates a new meaning.
 
-Like Whitman: “I find I incorporate gneiss, coal, long-threaded moss, fruits, grains, esculent roots,/ And am stucco’d with quadrupeds and birds all over,/ And have distanced what is behind me for good reasons,/ But call any thing back again when I desire it.” Diverse as in "diverse"; as in French *divers*, as in various and sundry.
+Like Whitman: “I find I incorporate gneiss, coal, long-threaded moss, fruits, grains, esculent roots,/ And am stucco’d with quadrupeds and birds all over,/ And have distanced what is behind me for good reasons,/ But call any thing back again when I desire it.” Diverse as in "diverse"; as in French *divers*, as in various and sundry; or d'hiver, 'of winter/wintry" in French
 
 *
 

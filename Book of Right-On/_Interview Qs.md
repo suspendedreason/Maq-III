@@ -1,4 +1,6 @@
 1. When was the first time you saw a bear? Were there bears around Nevada City or your childhood home, growing up?
+	1. Do you remember when you came across the dancing bear in fiction first?
+	2. "Brave as a bear," she scrawled on a 2025 protest sign
 2. What kinds of books did you and Erin trade, as kids?
 3. When did you first visit New York?
 4. What does the word decadence mean to you? When did you start thinking about or through that concept?
