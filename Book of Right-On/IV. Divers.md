@@ -47,7 +47,7 @@ But wait, there are cycles to this thing. A mighty sun; a rosy-fingered moon; th
 
 As a babe, our bard'd had a dream—an early memory—of staring dumbstruck, headcocked, up a white staircase, at the sight of Eternity. Heaven's white whale; white light before, refracted through a prism, becomes spectral rainbow. "I think every song I write is an attempt to bring back this moment," she reflected in adulthood. "Pulling the perspective out to the cosmic scale—to the vanishing point," a scale at which human intuition fails, a cold and impersonal scale, "eternity," about which we are not prepared to reason. White light and white heat: everything and nothing. All signal, pure noise. Do we find liberation or doom where the light won't bend, nor end, or is warped at the event horizon of a spacetime vortex? In the warphole relativity of cosmic fabric? 
 
-A "meticulous musical architect" now, no "naïf" ^[Jon Pareles]. Was she ever? Certainly, the personal had never been so abstracted. From _Mender_ to _Divers_, ever record's cover^[So Newsom would tell Tavi Gevinson in 2015, for _Rookie_] had been a portrait of that record's narrator: Herself, "with certain aspects... concentrated or exaggerated... [or] removed" as irrelevant. This time, then, it was an aquarium tank: Not Man, but his Moments (Goffman); not the temporary body, but the substrate from & in which the body coalesces & eventually dissipates. Heavenly cloud, Godly light on the fringes, settling darkness among the brush & stone & wildflower. She was mere incarnation of the patterns returnal, of the archetypes that replicate themselves. As was oft reminded—for instance, in her dream-discovery of Ys, its tolling submarine bells.
+A "meticulous musical architect" now, no "naïf" ^[Jon Pareles]. Was she ever? Certainly, her voice had progressed, a skilled instrument, acrobatic ascensions and plunges recounting Mitchell.^[Joni; see "Night in the City" for an early example.] Certainly, the personal had never been so abstracted. From _Mender_ to _Divers_, ever record's cover^[So Newsom would tell Tavi Gevinson in 2015, for _Rookie_] had been a portrait of that record's narrator: Herself, "with certain aspects... concentrated or exaggerated... [or] removed" as irrelevant. This time, then, it was an aquarium tank: Not Man, but his Moments (Goffman); not the temporary body, but the substrate from & in which the body coalesces & eventually dissipates. Heavenly cloud, Godly light on the fringes, settling darkness among the brush & stone & wildflower. She was mere incarnation of the patterns returnal, of the archetypes that replicate themselves. As was oft reminded—for instance, in her dream-discovery of Ys, its tolling submarine bells.
 
 She'd come to write music as if from a wartime trench, or a bomb shelter in some post-apocalyptic future: a scratchy radio and canned vegetables, pepper staples. "And no one’s listening anyhow"—that, in regards to an expression of shame, remorse over "half the things I say." An imagined isolation, with no eventual presentation, allowing her to speak openly, perhaps. Freeing as a mask might.
 
@@ -97,11 +97,12 @@ At last the cover: A landscape is built out of small plastic flowers, collected 
 The art a photograph of sky-dyes suspended in a tank, not so far from Watts for Humphy Davy. And the artist, Keever, encountered flaneuring 'round New Yark. Watch the blue green orange yellow scarlet billows spreading like a Bierstadt sky. Selected for its preternatural sense, feeling (as the Romantics knew) an intensely complex calculation, which reveals itself and must be deciphered. Is the feeling true, or does it make itself true? And the answer is always both. 
 
 Four years suspended:
-> Newsom tells me that she wrote [[_Divers_]] from a place of "agitation." ...That agita, the intense preoccupation she alludes to above: She defines it in terms of another artist’s work. It’s the same sensation she got when she first saw the photograph by Kim Keever that eventually became her album cover, a dreamlike landscape that the photographer created by sculpting a miniature nature scene, submerging it in an aquarium, and letting colorful dyes disperse, cloudlike, through the water. The feeling the image evoked was like "drinking four cups of coffee. Every time I looked at it I felt fidgety," Newsom exclaims, doing a shivery little shimmy in her seat to demonstrate. She now has the photo hanging on her wall at home, having exorcised the angst by completing the album. "It's like a storm that blew through. It's in the record now." She also compares the feeling to the one she gets when watching a swallow fly "in that touchingly inefficient way, where their whole body is like this violent opening and closing of a book, sort of the bird equivalent of watching a newborn horse take its first few steps. They’re just wobbling."
+> Newsom tells me that she wrote [_Divers_] from a place of "agitation." ...That agita, the intense preoccupation she alludes to above: She defines it in terms of another artist’s work. It’s the same sensation she got when she first saw the photograph by Kim Keever that eventually became her album cover, a dreamlike landscape that the photographer created by sculpting a miniature nature scene, submerging it in an aquarium, and letting colorful dyes disperse, cloudlike, through the water. The feeling the image evoked was like "drinking four cups of coffee. Every time I looked at it I felt fidgety," Newsom exclaims, doing a shivery little shimmy in her seat to demonstrate. She now has the photo hanging on her wall at home, having exorcised the angst by completing the album. "It's like a storm that blew through. It's in the record now." She also compares the feeling to the one she gets when watching a swallow fly "in that touchingly inefficient way, where their whole body is like this violent opening and closing of a book, sort of the bird equivalent of watching a newborn horse take its first few steps. They’re just wobbling."
 
 From _Mender_ to _Divers_, ever record's cover had been a portrait of that record's narrator: Herself, certain aspects exaggerated or redacted. This time, then, the portrait was an aquarium tank: A site of changing weathers & moods. Ecological in the way Saint-Saëns's "Aquarium" makes Malick's _Days of Heaven_ an ecological film: cycling seasons, food chains, death and sex and interaction. Not Man and his moments, but Moments and their men.  No superstition or metaphysic required to imagine a metempsychosis^[J. Joyce], purely material, in which culture replicates itself, creates the casts, the moulds, that set in a kiln of personality.
 
-, Waltz, Things, Divers, Same, You Will Not, Pinlight, Time
+But the music may speak for itself—if never fully yield.
+
 ## Anecdotes
 
 "Anecdotes can't tell..."; the bleed between divination and magic, prophecy and spell-casting, in that one word told; Cassandra an approached asymptote, her mute lack of consequence a horrible fantasy, an impossible freedom from the anxiety of influence. "If a tree falls in a forest..." (the forest hears). _She watched the water ripple ripple ripple ripple light._ Some ripples, amplified by resonance, echo, can last a thousand years without absorption in the mainstream, the maelstrom, still reverberating; sound waves causing shifts in bodies of water.
@@ -253,7 +254,13 @@ The companies of men that came west were emissaries of the future. They carried 
 
 *
 
+2025: Chabot Observatory. Trace & track through Pleiades Courtyard, from Spees to Dellum. A fading map and a small golden star: "You Are Here In The Universe." Near Leah, Rachel, and Nellie, cocked skyward in broad daylight for the kids. A childhood haunt? And what coincidence, David's Chabot grade school.^[David as in Andy Samberg, who attended Chabot Elementary.] The long legacy of a 49er, hydraulic miner. 
+
+*
+
 [In 19XX, Old Man Bill Burroughs became obsessed with lemurs...]
+
+[[(Insert) Lemurian Time War]]
 
 *
 
@@ -284,7 +291,7 @@ Lucia Joyce in Paris, France (as opposed to Paris, Texas...). Lucia, like Newsom
 
 Mastering the art of loss: first place, and person, then passion and pride.
 
-A girl ground out in urban mill
+A girl ground out in urban mill, a casualty of consciencelessness, modern culture, and preoccupation.
 
 Lucia in : Some lines aimed at Joyce: “What happened to the man you were, / when you loved somebody before her?”
 
