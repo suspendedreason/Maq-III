@@ -127,6 +127,7 @@ And in Olson's "The Kingfishers"—often read as a response to Eliot's _Wastelan
 - Post-vocal cord nodes, all that came out when she sang was "like the hiss on opening a Coke can"
 	- > For two months she went around with a notebook, forbidden from singing, speaking or even crying. “In fact crying was the absolutely worst thing I could do to my voice. So I was constantly telling myself, don’t feel, don’t feel, don’t feel.”
 - Ys was a water-sign album; HOOM is all "earth and dirt," grounded, interested in home.
+- https://web.archive.org/web/20110615123238/http://entertainment.timesonline.co.uk/tol/arts_and_entertainment/music/article7032768.ece
 
 [^1]: Sawdust & Diamonds
 [^2]: Nabokov's "I’m reasonably sure that we survive"

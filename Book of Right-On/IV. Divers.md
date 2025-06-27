@@ -1,10 +1,11 @@
+## Introduction
+
 > ...A dawn, unmarked, undone, undarked, a god... 
 > White star, white ship, Nightjar, transmit, tran-
 > Sending the first scouts over. 
 > Back from the place beyond the dawn..."
 
-_En promenade_ across West Village tobacco fields. A brief crack of light between two symmetric eternities of darkness. Aura, Utro; Aušra, Ushas; Ora, Eos: Many names for dawn, but only one dawn, Héwsōs, in golden hues of rough-hewn prehistoric races.
-A slim margin between sea and sky and the land at shore.^[Newsom, on her kora style of harp playing: "The idea is that the left hand is very grounded, playing a steady one-two-three-four beat, and that's the earth. But your right hand is doing a one-two-three that never grounds, never resolves, and that's heaven... Heaven and earth come together every 12 beats."] Winter had come to the Nor'east. Icarus, we must recall, was trapped in tower long before he fell.
+_En promenade_ across West Village tobacco fields. A brief crack of light between two symmetric eternities of darkness. Aura, Utro; Aušra, Ushas; Ora, Eos: Many names for dawn, but only one dawn, Héwsōs, in golden hues of rough-hewn prehistoric races. A slim margin between sea and sky and the land at shore.^[Newsom, on her kora style of harp playing: "The idea is that the left hand is very grounded, playing a steady one-two-three-four beat, and that's the earth. But your right hand is doing a one-two-three that never grounds, never resolves, and that's heaven... Heaven and earth come together every 12 beats."] Winter had come to the Nor'east. Icarus, we must recall, was trapped in tower long before he fell.
 
 She'd sung of divers before, but glancingly. "Emily," from _Ys_, treats sinking stones:
 > I dreamed you were skipping little stones across the surface of the water 
@@ -24,7 +25,7 @@ The shifting bodies of water had been there from the beginning: Swimminghole and
 
 And birds, all the birds: The waxwing of "Autumn," the little white dove of "Only Skin" ("made with love, made with glue, and a glove, and some pliers"). loon^["Autumn] & lark"^["Emily"] & chimchooree^["Emily"], swan & sparrow^["Emily," "Sawdust & Diamonds"], goose^["Go Long" & "Baby Birch"] and grouse^["Emily"] and gull^["You and Me, Bess"], jay^["Go Long"] and kingfisher^["Kingfisher"], blackbirds^["Monkey & Bear"], hawks and cuckoos^["In California," via imitated birdsong], turkey^["Cassiopeia"] & vulture^["Jackrabbits"]. A superfan drew up a bestiary: the albatross of "Flying A Kite," the finch of "Only Skin."  
 
-Here, the birds were characters, people. Perhaps they had always been. Was she the stuffed dove? Was she Bobby's owl, wings spread in blood-red dusk, pulling up from a dive before the glass shatters spring? As with asterisms, Newsom had learned the classify fliers from her parents, on childhood walks. But types and taxonomy mattered less than the feeling: watching swallows, "loose-bodied" and joyful, "fling themselves at the sky" in defiance of gravity, in defiance of laws that "seem to govern and define our [human] lives." The saw-wings swinging sickle-arcs across the Yuba's chasm, from the old 49er crossing, where passerines build mud nests in the cornered concrete trellis.
+Here, the birds were characters, people. Perhaps they had always been. Was she the stuffed dove? Was she Bobby's owl, wings spread in blood-red dusk, pulling up from a dive before the glass shatters spring? As with asterisms, Newsom had learned the classify fliers from her parents, on childhood walks. But types and taxonomy mattered less than the feeling: watching swallows, "loose-bodied" and joyful, "fling themselves at the sky" in defiance of gravity, in defiance of laws that "seem to govern and define our [human] lives." The saw-wings swinging sickle-arcs across the Yuba's chasm, from the old 49er crossing to the modern bridge, where passerines build mud nests in the cornered concrete trellis.
 
 But now these were organizing themes: The fliers, the swimmers, and the great body of water. (And fish are really just birds of the sea, Anteros reminded me, working through drafts: Physicists do not distinguish between the layman's liquid & gas, but model wind & tidal currents with the same fluid formulae. Earth was gas planet; & men live their lives in its atmosphere's tides.)
 
@@ -38,268 +39,74 @@ A substrate: dirt dug for the garden; an old Indian arrowhead, churned up by a s
 
 *
 
-Four years in suspended; four years in agitation; four years waiting for coherence. The themes slowly surfacing, parts becoming whole, holons ever-greater holons. On pavement-covered scrapyards she'd become "a mistress of structure and... time,"^[Nico Muhly] a tourguide Virgil through the ages. A traveler through time or outside time; Orlando,^[V. Woolf] leveling up; Swintonian vamp-thru-ages^[J. Jarmusch], bridging time in perdurance.
+Four years suspended; four years in agitation; four years waiting for coherence. The themes slowly surfacing, parts becoming whole, holons ever-greater holons. On pavement-covered scrapyards she'd become "a mistress of structure and... time,"^[Nico Muhly] a tourguide Virgil through the ages. A traveler through time or outside time; Orlando,^[V. Woolf] leveling up; Swintonian vamp-thru-ages^[J. Jarmusch], bridging time in perdurance.
 
 But wait, there are cycles to this thing. A mighty sun; a rosy-fingered moon; the golden-sandalled dawn. “A cave, a grave, a day: arise, ascend.” Brother Lazarus entombed is raised; a mother, mother's daughter; as son is the father of man. "The first aorist of the verb *to raise*"—or was it _springtime_? How did we get here? _Milk-Eyed Mender_ to _Dubliners_ as _Ys_ to 5-chaptered _Portrait_. _Have One_'s 18-chaptered, trilogied _Ulysses_ become _Divers_, time-collapsing lemniscate, a ringsong á la _Wake_.
 
-"Rivers of dazzling contrapuntal harp runs...," folk polyphony, secular prayer to "the nullifying, defeating, negating, repeating / joy of life."[^17] As a babe she'd had a dream—an early memory—of staring dumbstruck, headcocked, up a white staircase, at the sight of Eternity. Heaven's white whale; white light before, refracted through a prism, becomes spectral rainbow. "I think every song I write is an attempt to bring back this moment," she reflected in adulthood. "Pulling the perspective out to the cosmic scale—to the vanishing point," a scale at which human intuition fails, a cold and impersonal scale, "eternity," about which we are not prepared to reason. White light and white heat: everything and nothing. All signal, pure noise. Do we find liberation or doom where the light won't bend, nor end, or is warped at the event horizon of a spacetime vortex? In the warphole relativity of cosmic fabric? 
+"Rivers of dazzling contrapuntal harp runs...," folk polyphony, secular prayer to "the nullifying, defeating, negating, repeating / joy of life."[^17] Joy bittersweet and greedy. "Does it ever end? Of course it does. It did." Back came Mary Oliver, with that oscillation between rapture at nature, and thoughts of mortality. Had she ever gone away? "The ripe, floating caps / of the fly amanita / glow in the pinewoods. / I don't even think of the eventual corruption of my body." That's amanita muscaria, famously hallucinatory, beloved of the Vikings, perhaps even by Christ, born A.D. 0.
 
-A "meticulous musical architect" now, no "naïf" ^[Jon Pareles]. Was she ever? Certainly, the personal had never been so abstracted. She'd come to write music as if from a bomb shelter in some post-apocalyptic future, a scratchy radio and canned vegetables, pepper staples. (“And no one’s listening anyhow”—that in regards to expressed shame, remorse over “half the things I say,” but it “don’t make no difference, now”—the imagined situation, a self-isolation with no eventual presentation, allowing her to speak openly.)
+As a babe, our bard'd had a dream—an early memory—of staring dumbstruck, headcocked, up a white staircase, at the sight of Eternity. Heaven's white whale; white light before, refracted through a prism, becomes spectral rainbow. "I think every song I write is an attempt to bring back this moment," she reflected in adulthood. "Pulling the perspective out to the cosmic scale—to the vanishing point," a scale at which human intuition fails, a cold and impersonal scale, "eternity," about which we are not prepared to reason. White light and white heat: everything and nothing. All signal, pure noise. Do we find liberation or doom where the light won't bend, nor end, or is warped at the event horizon of a spacetime vortex? In the warphole relativity of cosmic fabric? 
 
+A "meticulous musical architect" now, no "naïf" ^[Jon Pareles]. Was she ever? Certainly, the personal had never been so abstracted. From _Mender_ to _Divers_, ever record's cover^[So Newsom would tell Tavi Gevinson in 2015, for _Rookie_] had been a portrait of that record's narrator: Herself, "with certain aspects... concentrated or exaggerated... [or] removed" as irrelevant. This time, then, it was an aquarium tank: Not Man, but his Moments (Goffman); not the temporary body, but the substrate from & in which the body coalesces & eventually dissipates. Heavenly cloud, Godly light on the fringes, settling darkness among the brush & stone & wildflower. She was mere incarnation of the patterns returnal, of the archetypes that replicate themselves. As was oft reminded—for instance, in her dream-discovery of Ys, its tolling submarine bells.
 
+She'd come to write music as if from a wartime trench, or a bomb shelter in some post-apocalyptic future: a scratchy radio and canned vegetables, pepper staples. "And no one’s listening anyhow"—that, in regards to an expression of shame, remorse over "half the things I say." An imagined isolation, with no eventual presentation, allowing her to speak openly, perhaps. Freeing as a mask might.
 
-The record a careful sedimendation: Eight rounds of notes for the arrangers; six months spent mixing; eleven masterings; all these versions and variations, the demos and ungrown stems and fallen leaves, layers accumulating ground, time decomposing differences into integrated composition. Every instrument a quotation: the guitars from _First Light_, a borrowed synth, woodwinds mimicking birds at first sun-up. Always cutting and adding, arranging and re-arranging; a whole song cut from the final tracklisting, only a lyrical remnant remembering its presence ("I was wrong, it pains me to say... Love is not a symptom of time; time is a symptom of love"). One of the primary goals: to capture the prismatic, lush, spectral sonic presence of the harp, its "breath," the vibrations that ripple through the harpist's ribs and collarbone, every string vibrating on a single note's pluck, setting of second third and fourth harmonics, thrumming and shaking and shimmering and modulating constantly, a chain reaction, a given note encircled by endless concentric bands of shifting sound...
-
-Perhaps humming Eliphalet as they went—"Row, row, row your boat, gently down the stream / Merrily merrily merrily, life is but a dream." A rotating round, the voices layering and harmonizing, the next generation stacking atop the last. (One variant lyric-set reading: "Row your boat / underneath the stream / Haha, fooled you / I'm a submarine.")
-
-Producer Noah Georgeson: "Nothing was to a click or a grid, and the edits were not designed to make things sound perfect in an objective way. It was about pushing and pulling the rhythm and the flow of the track."
-
-> As I was writing this record, one thing that kept coming up formally or stylistically was recontextualizing quotes—fragments of a thing—either newspaper articles or quotes from novels or quotes from poetry. Some of them are not so much quotes but descriptions of paintings or works of art. The governing principle behind these quotes is this recontextualization. A collaging thing happens, even within one line or two quotes, [which] might be mashed together in a way that creates a new meaning.
-
-Like Whitman: “I find I incorporate gneiss, coal, long-threaded moss, fruits, grains, esculent roots,/ And am stucco’d with quadrupeds and birds all over,/ And have distanced what is behind me for good reasons,/ But call any thing back again when I desire it.” Diverse as in "diverse"; as in French *divers*, as in various and sundry; or d'hiver, 'of winter/wintry" in French
-
-*
-
-2015: Newsom listens to Bjork's Vulnicura, reads Simmons's Hyperion Cantos.
-
-HYPERION notes (through first book):
-- Opens with a Ballardian Jurassic, all reptilian swamp—and launches into a pilgrimage perhaps back through time, to some ancient or future source of terror. Travel as time travel.
-- Is a nested frametale a la _Canterbury Tales_, sometimes stacking five levels deep.
-- St Teilhard: religions of the Hegemony include neo-Teilhardianism and Zen Gnosticism
-- Labyrinthine worlds from some unknown ancient maker, which leaves no traces beyond the stone mazes through the planetary crusts
-- An ancient "sphinx," site of time-mischief and an archaeological dig
-- A pilgrim-poet who wrote his Cantos on toilet-paper like Pound, has his body sculpted/biomorphed for satyr decadence & insatiable lust. Who quotes Yeats ("Those innocents re-live their death / Their wounds open again"). Whose philosophy of poetry is that it is about truth, about "the Ding an Sich, the substance behind the shadow, weaving powerful concepts, similes, and connections the way an engineer would raise a skyscraper." 
-	- Who quotes Twain: "The difference between the right word and the almost right word is the difference between lightning and the lightning bug." Compare Jo: "The thing is, I don’t know why, but…I do have a real belief that the exact right word—in terms of conveying meaning as efficiently and correctly and concisely as possible—will also be the word that agrees in terms of rhyme, musical weight, syllabic weight, beauty, and elegance. I think that words are magical. All of that effort is all about uncovering the word that is just sitting there waiting for you and when you find it it’s like—the equivalent of watching your team get a touchdown. It’s just like WHOA. And you run in circles and say “Fuck yeah!”"
-- A planet, Hyperion, whose toponyms are dedicated to poets like Poe and Keats. Whose skies are filled with falling debris, frequent meteor showers, the tracery of their trails weaving stars together. "Their images burn the retina after a while and I look down at the river only to see the same optic echo there in the dark waters." And "the [Hyperion] sea is a rich lapis shot through with verdant undertones, a reversal of sky tones."
-- As the sky, so the waters: bio-phosphorescence swirling around a young, nude, woman swimmer—a lover—mirroring the stars in the sky [wormhole to Way of Water]
-- A strange Pagan-Christian epic, full of machine Gods, an AI sent back in time to kill Christ
-- A self-sacrificing priest who becomes Son of the Flames
-- A community infected by cruficix-parasites that reincarnate their bodies endlessly, but leave no memory of earlier forms
-- A Great Divide, a giant cleft in the planet Hyperion, where the wind, blowing in the craigs, sing a hymn to the setting sun.
-- Sad King Billy like a Bonnie Prince Billy, ruling over a Keatsian Kingdom
-- Abraham, who had to be willing to sacrifice his son, to be Father of Man. And compare the Cassiopeia/Andromeda themes, or the Titans that devour and replace each other, or devour their children. 
-
-
-
-Back came Mary Oliver, with that oscillation between rapture at nature, and thoughts of mortality. Had she ever gone away? "The ripe, floating caps / of the fly amanita / glow in the pinewoods. / I don't even think of the eventual corruption of my body." That's amanita muscaria, famously hallucinatory, beloved of the Vikings, perhaps even taken by Christ.
-
-[Include Inherent Vice narration stitched in]
-
-[Read Sound & Fury before you wrap the book]
-
-https://web.archive.org/web/20110615123238/http://entertainment.timesonline.co.uk/tol/arts_and_entertainment/music/article7032768.ece
-
-*
-
-### Production
-
-A break from touring—all her clothing "smelled like bus"—coinciding with children.
-
-A large diverse group of musicians & arrangers was brought in, a new mixture for each track. "I wanted each song to inhabit its own specific world. I wanted the air to smell different. I wanted the quality of the light to be different. I wanted the ground to feel different underfoot."
-
-She was strongly opinionated about the drum and guitar sounds, the piano pedal and sustain, the punch and "corona" of the harp
-
-Eighteen months of overdubbling. Six months mixing. Eleven times mastered and remastered. Birdsong mixes with Newsom's vocals, layered and multiplied chorally. Newsom, for the first time, is absent from her album art.^[Spectograph invented WW2] Or is she?
-
-Newsom had no way of listening to digital music in her home.
-
-Marxophone, Neupert clavichord, Fender Rhodes, Baldwin Discoverer portable organm, Estey Field Organ, Minimoog synth, Roland Juno-106 analog
-
-"[Albini] records things the way I would like to remember them, with this warm nostalgia suffused throughout."
-
-Her friend Annabel Mehran dubbed the album's aesthetic pastoral futurism. 
-
-She tried to keep things hidden, a game with readers, so not to disappoint as "Sadie" seemed to.
-
-*
-
-#### Cover
-
-From Mender to Divers, ever record's cover—Newsom would tell Tavi Gevinson in 2015—had been a portrait of that record's narrator: Herself, "with certain aspects... concentrated or exaggerated... [or] removed" as irrelevant. This time, then, it was an aquarium tank: Not Man, but his Moments (Goffman); not the temporary body, but the substrate from & in which the body coalesces & eventually dissipates. Heavenly cloud, Godly light on the fringes, settling darkness among the brush & stone & wildflower.
-
-The landscape is built out of small plastic flowers, collected over the course of two years and built into a composite scene over two weeks. Keevers on the origins of his project: "I had seen a nature special which talked about how flowering plants originated in China and did not migrate easily to the other continents because, at the time, some millions of years ago, the continents were splitting apart. A botanist had stopped his car along a country road in China and pointed out about 150 species of flowering plants that only found their way to England and America through trade with China in the nineteenth century. I found the idea very poetic and inspiring. I think of the Wildflower series as that point in time, millions of years ago."[^18]
-
-A site of changing weathers, moods
-
-the album art a photograph of of sky-dyes suspended in an aquarium tank[^5 ] (The artist encountered flaneuring round New Yark), blue green orange yellow scarlet billows spreading
-
-> Newsom tells me that she wrote the album from a place of “agitation.” ...That agita, the intense preoccupation she alludes to above: She defines it in terms of another artist’s work. It’s the same sensation she got when she first saw the photograph by Kim Keever that eventually became her album cover, a dreamlike landscape that the photographer created by sculpting a miniature nature scene, submerging it in an aquarium, and letting colorful dyes disperse, cloudlike, through the water. The feeling the image evoked was like “drinking four cups of coffee. Every time I looked at it I felt fidgety,” Newsom exclaims, doing a shivery little shimmy in her seat to demonstrate. She now has the photo hanging on her wall at home, having exorcised the angst by completing the album. “It’s like a storm that blew through. It’s in the record now.” She also compares the feeling to the one she gets when watching a swallow fly “in that touchingly inefficient way, where their whole body is like this violent opening and closing of a book, sort of the bird equivalent of watching a newborn horse take its first few steps. They’re just wobbling.”
-
-*
-
-# Tracks
-
-
-
-
-### Anecdotes
-
-
-"Anecdotes can't tell..."; the bleed between divination and magic, prophecy and spell-casting, in that one word told; Cassandra an approached asymptote, her mute lack of consequence a horrible fantasy, an impossible freedom from the anxiety of influence. "If a tree falls in a forest..." (the forest hears). _She watched the water ripple ripple ripple ripple light._ Some ripples, amplified by resonance, echo, can last a thousand years without absorption in the mainstream, the maelstrom, still reverberating; sound waves causing shifts in bodies of water.
-### Pin-Light Bent
-
-My life came and went / Short flight, free descent
-
-In our lives is a common sense
-That relies on the common fence
-That divides, and attends
-But provides scant defense
-From the Great Light that shines through a pin-hole
-(cf Melville, polytheism, White Whale)
-
-### Divers
-
-June 25, 2012 at San Fran’s Warfield—how easily I might have been there in the flesh!—and Joanna takes to the stage with Phil Glass, playing together to save the old Henry Miller Library, where I’d see Owen Pallett just nine months later. Phil playing _Glassworks_ on piano (how it sounds like rushing water; how loops in its glinting polyrhythmic time, ode to the Glass Age). They do Glass and Suso’s “Orchard” together, and “France”—before rotating individual, Joanna on “Sawdust” and “Sadie” before debuting a new song from _Divers_—erroneously called, in press coverage and leaks, “The Diver’s Wife,” to the consternation of Joanna (“it shifts the meaning entirely”). 
-
-She was the diver, searching for pearls, always submerged, punctured by fresh-air kisses. Stringing the pearls together into necklace.
-
-To dive, to die and roll the die, a dire fate gainst diorama.
-
-“one continuous present tense” so ancient history is current-borne, so Fall eternally recurs and reason infinitely regresses
-
-Twinning, gender, the boundary (“cross the border of my heart”) between men and women, ocean and shore. These some of the themes of the new record, whose harps plunge and surface (_Dalloway_), seeming to fall and rise and yet stay in the same place, like a Shepard scale. 
-
-Pier-bound Penelope, pearls as dew drops, a shawl spun from dew threads and ocean spray; and the widow on her widow-walk who does not know she is a widow. Some crossings cost everything. Emmet D. Lazarus, a new colossus salutes your weary wagons like galleons crossing seaplains.
-
-### Goose Eggs
-
-Michael Hicks on "Goose Eggs":
-> Throughout Divers, we see things descending to earth: little leaves, poor flight attendants, hotdogging loons, daredevilish pilots. At first glance, however, “Goose Eggs” appears to focus more on taking flight, lifting off, rather than landing.  
-  
-> In one of her most deft displays of polysemy in Divers, Newsom writes of how three characters “spoke / of the scrambling of broken hopes and goose eggs, / and of a stranger long ago”. Notice how much that word does: scrambling. 1, we’re in Sam-I-Am’s familiar territory, whipping up some eggs. 2, we see that aspirations can get jumbled and dashed. But “scramble” also has a few more meanings we should take into account. 3, a military maneuver, the speedy preparation and takeoff of war planes. And 4, the scrambling of communications, encoded messages, cryptic words. A “text [that] will not yield”.  
-  
-> He was given wings by his masterful father, Daedalus (you’ll recall that Joyce had a fascination with the famed labyrinth-designer, and I’d speculate that JN can’t help but see her own similarities to him), but he couldn’t restrain himself. A poor-willed pilot, of sorts. Throughout mythology and history, we see these hubristic falls repeat themselves. Phaethon, who mistakenly thought he could drive the sun god’s chariot, only to scorch the earth. Milton’s Lucifer (first mentioned by Dr. Rebecca Varley-Winter), “Hurld headlong flaming from th’ Ethereal Skie”. The first balloonist, Pilâtre de Rozier, who set his experimental hydrogen/hot-air balloon aflame.  
-  
-Covalo B-17 №318, Goose in Top Gun
-
-The lyrics sporting so many raptors, warblers, fledglings, fowl—birds being the inventors of song & writing, Tsang-kié taking inspiration from bird tracks in fluvial sand, "by whose print we know what songs were heard there."[^8] We are earthbound, held here by gravity, anchored against the winds which blow across the earth. But the birds are not so bound; the air is their medium; they swim in it like the tide, transcend our natural laws.[^6 ]
-
-Humpty Dumpty's eggshells scatter; break a work into parts for reassembly, mosaic constellated by tesserae grant admission to mystery rites. As for myself Iam diving for pearls, passages in interviews, encyclopedias, lyrical close-reads. Collecting them, stringing them together, a necklace of great price (and must be, the time I spend a-making). What odd combinations did Septimus string before plunge but how they sometimes worked. So Joanna sings like a bird when pressed: “I saw a painting the other day of this gypsy lady that had a skirt covered in pockets everywhere and there were little things in all her pockets. Sometimes I feel like that: I have little objects and everyone in a while I take them out of my pockets, lay them all in a row and I like the way they look next to each other…”
-
-### The Things You Say
-
-Lucia in : Some lines aimed at Joyce: “What happened to the man you were, / when you loved somebody before her?”
-
-Michael Hicks:
-> My mind goes in a few directions as to why this little bar trick would console. First, the sheer topsy-turviness of it all reminds me of reversal. Streams flowing backwards and all that. Second, I’m drawn to the physics of the match, the heating of air like that in hot air balloons. The last direction, though, is to reflect on what draws the wine in. While already an old idea, vacuum technology developed during the age of industrialization, particularly in conjunction with steam engines to keep miners from drowning. Thomas Edison’s incandescent light bulb also relied on vacuum technology to protect its fragile filament. Others then began to explore how vacuum tubes could amplify sound. In a work so immersed in water, light, and sound waves as Divers, the vacuum clearly plays its part. And we shouldn’t forget another critical wave connected to vacuums: gravity.
-
-### Leaving the City
-
-Re: "splintered light" Michael Hicks directs us to which brings us to Melville's polytheism (Book of Waters):
-> Whatever world of meanings and significances we apprehend around us is therefore already in part a product of prior poetic responses to what is divinely given from beyond ourselves a 'refracted light' which has been splintered from its pure white into a glorious array of colours only by being passed first through the prism of our humanity. We experience the world in accordance with the capacities invested in our nature, and far from being essentially passive and receptive, those capacities turn out to involve us necessarily in acts of construction, interpretation and 'sense making' from the very first. (Trevor Hart, "Theology and the Future of Creativity")
+The record a careful sedimendation: Four years suspended; four years in agitation; four years waiting for coherence. Eight rounds of notes for the arrangers; six months spent mixing; eleven masterings. All these versions and variations, the demos and ungrown stems and unleaven leaves: layers accumulating ground, time decomposing differences, integrating the compostition^[A Wakeanism: _Compost_ + _composition_.]. All creation a complex curation—a cureation. Every instrument quotation: the guitars from _First Light_, a borrowed synth, woodwinds mimicking birds at first sun-up. Always cutting and adding, arranging and re-arranging; a whole song cut from the final tracklisting, only a lyrical remnant remembering its presence ("I was wrong, it pains me to say... Love is not a symptom of time; time is a symptom of love"). One of the primary goals: to capture the prismatic, lush, spectral sonic presence of the harp, its "breath," the vibrations that ripple through the harpist's ribs and collarbone, every string vibrating on a single note's pluck, setting of second third and fourth harmonics, thrumming and shaking and shimmering and modulating constantly, a chain reaction, a given note encircled by endless concentric bands of shifting sound...
 
 Newsom:
-> there’s a different song on the record called “Leaving the City.” That one I did a chart for. I had a very specific chart to trace the rhyme scheme because it’s much more complicated than Sapokanikan's. It has the rhyme at the end of each line and the internal rhymes that follow one meter, and a secondary set of internal rhymes that sort of quietly annunciate a contrary meter that’s overlayed on the first meter. Then there’s another…not necessarily contrary meter…but like a polyrhythm that is voiced in the pattern formed by the syllabic emphases of the words. In order to layer all those rhythmic and metrical patterns, I did need to make a chart... I had a little key, so there was like a crescent moon, and a square and a heart and a diamond representing the different considerations. The heart represents this one particular consideration of rhyme, the diamond represents a different consideration of rhythm, and here’s the secondary rhyme and here’s the tertiary rhyme.
+> As I was writing this record, one thing that kept coming up formally or stylistically was recontextualizing quotes—fragments of a thing—either newspaper articles or quotes from novels or quotes from poetry. Some of them are not so much quotes but descriptions of paintings or works of art. The governing principle behind these quotes is this recontextualization. A collaging thing happens, even within one line or two quotes, [which] might be mashed together in a way that creates a new meaning.
 
-> > In “Leaving the City” there was actually a contrary musical meter that I was overlaying, and I was very quietly articulating it through a hidden lacing of seemingly—you know if you just read it in a line, you have to be conscious of the sublimated contrary meter in order to trace the rhyme of that one... The thing is, I don’t know why, but…I do have a real belief that the exact right word—in terms of conveying meaning as efficiently and correctly and concisely as possible—will also be the word that agrees in terms of rhyme, musical weight, syllabic weight, beauty, and elegance. I think that words are magical. All of that effort is all about uncovering the word that is just sitting there waiting for you and when you find it it’s like—the equivalent of watching your team get a touchdown. It’s just like WHOA. And you run in circles and say “Fuck yeah!”
+Like Whitman then, or some other singer of the City, and of Country—of concrete and of grass. "I incorporate gneiss, coal, long-threaded moss, fruits, grains, esculent roots, / And am stucco’d with quadrupeds and birds all over, / And have distanced what is behind me for good reasons, / But call any thing back again when I desire it.” Diverse as in "diverse"; as in French *divers*, as in various and sundry; or d'hiver, 'of winter/wintry" in French. Dissolving the boundary between world and self; self as a collection of influences.
 
-Karen Dalton: "Are you leaving for the country?
-You say the city brings you down
-Leave the iron cloud behind
-And feel the circus moving on... Do you feel like something's not real?
-Let the Spirit move you again"
+The team (Albini, Georgeson, Francesconi, Barker, Pete, Muhly, Longstreth, et al) perhaps humming Eliphalet as they went—"Row, row, row your boat, gently down the stream / Merrily merrily merrily, life is but a dream." A rotating round, the voices layering and harmonizing, the next generation stacking atop the last. (One variant lyric-set, bathyspheric, reading: "Row your boat / underneath the stream / Haha, fooled you / I'm a submarine.")
 
-### Same Old Man
-
-> Golden years ago, in a mill beside the sea,
-> There dwelt a little maiden, Who plighted her love to me,
-> The mill-wheel now is silent, the maid’s eyes closed be,
-> And all that now remains of her are the words she said to me:
-> Do not forget me, Oh do not forget me. Think sometime of me still
-> When the morning breaks, and the throstle awakes, Remember the maid of the mill.
-> Do not forget me, Oh do not forget me. Remember the maid, the Maid of the Mill.
-> —The Maid of the Mill
-
-A Stephen Adams song, late 19th century. Charles Hamilton Aide, a Greek Parisian, wrote the lyrics. One in a series of miller's daughters, millers and maids: Fletcher's Florimel, Schubert's song cycle.
-
-“Same ole man, sittin at the mill; mill turns round of its own free will. Yes I’m certainly glad to be home; New York City will keep turnin on its own.” The mill in question built in 1746 off the coast of Nantucket in the Dutch Style, one Nathaniel Wilbur—sailor, off-islander—claiming to have visited Holland and gained a knowledge of the methods by which they employed wind power for grinding grain. “Like fools” did locals contract and pool funds, our Wilbur disappearing upon touching mainland (death may be faked, if not evaded). Was the Mill built from oak beams, washed ashore from wrecked vessels? Or with timber grown across Dead Horse Valley? The record is unclear. Either way, Eliakim Swain appears to be our same ole miller, keeping at his post for decades until (deceased) the mill was sold to one Jared Gardner as firewood, such bad shape was it in, but Gardner (a carpenter by actual trade) restored it to working condition before its sale again in the post-bellum to Azorean miller John Francis Sylvia. 
-
-The millwheel cyclically turns, but in its repetitions, a product accumulates: flour, lumber, energy. The wagon wheel, in its circling, advances the wagon linearly across ground. The spinning wheel makes thread and yarn. And so forth.
-
-And New York City is that millwheel, and the forces which turn it are as natural, as elemental, as water.
-
-She had sung of mills before, on HOOM's "Good Day": Our nature does not change by will / In the winter 'round the ruined mill / The creek is lying flat and still / It is water though it's frozen." A sense of stagnation in human habit, a riverine determinacy. 
-
-
-On 2007's *Woke on a Whaleheart*, Callahan had sung "The wagon rolls like an old millstone... To make my home, Lord / In a stable spoke, Lord / Inside a turning wheel would be good..." And on the Moore Brothers 2013 "The Round," they'd sung "Some things will never change / Some things you'll never know / It's best of all to step into the Round."
-
-
-So she puts out clothes to dry in the downpour. _Wring out the cloths! Wring in the dew! Godavari, vert the showers! And grant thaya grace! Aman._ (Joyce, FW)
-
-from "On A Good Day":
-> Our nature does not change by will
-In the winter, 'round the ruined mill
-The creek is lying, flat and still
-It is water, though it's frozen
-
-
-The mill converts circular, cyclical motion into vertical motion of the saw, as it cuts through timber, which is converted into planks and sawdust.
-
-This record was written during her return to New York. And New York was home to something which, in her early twenties, she'd disdained: music and "artistry" that was "soulless, mindless, watered-down, image-obsessed, [and] artless." A fashion-chasing of "whatever was big in Williamsburg" Brooklyn, performances by "fraudulent vampires" (_Stop Smiling_, 2006). She did not like the fashion industry, although she loved "beautiful garments." "The thing I don’t like about fashion is that it changes so fast. I don’t like disposability. Whenever I have something I love, I want to have it and appreciate it forever. I don’t want to change it. I don’t want to get rid of it. I don’t want it to be suddenly unacceptable to wear it or have in my house," she told _Vogue_ in 2015. Mortality and trends, then, were linked.
-### Waltz of the 
-
-1849: A company of men, headed by Captain A. A. Townsend and a Reverend Pope, crosses the great plains and then the Sierras. They call themselves the Rough & Ready Company, in honor of their captain's service fighting Injuns under Zachary Taylor ("Ole Rough'n'Ready").
-
-Like many caravans that head west in search of fortune, theirs is a company half in the military, half in the business sense of operation. To claim a digging on a map, in a Sacramento office, was not equivalent to claiming it in the territory. Thousands of Nisenan Indians still lived in the nearby valleys of Nevada County; they could be held off only at the end of a musket. 
-
-The early mills and waterwheels, preceeding the towns of Nevada and Grass Valley proper, were sites of disputations with the local Amerindians. Holt's water mill, in May of 1850, was raided, Holt Sr. killed and Jr. escaping, severely injured, to the musket-armed camp of a Judge Walsh.[^11] A company of U.S. soldiers, and several hundred Deer Creek miners, soon arrived to defend the camp, and had soon "killed and run off all the Indians." [Look into: Are they Nisenan indians run off?]
-
-The companies of men that came west were emissaries of the future. They carried the future's armaments and custom's, and spoke the future's language. Like Columbus's "amphibious assault on the Arawaks,"[^20] they were here to obliterate the past, to wipe out the historical people's who lived there. This is one meaning of "Waltz"'s "colonization."
+Producer Noah Georgeson recounts: "Nothing was to a click or a grid, and the edits were not designed to make things sound perfect in an objective way. It was about pushing and pulling the rhythm and the flow of the track." Nothing special, then, for Newsom, who once pushed Van Dyke Parks to his ecstatic limits, a complex shifting sense of time on _Ys_'s orchestration.
 
 *
 
-[In 19XX, Old Man Bill Burroughs became obsessed with lemurs...]
+A break from touring—all her clothing "smelled like bus"—coinciding with children. A large diverse group of musicians & arrangers was brought in, a new mixture for each track. "I wanted each song to inhabit its own specific world. I wanted the air to smell different. I wanted the quality of the light to be different. I wanted the ground to feel different underfoot."
+
+She was strongly opinionated about the drum and guitar sounds, the piano pedal and sustain, the punch and "corona" of the harp. But then, when hadn't she? Picking through Van Dyke's notes, the most rigorous treatment he'd ever gotten, but oh how rewarding.
+
+The keys alone: Marxophone, Neupert clavichord, Fender Rhodes, Baldwin Discoverer portable organ, Estey Field Organ, Minimoog synth, Roland Juno-106 analog. Time-travel, dream-travel, and memory: "[Albini] records things the way I would like to remember them, with this warm nostalgia suffused throughout."
+
+Eighteen months of overdubbling. Six months mixing. The spectograph a World War invention, military tech. Eleven times mastered and remastered. Birdsong mixes with Newsom's vocals, layered and multiplied chorally. Newsom, for the first time, is absent from her album art. Or is she?
 
 *
 
-"They have raged drunk over their old grandmothers. They have stumbled on the ghosts of the children. After that, all their nerves click like frozen leaves." (Mary Oliver)
+2015: Newsom listens to Bjork's _Vulnicura_, reads Simmons's _Hyperion Cantos_. The album was already written, of course, but time is nonlinear. Did Newsom emulate Shelley, or Shelley Newsom?
 
-Reciprocity of perspectives: To walk through a museum, noticing one's relation as viewing subject to viewed object (history), and establishing an analogous perspective on oneself as object, viewed by some future subject. To see one's own time as historical, instead of "modern"; to see one's own living buildings as proto-ruins; to see oneself, and one's loved ones, as already dead. _This too shall pass._
+![[(Insert) Hyperion]]
 
-The waltz—a circular dance form. Its requisite bodily contact ("her arms half round the loins of a huge hussar-looking gentleman I never set eyes on before") horrified Lord Byron, father of Ada Lovelace, the woman behind the man, Charles Babbage—parents of computation. Can we imagine them as they imagined themselves—as modern? Does Byron's response evoke a contemporary recognition, the waltz analogous to the 21st century's grind and twerk? 
-
-Today, the waltz's "teutonic orderliness leaves us feeling automatic and mechanical" (Hicks). Then—perhaps—it was intoxicating, drunken.
-
-Half a league, half a league onward... into the valley of Death, the jaws of Hell (from such great heights). "Someone had blundered. / Theirs not to make reply, / Theirs not to reason why, / Theirs but to do and die." (The horror of a conscious billiard ball.) Homeric, thus, we ask: When can their glory fade? Honour, remember—already they are forgot.
+As for Björk, it was all there on "Stonemilker":
+> A juxtaposition in fate  
+> Find our mutual coordinates
+> Moments of clarity are so rare  
+> I better document this  
+> Across the view is fears  
+> All that matters is
+> Who is open-chested  
+> And who has coagulated  
+> Who can share and  
+> Who has shot down the chances?
 
 *
 
-Railroad: a way to travel through space. Photography, cinema, recording technology: a way of traveling through time. Of course, each is bound up in the other, hence timetables and timezones, hence the cultural transportation of imported wax.
+At last the cover: A landscape is built out of small plastic flowers, collected over the course of two years and built into a composite scene over two weeks. Keevers on the origins of his project: "I had seen a nature special which talked about how flowering plants originated in China and did not migrate easily to the other continents because, at the time, some millions of years ago, the continents were splitting apart. A botanist had stopped his car along a country road in China and pointed out about 150 species of flowering plants that only found their way to England and America through trade with China in the nineteenth century. I found the idea very poetic and inspiring. I think of the Wildflower series as that point in time, millions of years ago."[^18]
 
-The waltz a kind of clockwork in 3/4. (The clock of the clocktower, synchronizing us all to its ticking.) Hicks:
-> Rather than wait for Congress, the railroad companies decreed 4 national time zones in 1883, causing some to decry it as an “attempt to change the immutable laws of God Almighty.” Two decades later, the schoolteacher who first proposed the idea was killed by a train. Fate? The hand of God?
+The art a photograph of sky-dyes suspended in a tank, not so far from Watts for Humphy Davy. And the artist, Keever, encountered flaneuring 'round New Yark. Watch the blue green orange yellow scarlet billows spreading like a Bierstadt sky. Selected for its preternatural sense, feeling (as the Romantics knew) an intensely complex calculation, which reveals itself and must be deciphered. Is the feeling true, or does it make itself true? And the answer is always both. 
 
-simulacreage portmanteau: a sory of illusory space
+Four years suspended:
+> Newsom tells me that she wrote [[_Divers_]] from a place of "agitation." ...That agita, the intense preoccupation she alludes to above: She defines it in terms of another artist’s work. It’s the same sensation she got when she first saw the photograph by Kim Keever that eventually became her album cover, a dreamlike landscape that the photographer created by sculpting a miniature nature scene, submerging it in an aquarium, and letting colorful dyes disperse, cloudlike, through the water. The feeling the image evoked was like "drinking four cups of coffee. Every time I looked at it I felt fidgety," Newsom exclaims, doing a shivery little shimmy in her seat to demonstrate. She now has the photo hanging on her wall at home, having exorcised the angst by completing the album. "It's like a storm that blew through. It's in the record now." She also compares the feeling to the one she gets when watching a swallow fly "in that touchingly inefficient way, where their whole body is like this violent opening and closing of a book, sort of the bird equivalent of watching a newborn horse take its first few steps. They’re just wobbling."
 
-American 101st Airborne
+From _Mender_ to _Divers_, ever record's cover had been a portrait of that record's narrator: Herself, certain aspects exaggerated or redacted. This time, then, the portrait was an aquarium tank: A site of changing weathers & moods. Ecological in the way Saint-Saëns's "Aquarium" makes Malick's _Days of Heaven_ an ecological film: cycling seasons, food chains, death and sex and interaction. Not Man and his moments, but Moments and their men.  No superstition or metaphysic required to imagine a metempsychosis^[J. Joyce], purely material, in which culture replicates itself, creates the casts, the moulds, that set in a kiln of personality.
 
-### A Pin-Light Bent
+, Waltz, Things, Divers, Same, You Will Not, Pinlight, Time
+## Anecdotes
 
-> Although Artistotle was the first to talk about inverted images through pinholes, back in 400bc, the idea of the Camera Obscura as an invention, an object, was first mentioned in the ‘Book of Optics’, written by the Persian scientist Ibn al-Haytham in the 9thCentury. His invention was simple. It was a tiny hole that led into a dark room, where by he lit candles outside, documenting the light that passed through the pin hole. This experiment has alone powered centuries of scientific thought. The pinhole process became a standard method for generations of physicists after Haytham. Isaac Newton, for example, used it to conduct his famous prism experiment in which he analysed white light into basic colours.[^19]
+"Anecdotes can't tell..."; the bleed between divination and magic, prophecy and spell-casting, in that one word told; Cassandra an approached asymptote, her mute lack of consequence a horrible fantasy, an impossible freedom from the anxiety of influence. "If a tree falls in a forest..." (the forest hears). _She watched the water ripple ripple ripple ripple light._ Some ripples, amplified by resonance, echo, can last a thousand years without absorption in the mainstream, the maelstrom, still reverberating; sound waves causing shifts in bodies of water.
 
-(From the pinhole came the pinhole camera, an early form of photography—a means of fixing a moment in time for posterity.)
-
-### Time as a Symptom
-
-Joyce: “Joy! Again, around–a pause, a sound–a song: a way a lone a last a loved a long“.
-
-(The last seconds of the song played backwards: "Somewhere far away / Making friends"
-
-Was "white star" a Keats reference? _Hyperion_ featured a plunging Saturn:
-
-Ere half this region-whisper had come down,
-Hyperion arose, and on the stars
-Lifted his curved lids, and kept them wide
-Until it ceas'd; and still he kept them wide:
-And still they were the same bright, patient stars.
-Then with a slow incline of his broad breast,
-Like to a diver in the pearly seas,
-Forward he stoop'd over the airy shore,
-And plung'd all noiseless into the deep night.
-
-Hyperion! Son of the Earth and the Sky! Father of the Sun, the Moon, and Eos, Dawn! He That Walks On High, The God Above.
-
-# Sapokanikan
+## Sapokanikan
 
 https://ictnews.org/archive/scalping-in-america
 
@@ -311,6 +118,7 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 
 
 - Time sanding—not just down, with grit—but covering up with shifting desert dunes
+- Traveling through the stars, past doper's planet, past the planet of rude surprises. "There is no avoiding time. The sea of time. The sea of memory and forgetfulness. The years of promise gone and unrecoverable. Of the land almost allowed to claim its better destiny only to have that claim jumped by evildoers known all too well and taken instead and held hostage to the future we must live in now, forever."^[Sortilège] No regrets, then, Bear—only the Isle of Now. Known all too well by a biographer whose gram'papa had fallen into Erickson's despair, at end of life, rather than integrity.
 - Durer clasps; Escher's hands an ouroboros.
 - Isle of Manyhills 
 - To raise at standard—at once a nation's flag, an expectation, and a norm. 
@@ -399,12 +207,184 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 - https://www.youtube.com/watch?v=PMd04jxPMnQ
 - https://www.npr.org/2015/10/24/448996970/joanna-newsom-on-nabokov-songwriting-and-music-journalism
 - http://www.fromamouth.com/milkymoon/viewtopic.php?f=23&t=986
-### The Things I Say
+
+## Leaving the City
+
+Re: "splintered light" Michael Hicks directs us to which brings us to Melville's polytheism (Book of Waters):
+> Whatever world of meanings and significances we apprehend around us is therefore already in part a product of prior poetic responses to what is divinely given from beyond ourselves a 'refracted light' which has been splintered from its pure white into a glorious array of colours only by being passed first through the prism of our humanity. We experience the world in accordance with the capacities invested in our nature, and far from being essentially passive and receptive, those capacities turn out to involve us necessarily in acts of construction, interpretation and 'sense making' from the very first. (Trevor Hart, "Theology and the Future of Creativity")
+
+Newsom:
+> there’s a different song on the record called “Leaving the City.” That one I did a chart for. I had a very specific chart to trace the rhyme scheme because it’s much more complicated than Sapokanikan's. It has the rhyme at the end of each line and the internal rhymes that follow one meter, and a secondary set of internal rhymes that sort of quietly annunciate a contrary meter that’s overlayed on the first meter. Then there’s another…not necessarily contrary meter…but like a polyrhythm that is voiced in the pattern formed by the syllabic emphases of the words. In order to layer all those rhythmic and metrical patterns, I did need to make a chart... I had a little key, so there was like a crescent moon, and a square and a heart and a diamond representing the different considerations. The heart represents this one particular consideration of rhyme, the diamond represents a different consideration of rhythm, and here’s the secondary rhyme and here’s the tertiary rhyme.
+
+> > In “Leaving the City” there was actually a contrary musical meter that I was overlaying, and I was very quietly articulating it through a hidden lacing of seemingly—you know if you just read it in a line, you have to be conscious of the sublimated contrary meter in order to trace the rhyme of that one... The thing is, I don’t know why, but…I do have a real belief that the exact right word—in terms of conveying meaning as efficiently and correctly and concisely as possible—will also be the word that agrees in terms of rhyme, musical weight, syllabic weight, beauty, and elegance. I think that words are magical. All of that effort is all about uncovering the word that is just sitting there waiting for you and when you find it it’s like—the equivalent of watching your team get a touchdown. It’s just like WHOA. And you run in circles and say “Fuck yeah!”
+
+Karen Dalton: "Are you leaving for the country?
+You say the city brings you down
+Leave the iron cloud behind
+And feel the circus moving on... Do you feel like something's not real?
+Let the Spirit move you again"
+
+## Goose Eggs
+
+Michael Hicks on "Goose Eggs":
+> Throughout Divers, we see things descending to earth: little leaves, poor flight attendants, hotdogging loons, daredevilish pilots. At first glance, however, “Goose Eggs” appears to focus more on taking flight, lifting off, rather than landing.  
+  
+> In one of her most deft displays of polysemy in Divers, Newsom writes of how three characters “spoke / of the scrambling of broken hopes and goose eggs, / and of a stranger long ago”. Notice how much that word does: scrambling. 1, we’re in Sam-I-Am’s familiar territory, whipping up some eggs. 2, we see that aspirations can get jumbled and dashed. But “scramble” also has a few more meanings we should take into account. 3, a military maneuver, the speedy preparation and takeoff of war planes. And 4, the scrambling of communications, encoded messages, cryptic words. A “text [that] will not yield”.  
+  
+> He was given wings by his masterful father, Daedalus (you’ll recall that Joyce had a fascination with the famed labyrinth-designer, and I’d speculate that JN can’t help but see her own similarities to him), but he couldn’t restrain himself. A poor-willed pilot, of sorts. Throughout mythology and history, we see these hubristic falls repeat themselves. Phaethon, who mistakenly thought he could drive the sun god’s chariot, only to scorch the earth. Milton’s Lucifer (first mentioned by Dr. Rebecca Varley-Winter), “Hurld headlong flaming from th’ Ethereal Skie”. The first balloonist, Pilâtre de Rozier, who set his experimental hydrogen/hot-air balloon aflame.  
+  
+Covalo B-17 №318, Goose in Top Gun
+
+The lyrics sporting so many raptors, warblers, fledglings, fowl—birds being the inventors of song & writing, Tsang-kié taking inspiration from bird tracks in fluvial sand, "by whose print we know what songs were heard there."[^8] We are earthbound, held here by gravity, anchored against the winds which blow across the earth. But the birds are not so bound; the air is their medium; they swim in it like the tide, transcend our natural laws.[^6 ]
+
+Humpty Dumpty's eggshells scatter; break a work into parts for reassembly, mosaic constellated by tesserae grant admission to mystery rites. As for myself Iam diving for pearls, passages in interviews, encyclopedias, lyrical close-reads. Collecting them, stringing them together, a necklace of great price (and must be, the time I spend a-making). What odd combinations did Septimus string before plunge but how they sometimes worked. So Joanna sings like a bird when pressed: “I saw a painting the other day of this gypsy lady that had a skirt covered in pockets everywhere and there were little things in all her pockets. Sometimes I feel like that: I have little objects and everyone in a while I take them out of my pockets, lay them all in a row and I like the way they look next to each other…”
+
+Sortilège to narrate: "Inherent vice in a maritime insurance policy is anything that you can't avoid. Eggs break, chocolate melts, glass shatters, and Doc wondered what that meant when it applied to ex-old ladies."
+
+## Waltz of the 101st Lightborne
+
+1849: A company of men, headed by Captain A. A. Townsend and a Reverend Pope, crosses the great plains and then the Sierras. They call themselves the Rough & Ready Company, in honor of their captain's service fighting Injuns under Zachary Taylor ("Ole Rough'n'Ready").
+
+Like many caravans that head west in search of fortune, theirs is a company half in the military, half in the business sense of operation. To claim a digging on a map, in a Sacramento office, was not equivalent to claiming it in the territory. Thousands of Nisenan Indians still lived in the nearby valleys of Nevada County; they could be held off only at the end of a musket. 
+
+The early mills and waterwheels, preceeding the towns of Nevada and Grass Valley proper, were sites of disputations with the local Amerindians. Holt's water mill, in May of 1850, was raided, Holt Sr. killed and Jr. escaping, severely injured, to the musket-armed camp of a Judge Walsh.[^11] A company of U.S. soldiers, and several hundred Deer Creek miners, soon arrived to defend the camp, and had soon "killed and run off all the Indians." [Look into: Are they Nisenan indians run off?]
+
+The companies of men that came west were emissaries of the future. They carried the future's armaments and custom's, and spoke the future's language. Like Columbus's "amphibious assault on the Arawaks,"[^20] they were here to obliterate the past, to wipe out the historical people's who lived there. This is one meaning of "Waltz"'s "colonization."
+
+*
+
+[In 19XX, Old Man Bill Burroughs became obsessed with lemurs...]
+
+*
+
+"They have raged drunk over their old grandmothers. They have stumbled on the ghosts of the children. After that, all their nerves click like frozen leaves." (Mary Oliver)
+
+Reciprocity of perspectives: To walk through a museum, noticing one's relation as viewing subject to viewed object (history), and establishing an analogous perspective on oneself as object, viewed by some future subject. To see one's own time as historical, instead of "modern"; to see one's own living buildings as proto-ruins; to see oneself, and one's loved ones, as already dead. _This too shall pass._
+
+The waltz—a circular dance form. Its requisite bodily contact ("her arms half round the loins of a huge hussar-looking gentleman I never set eyes on before") horrified Lord Byron, father of Ada Lovelace, the woman behind the man, Charles Babbage—parents of computation. Can we imagine them as they imagined themselves—as modern? Does Byron's response evoke a contemporary recognition, the waltz analogous to the 21st century's grind and twerk? 
+
+Today, the waltz's "teutonic orderliness leaves us feeling automatic and mechanical" (Hicks). Then—perhaps—it was intoxicating, drunken.
+
+Half a league, half a league onward... into the valley of Death, the jaws of Hell (from such great heights). "Someone had blundered. / Theirs not to make reply, / Theirs not to reason why, / Theirs but to do and die." (The horror of a conscious billiard ball.) Homeric, thus, we ask: When can their glory fade? Honour, remember—already they are forgot.
+
+*
+
+Railroad: a way to travel through space. Photography, cinema, recording technology: a way of traveling through time. Of course, each is bound up in the other, hence timetables and timezones, hence the cultural transportation of imported wax.
+
+The waltz a kind of clockwork in 3/4. (The clock of the clocktower, synchronizing us all to its ticking.) Hicks:
+> Rather than wait for Congress, the railroad companies decreed 4 national time zones in 1883, causing some to decry it as an “attempt to change the immutable laws of God Almighty.” Two decades later, the schoolteacher who first proposed the idea was killed by a train. Fate? The hand of God?
+
+simulacreage portmanteau: a sory of illusory space
+
+American 101st Airborne
+
+## The Things I Say
 
 Lucia Joyce in Paris, France (as opposed to Paris, Texas...). Lucia, like Newsom, maybe have lost a child; in neither case do we know; all we have are hints. (All we ever have are hints, but some are more conclusive.)
 
 Mastering the art of loss: first place, and person, then passion and pride.
-### Make Hay
+
+A girl ground out in urban mill
+
+Lucia in : Some lines aimed at Joyce: “What happened to the man you were, / when you loved somebody before her?”
+
+Michael Hicks:
+> My mind goes in a few directions as to why this little bar trick would console. First, the sheer topsy-turviness of it all reminds me of reversal. Streams flowing backwards and all that. Second, I’m drawn to the physics of the match, the heating of air like that in hot air balloons. The last direction, though, is to reflect on what draws the wine in. While already an old idea, vacuum technology developed during the age of industrialization, particularly in conjunction with steam engines to keep miners from drowning. Thomas Edison’s incandescent light bulb also relied on vacuum technology to protect its fragile filament. Others then began to explore how vacuum tubes could amplify sound. In a work so immersed in water, light, and sound waves as Divers, the vacuum clearly plays its part. And we shouldn’t forget another critical wave connected to vacuums: gravity.
+
+## Divers
+
+June 25, 2012 at San Fran’s Warfield—how easily I might have been there in the flesh!—and Joanna takes to the stage with Phil Glass, playing together to save the old Henry Miller Library, where I’d see Owen Pallett just nine months later. Phil playing _Glassworks_ on piano (how it sounds like rushing water; how loops in its glinting polyrhythmic time, ode to the Glass Age). They do Glass and Suso’s “Orchard” together, and “France”—before rotating individual, Joanna on “Sawdust” and “Sadie” before debuting a new song from _Divers_—erroneously called, in press coverage and leaks, “The Diver’s Wife,” to the consternation of Joanna (“it shifts the meaning entirely”). 
+
+She was the diver, searching for pearls, always submerged, punctured by fresh-air kisses. Stringing the pearls together into necklace.
+
+To dive, to die and roll the die, a dire fate gainst diorama.
+
+“one continuous present tense” so ancient history is current-borne, so Fall eternally recurs and reason infinitely regresses
+
+Twinning, gender, the boundary (“cross the border of my heart”) between men and women, ocean and shore. These some of the themes of the new record, whose harps plunge and surface (_Dalloway_), seeming to fall and rise and yet stay in the same place, like a Shepard scale. 
+
+Pier-bound Penelope, pearls as dew drops, a shawl spun from dew threads and ocean spray; and the widow on her widow-walk who does not know she is a widow. Some crossings cost everything. Emmet D. Lazarus, a new colossus salutes your weary wagons like galleons crossing seaplains.
+
+How do you choose your form? How do you choose your name? How do you choose when to kick, exhale, and rise? Exhale, so not to get the bends, in your ascent. And Sortilège: "Change your hair, change your life." The same freedom of Bobby Zimmerman or a Betty James turned Lola. Of a Callahan, playing cowboy Cohen & Cash on _Gold Record_.
+
+
+
+## Same Old Man
+
+> Golden years ago, in a mill beside the sea,
+> There dwelt a little maiden, Who plighted her love to me,
+> The mill-wheel now is silent, the maid’s eyes closed be,
+> And all that now remains of her are the words she said to me:
+> Do not forget me, Oh do not forget me. Think sometime of me still
+> When the morning breaks, and the throstle awakes, Remember the maid of the mill.
+> Do not forget me, Oh do not forget me. Remember the maid, the Maid of the Mill.
+> —The Maid of the Mill
+
+A Stephen Adams song, late 19th century. Charles Hamilton Aide, a Greek Parisian, wrote the lyrics. One in a series of miller's daughters, millers and maids: Fletcher's Florimel, Schubert's song cycle.
+
+“Same ole man, sittin at the mill; mill turns round of its own free will. Yes I’m certainly glad to be home; New York City will keep turnin on its own.” The mill in question built in 1746 off the coast of Nantucket in the Dutch Style, one Nathaniel Wilbur—sailor, off-islander—claiming to have visited Holland and gained a knowledge of the methods by which they employed wind power for grinding grain. “Like fools” did locals contract and pool funds, our Wilbur disappearing upon touching mainland (death may be faked, if not evaded). Was the Mill built from oak beams, washed ashore from wrecked vessels? Or with timber grown across Dead Horse Valley? The record is unclear. Either way, Eliakim Swain appears to be our same ole miller, keeping at his post for decades until (deceased) the mill was sold to one Jared Gardner as firewood, such bad shape was it in, but Gardner (a carpenter by actual trade) restored it to working condition before its sale again in the post-bellum to Azorean miller John Francis Sylvia. 
+
+The millwheel cyclically turns, but in its repetitions, a product accumulates: flour, lumber, energy. The wagon wheel, in its circling, advances the wagon linearly across ground. The spinning wheel makes thread and yarn. And so forth.
+
+And New York City is that millwheel, and the forces which turn it are as natural, as elemental, as water.
+
+She had sung of mills before, on HOOM's "Good Day": Our nature does not change by will / In the winter 'round the ruined mill / The creek is lying flat and still / It is water though it's frozen." A sense of stagnation in human habit, a riverine determinacy. 
+
+
+On 2007's *Woke on a Whaleheart*, Callahan had sung "The wagon rolls like an old millstone... To make my home, Lord / In a stable spoke, Lord / Inside a turning wheel would be good..." And on the Moore Brothers 2013 "The Round," they'd sung "Some things will never change / Some things you'll never know / It's best of all to step into the Round."
+
+
+So she puts out clothes to dry in the downpour. _Wring out the cloths! Wring in the dew! Godavari, vert the showers! And grant thaya grace! Aman._ (Joyce, FW)
+
+from "On A Good Day":
+> Our nature does not change by will
+In the winter, 'round the ruined mill
+The creek is lying, flat and still
+It is water, though it's frozen
+
+
+The mill converts circular, cyclical motion into vertical motion of the saw, as it cuts through timber, which is converted into planks and sawdust.
+
+This record was written during her return to New York. And New York was home to something which, in her early twenties, she'd disdained: music and "artistry" that was "soulless, mindless, watered-down, image-obsessed, [and] artless." A fashion-chasing of "whatever was big in Williamsburg" Brooklyn, performances by "fraudulent vampires" (_Stop Smiling_, 2006). She did not like the fashion industry, although she loved "beautiful garments." "The thing I don’t like about fashion is that it changes so fast. I don’t like disposability. Whenever I have something I love, I want to have it and appreciate it forever. I don’t want to change it. I don’t want to get rid of it. I don’t want it to be suddenly unacceptable to wear it or have in my house," she told _Vogue_ in 2015. Mortality and trends, then, were linked.
+## You Will Not Take My Heart Alive
+
+## A Pin-Light Bent
+
+> Although Artistotle was the first to talk about inverted images through pinholes, back in 400bc, the idea of the Camera Obscura as an invention, an object, was first mentioned in the ‘Book of Optics’, written by the Persian scientist Ibn al-Haytham in the 9thCentury. His invention was simple. It was a tiny hole that led into a dark room, where by he lit candles outside, documenting the light that passed through the pin hole. This experiment has alone powered centuries of scientific thought. The pinhole process became a standard method for generations of physicists after Haytham. Isaac Newton, for example, used it to conduct his famous prism experiment in which he analysed white light into basic colours.[^19]
+
+(From the pinhole came the pinhole camera, an early form of photography—a means of fixing a moment in time for posterity.)
+
+
+My life came and went / Short flight, free descent
+
+In our lives is a common sense
+That relies on the common fence
+That divides, and attends
+But provides scant defense
+From the Great Light that shines through a pin-hole
+(cf Melville, polytheism, White Whale)
+
+## Time as a Symptom
+
+Joyce: “Joy! Again, around–a pause, a sound–a song: a way a lone a last a loved a long“.
+
+(The last seconds of the song played backwards: "Somewhere far away / Making friends"
+
+Was "white star" a Keats reference? _Hyperion_ featured a plunging Saturn:
+
+Ere half this region-whisper had come down,
+Hyperion arose, and on the stars
+Lifted his curved lids, and kept them wide
+Until it ceas'd; and still he kept them wide:
+And still they were the same bright, patient stars.
+Then with a slow incline of his broad breast,
+Like to a diver in the pearly seas,
+Forward he stoop'd over the airy shore,
+And plung'd all noiseless into the deep night.
+
+Hyperion! Son of the Earth and the Sky! Father of the Sun, the Moon, and Eos, Dawn! He That Walks On High, The God Above.
+
+## Make Hay
 
 The rarest of all birds, read the press release: a timepiece, the missing minutes of recorded sessions, gifted to divers and delvers to divine.
 
@@ -421,14 +401,18 @@ https://www.reddit.com/r/indieheads/comments/9kdgvl/all_the_birds_referenced_by_
 
 Every sorry carries the sweetness of being; every joy carries the sorrow of ceasing to be. “Everyone’s getting older. When I crossed that line in my mind where I knew I was with the person that I wanted to marry, it was a very heavy thing, because you’re inviting death into your life. You know that that’s hopefully after many, many, many, many years, but the idea of death stops being abstract, because there is someone you can’t bear to lose. when it registers as true, it’s like a little shade of grief that comes in when love is its most real version. Then it contains death inside of it, and then that death contains love inside of it.”^[2015.09.21, Laura Snapes interview for Uncut]
 
-*
+# Overflow
+
+
+- Friend Annabel Mehran dubbed the album's aesthetic pastoral futurism. 
+- Newsom'd tried to keep things hidden, a game with readers, so not to disappoint as "Sadie" seemed to.
+
 *
 
 [^1]: Joanna Newsom
 [^2]: Michael Hicks
 [^3]: Hicks
 [^4]: Hicks
-[^5]: Wormhole to Days of Heaven as aquarium-tank ecological film
 [^6]: Birds, particularly the eagle, are commonly aligned with transcendence, verticality, higher consciousness and the Apollonian. In this, they are typically opposed to the snake, which slithers through the cthonic underbrush demonic. the Anahuac Águila of the Mexican flag—perched on a cactus, itself standing on a small isle of rock surrounded in water—who devours a snake in his mouth, plays out this mythic battle between lower impulse and higher aspiration, between the forces of heaven and the forces of hell. See Joni Mitchell (who lived a life dedicated to freedom, with its coordinate risks of homelessness) on "Don Juan's Reckless Daughter":  _Out on the vast and subtle plains of mystery / A split-tongue spirit talks / Noble as a nickel chief / Striking up an old jukebox / And he says, "snake along the railroad tracks" / He says, "eagles in jet trails" / He says, "coils around feathers / And talons on scales" / ...He says "big bird dragging its tail in the dust / Snake kite flying on a string" / ...He says, "Your serpent cannot be denied" / ...You're a coward against the altitude / You're a coward against the flesh... / Behind my bolt-locked door / The eagle and the serpent are at war in me / The serpent fighting for blind desire / The eagle for clarity / ...The spirit talks in spectrums / He talks to mother earth to father sky / Self-indulgence to self-denial / Man to woman, scales to feathers, you and I / Eagles in the sky, you and I / Snakes in the grass, you and I / Crawl and fly, you and I_
 [^7]: Kenner, *Pound Era*—itself an "x-ray moving picture"
 [^8]: Kenner, *Pound Era*
