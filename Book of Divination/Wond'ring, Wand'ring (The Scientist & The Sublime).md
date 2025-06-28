@@ -6,6 +6,7 @@ Related entries:
 Notes: Picks up where "Polynesian Pop" leaves off.
 Book candidates:
   - Journeys
+  - Divination
 ---
 Romance: a genre interested in the edge of the map. In crossing mountain ranges. In the Seven Seas and their desert islands. In the tropics of Tahiti. In the Northwest passage. A Polar expedition. A ship stuck in ice.
 
@@ -62,3 +63,7 @@ Threatened by Asian pirates
 Mother: “It's been a good life for us here. Of course... There are some few things you've got to do without." 
 
 Father: “But it's surprising how unimportant they seem when you don't have people stopping by, feeling sorry for you."
+
+---
+
+TODO: Write up Age of Wonder, telescopes and microscopes, a 6k year old earth on a finite trajectory become an infinite Buddhist samsara of reincarnation, collapse and rebirth. Byron through the telescope, Davy and Coleridge under gas, confirming Jena's idealism. Becoming small, a holon.

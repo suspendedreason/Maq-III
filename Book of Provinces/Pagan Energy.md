@@ -51,6 +51,8 @@ tags:
   - hollywood
   - westerns
   - tahiti
+Book candidates:
+  - Provinces
 ---
 ```table-of-contents
 ```

@@ -133,6 +133,7 @@ Half a decade into the second millennium. Now the water, twenty years running; k
   - Milk-Eyed Mender
 	  - In the early 2000s, her personal website listed the narwhal as her "favorite whale," a "hornéd, keening, lionhearted thing"
 	  - > The [songs] I didn't re-record [for M.E.M.] (with one or two exceptions) were songs that I can't perform anymore without feeling a little disingenuous, because the circumstances surrounding the songs have changed so dramatically. All my songs tend to be autobiographical, to a sometimes-awkward degree...
+  - Oscillate 'tween public and private, first retreat, then a step forward, bear-brave, in an eighth-grade skater get-up, big grassy knoll. Then back to costumes. It's always costumes, isn't it? 
 
 ## Notes
 

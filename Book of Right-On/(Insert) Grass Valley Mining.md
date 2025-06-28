@@ -1,5 +1,4 @@
-
-Nevada City, where the sheriffs wear cowboy hats, wandering peaceful among a Pride parade. Where the theatre, oldest in the country, is still haunted by Edwin Booth's ghost. Where the art deco city hall and courthouse stand out, amidst false-fronts and Victorians, with their _HOOM_-esque fonts. A series of fires—spreading, curling, moving away—had wiped out the first two attempts at settlement. Now, the shine of tourism made the actually old buildings appear fake, Disneyfied for tourists. 
+El Dorado: Gold Country: Nevada City, where the sheriffs wear cowboy hats, wandering peaceful among a Pride parade. Where the theatre, oldest in the country, is still haunted by Edwin Booth's ghost. Where the art deco city hall and courthouse stand out, amidst false-fronts and Victorians, with their _HOOM_-esque fonts. A series of fires—spreading, curling, moving away—had wiped out the first two attempts at settlement. Now, the shine of tourism made the actually old buildings appear fake, Disneyfied for tourists. 
 
 The bedrock too hard, in N.C., for hard-rock mining. Hydraulic and placer then, in the primeval rivers, mud-buried. But nearby Grass Valley, where the ground is softer? Honeycombed by a thousand miles of underground tunnels, crisscrossing through the accumulated layers, delving through strata of time. Chasing gold and micah-spangled veins through granite.
 

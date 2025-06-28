@@ -14,7 +14,7 @@ So did Callahan complain of "too many birds," of too many words on a branching l
 
 ![[TooManyBirds.jpeg]]
 
-In "HOOM" she's extend the Dancing Bear metaphor with Lola Montez, ta da, doing her famous dance for you. Here to "Lighten up your pockets"—coins, like bear, but also calling back to the pregnant pockets of Only Skin.
+
 
 Instrumentation: Hammond and pump organs, harpsichords and accordions, Bulgarian tamburas, Balkan kavals, bass clarinets, banjos and mandolins, the medieval vielle and rebec, koras and recorders, gamba, a tarhu (a 1980s invention of Australian craftsman Peter Biffin), a Mediterranean lyra, 
 
@@ -35,9 +35,13 @@ _Easy, my man & me—could rest & remain here, easily._ That—in part—was wha
 
 But the record will end with her cast out of a paradise that can no longer be hers, is no longer paradise. (Fall as exile, like a selkie from the sea.)
 
-## HOOM
+## Have One On Me
 
-A draft written in the New York studio during a break from mixing _Ys_. 
+The frametale, the synoptic introduction. The first draft written in a New York studio, during a break from mixing _Ys_. 
+
+Now the metaphor of the Dancing Bear extended with a tale of Lola Montez, ta da, doing her famous dance for you. Here to "Lighten up your pockets"—tossed coins, as Bear was tos't—or the lightened, pregnant pockets of "Only Skin."
+
+To say we are holons is to say that we are wholes composed of parts, and also that our wholes are themselves parts of ev greater wholes, 
 
 "The general form for that song is supposed to be located at one moment in time inside the mind of [Lola Montez], which is alternating between a fever and a breaking of the fever... so someone who is kind of ill, and narrating in that way, alternating between lucidity and then a more kind of scattered, hallucinatory narration."
 
@@ -123,7 +127,7 @@ And in Olson's "The Kingfishers"—often read as a response to Eliot's _Wastelan
 
 A pagan fertility rite, turned pagan fertility myth, eventually Christianized: a familiar pattern. New forms consolidating and morphing the old—no blank slates; only palimpsest. 
 
-The Fisherking tale a crisis of phallic faith. The King believes, the King has visions, and his men orient around, take their implicit cues. The King as mimetic model, Christlike center of so many desirings. A celebrity, in the sense Warhol meant it: a copy which is copied, endless, repeating. And like a Bay of Pigs, like Prospero's Island ("tempest-tos'd") an internal incoherence, a groin injury, a crisis of confidence, rippling out and down from center, or bottom-up, as networks are wont to do. Every kingdom a fairy kingdom, an enchanted kingdom: Step inside its borders & feel its magic, come under its sway. A prince is sent from home with padkos, begins to dress as the Egyptians dress, comes under the narcotics of their culture, and forgets he is a King's son, becomes a servent unto the Egyptian King instead. "And from the weight of their victuals I sank down into a deep sleep."^[Wormhole to [[Book of Pearls]].]
+The Fisherking tale a crisis of phallic faith. The King believes, the King has visions, and his men orient around, take their implicit cues. The King as mimetic model, Christlike center of so many desirings. A celebrity, in the sense Warhol meant it: a copy which is copied, endless, repeating. And like a Bay of Pigs, like Prospero's Island ("tempest-tos't") an internal incoherence, a groin injury, a crisis of confidence, rippling out and down from center, or bottom-up, as networks are wont to do. Every kingdom a fairy kingdom, an enchanted kingdom: Step inside its borders & feel its magic, come under its sway. A prince is sent from home with padkos, begins to dress as the Egyptians dress, comes under the narcotics of their culture, and forgets he is a King's son, becomes a servent unto the Egyptian King instead. "And from the weight of their victuals I sank down into a deep sleep."^[Wormhole to [[Book of Pearls]].]
 
 ## Ribbon Bows
 

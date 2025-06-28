@@ -4,6 +4,8 @@ Related entries:
   - "[[Wond'ring, Wand'ring (The Scientist & The Sublime)]]"
   - "[[Pagan Energy]]"
   - "[[Surfin' Safari]]"
+Book candidates:
+  - Provinces
 ---
 Phil Ford, "Taboo: On Time & Belief in Exotica":
 - "the primitive wells up through the broken surface of a decadent technocracy—in which 'underneath this thin skin of City the green will come back to crack these sidewalks"
