@@ -130,6 +130,8 @@ The Fisherking tale a crisis of phallic faith. The King believes, the King has v
 ## Parts in need of a home
 
 - Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the dusty woods, wood smoke cabin, too much whiskey, hurt her voice, she was forced to take 2 moths off
+- 70s: The singer-songwriter decade, heyday of studio analogies. "You can still feel the hand of the creator because it doesn't live on the computer."
+	- '68: Van Dyke dresses up Newman, and '70: Nilsson sings him, with "every bell and whistle" from the studio—a "winking, tongue-in-cheek" record, and 120 layered vocals. '71 her "favorite year in music": Dalton's _In My Own Time_, Mitchell's _Blue_, Riley and Cale and Roy Harper's _Stormcock_. '72 for Callier's _What Color_; '73 for the Sill's fugal bach epic. Sweeping, cinematic, Webb in '74: sound fx and dramatic keyshift. Newbury's "Let Me Sleep," in '75, which ends by spreading and diffusing, into nothing.
 - Post-vocal cord nodes, all that came out when she sang was "like the hiss on opening a Coke can"
 	- > For two months she went around with a notebook, forbidden from singing, speaking or even crying. “In fact crying was the absolutely worst thing I could do to my voice. So I was constantly telling myself, don’t feel, don’t feel, don’t feel.”
 - Ys was a water-sign album; HOOM is all "earth and dirt," grounded, interested in home.

@@ -13,3 +13,5 @@
 	- I was interested in this idea of “reflecting God’s majesty.” Putting it in stone. Encapsulating big empty spaces. Cathedrals just seemed like big power chords to me. Or the biggest Marshall Stack you’ve ever seen. That’s what they were built for. They’re reverb units.
 - “All Your Women Things" perhaps referenced on "Does Not Suffice"
 - "I see a huge gulf between poetry and song lyrics," insists Bill Callahan. "Poetry is so often an internal and individual thing. Music is a social art that speaks to the body more than the mind. Even if you choose to listen to music alone, you are still a part of a living thing. Poetry is about separating yourself out from the masses. It's about not being a social animal. I dislike poetry!" (Oct 2006)
+- "Let's Move to the Country" lyrics (Smog) and the album narrative arc (sees them returning?)  
+	- "A goat and a monkey"
