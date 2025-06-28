@@ -179,6 +179,8 @@ Odysseus was bound to a tree (a mast) and his ears filled with bees(wax) to prev
 
 The system of strings, in the old theater wings, evoking Chesterton—"And we poor men stand under the steeple / Drawing the cords that can draw the people." Oh, that damnable bell—and it tolls for we. (When an interviewer mentioned the bells evoke Poe, she replied, "Definitely!")
 
+_Settle down, settle down, my desire_. Desire a midwife; Venus leads the ships across the sea, and fills the fields with alien corn. Desire tempts us out of an interlock, into an interlock; from some moulded moulding molting, worlds preceding—our shattering shard. 
+
 ## Only Skin
 
 Sawdust & Diamons was functionally complete by November 4th 2004, when she performed it at London's Institute of Contemporary Arts. “Only Skin” emerged as a set of fragments throughout 2005 and assembled in complete form by July 2005. (shoutout Alex Tsang)

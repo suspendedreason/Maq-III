@@ -49,9 +49,9 @@ As a babe, our bard'd had a dream—an early memory—of staring dumbstruck, hea
 
 A "meticulous musical architect" now, no "naïf" ^[Jon Pareles]. Was she ever? Certainly, her voice had progressed, a skilled instrument, acrobatic ascensions and plunges recounting Mitchell.^[Joni; see "Night in the City" for an early example.] Certainly, the personal had never been so abstracted. From _Mender_ to _Divers_, ever record's cover^[So Newsom would tell Tavi Gevinson in 2015, for _Rookie_] had been a portrait of that record's narrator: Herself, "with certain aspects... concentrated or exaggerated... [or] removed" as irrelevant. This time, then, it was an aquarium tank: Not Man, but his Moments (Goffman); not the temporary body, but the substrate from & in which the body coalesces & eventually dissipates. Heavenly cloud, Godly light on the fringes, settling darkness among the brush & stone & wildflower. She was mere incarnation of the patterns returnal, of the archetypes that replicate themselves. As was oft reminded—for instance, in her dream-discovery of Ys, its tolling submarine bells.
 
-She'd come to write music as if from a wartime trench, or a bomb shelter in some post-apocalyptic future: a scratchy radio and canned vegetables, pepper staples. "And no one’s listening anyhow"—that, in regards to an expression of shame, remorse over "half the things I say." An imagined isolation, with no eventual presentation, allowing her to speak openly, perhaps. Freeing as a mask might. 
+High priestess of the fourth dimension: She'd come to write music as if from a bunkertrench or bombshelter, some post-apocalyptic future: a scratchy radio and canned vegetables, pepper staples. "And no one’s listening anyhow"—that, in regards to an expression of shame, remorse over "half the things I say." An imagined isolation, with no eventual presentation, allowing her to speak openly, perhaps. Freeing as a mask might. "Those who mind don't matter; those who matter don't mind"—spotted on porcelain, pondside—some Tarkovsky setpiece. The text knows more than I know, Reader.
 
-The record a careful sedimendation: Four years suspended; four years in agitation; four years waiting for coherence. Eight rounds of notes for the arrangers; six months spent mixing; eleven masterings. All these versions and variations, the demos and ungrown stems and unleaven leaves: layers accumulating ground, time decomposing differences, integrating the compostition^[A Wakeanism: _Compost_ + _composition_.]. All creation a complex curation—a cureation. Every instrument quotation: the guitars from _First Light_, a borrowed synth, woodwinds mimicking birds at first sun-up. Always cutting and adding, arranging and re-arranging; a whole song cut from the final tracklisting, only a lyrical remnant remembering its presence ("I was wrong, it pains me to say... Love is not a symptom of time; time is a symptom of love"). One of the primary goals: to capture the prismatic, lush, spectral sonic presence of the harp, its "breath," the vibrations that ripple through the harpist's ribs and collarbone, every string vibrating on a single note's pluck, setting of second third and fourth harmonics, thrumming and shaking and shimmering and modulating constantly, a chain reaction, a given note encircled by endless concentric bands of shifting sound...
+Through time, in time: The record a careful sedimendation: New parts, responding to laid-down parts. Four years suspended; four years in agitation; four years waiting for coherence. Eight rounds of notes for the arrangers; six months spent mixing; eleven masterings. All these versions and variations, the demos and ungrown stems and unleaven leaves: layers accumulating ground, time decomposing differences, integrating the compostition^[A Wakeanism: _Compost_ + _composition_.]. All creation a complex curation—a cureation. Every instrument quotation: the guitars from _First Light_, a borrowed synth, woodwinds mimicking birds at first sun-up. Always cutting and adding, arranging and re-arranging; a whole song cut from the final tracklisting, only a lyrical remnant remembering its presence ("I was wrong, it pains me to say... Love is not a symptom of time; time is a symptom of love"). One of the primary goals: to capture the prismatic, lush, spectral sonic presence of the harp, its "breath," the vibrations that ripple through the harpist's ribs and collarbone, every string vibrating on a single note's pluck, setting of second third and fourth harmonics, thrumming and shaking and shimmering and modulating constantly, a chain reaction, a given note encircled by endless concentric bands of shifting sound...
 
 Newsom:
 > As I was writing this record, one thing that kept coming up formally or stylistically was recontextualizing quotes—fragments of a thing—either newspaper articles or quotes from novels or quotes from poetry. Some of them are not so much quotes but descriptions of paintings or works of art. The governing principle behind these quotes is this recontextualization. A collaging thing happens, even within one line or two quotes, [which] might be mashed together in a way that creates a new meaning.
@@ -227,7 +227,7 @@ Let the Spirit move you again"
 
 ## Goose Eggs
 
-The old veil of desire—a broken bone, recast—a splinted shell—a fallen frame—an integrity shattered—in shards, in shards—a frame, a form, a world, a life—Humpty's tos't tumbled accompanied by popcorn-police gossip—but the eggy proteins becoming tomorrow's monsters.
+The old veil of desire—a broken bone, recast—a splinted shell—a fallen frame—an integrity shattered—in shards, in shards—a frame, a form, a world, a life—Humpty's tos't tumbled accompanied by popcorn-police gossip—but the eggy proteins make tomorrow's monsters.
 
 A kingdom falls; all its lines reconfigures.
 
@@ -318,6 +318,7 @@ Pier-bound Penelope, pearls as dew drops, a shawl spun from dew threads and ocea
 
 How do you choose your form? How do you choose your name? How do you choose when to kick, exhale, and rise? Exhale, so not to get the bends, in your ascent. And Sortilège: "Change your hair, change your life." The same freedom of Bobby Zimmerman or a Betty James turned Lola. Of a Callahan, playing cowboy Cohen & Cash on _Gold Record_.
 
+"How do you choose your name?" Not Roberta but Joni; not Zimmerman but Dylan; and all Dicky Fariña's fibs, gee whiz. Andy be David now; and Betty James Lola. 
 
 
 ## Same Old Man
@@ -379,6 +380,8 @@ From the Great Light that shines through a pin-hole
 
 Joyce: “Joy! Again, around–a pause, a sound–a song: a way a lone a last a loved a long“.
 
+And every joy announcing its mortality—bittersweetness of bodies that don't keep, but change—which neither fade nor end, but turn to something richly strange—and suffer sea-change.
+
 (The last seconds of the song played backwards: "Somewhere far away / Making friends"
 
 Was "white star" a Keats reference? _Hyperion_ featured a plunging Saturn:
@@ -394,6 +397,8 @@ Forward he stoop'd over the airy shore,
 And plung'd all noiseless into the deep night.
 
 Hyperion! Son of the Earth and the Sky! Father of the Sun, the Moon, and Eos, Dawn! He That Walks On High, The God Above.
+
+What patrimony do you preserve, pass on, and pray for? 
 
 ## Make Hay
 
