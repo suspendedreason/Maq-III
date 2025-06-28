@@ -60,6 +60,12 @@ Golden Girl Lotta was born here in nearby Grass Valley, her father Crabtree a Ne
 "I saw a rabbit as slick as a knife and as pale as a candlestick /
 And I had thought it'd be harder to do but I caught her and skinned her quick"
 
+## '81
+
+The year of her conception. (The year she was _se-seeded_.)
+
+The year of a SoCal/NorCal secession plot. (Montez would be implicated in an earlier concept.)
+
 ## Kingfisher
 
 In "The Kingfisher," Mary Oliver had written: "I think this is / the prettiest world—so long as you don't mind / a little dying, how could there be a day in your whole life / that doesn't have its splash of happiness?" Well yes and—dying, there's the rub.
