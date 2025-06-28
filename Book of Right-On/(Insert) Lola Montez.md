@@ -14,7 +14,7 @@ Montez spent a year in Grass Valley before her departure for Australia. Sargent:
 
 In the Golden Gate Saloon did she horsewhip editor Shipley for slander—talk of the town indeed. 
 
-She took to count(ry ramblin, with a bottle of rye. She took her neighbor young-girl Lotta—just a Lolita, really, "little Lola"—to Rough & Ready, to dance on an anvil, for miners to see. Gave her a model to mimic, culture to copy: gave lessons, modeled European court manners, a telegram from a larger world. 
+She took to country ramblin, with a bottle of rye. She took her neighbor young-girl Lotta—just a Lolita, really, "little Lola"—to Rough & Ready, to dance on an anvil, for miners to see. Gave her a model to mimic, culture to copy: gave lessons, modeled European court manners, a telegram from a larger world. 
 
 Golden Girl Lotta Crabtree born to a New York bookseller, tardy behind the 'niners, who found gold not in the rivers but in the streams of miners in need of food and board. 
 

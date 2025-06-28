@@ -227,6 +227,10 @@ Let the Spirit move you again"
 
 ## Goose Eggs
 
+The old veil of desire—a broken bone, recast—a splinted shell—a fallen frame—an integrity shattered—in shards, in shards—a frame, a form, a world, a life—Humpty's tos't tumbled accompanied by popcorn-police gossip—but the eggy proteins becoming tomorrow's monsters.
+
+A kingdom falls; all its lines reconfigures.
+
 Michael Hicks on "Goose Eggs":
 > Throughout Divers, we see things descending to earth: little leaves, poor flight attendants, hotdogging loons, daredevilish pilots. At first glance, however, “Goose Eggs” appears to focus more on taking flight, lifting off, rather than landing.  
   

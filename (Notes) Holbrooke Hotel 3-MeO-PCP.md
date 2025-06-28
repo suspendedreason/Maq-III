@@ -16,4 +16,6 @@ Framelessness. Tear down the common fence that divides and attends. But provides
 
 Only within a key. Fitness only within a landscape, a moment in time: Right here and right now. No absolute alpha. Sophisticate the model til its all noise, then shut down computers in shame. Drives em fuckin nuts.
 
-Only the ocean can calculate an ocean. Knowledge is an index card in a library; but the world is the library, that holds the text. All these computers, interacting—can only be computed by simulating all these computers, interacting.
+Recipe for yogurt: Add yogurt to milk. A series of hands, reaching back in time, to lift themselves up. A bridge of army ants, spanning a great divide. Meta-jig, mega-jig: One jig that lets you build everything. A fool's errand. A philosopher's stone. 
+
+Only the ocean can calculate an ocean. Nothing else can carry all the data you need. I learned that from a Desystematizer. Knowledge is an index card in a library; but the world is the library, that holds the text. All these computers, interacting—can only be computed by simulating all these computers, interacting. 
