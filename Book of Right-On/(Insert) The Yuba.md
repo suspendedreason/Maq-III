@@ -8,7 +8,7 @@ Imagine a childhood here, afternoons in the swimming holes and along the banks, 
 
 Late afternoon becoming rusty dusty dusk, pine-glint. Sun pouring lord, wine, and marrow on redwoods, on the spires of churches built in redwood planks. The sound of static electricity in the air; the barking dog-bird at night.
 
-In our room at the Holbrooke, near the clawfoot tub, butterflies are pinned beneath glasslocked frames, hung like paintings from the wall. As Nabokov, sometimes, did it.
+After dark, the screech of a barn owl, like some child raised by wolves, in pain. And in our room at the Holbrooke, near the clawfoot tub, butterflies are pinned beneath glasslocked frames, hung like paintings from the wall. As Nabokov, sometimes, did it.
 
 *
 

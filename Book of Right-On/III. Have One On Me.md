@@ -37,23 +37,15 @@ But the record will end with her cast out of a paradise that can no longer be he
 
 ## Have One On Me
 
-The frametale, the synoptic introduction. The first draft written in a New York studio, during a break from mixing _Ys_. 
+The frametale, the synoptic introduction. The first draft written in a New York studio, during a break from mixing _Ys_. "The general form for that song is supposed to be located at one moment in time inside the mind of [Lola Montez], which is alternating between a fever and a breaking of the fever... so someone who is kind of ill, and narrating in that way, alternating between lucidity and then a more kind of scattered, hallucinatory narration."
 
-Now the metaphor of the Dancing Bear extended with a tale of Lola Montez, ta da, doing her famous dance for you. Here to "Lighten up your pockets"—tossed coins, as Bear was tos't—or the lightened, pregnant pockets of "Only Skin."
+The dancer metaphor, from "Monkey & Bear," here extended with through Lola, ta da, doing her famous spider-dance for you. Here to "Lighten up your pockets"—tossed coins, as Bear was tos't—or the lightened, pregnant pockets of "Only Skin."
 
-To say we are holons is to say that we are wholes composed of parts, and also that our wholes are themselves parts of ev greater wholes, 
+To say we are holons is to say that we are wholes composed of parts, and also that our wholes are themselves parts of ever-greater wholes, in a nesting stack of slides. Perhaps one day we will have a word for this combination of predator and prey, that we all find ourselves in: both victim and perp. So Lola, dancing bear, kept her own bear—just a cub, really, named "Oso"—chained to a stump in the yard, tossed it bones and scraps of meat from a safe distance, while a pet canary sang. 
 
-"The general form for that song is supposed to be located at one moment in time inside the mind of [Lola Montez], which is alternating between a fever and a breaking of the fever... so someone who is kind of ill, and narrating in that way, alternating between lucidity and then a more kind of scattered, hallucinatory narration."
+In "Joanna Newsom, the Changeling," for the _Times_ (what audacious name, like _Union_) Jody Rosen would describe the music as moving "from dreamy harp arpeggios to Old West saloon-song stylings to jaunty tarantellalike passages and beyond, through 11 minutes of whiplashing tempo and time-signature changes."
 
-> moves from dreamy harp arpeggios to Old West saloon-song stylings to jaunty tarantellalike passages and beyond, through 11 minutes of whiplashing tempo and time-signature changes
-
-Montez a lover of Franz Liszt
-
-> She performed her famous “spider dance”— a burlesque in which she shook rubber tarantulas out of her raised skirts — at the Nevada Theater. Today her portrait hangs in the lobby of the National Hotel. The highest point in Nevada County, rearing up on the horizon northeast of the house where Newsom grew up, is named for Montez: Mount Lola.
-
-Montez spent a year in Grass Valley before her departure for Australia. Sargent: "Here she displayed her many excentricities to the amusement of some, and disgust of more of the inhabitants. She lived in a pretty little cottage on Mill Street, surrounded by pet bears, dogs, birds and flowers; and produced, out of the hard mountain soil, a perfect little paradise. Since her departure, the flowers have missed her tener care, and the spot looks dreary 'where once a garden smiled.'"
-
-Golden Girl Lotta was born here in nearby Grass Valley, her father Crabtree a New York bookseller two tardy with behind the Niners, finding gold not in the rivers but in the streams of miners in need of food and board, Lotta its dancing bear. Lola Montez, courtesan and mistress of King Ludwig, forced to flee stateside in the wake of '48's revolution, passed through Grass Valley in Lotta’s youth, providing lessons, a model of European court manners, a telegram from a larger world—before leaving for another gold rush, this time in Victoria, to perform her "erotic" spider dance to public outcry, her career waning and her manager fallen overboard, lost at sea, dying from syphilis in the last days of antebellum and buried at Greenwood Cemetery in Brooklyn. Lotta continued dancing, began plucking the banjo and touring, earning her parents fortune and fame like the Astor of Moorcrest, her mother amassing gold hauled about first in purse then in steamer trunk, until Lotta—now a woman—retired in the wake of an on-stage fall, returning for final encore in the 1915 Panama-Pacific Exposition. (See her vested in black boots with a cigar from her mouth like a young Sally Seton.)
+![[(Insert) Lola Montez]]
 
 ## Baby Birch
 
@@ -127,7 +119,7 @@ And in Olson's "The Kingfishers"—often read as a response to Eliot's _Wastelan
 
 A pagan fertility rite, turned pagan fertility myth, eventually Christianized: a familiar pattern. New forms consolidating and morphing the old—no blank slates; only palimpsest. 
 
-The Fisherking tale a crisis of phallic faith. The King believes, the King has visions, and his men orient around, take their implicit cues. The King as mimetic model, Christlike center of so many desirings. A celebrity, in the sense Warhol meant it: a copy which is copied, endless, repeating. And like a Bay of Pigs, like Prospero's Island ("tempest-tos't") an internal incoherence, a groin injury, a crisis of confidence, rippling out and down from center, or bottom-up, as networks are wont to do. Every kingdom a fairy kingdom, an enchanted kingdom: Step inside its borders & feel its magic, come under its sway. A prince is sent from home with padkos, begins to dress as the Egyptians dress, comes under the narcotics of their culture, and forgets he is a King's son, becomes a servent unto the Egyptian King instead. "And from the weight of their victuals I sank down into a deep sleep."^[Wormhole to [[Book of Pearls]].]
+The Fisherking tale a crisis of phallic faith. The King believes, the King has visions, and his men orient around, take their implicit cues. The King as mimetic model, Christlike center of so many desirings. A celebrity, in the sense Warhol meant it: a copy which is copied, endless, repeating. And like a Bay of Pigs, like Prospero's Island ("tempest-tos't") an internal incoherence, a groin injury, a crisis of confidence, rippling out and down from center, or bottom-up, as networks are wont to do. Every kingdom a fairy kingdom, an enchanted kingdom: Step inside its borders & feel its magic, come under its sway. Compare Newsom, 2014: "Looking in his eyes I was not looking at Joaquin Phoenix, I was looking at Doc. There’s something about that ability that allows everyone else to enter that same space." Paracosmic play, then, as all culture is paracosmic play: A prince is sent from home with padkos, begins to dress as the Egyptians dress, comes under the narcotics of their culture, and forgets he is a King's son, becomes a servent unto the Egyptian King instead. "And from the weight of their victuals I sank down into a deep sleep."^[Wormhole to [[Book of Pearls]].]
 
 ## Ribbon Bows
 

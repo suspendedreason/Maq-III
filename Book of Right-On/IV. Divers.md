@@ -413,7 +413,9 @@ Every sorry carries the sweetness of being; every joy carries the sorrow of ceas
 
 - Friend Annabel Mehran dubbed the album's aesthetic pastoral futurism. 
 - Newsom'd tried to keep things hidden, a game with readers, so not to disappoint as "Sadie" seemed to.
-- She played a Sibyl in _Inherent Vice_, giving cryptic readings, prophecy, divination, a Phrygian Cass, riffing in-key. Sing-song voice like Pynchon himself: 
+- She played a Sibyl in _Inherent Vice_, giving cryptic readings, prophecy, divination, a Phrygian Cass, riffing in-key. Sing-song voice like Pynchon himself: "I've always loved the syntactical, specific style of Thomas Pynchon, the way he strings words together; it has its own musical signature to it." (Always implying a long familiarity.) A musical task, then, first and foremost: the way that The Seafarer, read by Pound, becomes music; or Hopkins read by Burton.
+	- Sortilège: the casting of a spell, a supernatural paracosmic divination. Oracle "with a predilection for lost civilizations and prophecies"^[J. Smart, _Backstage_, 141223]
+	- In her role she read improvisatory, "riding waves of happenstance and visitations of inspiration"—synchronicities, to a Jungian—where the margin between projecting a world, and discovering a world, is slimblurred & hazy.
 
 *
 
