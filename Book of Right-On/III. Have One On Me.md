@@ -29,6 +29,12 @@ Where Ys was airy, watery, filled with fire, Newsom described Have One On Me as 
 But insomniac isn't quite right—more like a constant postponement of the little death. She slept fine once she got there. It was the acceptance of getting there, putting oneself down, that was the problem.
 
 The title of HOOM, like Ys, again about decadence (an "intense physicality") but also feminine self-sacrifice, the pouring of the self from the bottle. (Lola Montez like a Giving Tree.)
+
+## Composition history
+
+"Esme" emerges in September 2007, in Rome. (She seems to have a habit of European debuts, perhaps a safer space for trial.) In January 2008, "Ribbon Bows" is added. "Jackrabbits," "Baby Birch," and "In California" in July for Summer Series. An early cover of Dalton's "Same Old Man" in February at BAM, NYC.
+
+August 2007: Joanna Newsom returns to Nevada City, playing a sold-out show at an old farmhouse auditorium—just the Ys tracklist, straight through, with the Solisti Glitterati Chamber Orchestra backing. Then a mix of Milk-Eyed Mender and newer songs; a local reporter failed to note their names, but cited a sound "like a mix of Scottish folk influences, technical mandolin accompaniment, and a rustic, harvest vibe." “This is a special show for me,” said Newsom. “A lot of people I love are here. Lots and lots of them.”
 ## Easy
 
 _Easy, my man & me—could rest & remain here, easily._ That—in part—was what the online antiqueing was about. "I really would have preferred if everything I need to do in this life would just come to my front door." Home a little plot of land in a Garden of Eden, so did she discover the world through books, and (it is as if anathema!) the Net. All the world at an arm's reach, a finger's press—it is as if magic.

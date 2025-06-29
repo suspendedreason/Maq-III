@@ -113,7 +113,13 @@ She cut her bangs for the portrait, a "challenge" for herself after so many year
 
 Parks would do the strings. Bloody Marys (Parks a "southern gentleman") in the breaks between sessions. The collaboration beginning with a thirty-page manifesto full of adjectives, what each section should sound like—mostly emotions, associations.
 
+## Composition history
+
+"Cosmia" began to be played in 2004; there are records of it in November in England and Germany. "Only Skin" + "Sawdust & Diamonds" emerge in April 2005, also in Europe. "Emily" has one play at Green Man Fest in August 2005. "Monkey & Bear" is last, in Feb 2006 at ArthurBall.
+
 # Emily
+
+"Drows'd with the fume of poppies" (Keats)
 
 And what sound carries? A voice “eight and eighty, dawn and dusk”[^1] over a Lyon & Healy pedal harp.^[By _Divers_, she would be playing Lyon & Healy's Prince William—a second bonnie Prince Billy.)] Quivering coloratura, microtonal melisma. A ship doth founder / from an excess of water. A liquid death, darling. Out with the courage of a clown, or a cur, or a kite, jerking tight in the wind at its tether. The orchestra strings are like creatures with wings: restless, aimless, drunk and dour; like swarming bees and bats; like flocks of starlings. (Zephyr wrenching's fiercer force.)
 

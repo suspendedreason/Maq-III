@@ -109,6 +109,8 @@ But the music may speak for itself—if never fully yield.
 
 "Anecdotes can't tell..."; the bleed between divination and magic, prophecy and spell-casting, in that one word told; Cassandra an approached asymptote, her mute lack of consequence a horrible fantasy, an impossible freedom from the anxiety of influence. "If a tree falls in a forest..." (the forest hears). _She watched the water ripple ripple ripple ripple light._ Some ripples, amplified by resonance, echo, can last a thousand years without absorption in the mainstream, the maelstrom, still reverberating; sound waves causing shifts in bodies of water.
 
+Parting song: Eliot's "music heard so deeply / That it is not heard at all, but you are the music / While the music lasts"
+
 ## Sapokanikan
 
 https://ictnews.org/archive/scalping-in-america
@@ -363,6 +365,8 @@ This record was written during her return to New York. And New York was home to 
 ## You Will Not Take My Heart Alive
 
 ## A Pin-Light Bent
+
+Hints & traces of Phil Glass, metamorphized.
 
 > Although Artistotle was the first to talk about inverted images through pinholes, back in 400bc, the idea of the Camera Obscura as an invention, an object, was first mentioned in the ‘Book of Optics’, written by the Persian scientist Ibn al-Haytham in the 9thCentury. His invention was simple. It was a tiny hole that led into a dark room, where by he lit candles outside, documenting the light that passed through the pin hole. This experiment has alone powered centuries of scientific thought. The pinhole process became a standard method for generations of physicists after Haytham. Isaac Newton, for example, used it to conduct his famous prism experiment in which he analysed white light into basic colours.[^19]
 
