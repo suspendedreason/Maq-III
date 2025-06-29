@@ -56,11 +56,21 @@ In "Joanna Newsom, the Changeling," for the _Times_ (what audacious name, like _
 "I saw a rabbit as slick as a knife and as pale as a candlestick /
 And I had thought it'd be harder to do but I caught her and skinned her quick"
 
+## No Provenance
+
+A barn burning from Faulkner's Snopes fam, or Nabokov's Ada, or even the referential Murakami.
+
+## Esme
+
+See Salinger's For Esme with Love and Squalor
+
 ## '81
 
 The year of her conception. (The year she was _se-seeded_.)
 
 The year of a SoCal/NorCal secession plot. (Montez would be implicated in an earlier concept.)
+
+81: Ezra's Canto, "What thou lov'st most..." (a poem which features a DOLORES, and Cabranez who, in breaking an EGG in his pocket, made history.)
 
 ## Kingfisher
 
