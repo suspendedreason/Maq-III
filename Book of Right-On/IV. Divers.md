@@ -5,6 +5,8 @@
 > Sending the first scouts over. 
 > Back from the place beyond the dawn..."
 
+2016: Dylan wins the Nobel Prize, for creating "new poetic expressions." (His late-career hagiography—a half-dozen biopics; canonization in AmStud depts; a wave of sales and licensing rights—earning the ire of Mitchell, his equal in talent but somehow forgotten.) Were the songwriters, then, the true inheritors of poetry? Was it they, as LANGPO and "uncreative writing" crowded out lyricism, in the halls of the academy, who picked up those aspects of Modernism and Romanticism academically abandoned—prophecy, personality, and the phenomenal? The cradle rocks.
+
 _En promenade_ across West Village tobacco fields. A brief crack of light between two symmetric eternities of darkness. Aura, Utro; Aušra, Ushas; Ora, Eos: Many names for dawn, but only one dawn, Héwsōs, in golden hues of rough-hewn prehistoric races. A slim margin between sea and sky and the land at shore.^[Newsom, on her kora style of harp playing: "The idea is that the left hand is very grounded, playing a steady one-two-three-four beat, and that's the earth. But your right hand is doing a one-two-three that never grounds, never resolves, and that's heaven... Heaven and earth come together every 12 beats."] Winter had come to the Nor'east. Icarus, we must recall, was trapped in tower long before he fell.
 
 She'd sung of divers before, but glancingly. "Emily," from _Ys_, treats sinking stones:
