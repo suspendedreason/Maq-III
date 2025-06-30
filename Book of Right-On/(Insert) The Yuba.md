@@ -16,6 +16,10 @@ The life-giving Uba, giving rise to redmaids, winecups, sticky Chinese houses. T
 
 Jackrabbits run, long-eared, under brush and over burrows. Sleeping in blinded "forms," scraped and camouflaged depressions. (Hiding from kayauts, natch. Not how rare you are, but how hard you are to see.) Hares, really, the jackrabbit. large and strong-legged, pale-underbellied.
 
+*
+
 And what was the old Milk Lake? Perhaps a pond, reflecting a white and whispy, clouded sky, on which darkness rapid falls. Or was it the sky itself? As above, so below. As the ancients thought the Heavens another plane, much like ours but higher up (til one too many Copernican Revolutions taught us true & alien alterity.) A heaven with Gods, much like us but greater. Our future, maybe: to ascend, gnostic: into the highlands: as Wagner's Age of Heroes ushered in.
 
 Or was the Milk Lake something else entire—the cloudy look of shallows, at the margin of water and sanded shore. The text would not yield, and could never: Instead, a search for the referent, which reference made. As Schliemann, perhaps, had discovered Ilium, in Pound's time, recounted by Kenner: _Here is Helen's necklace. Here are his eyes, like pearls._ As Eliot spoke it, respeaking Shakespeare, an echo of transformation. Bodies to bones; bones, again, to bodies.
+
+No! It was a real lake in Nevada County, on Grouse Ridge, near Shotgun Lake ("more meadow now than lake"). Pass the Black Buttes and Old Man Mountain, as the crow flies, to Upper & Lower Lola Montez Lake, a twinned & highland-lowland pair. Or follow the topography, as gravity carries water, winding, downward: Milk Lake draining as the South Fork Canyon Creek, toward Shotgun via the Middle & Crooked Lakes—all the time flowing steadily 'noreast til, turning west near Sawmill, Canyon Creek meets Bowman Lake—then bends further south & westward, strengthened by Texas Creek & Lonely Meadows' tribute, til it flashing, passes,  merges mouth with South below.
