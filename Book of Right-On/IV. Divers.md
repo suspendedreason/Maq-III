@@ -420,7 +420,9 @@ The rarest of all birds, read the press release: a timepiece, the missing minute
 # Themes
 ## Eternal Return
 
-The deathless ones: The spirits that inhabit: The rutting Gods of heat, that rise in spring, recur eternal, returned occurence. Mortal flesh may perish, but the spirits of desire, emotion; the moods and weathers; the roles that inhabit them never do.
+In the Dreaming, all was eternal and uncreated. And the Spirits passed over the formless land and waters, and gave it form, and made man and animals. When they had done this, they established the laws of the land, and its order. And when the land and the laws were ready, the Spirits made a child to be born, out of the source of the uncreated. And when they had finished their creation, they became the stars and stones and streams of the world anew, which every child, anew's, born into. The Dreaming is past, but the Dreaming continues. And the path which the Dreamers took, across the land, in the making, are known as songlines.
+
+Oceans away, the deathless ones hovered over Ilium, and Athens as she crumbled, and Roman pasture as she grew. And the rutting of the deer, in heat, is the movement of these spirits, returned again in spring, endless recurrence. Mortal flesh may perish, but the spirits of desire, emotion; the moods and weathers; the roles that inhabit them never do.
 
 Colonizers land on a distant shore and erect monuments to their own God, territorializing the virgin with their systems of grid. 
 

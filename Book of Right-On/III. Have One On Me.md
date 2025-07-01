@@ -137,9 +137,15 @@ A pagan fertility rite, turned pagan fertility myth, eventually Christianized: a
 
 The Fisherking tale a crisis of phallic faith. The King believes, the King has visions, and his men orient around, take their implicit cues. The King as mimetic model, Christlike center of so many desirings. A celebrity, in the sense Warhol meant it: a copy which is copied, endless, repeating. And like a Bay of Pigs, like Prospero's Island ("tempest-tos't") an internal incoherence, a groin injury, a crisis of confidence, rippling out and down from center, or bottom-up, as networks are wont to do. Every kingdom a fairy kingdom, an enchanted kingdom: Step inside its borders & feel its magic, come under its sway. Compare Newsom, 2014: "Looking in his eyes I was not looking at Joaquin Phoenix, I was looking at Doc. There’s something about that ability that allows everyone else to enter that same space." Paracosmic play, then, as all culture is paracosmic play: A prince is sent from home with padkos, begins to dress as the Egyptians dress, comes under the narcotics of their culture, and forgets he is a King's son, becomes a servent unto the Egyptian King instead. "And from the weight of their victuals I sank down into a deep sleep."^[Wormhole to [[Book of Pearls]].]
 
+*
+
+Bombs & bombrs on Kingfisher, on Goose Eggs, on Only Skin.
+
+*
+
 ## Ribbon Bows
 
-"Ribbon Bows" came to her all at once in the morning, waking and walking downstairs. 
+"Ribbon Bows" came to her all at once in the morning, waking and walking downstairs. Coming to her as if from sleep, the unconscious well, the dream—waking with a song on her lips.
 
 ---
 
