@@ -58,9 +58,15 @@ Why dost thou shape thyself to the opinions of those who art below thee? Why dos
 
 ## Canto of Talent
 
+Ten years, trying to Dream the Big Dream. Ten years, not wasted, but yet Unfinished. This the poet said. 
+
+But though my pole may yet be brittle, I have learned where Big Fish may be found, the deeper waters where they grow and lurk and wait a repaired rod.
+
 Look to the past to learn eternal law. Look to the now for the making of the new and unusual.
 
 O, Iam tired, said he. Too many fools flex, without knowing why. Too many waste work, for want of self-sight.
+
+Neither to accept, unquestioning, a posited limit—thy own, apparent, or anothers—nor to deny the fact of their existence, somewhen—but to bravely try & test & watch & alter, so that hand will follow eye, and eye will follow hand; and mind, in turn, shall learn from world, as world shall learn from mind.
 
 ## Canto of Commitment
 
@@ -71,6 +77,10 @@ Stick to a structure: Bind thyself to it; bring thyself under control and into a
 The man is masters not his desire, will by desire be mastered. Not renunciation, or repression, but simple knowledge, and the reconciling of those incoherences—of the many horses, dark and light—which otherwise will tear thee to a thousand pieces. Be it death integral or death despairing, Erickson sayeth.
 
 A Man and a Woman in Love leave all the world behind them, and gain a World anew.
+
+What lust conceives, bringeth forth sin; and sin, when it is finished, bringeth only death. Why dost thou make a heaven to a hell, in all thy decadence?
+
+Fatal their passion when it hastens ruins.
 
 # Canto of Mortality
 
@@ -87,8 +97,35 @@ All thou lovest best is merely brackets in Eternity. All thou lovest best will y
 
 "Without contraries there is no progression." (Blake)
 
+One never blunders absolute, my Childe. Only in the light & sight of some desire. 
+
+And yourself, my Childe: Is this desire yours, or is others'?
+
+Nor does one ever act in perfect knowledge; nor does one expect to find a truth which never needs revision. Childe, these are merely tactics, all thy terms are meant for tacking.
+
 # Canto of Virtue
 
 There is no road or ready way to virtue; rather, many roads, which link and fork, and ask of thee a hundred hard decisions and revisions.
 
 As there is no panacea, nor a single trick nor tactic, nor a way of being which is flawless. Only in the criss-crossed lattice, compensating weakness, is some balance found in ecosystem.
+
+Listen to the games of children; & their babble, & their bants; so to better learn thyself, through acts simplicitied, the game we masters convoluted.
+
+Fix thy eyes on highest thing, my Childe, which only honesty will lesson. And fix thy hand to build it; only he makes himself eternal, will eternal find.
+
+Seek in the social defecit, chance for pleasure and distinction; and keep an eye toward helping what thou lovest best, to better weather weather.
+
+Thou shalt not play games that bring no pleasure; virtue they are not.
+
+# Canto of Images
+
+Only he who tries to contain appearances, will find himself by appearance contained.
+
+And Sibyl said, she said, Why are you wasting your time, my Childe, pleasing persons thou dost not respect?
+
+And she said, Why art thou wasting time, assuaging thy own ego? That way complacency and falsehood lies. Lengthen thy vision, and bring thy hand in concert with thine eyes. 
+
+And both alike the mind to mediate, in this stained-glass world.
+
+And in general to bring all unlike to concert, and play them in a common key. 
+
