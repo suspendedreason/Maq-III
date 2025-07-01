@@ -1,10 +1,6 @@
 ---
 tags:
   - joanna-newsom
-  - biography
-  - cycles
-  - streams
-  - floods
 ---
 ## Bierstadt's Country
 

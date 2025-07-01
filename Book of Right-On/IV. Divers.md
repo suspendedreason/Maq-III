@@ -149,6 +149,7 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 	- Florence immortalized in etching
 - thro' the wilderness where London stood, the hunter holding wolf in chase
 - JN on Moving to New York: “Living in a city! It’s like observing alien life forms to me. I’ve never lived on less than an acre of land.”
+- Rimless floods, unfettered leewardings.
 - Minuit's minuet minute in memory, now on the Minettas's charming corso swerve'n'bend where Mannette brook once ran. (Shine a flashlight down the Victorian manhole, or a grate in the Law School basement, you'll see the stream still flowing through the sewers.)
 	- occasionally bubbling up through a glass tube installed at 2 5th Avenue? (Or is it mere publicity stunt, tap water diverted? The mineral deposits and soil stains accumulated in the wake of its anti-gravity travels doth attest a verisimilitude.) 
 	- babbling from Union through Washington Square, passing under arch's inscribed Tuckahoe marble and exiting downingstream and seaward. A drain diverting the stream round the new burial ground of 1808, a wooden culvert westward rerouting, water washing
