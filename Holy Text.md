@@ -74,4 +74,21 @@ A Man and a Woman in Love leave all the world behind them, and gain a World anew
 
 # Canto of Mortality
 
+Ally thyself with timeless things, and live forever.
+
 How rarely do we know that this will be our last / Time:—& how much misbehavior in refusing it,—the End.
+
+The smoker of opium, chasing fading highs, secures his crater. 
+
+All thou lovest best is merely brackets in Eternity. All thou lovest best will yet return in future brackets.
+
+
+# Canto of Half-Truths
+
+"Without contraries there is no progression." (Blake)
+
+# Canto of Virtue
+
+There is no road or ready way to virtue; rather, many roads, which link and fork, and ask of thee a hundred hard decisions and revisions.
+
+As there is no panacea, nor a single trick nor tactic, nor a way of being which is flawless. Only in the criss-crossed lattice, compensating weakness, is some balance found in ecosystem.
