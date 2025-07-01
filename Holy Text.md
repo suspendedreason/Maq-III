@@ -42,7 +42,7 @@ And the concept of good must be ever in its unfolding.
 
 *
 
-Waste not thy time upon “obligations,” which are but excuses of flight from real work. 
+Waste not thy time upon styled obligations, or 'inevitabilities' of life, which are not inevitable. Which are oft much more than excusal, a flight from real work. 
 
 Spend not thy days upon feigned tasks and volunteered sacrifices to appease the polis; nor upon checklists that persuade thee to a feeling industrious. For all the while thou bringest forth nothing that endureth.
 
@@ -54,17 +54,23 @@ Whose belief would grant thee permission? And why is it not already my own?
 
 Why dost thou suffer thyself to be an instrument of those with lesser vision, lesser taste, and lesser thought?
 
-Why dost thou shape thyself to the opinions of them beneath thee? Why dost thou grant entrance to foreign devils into thy house? Why dost thou dance before the ignorant, and lie with the enemy, when thou couldst sweep them clean from thy cultivated world?
+Why dost thou shape thyself to the opinions of those who art below thee? Why dost thou grant entrance of foreign devils to thy house? Why dost thou dance before the ignorant, and lie with the enemy, when thou couldst sweep them clean from thy cultivated world?
 
 ## Canto of Talent
 
 Look to the past to learn eternal law. Look to the now for the making of the new and unusual.
+
+O, Iam tired, said he. Too many fools flex, without knowing why. Too many waste work, for want of self-sight.
 
 ## Canto of Commitment
 
 Stick to a structure: Bind thyself to it; bring thyself under control and into alignment; and thou shalt reap the reward that system brings. 
 
 (But what of its cost?) What of it? (Too high.) Compared to? (It's just too high.) Not willing to pay, are you? Nevermind.
+
+The man is masters not his desire, will by desire be mastered. Not renunciation, or repression, but simple knowledge, and the reconciling of those incoherences—of the many horses, dark and light—which otherwise will tear thee to a thousand pieces. Be it death integral or death despairing, Erickson sayeth.
+
+A Man and a Woman in Love leave all the world behind them, and gain a World anew.
 
 # Canto of Mortality
 
