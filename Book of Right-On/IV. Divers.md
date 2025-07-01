@@ -325,6 +325,9 @@ How do you choose your form? How do you choose your name? How do you choose when
 
 "How do you choose your name?" Not Roberta but Joni; not Zimmerman but Dylan; and all Dicky Fariña's fibs, gee whiz. Andy be David now; and Betty James Lola. 
 
+Diver; sailor; woman on the pier. Among the warmbloods, mother sits the roost and father forages. As two might keep a fire burning: one to tend, and one to forage wood. (_And it is terribly good to carry water & chop wood._)
+- As eggs, being the choosy party, are a selection force on sperm, gatekeepers to continued play, and wait, with nutrient intensity, working that internal metabolism, that inner fire stoked by father-foraged resource.
+
 
 ## Same Old Man
 
@@ -412,6 +415,16 @@ What patrimony do you preserve, pass on, and pray for?
 The rarest of all birds, read the press release: a timepiece, the missing minutes of recorded sessions, gifted to divers and delvers to divine.
 
 "make hay while the sun shines"
+
+## Eternal Return
+
+The deathless ones: The spirits that inhabit: The rutting Gods of heat, that rise in spring, recur eternal, returned occurence. Mortal flesh may perish, but the spirits of desire, emotion; the moods and weathers; the roles that inhabit them never do.
+
+Colonizers land on a distant shore and erect monuments to their own God, territorializing the virgin with their systems of grid. 
+
+## Immortality in Text
+
+To become a star: an aspect of an asterism, in a culture's constellations of meaning. 
 
 
 *
