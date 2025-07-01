@@ -2,7 +2,7 @@
 tags:
   - decadence
 ---
-
+And the daughters of the bloody baron walk the streets of Europe in their sports bras, drinking matcha.^[Leonie von Ungern-Sternberg]
 
 from Theodore Ziolkowski, Ovidian Waves (2020)
 
