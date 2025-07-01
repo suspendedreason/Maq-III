@@ -59,3 +59,13 @@ Why dost thou shape thyself to the opinions of them beneath thee? Why dost thou 
 ## Canto of Talent
 
 Look to the past to learn eternal law. Look to the now for the making of the new and unusual.
+
+## Canto of Commitment
+
+Stick to a structure: Bind thyself to it; bring thyself under control and into alignment; and thou shalt reap the reward that system brings. 
+
+(But what of its cost?) What of it? (Too high.) Compared to? (It's just too high.) Not willing to pay, are you? Nevermind.
+
+# Canto of Mortality
+
+How rarely do we know that this will be our last / Time:—& how much misbehavior in refusing it,—the End.
