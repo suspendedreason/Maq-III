@@ -43,21 +43,16 @@ But the record will end with her cast out of a paradise that can no longer be he
 
 ## Have One On Me
 
-The frametale, the synoptic introduction. Perhaps the first song written, a draft composed during a break from mixing _Ys_ in New York's Sear Studio—mere miles (a river, a bridge) from where Lola Montez, nee Eliza Gilbert, breathed her last & passed paralysis. 
+The frametale, the synoptic introduction. Eleven minutes of whiplashing tempo and time-signature changes, moving from dreamy harp arpeggiation to Old West saloon-song styles and jaunty tarantellas.^[Jody Rosen, in "Joanna Newsom, the Changeling," for the _Times_ (what audacious name, like _Union_).] Perhaps the first song written for _HOOM_—a draft composed during a break from mixing _Ys_ in New York's Sear Studio—mere miles (a river, a bridge) from where Lola Montez, nee Eliza Gilbert, breathed her last & passed paralysis. 
 
 The song narrating one of those infinite split-seconds—a still point, in a turning world—inside Montez's mind, as it alternates between the fever and its break: between moments of clarity, and moments of "scattered, hallucinatory narration."^[J. Newsom]A narrative of illness and disease—not so far, perhaps, from that which featured on _Ys_.
 
 And the subject of a dancer, first set out in "Monkey & Bear," was here extended with through Lola, ta da, doing her famous spider-dance for you. Here to "Lighten up your pockets"—tossed coins, as Bear was tos't—or perhaps the lightened, pregnant pockets of "Only Skin." The dancer would become one of Newsom's central themes, carrying through to _Divers_: at once an image of freedom (the wild, original movements of the young-girl) and oppression (the forming and performing of a body—for money; for male gaze; for the manners of society), and the way that a woman's wildness strains against the forms that keep her, as Lola's wildness emerged with a horsewhip in hand, or two pistols cocked at a Russian ambassador. 
 
 
-
-*
-
-
-
-In "Joanna Newsom, the Changeling," for the _Times_ (what audacious name, like _Union_) Jody Rosen would describe the music as moving "from dreamy harp arpeggios to Old West saloon-song stylings to jaunty tarantellalike passages and beyond, through 11 minutes of whiplashing tempo and time-signature changes."
-
 ![[(Insert) Lola Montez]]
+
+If all her work was autobiographic, then what were the parallels? A return to Nevada County, perhaps in flight from a fallen love affair with indie royalty. Perhaps pursued by gossip. 
 
 ## Baby Birch
 
