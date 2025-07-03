@@ -52,7 +52,9 @@ And the subject of a dancer, first set out in "Monkey & Bear," was here extended
 
 ![[(Insert) Lola Montez]]
 
-If all her work was autobiographic, then what were the parallels? A return to Nevada County, perhaps in flight from a fallen love affair with indie royalty. Perhaps pursued by gossip. 
+If all her work was autobiographic, then what were the parallels? A return to Nevada County, perhaps in flight from a fallen love affair with indie royalty. Perhaps pursued by gossip. The sense of being a sailor at sea, on tour: This image was in all her albums. 
+
+But a poisoned chalice; a decapitated ("capitulated") blackguard (lowly servant). Ludwig himself had apparently called the Bavarian rioters blackguards, in their attempts to dispatch her. (She, protected by the fanatical young men of the Alemannia corp—ridiculed in the press as the Lolamannen.) Yet there is no record, least that this author could find, of such an attempt on Ludwig's life. So why the fabrication?
 
 ## Baby Birch
 
