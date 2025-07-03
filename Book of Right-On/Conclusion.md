@@ -1,0 +1,1 @@
+"Does it ever end? Of course it does. It did." Good night, ladies; good night, sweet ladies; good night, good night. Up the white staircase and off the dock like a bell. Two legs kicking in an S-shaped scissor, Icarus plunging to the bottom of a body of water.

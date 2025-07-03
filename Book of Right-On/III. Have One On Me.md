@@ -52,9 +52,22 @@ And the subject of a dancer, first set out in "Monkey & Bear," was here extended
 
 ![[(Insert) Lola Montez]]
 
-If all her work was autobiographic, then what were the parallels? A return to Nevada County, perhaps in flight from a fallen love affair with indie royalty. Perhaps pursued by gossip. The sense of being a sailor at sea, on tour: This image was in all her albums. 
+If all her work was autobiographic—"a projection or amplification or reflection of changes," she told The Quietus—then what were the parallels? A return to Nevada County, perhaps in flight from a fallen love affair with indie royalty. Perhaps pursued by gossip. The sense of being a sailor at sea, on tour: This image was in all her albums. 
 
 But a poisoned chalice; a decapitated ("capitulated") blackguard (lowly servant). Ludwig himself had apparently called the Bavarian rioters blackguards, in their attempts to dispatch her. (She, protected by the fanatical young men of the Alemannia corp—ridiculed in the press as the Lolamannen.) Yet there is no record, least that this author could find, of such an attempt on Ludwig's life. So why the fabrication?
+
+Love is a booze, and booze is poison.
+
+*
+
+The title phrase—something said in a bar—HURRY UP PLEASE ITS TIME—Have on on me, he said—HURRY UP PLEASE ITS TIME—I can't help it, she said, pulling a long face. It's them pills I took, to bring it off, she said. (She's had five already, and nearly died of young George.) The chemist said it would be all right, but I've never been the same—HURRY UP PLEASE ITS TIME.
+
+Newsom to bat:
+> There is a decadence to the phrase, and a thread of that runs through the whole record, from decisions surrounding the arrangements to the visuals and the lyrics. Decadence is just like intense physicality, so that phrase underscored that quality of the record. And then the title is meant to point at the title track as the sort of central thematic message of the record. I also like the fact that that track is a story. So rather than me saying, ‘This is the thing I want to say about me and my life right now’, I’m pointing at that song to say, ‘There is all the information you need with which to approach the rest of the record’.
+> 
+> It also refers to a kind of self-sacrifice that is a theme in a lot of the songs. It’s a very feminine thing as well. It’s the giving of yourself in those drinking terms, like pouring something from a bottle, and the level of the wine goes down and down and down with each glass that you pour and hand out.
+> 
+> This constant wandering and diminishment of the self through the giving of the self, through performing, and just as the myth grew, the self shrunk until she just died poverty stricken and alone with pneumonia, being cared for by Jesuit priests that she hated. And having these affairs with these incredibly important powerful men, none of who took care of her. The way women were, and the way women are in that sense, is fundamental.
 
 ## Baby Birch
 
@@ -157,6 +170,7 @@ Bombs & bombrs on Kingfisher, on Goose Eggs, on Only Skin.
 - Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the dusty woods, wood smoke cabin, too much whiskey, hurt her voice, she was forced to take 2 moths off
 - 70s: The singer-songwriter decade, heyday of studio analogies. "You can still feel the hand of the creator because it doesn't live on the computer."
 	- '68: Van Dyke dresses up Newman, and '70: Nilsson sings him, with "every bell and whistle" from the studio—a "winking, tongue-in-cheek" record, and 120 layered vocals. '71 her "favorite year in music": Dalton's _In My Own Time_, Mitchell's _Blue_, Riley and Cale and Roy Harper's _Stormcock_. '72 for Callier's _What Color_; '73 for the Sill's fugal bach epic. Sweeping, cinematic, Webb in '74: sound fx and dramatic keyshift. Newbury's "Let Me Sleep," in '75, which ends by spreading and diffusing, into nothing.
+		- "There are certain songwriters like Kris Kristofferson or Mickey Newbury or Sandy Denny who have – who had, in some cases – the ability to compose a lyrical line that is so perfect, so distilled and clean and pure. That they just can write a set of two lines that just over the course of two sentences can set up a point, make you expect one thing, then hit you with something else, some little turn of phrase that has a double meaning, and then ground it all in something so universal that everyone has always felt it but no one has expressed it in that particular way before. That inspires awe in me. Everything I love has to have something of that to it. I mean, I love a lot of pop music for the same reason."
 	- '77 for the Lee Scratch Perry-produced Junior Murvin, all elastic backing track & super-vibrato, Perry's "trademark spatial pliability," the track like a "living, breathing creature" as it "expands and contracts" along the groove.  '78's Richard & Linda, for its spirituality, its loss of innocence, its relationship with God.
 	- '79, Fleetwood's Beautiful Child—"I can't listen to this song without crying"—"a sense of loss and saying goodbye"—and a culmination of all the decade's studio lessons, lush overdub and harmony. "Every player and singer on the song sounds like they were standing a mile a part, like the drums were played across the freeway, the piano recorded with the lights off."
 - Post-vocal cord nodes, all that came out when she sang was "like the hiss on opening a Coke can"
