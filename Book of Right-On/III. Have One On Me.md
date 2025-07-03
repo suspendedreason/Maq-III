@@ -43,9 +43,11 @@ But the record will end with her cast out of a paradise that can no longer be he
 
 ## Have One On Me
 
-The frametale, the synoptic introduction. The first draft written in a New York studio, during a break from mixing _Ys_. "The general form for that song is supposed to be located at one moment in time inside the mind of [Lola Montez], which is alternating between a fever and a breaking of the fever... so someone who is kind of ill, and narrating in that way, alternating between lucidity and then a more kind of scattered, hallucinatory narration."
+The frametale, the synoptic introduction. Perhaps the first song written, a draft composed during a break from mixing _Ys_ in New York's Sear Studio—mere miles (a river, a bridge) from where Lola Montez, nee Eliza Gilbert, breathed her last & passed paralysis. 
 
-The dancer metaphor, from "Monkey & Bear," here extended with through Lola, ta da, doing her famous spider-dance for you. Here to "Lighten up your pockets"—tossed coins, as Bear was tos't—or the lightened, pregnant pockets of "Only Skin."
+The song narrating one of those infinite split-seconds—a still point, in a turning world—inside Montez's mind, as it alternates between the fever and its break: between moments of clarity, and moments of "scattered, hallucinatory narration."^[J. Newsom]A narrative of illness and disease—not so far, perhaps, from that which featured on _Ys_.
+
+And the subject of a dancer, first set out in "Monkey & Bear," was here extended with through Lola, ta da, doing her famous spider-dance for you. Here to "Lighten up your pockets"—tossed coins, as Bear was tos't—or perhaps the lightened, pregnant pockets of "Only Skin." The dancer would become one of Newsom's central themes, carrying through to _Divers_: at once an image of freedom (the wild, original movements of the young-girl) and oppression (performance to a male gaze)
 
 To say we are holons is to say that we are wholes composed of parts, and also that our wholes are themselves parts of ever-greater wholes, in a nesting stack of slides. Perhaps one day we will have a word for this combination of predator and prey, that we all find ourselves in: both victim and perp. So Lola, dancing bear, kept her own bear—just a cub, really, named "Oso"—chained to a stump in the yard, tossed it bones and scraps of meat from a safe distance, while a pet canary sang. 
 
