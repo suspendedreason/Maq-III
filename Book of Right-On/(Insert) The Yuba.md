@@ -12,6 +12,14 @@ After dark, the screech of a barn owl, like some child raised by wolves, in pain
 
 *
 
+Here at the Yuba, man grew & exercised his capacity for transforming his environs. Leonardo had failed, in his hope of redirecting the Arno, but now, dams, flumes, and dug channels diverted the Nevada's great runoff. The land's greatest upheaval since the ice age. Hydraulic mining blasted away a hundred million years of accumulated, compacting soil. Debris from placer mining clogged the bed with sediment, flooding the surrounds. 
+
+The gold had been found by one James Marshall while building a sawmill for the slaver Sutter. (The sawmill itself meant to cut lumber for the building of a flour mill at Sutter's fort, as up the Yuba, sawmills had preceded the quartz mills.)
+
+Steamboats ran these river-runs—either shipped around the Horn & reassembled in San Francisco, or making that continental circumnavigation themselves, like the sidewheeler _New World_, a floating ornamented palace.
+
+*
+
 The life-giving Uba, giving rise to redmaids, winecups, sticky Chinese houses. To manroot, milkmaids, and milkweed. To dogwood, knotted clover, and golden fleece; snowdrop, tufted poppy, Henderson's shooting star; miner's lettuce and wild cuke; fiddleneck & spider lupine & pretty faces. 
 
 Jackrabbits run, long-eared, under brush and over burrows. Sleeping in blinded "forms," scraped and camouflaged depressions. (Hiding from kayauts, natch. Not how rare you are, but how hard you are to see.) Hares, really, the jackrabbit. large and strong-legged, pale-underbellied.
@@ -20,6 +28,6 @@ Jackrabbits run, long-eared, under brush and over burrows. Sleeping in blinded "
 
 And what was the old Milk Lake? Perhaps a pond, reflecting a white and whispy, clouded sky, on which darkness rapid falls. Or was it the sky itself? As above, so below. As the ancients thought the Heavens another plane, much like ours but higher up (til one too many Copernican Revolutions taught us true & alien alterity.) A heaven with Gods, much like us but greater. Our future, maybe: to ascend, gnostic: into the highlands: as Wagner's Age of Heroes ushered in.
 
-Or was the Milk Lake something else entire—the cloudy look of shallows, at the margin of water and sanded shore. The text would not yield, and could never: Instead, a search for the referent, which reference made. As Schliemann, perhaps, had discovered Ilium, in Pound's time, recounted by Kenner: _Here is Helen's necklace. Here are his eyes, like pearls._ As Eliot spoke it, respeaking Shakespeare, an echo of transformation. Bodies to bones; bones, again, to bodies.
+Or was the Milk Lake something else entire—the cloudy look of shallows, at the margin of water and sanded shore. Seen, perhaps, at Hirschman Pond, that auriferous hillside denuded. The text would not yield, and could never: Instead, a search for the referent, which reference made. As Schliemann, perhaps, had discovered Ilium, in Pound's time, recounted by Kenner: _Here is Helen's necklace. Here are his eyes, like pearls._ As Eliot spoke it, respeaking Shakespeare, an echo of transformation. Bodies to bones; bones, again, to bodies.
 
 No! It was a real lake in Nevada County, on Grouse Ridge, near Shotgun Lake ("more meadow now than lake"). Pass the Black Buttes and Old Man Mountain, as the crow flies, to Upper & Lower Lola Montez Lake, a twinned & highland-lowland pair. Or follow the topography, as gravity carries water, winding, downward: Milk Lake draining as the South Fork Canyon Creek, toward Shotgun via the Middle & Crooked Lakes—all the time flowing steadily 'noreast til, turning west near Sawmill, Canyon Creek meets Bowman Lake—then bends further south & westward, strengthened by Texas Creek & Lonely Meadows' tribute, til it flashing, passes,  merges mouth with South below.
