@@ -164,6 +164,8 @@ The Organ Grinder's Monkey becomes the Organ Grinder.
 
 murthering=mothering+murderous
 
+White stair. White pier at Lowestoft.
+
 From the top of the flight
 Of the wide, white stairs
 Through the rest of my life
