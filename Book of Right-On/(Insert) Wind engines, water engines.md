@@ -25,3 +25,5 @@ Terry S. Reynolds, _Stronger than a Hundred Men: A History of the Vertical Water
 Water wheels were placed near bridges, or in dams, funneling water through narrow gates to increase speed and power, timing the tidal flows in and out of estuary to "store" an accumulated, ambient high tide and then rush it out in a controlled force.
 
 --> to read: "The Advent and Triumph of the Watermill"
+
+In Stockton, nee Mudville, windmills were so plentiful as pumps for irrigation that the city became known as the Windmill City.
