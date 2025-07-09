@@ -1,0 +1,1 @@
+Nietzsche: "Joy, however, doth not want heirs, it doth not want children, — joy wanteth itself, it wanteth eternity, it wanteth recurrence, it wanteth everything eternally-like-itself."
