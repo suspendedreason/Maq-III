@@ -448,6 +448,11 @@ https://www.reddit.com/r/indieheads/comments/9kdgvl/all_the_birds_referenced_by_
 
 Every sorry carries the sweetness of being; every joy carries the sorrow of ceasing to be. “Everyone’s getting older. When I crossed that line in my mind where I knew I was with the person that I wanted to marry, it was a very heavy thing, because you’re inviting death into your life. You know that that’s hopefully after many, many, many, many years, but the idea of death stops being abstract, because there is someone you can’t bear to lose. when it registers as true, it’s like a little shade of grief that comes in when love is its most real version. Then it contains death inside of it, and then that death contains love inside of it.”^[2015.09.21, Laura Snapes interview for Uncut]
 
+## Birds
+
+The whip-poor-will much-storied, from Dickinson to Frost; Lovecraft's appropriation of American-Indian folklore (nightjar as death-omen, capturing a soul as it flees the body), to Faulkner's "Barn Burning" (the whippoorwill's increasing call an aural announcement, a la bell chime, of approaching dawn). Elton John's "Philadelphia Freedom" features a flute line, mimicking the nightjar's call. 
+
+Was _Divers_ a dream, as the _Wake_ is often thought to be a dream? And were the calls of whip-poor-wills, at close, an omen of a waking dawn?
 # Overflow
 
 
