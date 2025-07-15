@@ -240,6 +240,10 @@ POCKETS: Guardian 2006:
 
 A skinlessness, a sensitization needed, to get an album written. Now she takes a numbing bath; now she prepares the callouses on her fingerpads for a string of performance... 
 
+*
+
+Shallow waters—kneedeep—trudging—stretch every direction—high tide, p'haps, the gulls overhead, calling the song of a beckoning west; announcing shore to the sea, and sea to the shore. Sandripples underfoot, settled by the waterfrills, by footsteps cloud-dispersed. Non-fatal, drudgery, trudgery, but tiring & sunexposed, p'haps pecked & harrassed. 
+
 ## Cosmia
 
 Partially written on her 2004 magical tour
