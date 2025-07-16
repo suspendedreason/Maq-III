@@ -24,8 +24,5 @@ The firefly still blinking, in the stomach of the frog that's eat it.
 
 They're our popolo, the cabbie explained. We all share a father Pope.
 
-*
-
-
 
 *
