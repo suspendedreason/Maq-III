@@ -1,0 +1,31 @@
+And just like that, Oz materializes—some wormtongue feigns snake, & sphingxlike asks a Starling. "Which way, western sturnidae, and is the chance worth it?"
+
+*
+
+And Brooklyn a la Brea, _tar-pit_: mudstuck meatlure, blood drawing blood.
+
+*
+
+Capricorn Boulez—wax in his ears, oxygen tubes up his nose—comes over the Andes, and hears steeldrum notes on the beaches.
+
+*
+
+Manhattan, a model of consciousness—his sense of time—when all of us, tempest-tost, into the nouveau narratives of history. (And Moore, who menaged, and crashed out, and worshipped a snake-deity.)
+
+*
+
+"Tstth, _Luffstory_.^[Lovestory (i.e. what follows)] Bloodymuddymurk. Broodymoodywerk. Goodietwodieshirk. Needygreedyshark. Nettigriddipark."
+
+*
+
+The firefly still blinking, in the stomach of the frog that's eat it.
+
+*
+
+They're our popolo, the cabbie explained. We all share a father Pope.
+
+*
+
+
+
+*
