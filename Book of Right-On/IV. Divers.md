@@ -110,6 +110,8 @@ But the music may speak for itself—if never fully yield.
 
 "Anecdotes can't tell..."; the bleed between divination and magic, prophecy and spell-casting, in that one word told; Cassandra an approached asymptote, her mute lack of consequence a horrible fantasy, an impossible freedom from the anxiety of influence. "If a tree falls in a forest..." (the forest hears). _She watched the water ripple ripple ripple ripple light._ Some ripples, amplified by resonance, echo, can last a thousand years without absorption in the mainstream, the maelstrom, still reverberating; sound waves causing shifts in bodies of water.
 
+Coo of a mourning dove, crepuscular, active at dawn and dusk. We will hear the dove again, at album's close: an ending and a new beginning.
+
 Parting song: Eliot's "music heard so deeply / That it is not heard at all, but you are the music / While the music lasts"
 
 ## Sapokanikan
@@ -252,9 +254,7 @@ Couvade^[Sympathetic pregnancy pains]; egg broke in Crabranez' pocket^[Pound, Ca
 
 Frog priest to interpret, robe brocaded with dragons.^[Pound, Canto 59] The lyrics sporting so many raptors, warblers, fledglings, fowl—birds being the inventors of song & writing, Tsang-kié taking inspiration from bird tracks in fluvial sand, "by whose print we know what songs were heard there."[^8] We are earthbound, held here by gravity, anchored against the winds which blow across the earth. But the birds are not so bound; the air is their medium; they swim in it like the tide, transcend our natural laws.[^6 ]
 
-Yes, all the fine young men, fretting for their laurels, only to end up scrambled eggs. 
-
-Humpty Dumpty's eggshells scatter; break a work into parts for reassembly, mosaic constellated by tesserae grant admission to mystery rites. As for myself Iam diving for pearls, passages in interviews, encyclopedias, lyrical close-reads. Collecting them, stringing them together, a necklace of great price (and must be, the time I spend a-making). What odd combinations did Septimus string before plunge but how they sometimes worked. So Joanna sings like a bird when pressed: “I saw a painting the other day of this gypsy lady that had a skirt covered in pockets everywhere and there were little things in all her pockets. Sometimes I feel like that: I have little objects and everyone in a while I take them out of my pockets, lay them all in a row and I like the way they look next to each other…”
+Yes, all the fine young men, fretting for their laurels, only to end up scrambled eggs. What a waste of embryos! Humpty Dumpty's eggshells scatter; break a work into parts for reassembly, mosaic constellated by tesserae grant admission to mystery rites. As for myself Iam diving for pearls, passages in interviews, encyclopedias, lyrical close-reads. Collecting them, stringing them together, a necklace of great price (and must be, the time I spend a-making). What odd combinations did Septimus string before plunge but how they sometimes worked. So Joanna sings like a bird when pressed: “I saw a painting the other day of this gypsy lady that had a skirt covered in pockets everywhere and there were little things in all her pockets. Sometimes I feel like that: I have little objects and everyone in a while I take them out of my pockets, lay them all in a row and I like the way they look next to each other…”
 
 Sortilège to narrate: "Inherent vice in a maritime insurance policy is anything that you can't avoid. Eggs break, chocolate melts, glass shatters, and Doc wondered what that meant when it applied to ex-old ladies."
 
@@ -330,13 +330,20 @@ Twinning, gender, the boundary (“cross the border of my heart”) between men 
 
 Pier-bound Penelope, pearls as dew drops, a shawl spun from dew threads and ocean spray; and the widow on her widow-walk who does not know she is a widow. Some crossings cost everything. Emmet D. Lazarus, a new colossus salutes your weary wagons like galleons crossing seaplains.
 
+Phosphoresce: To absorb light & emit it at lower wavelength, after short delay [TODO: Fact-check vs fluorescence].
+- But also: Phosphorous is the morning star, Venus, i.e. "to see my true love rise." Is her true love, then, some star or planet? Joseph Campbell says that the ocean, symbolizing chaos, is the birthplace & deathplace of the sun, whose energy (Eliade now) organizes chaos into cosmos. Meanwhile, Venus & her girdle give life, by desire, says Lucretius.
+	- Phosphorous, morning star, featuring Tennyson's In Memoriam, subject: a deceased friend returning by ship to England: "All night no ruder air perplex / Thy sliding keel, till Phosphor, bright / As our pure love, thro' early light / Shall glimmer on the dewy decks."
+	- Was such a poem (which consoled even royalty, in its time, and is among Alfred's most famous) perhaps discovered in the wake of earlier, Ys-era morning? "In Memoriam" also features "beneath the clover sod" (Joanna, "Only Skin": "beneath theThe firebreather is beneath the clover") and "Thou bring'st the sailor to his wife" and "I held it truth, with him who sings / To one clear harp in divers tones" and "mirror'd mast" ("double masts") and "reach a hand thro' time." Odds she's read it... 50/50? The eternal Q: Am I projecting a world, or discovering it?
+
 How do you choose your form? How do you choose your name? How do you choose when to kick, exhale, and rise? Exhale, so not to get the bends, in your ascent. And Sortilège: "Change your hair, change your life." The same freedom of Bobby Zimmerman or a Betty James turned Lola. Of a Callahan, playing cowboy Cohen & Cash on _Gold Record_.
 
 "How do you choose your name?" Not Roberta but Joni; not Zimmerman but Dylan; and all Dicky Fariña's fibs, gee whiz. Andy be David now; and Betty James Lola. 
 
 Diver; sailor; woman on the pier. Among the warmbloods, mother sits the roost and father forages. As two might keep a fire burning: one to tend, and one to forage wood. (_And it is terribly good to carry water & chop wood._)
-- As eggs, being the choosy party, are a selection force on sperm, gatekeepers to continued play, and wait, with nutrient intensity, working that internal metabolism, that inner fire stoked by father-foraged resource.
+- As **eggs**, being the choosy party, are a selection force on sperm, gatekeepers to continued play, and wait, with nutrient intensity, working that internal metabolism, that inner fire stoked by father-foraged resource.
 
+"Doubled hull, double mast": The hull a bulwark against the sea: a boundary, a membrane against chaos. While the mast is an upright individual, a prayer of a cross, bare element in the algebra of structure: tall & strong & straight, to keep ahold of billowing sails. The erect backbone of the ship, in Sitka spruce, Norway pine, or Douglas fir. 
+- Nabokov too speaks of "mists and masts": the primordial nebulosity, and the human cross, the grid, the tower, the phallus—all these symbols of the constructive and ordering impulse, and the murky in which it steers kubernetes
 
 ## Same Old Man
 
