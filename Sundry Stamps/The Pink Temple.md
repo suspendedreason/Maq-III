@@ -1,3 +1,9 @@
+---
+Related entries:
+  - "[[Heronbone]]"
+---
+
+
 [Center text]
 
 YOU ARE NOW INSIDE THE PINK TEMPLE

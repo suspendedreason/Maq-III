@@ -10,7 +10,7 @@ Capricorn Boulez—wax in his ears, oxygen tubes up his nose—comes over the An
 
 *
 
-Manhattan, a model of consciousness—his sense of time—when all of us, tempest-tost, into the nouveau narratives of history. (And Moore, who menaged, and crashed out, and worshipped a snake-deity.)
+Dr. Manhattan a model of consciousness—his sense of time—when all of us, tempest-tost, into the nouveau narratives of history. (And Moore, who menaged, and crashed out, and worshipped a snake-deity.)
 
 *
 
@@ -24,5 +24,6 @@ The firefly still blinking, in the stomach of the frog that's eat it.
 
 They're our popolo, the cabbie explained. We all share a father Pope.
 
-
 *
+
+A bully, a brat, & a blacksheep start a band. Seacrowd singing. Bag'o'bones beneath the Pavement. Queer means oblique, hence _Slanted & Enchanted._
