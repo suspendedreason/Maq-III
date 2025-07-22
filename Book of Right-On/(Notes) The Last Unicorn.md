@@ -14,6 +14,10 @@ She encounters a butterfly, who tells her: "Your name is a golden bell hung in m
 
 *
 
+Beagle's unicorn is wild, free, in love with itself and its beauty, unquestionably superior, constantly misrecognized. And the humans are wrapped up in psychic chains of guilt and shame, doubt and resentment, greed and masochism. And the few that can recognize the unicorn, and even those that don't, feel its beauty, sense a beauty in its freedom, irs lack of obligation, its unneed for service
+
+*
+
 > ...no cat out of its first fur can ever be deceived by appearances. Unlike human beings, who enjoy them.
 
 One night, sleeping, she is captured by Madame Fortuna and her Midnight Carnival. Fortuna is a witch, and her magic—like all magic, perhaps—is an art of seeming. She keeps dogs and apes and crocodiles in cages, but weaves spells of enchantment on them, so that, to carnival-goers, they appear as Cerberus, or a satyr, or a dragon. 
