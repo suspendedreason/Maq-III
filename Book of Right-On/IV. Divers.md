@@ -328,6 +328,8 @@ To dive, to die and roll the die, a dire fate gainst diorama.
 
 Twinning, gender, the boundary (“cross the border of my heart”) between men and women, ocean and shore. These some of the themes of the new record, whose harps plunge and surface (_Dalloway_), seeming to fall and rise and yet stay in the same place, like a Shepard scale. 
 
+> The little boy had wandered away from his mother, tacking across the grass to the play structure. His mother watched him go, proud, tickled, unaware that every time they toddled away from you, they came back a little different, ten seconds older and nearer to the day when they left you for good. Pearl divers in training, staying under a few seconds longer every time. (Michael Chabon, _Telegraph Avenue_)
+
 Pier-bound Penelope, pearls as dew drops, a shawl spun from dew threads and ocean spray; and the widow on her widow-walk who does not know she is a widow. Some crossings cost everything. Emmet D. Lazarus, a new colossus salutes your weary wagons like galleons crossing seaplains.
 
 Phosphoresce: To absorb light & emit it at lower wavelength, after short delay [TODO: Fact-check vs fluorescence].
