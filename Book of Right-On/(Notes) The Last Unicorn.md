@@ -1,3 +1,7 @@
+Typography for MEM and Walnut Whales based on a Last Unicorn cover. Cover color scheme of Klimt's The Kiss
+
+---
+
 Tiny Mix Tapes, 2006 interview: "One of the greatest literary meditations on beauty, sickness, mortality, loneliness, perfection, defection, bravery/heroism, regret, pity, purity, magic, and power, of all time"
 
 ---

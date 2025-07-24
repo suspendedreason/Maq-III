@@ -428,6 +428,8 @@ Hyperion! Son of the Earth and the Sky! Father of the Sun, the Moon, and Eos, Da
 
 What patrimony do you preserve, pass on, and pray for? 
 
+Philip Larkin, riffing on Pound ("What thou lovest well is thy true heritage") would close his "Arundel Tomb": "What will survive of us is love."
+
 ## Make Hay
 
 The rarest of all birds, read the press release: a timepiece, the missing minutes of recorded sessions, gifted to divers and delvers to divine.
