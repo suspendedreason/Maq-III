@@ -69,6 +69,15 @@ Newsom to bat:
 > 
 > This constant wandering and diminishment of the self through the giving of the self, through performing, and just as the myth grew, the self shrunk until she just died poverty stricken and alone with pneumonia, being cared for by Jesuit priests that she hated. And having these affairs with these incredibly important powerful men, none of who took care of her. The way women were, and the way women are in that sense, is fundamental.
 
+## Good Intentions Paving Co.
+
+Richard & Linda Thompson, "When I Get To The Border"
+I'm packing up and I'm running away
+To where nobody picks on me
+The dusty road will smell so sweet
+Paved with gold beneath my feet
+And I'll be dancing down the street
+When I get to the border
 ## Baby Birch
 
 “Told her wherever you go little runaway bunny I will find you” (Baby Birch)
