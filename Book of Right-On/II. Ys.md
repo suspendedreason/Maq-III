@@ -200,6 +200,8 @@ Sawdust & Diamons was functionally complete by November 4th 2004, when she perfo
 - "You call upon the dusk of the / Musk of a squid: / Shot full of ink, until you sink into your crib"
 	- a squidself, ink produced by the body and written on the world
 
+Sisyphus: On Golden Shoulders' "Mountain" had she sung: "You climb the mountain cause it's there \ get a new mountain and get reasonable"
+
 #### Back to Only Skin
 
 And there was a booming above you ("And then went down to the ship, Set keel to breakers, forth on the godly sea").

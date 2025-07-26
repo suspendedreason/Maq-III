@@ -280,6 +280,11 @@ The companies of men that came west were emissaries of the future. They carried 
 
 [[(Insert) Lemurian Time War]]
 
+
+*
+
+Golden Gate Park much beloved by the singer, and referenced post-_Divers_ on a 2019 Golden Shoulders record, on which the singer did sing: "This is not the time nor place for the end of all time and space. Golden gates are closed to me now, somehow: Could this be the end?" Might she have been a co-writer, or at least an influence, and not merely its voice? Or was it "mere" convergence, one of those coincidences poets love and logicians scorn. Certainly "I'll hold out hope we'll be revived... If it's up to me, you see, we'll make it out alive" echoed "But I can't with certainty say we survived"^["Only Skin," itself echoing Nabokov's "I'm reasonably sure that we survive \ And that my darling somewhere is alive" on _Pale Fire_.]
+
 *
 
 "They have raged drunk over their old grandmothers. They have stumbled on the ghosts of the children. After that, all their nerves click like frozen leaves." (Mary Oliver)
