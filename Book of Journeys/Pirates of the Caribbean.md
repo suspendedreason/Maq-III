@@ -4,7 +4,7 @@ A cabin boy is found, washed up, by the governor’s daughter of the local provi
 
 When the wolves come they take the governor’s daughter, the local princess, and all the King’s horses and all the King’s men seem insufficiently determined to bring her home again. So the boy-become-man, domesticated by fifteen years in Town but with itinerate blood in him—a setpoint for restlessness in the early childhood years—strikes a deal with a thief, a scallywag, a scamp. He throws out every teaching of Town, every sense of value and etiquette, in favor of a pragmatism which knows one ends: Her.
 
-Who is, at this moment, cast out of society herself, resorting to first principles, devouring pig’s leg without manner or grace. Subjected to leering, geared up for blood sacrifice. In Town, a ship is commandeered, the boy-made-man’s reputation in Town is lit afire, unredeemable: Like Cortez, we burn our ships in the bay. Any compromise to alternate courses, abandoned. The pair set sail for, and arrive at, the very fringes, the edge of the frontier: Tortuga. There is no society, only force, spirit, anarchy. A crew is raised. This is the lost stop before crossing over, into the Underworld.
+Who is, at this moment, cast out of society herself, resorting to first principles, devouring pig’s leg without manner or grace. Subjected to leering, geared up for blood sacrifice. In Town, a ship is commandeered, the boy-made-man’s reputation in Town is lit afire, unredeemable: Like Cortez, we burn our ships in the bay. Any alternate courses abandoned. The pair set sail for, and arrive at, the very fringes, the edge of the frontier: Tortuga. There is no society, only force, spirit, anarchy. A crew is raised. This is the lost stop before crossing over, into the Underworld.
 
 [...]
 

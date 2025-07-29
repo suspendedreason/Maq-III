@@ -5,7 +5,7 @@ Book candidates:
 
 Greenacre and Paley Park today, plus Seagram BLDG Plaza and the NYPL. 
 
-Paley: Everyone is sitting and talking. Except the lovers, who occasionally talk, but mainly lean against and look at each other and touch each others hair. There is a girl sitting and writing in a black dress covered in flowers. The tree trunks are dark and almost burnt-looking, wet from the falls mist. The people look at each other while they talk, and nod, and raise their eyebrows, and gesture the language that hands know. They talk in turns, but their turns overlap. 
+Paley: Everyone is sitting and talking. Except the lovers, who occasionally talk, but mainly lean against and look at each other and touch each others hair. There is a girl sitting and writing in a black dress covered in flowers. The tree trunks are dark and almost burnt-looking, wet from the falls' mist. The people look at each other while they talk, and nod, and raise their eyebrows, and gesture the language that hands know. They talk in turns, but their turns overlap. 
 
 The waterfalls of Greenacre and Paley provide aural privacy between parties, and shelter from the noises of the street. A granite bench which wraps around the central tables of Greenacre acts like a bar might, in a restaurant—seating for singles not in groups, or for those not eating; a holding pattern, a waiting zone for groups and lunchers when all the tables are occupied. A small brook runs behind the benches, around the perimeter of the park. Overflow seating at peak. Everyone faces inward, everyone adjusts their seats in the direction of the falls, except for that third member of groups who triangulates himself so that the parties might see one another while they talk.
 

@@ -6,7 +6,7 @@ And Brooklyn a la Brea, _tar-pit_: mudstuck meatlure, blood drawing blood.
 
 *
 
-Capricorn Boulez—wax in his ears, oxygen tubes up his nose—comes over the Andes, and hears steeldrum notes on the beaches.
+Capricorn Boulez—wax in his ears, oxygen tubes up his nose—comes over the Andes, hears steeldrum notes from the beaches below.
 
 *
 
