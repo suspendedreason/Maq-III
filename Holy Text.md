@@ -143,18 +143,13 @@ Thou shalt not play games that bring no pleasure; virtue they are not.
 
 # Canto of Images
 
-Only he who tries to contain appearances, will find himself by appearance contained.
+And Sibyl said, she said, my Childe. Why dost thou waste thy time, pleasing persons thou durst not respect? Only he who tries to contain appearances, will find himself by appearance contained.
 
-And Sibyl said, she said, Why are you wasting your time, my Childe, pleasing persons thou dost not respect?
+And Sibyl she said, she said, Purify thy images, for the mind is a place of images, and from its images, will make a heav'n of hell, or hell of a heav'n.
 
-And she said, Why art thou wasting time, assuaging thy own ego? That way complacency and falsehood lies. Lengthen thy vision, and bring thy hand in concert with thine eyes. 
+And she said, Why art thou wasting time, assuaging thine own ego? That way complacency and falsehood lies. Lengthen thy vision, and bring thy hand in concert with thine eyes. And both alike the mind to mediate, in this stained-glass world. And in general to bring all unlike to concert, and so that their colors complement, and play in common key.
 
-And both alike the mind to mediate, in this stained-glass world.
-
-And in general to bring all unlike to concert, and play them in a common key. 
-
-The mind is a place of images, and from its images, will make a heav'n of hell, or hell of a heav'n.
 
 # Canto of the Seasons
 
-Omnivorous supergeneralist, we are. A season for snails, a season for salmon. A season for seals, a season for seaweed; a season, the eggs of sea birds. A grazing season's greeting.
+Omnivorous supergeneralist, we are. A season for snails, a season for salmon. A season for seals, a season for seaweed; a season, for the eggs of sea birds. And a grazing season's greeting. Keep the host alive, ye bloodsuck, and learn to live together. 
