@@ -68,6 +68,12 @@ O, Iam tired, said he. Too many fools flex, without knowing why. Too many waste 
 
 Neither to accept, unquestioning, a posited limit—thy own, apparent, or anothers—nor to deny the fact of their existence, somewhen—but to bravely try & test & watch & alter, so that hand will follow eye, and eye will follow hand; and mind, in turn, shall learn from world, as world shall learn from mind.
 
+Art thou some tossèd bark, riding the mountain-waves of Sargent's Storm? (Atlantic; _SS Algeria_; '76.) Or art thou the waves themselves? Rise up, rider.
+
+*
+
+Hast thou swum the labyrinth meander? Hast thou surfed the rogue wave squared? This world of twist and gridded surprise desires a twisting and braided man.
+
 ## Canto of Commitment
 
 Stick to a structure: Bind thyself to it; bring thyself under control and into alignment; and thou shalt reap the reward that system brings. 
@@ -75,6 +81,12 @@ Stick to a structure: Bind thyself to it; bring thyself under control and into a
 (But what of its cost?) What of it? (Too high.) Compared to? (It's just too high.) Not willing to pay, are you? Nevermind.
 
 The man is masters not his desire, will by desire be mastered. Not renunciation, or repression, but simple knowledge, and the reconciling of those incoherences—of the many horses, dark and light—which otherwise will tear thee to a thousand pieces. Be it death integral or death despairing, Erickson sayeth.
+
+Why art thou loyal to distraction? Why dost choose a cluttered life, to spare the sacrificial pain of triage?
+
+(He answers: So many small things bear the load of life, unknown until neglected. I am loyal to that which bears me.) 
+
+Dost thou not see there are also a thousand things that burden you?
 
 A Man and a Woman in Love leave all the world behind them, and gain a World anew.
 
@@ -129,3 +141,6 @@ And both alike the mind to mediate, in this stained-glass world.
 
 And in general to bring all unlike to concert, and play them in a common key. 
 
+# Canto of the Seasons
+
+Omnivorous supergeneralist, we are. A season for snails, a season for salmon. A season for seals, a season for seaweed; a season, the eggs of sea birds. A grazing season's greeting.
