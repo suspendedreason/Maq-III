@@ -76,23 +76,23 @@ Hast thou swum the labyrinth meander? Hast thou surfed the rogue wave squared? T
 
 ## Canto of Commitment
 
-Stick to a structure: Bind thyself to it; bring thyself under control and into alignment; and thou shalt reap the reward that system brings. 
+Said the Graybeard,
 
-(But what of its cost?) What of it? (Too high.) Compared to? (It's just too high.) Not willing to pay, are you? Nevermind.
+Buildy thy structure and bind thyself to it; bring thyself under service to thy construction, and in alignment with its spine, and thou shalt reap the reward of its nervous system. 
 
-The man is masters not his desire, will by desire be mastered. Not renunciation, or repression, but simple knowledge, and the reconciling of those incoherences—of the many horses, dark and light—which otherwise will tear thee to a thousand pieces. Be it death integral or death despairing, Erickson sayeth.
+(But what of its cost? ) What of it? (Too high. The crowd murmurs.) Compared to? (It's just too high.) Not willing to pay, are you? (Nevermind.)
 
-Why art thou loyal to distraction? Why dost choose a cluttered life, to spare the sacrificial pain of triage?
+The man who masters not his desire, will be made by desire its bitch. And mastery is neither a renunciation, nor a repression: but a knowledge of the many horses, dark and light, which much be reigned and ridden to great and shared gain, or else tear the body to a thousand pieces. Be it death integral or a death despairing.
 
-(He answers: So many small things bear the load of life, unknown until neglected. I am loyal to that which bears me.) 
-
-Dost thou not see there are also a thousand things that burden you?
+Why art thou loyal to distraction? Why dost choose a cluttered life, to spare the sacrificial pain of triage? (He answers: So many small things bear the load of life, unknown until neglected. I am loyal to that which bears me.) Dost thou not see there are also a thousand things that burden you? (So liberal in love; fearing not the fall, he grasps for greatness.)
 
 A Man and a Woman in Love leave all the world behind them, and gain a World anew.
 
 What lust conceives, bringeth forth sin; and sin, when it is finished, bringeth only death. Why dost thou make a heaven to a hell, in all thy decadence?
 
-Fatal their passion when it hastens ruins.
+Do not ask a man what he loves, but ask to see his calendar. 
+
+Fatal their passion, when it hastens ruin. Not first, but faith: The patient inherit all of the earth which those in impatience abandon. 
 
 # Canto of Mortality
 
@@ -107,13 +107,23 @@ All thou lovest best is merely brackets in Eternity. All thou lovest best will y
 
 # Canto of Half-Truths
 
-"Without contraries there is no progression." (Blake)
+Without contraries there is no progression, spaketh Blake.
+
+As the spring of days, the morn deserves devout excitement.
+
+And as their winter, night deserves an easing peace contented. 
+
+As the time of morning is a time of contemplation, neither go gentle into a good night.
+
+*
 
 One never blunders absolute, my Childe. Only in the light & sight of some desire. 
 
 And yourself, my Childe: Is this desire yours, or is others'?
 
 Nor does one ever act in perfect knowledge; nor does one expect to find a truth which never needs revision. Childe, these are merely tactics, all thy terms are meant for tacking.
+
+
 
 # Canto of Virtue
 
@@ -129,6 +139,8 @@ Seek in the social defecit, chance for pleasure and distinction; and keep an eye
 
 Thou shalt not play games that bring no pleasure; virtue they are not.
 
+
+
 # Canto of Images
 
 Only he who tries to contain appearances, will find himself by appearance contained.
@@ -140,6 +152,8 @@ And she said, Why art thou wasting time, assuaging thy own ego? That way complac
 And both alike the mind to mediate, in this stained-glass world.
 
 And in general to bring all unlike to concert, and play them in a common key. 
+
+The mind is a place of images, and from its images, will make a heav'n of hell, or hell of a heav'n.
 
 # Canto of the Seasons
 
