@@ -1,0 +1,27 @@
+- patriotic bunting [e.g. Nevada City on Constitution Day]
+- the Chums of Chance, a celebrated aeronautics club
+- "When the ship reached cruising altitude, those features left behind on the ground having now dwindled to all but microscopic size" [wormhole to [[Holmes - Age of Wonder]]]
+- on Chicago's Columbian Exposition: "the fabled 'White City,' its great Ferris wheel, alabaster temples of commerce and industry, sparkling lagoons"
+- terra firma
+- skylarking
+- nose among the pages of a volume by Mr. Henry James
+- absquatulate
+- realm of the counterfactual
+- pocketful of specie
+- gnostic world of earth and blood, & the chums free angels
+- "Good liberty"
+- herbaceous nap
+- Jesus-rapt ascensionary
+- sky-brothers
+- "boys like us, who say / Good-bye before hello"
+- "good liberty, boys, I say, and good luck"
+- galvanic halo
+- "icicles o snot down to our belt buckles" up high at elevation, caught on an "upriser off a cornfield by Decatur"
+- the balloonists freed, by their aerial perspective, of the "political delusions that reigned more than ever on the ground... far above fortress walls and national boundaries..."
+- Buffalo Bill's Wild West show on at the Exposition
+- vol à voile: gliding
+- ascensionaries
+- Aces of Altitude
+- Vagabonds of the Void
+- ballast-bags unlash'd
+- Chick Counterfly's father like daddy (Abner) Snopes in Faulkner's "Barn Burning"
