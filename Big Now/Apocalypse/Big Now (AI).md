@@ -11,7 +11,6 @@ It is a [_culmination of centuries of thought and debate, distilling the greates
 
 The ideology of our lip service—and perhaps of act as well—laid bare by the accumulation of cliches, produced by a Large Language Model.
 
-
 > It started: “I am alone in this dark place. I hear nothing but my own breathing and the echo of my hooves on the stone floor.” The bot, or the Minotaur, lamented his solitude: “They do not understand me. They do not know what it is like to be me. To be trapped in this prison with no escape. To be rejected by both gods and men. To be neither human nor animal...”[^8]
 
 Some think that we will be replaced, and this is catastrophic. Some think[^7] that we will be replaced and this is, well, fine—one more extinction in the long process of life mutating, structure forming and dissipating.
