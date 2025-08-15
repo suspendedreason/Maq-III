@@ -14,4 +14,4 @@ Colonizers land on a distant shore and erect monuments to their own God, territo
 
 Nietzsche, in _Zarathustra_, speaks of eternal recurrence like the barrel organs, as if played by begging monkeys—some hurdy-gurdy song, the cranked cylinder not so far from a player piano. "Bear would sway on her hind legs / The organ would grind dregs of song  / For the pleasure of the children who'd shriek / Throwing coins at her feet and recoiling in terror."
 
-And in psychoanalysis, repetition compulsion refers to the tendency of individuals to unconsciously replay past events, dynamics, or relationships, in an attempt to master or resolve them.
+And in psychoanalysis, repetition compulsion refers to the tendency of individuals to unconsciously replay past events, dynamics, or relationships, in an attempt to master or resolve them. Often a kind of masochism (Guralnik): self-negating, repeating.
