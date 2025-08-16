@@ -170,6 +170,7 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 	- trout carved into the bluestone paths terranean green space, a simulacra of the living things which swam there once. (Up simulacra levels: like fish to fish fillet to fish sticks to Swedish fish to Swedish fish-flavored Oreos.)
 	- Winds past where Zimmerman penned his "Blowin" at Pussycat's (now Pepito's)
 	- A century ago, a Mr. Galligan, charged with erection of a mammoth dry goods, saw his excavation flood a thousand gals per minute. ("Not anywhere near as bad as when I dug the foundations for the Waldorf-Astoria," did Galligan report, skeletons dredged from the pond at 45th.)
+
 - (1)911's Triangle Shirtwaist catastrophe, the seamstresses plunging to pavement, maimed trees and twisted broken limbs. A sound and fury; the shadow disappears, etched in stone, captured in a photograph, 人影の石.
 	- the structure remodeled for biology labs, the event living on in history books and changed legislation, improved safety and the gradual end of American sweatshops. (Was it arson? A seamstress sneaking cigarettes? An overworked engine?)
 	- The past exists only as memory, or text, conceived broadly as those traces which remain etched in our minds or etched in the landscape. What remains of the Shirtwaist catastrophe? *Text*: new labor laws codified in our books of laws. And these new texts make all the difference.
