@@ -6,6 +6,8 @@ We can picture the Subaru outback under the Western sky, blushing pink, the bush
 
 They were a tour family: Devendra Banhart (inevitably shirtless), Vetiver's Andy Cabic and Alissa Anderson and Kevin Barker standing near a blue-tile mosaic reading "Birds of a feather flock together." Barker narrates: "The family jams—when everyone would get on stage together and play, like the folk-singing families of old." Location: The Orange Show and Folk Museum (or a pink cantina, or an impromptu backyard) assembled (maze-like) by a mail carrier—in an empty lot, in the Houston suburbs, in the 50s and 60s as an homage to citrus. (Found materials from Houston's skyline, tractor seats, welded birds—not far from glue & pliers—amidst a kaleidoscope of color, ornament, filigree.)
 
+- They shared a set of influences and outlooks: Banhart, too, was obsessed with the ISB (Palmer in particular—tho shocked at their turn to Scientology) and Denny's Fairport. He used the "psychedelic" to mean a sharpened awareness and sensitivity to surrounds—tapping "God's vein, the blood of the gods."
+
 Just "Jo" to a brother—bare torso shaking tambourine trembling double-headed thumping masseuse sliding long the skin, just "working some stuff out" on a half-naked body. Banhart 
 (in her own words) "a source of great magic and beauty in the universe."
 
