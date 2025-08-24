@@ -15,3 +15,4 @@
 - "I see a huge gulf between poetry and song lyrics," insists Bill Callahan. "Poetry is so often an internal and individual thing. Music is a social art that speaks to the body more than the mind. Even if you choose to listen to music alone, you are still a part of a living thing. Poetry is about separating yourself out from the masses. It's about not being a social animal. I dislike poetry!" (Oct 2006)
 - "Let's Move to the Country" lyrics (Smog) and the album narrative arc (sees them returning?)  
 	- "A goat and a monkey"
+- Callahan perhaps knew her through Cat Power, or else Prince Billy: she was invited to play with both in 2003.
