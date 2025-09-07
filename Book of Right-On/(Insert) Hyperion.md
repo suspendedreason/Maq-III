@@ -10,3 +10,7 @@ Or the pilgrim-poet, Martin Silenus, who wrote his Cantos on toilet-paper like P
 
 
 
+
+*
+
+Which takes as its subject Keats's Hyperion, and its subject: The overthrowing of the Titans, each successive generation of sons overthrowing fathers. "When cruel birth debases"—to debase: to lower in rank, de-grade. "We believe it erases all the rest / That precedes." Up the marble stair or down it.
