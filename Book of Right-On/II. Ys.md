@@ -146,6 +146,10 @@ There are cycles to this thing. Persephone spends half the year beneath ground a
 
 Jo, On Emily: "She likes to feel the sunlight on her face."
 
+"The lines are fading in my kingdom (though I have never known the way to border them in);
+so the muddy mouths of baboons and sows, and the grouse, and the horse, and the hen
+grope at the gate of the looming lake that was once a tidy pen..." Compare Eliot, Wasteland, with a Fisherking ref: "I sat upon the shore / Fishing, with the arid plain behind me / Shall I at least set my lands in order?"
+
 ## Monkey and Bear
 
 Early on, mining income had supported entertainment in Nevada City. A Dramatic Hall opened in 1850 with several weeks of sold-out shows ("the miners being too hungry for excitement to be very attention to the quality of the performances"[^2]). A man named Tench S. Fairchild—former law student and temperance activist—was one of the hall's principal attractions, a "master of a fervid eloquence, and the slave of his senses."[^3] Amidst such a dearth of options, bear fights became popular.  "The arena for this display... was on Broad street, back of the present site of Hendrickson's brick building, and large crowds used to assemble to go away disappointed because the harrassed animals would not fight... In one of the earlier scenes of this kind, a large bear got loose from his bonds and scattered his keepers, who retreated at the outlets, closely pursued by the bear, but the doors were shut quick enough to imprison the animal in the arena. He then tried to scale the plank walls of the amphitheatre, and the crowded seats were at once vacated, except by C.F. Wood and Dr. Kendall, who beat the bear back with a shovel and a heavy cane as often as he got his paws within reach. They kept the bear at bay till he was lassoed by the Spaniards."[^4]
