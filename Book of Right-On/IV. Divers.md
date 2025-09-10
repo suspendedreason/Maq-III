@@ -306,6 +306,7 @@ The waltz a kind of clockwork in 3/4. (The clock of the clocktower, synchronizin
 > Rather than wait for Congress, the railroad companies decreed 4 national time zones in 1883, causing some to decry it as an “attempt to change the immutable laws of God Almighty.” Two decades later, the schoolteacher who first proposed the idea was killed by a train. Fate? The hand of God?
 
 simulacreage portmanteau: a sory of illusory space
+- Farcaster, followed by Whencaster: spacetime colonization.
 
 American 101st Airborne
 
