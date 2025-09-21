@@ -153,3 +153,11 @@ And she said, Why art thou wasting time, assuaging thine own ego? That way compl
 # Canto of the Seasons
 
 Omnivorous supergeneralist, we are. A season for snails, a season for salmon. A season for seals, a season for seaweed; a season, for the eggs of sea birds. And a grazing season's greeting. Keep the host alive, ye bloodsuck, and learn to live together. 
+
+# Canto of Humility
+
+How wrong & humbled I stand; how flawed & fallen. 
+
+How I tried yet could not see beyond the limited vision of my time. How stuck I was in its metaphors, tropes, and framings. How incapable of taking more than a single step beyond.
+
+And all that was wrong in the world was all that was wrong in me.
