@@ -1,0 +1,1 @@
+This should be a section of the Book of Gardens. It'll help deliteralize the metaphor, from the object-in-the-world we call gardens, to the abstract pattern (metonymically exemplified by the garden) which the book of "gardens" is really about.
