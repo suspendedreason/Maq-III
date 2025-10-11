@@ -139,6 +139,8 @@ Seek in the social defecit, chance for pleasure and distinction; and keep an eye
 
 Thou shalt not play games that bring no pleasure; virtue they are not.
 
+Voluntary death redeems in rebirth.
+
 
 
 # Canto of Images
