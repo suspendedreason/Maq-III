@@ -190,6 +190,7 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 	- Dylan'd been discovered by Joan Baez, who brought him along on tour, introducing audiences to an unknown opener, covering Dylan's "It's All Over Now (Baby Blue)" and "(Don't Think Twice) It's All Right" (vouched for as Newsom herself was vouched for by Prince Billy)
 		- "It's All Over Now": "We must leave, take what we need, what we think will last, but what we wish to keep we better grab it fast... Take what you have gathered from coincidence; the empty-handed painter from your streets is drawing crazy patterns on your sheets."
 		- "All your seasick sailors, they are rowing home. Your empty-handed armies are going home"
+			- Every sailor and Odysseus, coming back to harbour to lie, as they say, in the lee of his woman.
 		- "Leave your stepping stones behind you... Forget the debt/death you've left / They will not follow you... strike another match. Yeah, go start new, go start new"
 		- The saints marching through the Book of Revelation, under solar and lunar eclipses, a trumpet announcing the final judgment as the saints cross through the pearly gates.
 		- But Baez had "devoured" previous lovers and mentors, stolen their stuff, stolen their art without credit. Trace back the chain long enough and every devoured is unveiled as devourer...
