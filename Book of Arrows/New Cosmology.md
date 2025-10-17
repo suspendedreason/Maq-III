@@ -36,30 +36,18 @@ And if the Universe is a work of art—if it is God—if it is a great flower un
 
 The willingness to submit to, & project a higher level agent, Aquinas called faith. The projection was necessary to bring the being into being.
 
-*
-
-> For de Chardin, the noosphere emerges through and is constituted by the interaction of human minds. The noosphere has grown in step with the organization of the human mass in relation to itself as it populates the Earth. As mankind organizes itself in more complex social networks, the higher the noosphere will grow in awareness. This concept extends Teilhard's Law of Complexity/Consciousness, the law describing the nature of evolution in the universe. Teilhard argued the noosphere is growing towards an even greater integration and unification, culminating in the Omega Point - an apex of thought/consciousness - which he saw as the goal of history.
-
-A predecessor of Anthropocene concept, and an alternative to Gaia Theory:
-> The Noösphere belongs to a family of concepts describing planetary envelopes or domains that have shaped the earth’s history: biosphere, hydrosphere, atmosphere, lithosphere, and so on. The idea of a distinct realm of mind evolved over several centuries. The 18th-century French naturalist, Buffon, wrote of a “realm of man” that was beginning to transform the earth’s surface. Nineteenth-century environmental thinkers such as George Perkins Marsh tried to measure the extent of those transformations, and Alexander von Humboldt declared that our impact on the planet was already “incalculable.”
-
-Vernadsky anticipating the anthropocene: "for the first time, man becomes a large-scale geological force.”
-
-
-
-It came from an interdisciplinary meeting of minds:
-> The word “Noösphere” emerged in Paris, in 1924, from conversations between the Russian geologist, Vladimir Vernadsky, and two French scholars, the paleontologist and priest, Teilhard de Chardin, and the mathematician, Édouard Le Roy.
-
-Final unification and logos, endpoint of evolution:
-https://en.wikipedia.org/wiki/Omega_Point
+But love and hope were also needed. Lucretius & "L’amor che move il sole e l’altre stelle." Love leads to merger; merger transcendence.
 
 *
 
+Complexification: The simultaneous differentiation and integration of a system's part. A simultaneous increase in both diversity and connection, individuality and collectivity. 
 
+*
 
+The term Noösphere came from an interdisciplinary meeting of minds. Paris, 1924. The geologist Vernadsky, the mathematician Le Roy, and the paleo-priest: Teilhard de Chardin. The Universe trended to a final unification, toward an endpoint of evolution which emerged from the interaction of human minds. Matter was growing conscious of itself. Thought would become an envelope. This end they called the Logos and in the beginning was the Logos: A porous word and a membrane of clay.
 
+The group anticipated the coinage of the Anthropocene. "For the first time, man becomes a large-scale geological force." It stands as a complement to Lovelock and Margulis's Gaia: a "family of concepts describing planetary envelopes or domains that have shaped the earth’s history: biosphere, hydrosphere, atmosphere, lithosphere, and so on."[^1] 
 
+*
 
-
-
-
+[^1]: David Christian, _Edge_.
