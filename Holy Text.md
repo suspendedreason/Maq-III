@@ -1,3 +1,9 @@
+---
+Related entries:
+  - "[[New Cosmology]]"
+---
+
+
 ## Canto of Liberation
 
 The way wherein thou workest is not working. Wherefore dost thou waste thy life?
