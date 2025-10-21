@@ -169,3 +169,9 @@ How wrong & humbled I stand; how flawed & fallen.
 How I tried yet could not see beyond the limited vision of my time. How stuck I was in its metaphors, tropes, and framings. How incapable of taking more than a single step beyond.
 
 And all that was wrong in the world was all that was wrong in me.
+
+# Canto of Merging
+
+Merge! When you make the two one, you shall enter the Kingdom.
+
+Merge! 

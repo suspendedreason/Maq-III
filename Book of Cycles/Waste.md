@@ -24,7 +24,7 @@ Joyce was torn between whether he wanted literature to be like gestating a child
 
 *
 
-And poverty (one might say: hunger) is the great recycler. "Waves of gleaners sift the sweepings of Hanoi's streets, just as children pick over the rubbish of Maputo's main tip. Every city in Asian and Latin America has an industry based on gathering up old cardboard boxes."^[The Economist, 2007] 
+This world eats corpses. And poverty (one might say: hunger) is the great recycler. "Waves of gleaners sift the sweepings of Hanoi's streets, just as children pick over the rubbish of Maputo's main tip. Every city in Asian and Latin America has an industry based on gathering up old cardboard boxes."^[The Economist, 2007] 
 
 *
 
