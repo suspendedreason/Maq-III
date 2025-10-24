@@ -75,15 +75,11 @@ The counter-force goes by many names. Pragmatism. Metarationality. Formless empi
 
 ### On lightning
 
+> In this mean world of wretchedness and misery, I thought that for once a ray of sunlight had broken upon my life. Alas, it was not sunlight, but a passing gleam, a falling star, which flashed upon me. In its light, in the course of a second, of a single moment, I beheld all the wretchedness of my existence and apprehended the glory and splendor of the star. After, that brightness disappeared again in the whirlpool of darkness in which it was bound inevitably to disappear. I was unable to retain that passing gleam.
 
-    > In this mean world of wretchedness and misery, I thought that for once a ray of sunlight had broken upon my life. Alas, it was not sunlight, but a passing gleam, a falling star, which flashed upon me. In its light, in the course of a second, of a single moment, I beheld all the wretchedness of my existence and apprehended the glory and splendor of the star. After, that brightness disappeared again in the whirlpool of darkness in which it was bound inevitably to disappear. I was unable to retain that passing gleam.
+—Sadeq Hedayat
 
-
-    <p style="text-align: right">
-—Sadeq Hedayat</p>
-
-
-The bolt of lightning which destroys the Tower is also the lightning of epiphany, for the structure of the local maximum has become obsolete. It is too heavy, not light enough… It is too tyrannical, too strict; it has lost all flexibility… Or it is too soft, porous, waterlogged, permeable; it has lost its structural integrity. 
+The bolt of ==lightning== which destroys the Tower is also the lightning of epiphany, for the structure of the local maximum has become obsolete. It is too heavy, not light enough… It is too tyrannical, too strict; it has lost all flexibility… Or it is too soft, porous, waterlogged, permeable; it has lost its structural integrity. 
 
 Its collapse is terrifying and liberating. The lightning is the epiphany that wakes the giant from its habituated, ritual slumber—from ready-to-hand sleepwalking and into present-at-hand awareness. It is the sound of the alarm, the dawn rooster, which wakes us into consciousness. (Was _kykeon _the lightning bolt that initiated Plato and began philosophy in the West? Sjöstedt-Hughes: “Through a cave darkly, Plato came to see the light.”) Like a psychedelic, breaking us out of naturalized norms, subliminal semaphores…  
 
