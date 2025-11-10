@@ -83,6 +83,12 @@ Guilt, among other things.
 
 *
 
+She walked in a reverent, trusting knowledge that entities beyond her awareness influenced her. 
+
+She knew that something magical happened, when she spoke to the sky and surrendered. 
+
+*
+
 She had gone down on herself once in a dream.
 
 She enjoyed the effects of estrogen.
