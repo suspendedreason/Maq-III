@@ -223,6 +223,8 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 - https://www.npr.org/2015/10/24/448996970/joanna-newsom-on-nabokov-songwriting-and-music-journalism
 - http://www.fromamouth.com/milkymoon/viewtopic.php?f=23&t=986
 
+Shelley's "Ozymandias" is the primary influence, of course. Shelley had conducted his own aerial experiments: At dusk, in southern England, the poet had launched a revolutionary tract in a small, hand-glued & silken hot air balloon, and wondered where it would land.
+
 ## Leaving the City
 
 Re: "splintered light" Michael Hicks directs us to which brings us to Melville's polytheism (Book of Waters):
