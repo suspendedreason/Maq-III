@@ -1,5 +1,5 @@
 Passing the time, distraction.
-Threadbare concentration lent to accumulation of 
+Threadbare concentration lent to accumulate 
 passing gems, lotto-chime ephemera, 
 the search for a pattern, a series 
 of two-dimensional fruit.
