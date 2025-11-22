@@ -1,4 +1,15 @@
-“The soldier who is called upon to offer and to give his life for his country is the noblest development of mankind.”
+---
+aliases:
+  - Douglas MacArthur
+  - MacArthur
+Related entries:
+  - "[[Fool's Gold]]"
+tags:
+  - hyperstition
+  - world-war-two
+  - the-pacific
+---
+“The soldier, above all other men, is required to practice the greatest act of religious training: sacrifice… The soldier who is called upon to offer and to give his life for his country is the noblest development of mankind.”
 
 And I ask ye: Are we selfish, or have we lost faith? (Faith in the Philippines, faith in the fighters subdued.) 
 
