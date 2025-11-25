@@ -4,12 +4,11 @@ _Tethered to "Divers"_
 
 Cold-blooded, reptilian, oceanic intelligence. Anachronic race, finding cracks, creating breaks, backwards burrowing. In opposition to the time-bound, imperial, calendar-imposing Atlantean state.
 
-1958: A middleaged Bill Burroughs experiences a time-trauma in Peter Vysparov's library. Encountering a book which he has not yet written, he opens a temporal spiral with loose ends. Becoming a temporal saboteur, a time-sorceror with his transchronic cut-ups, his sense of language as virus, and time as a control collar. Battling with the One God Universe, its monopolistic reality-program. Invisible controllers. Using magic. Using magical techniques the OGU denies exist. Magic: the pictorial series that makes itself real. (Language measured not by truth or falsity, but degrees of self-realization.)
+1958: A middleaged Bill Burroughs experiences a time-trauma in Peter Vysparov's library. Encountering a book which he has not yet written, he opens a temporal spiral with loose ends. Becoming a temporal saboteur, a time-sorceror with his transchronic cut-ups, his sense of language as virus, and time as a control collar. Battling with the One God Universe, its monopolistic reality-program. (In this, Burroughs is a polytheist, a pagan in the sense of Melville.) Invisible controllers. Using magic. Using magical techniques the OGU denies exist. Magic: the pictorial series that makes itself real. (Language measured not by truth or falsity, but degrees of self-realization.) Cut the word lines, and reopen primordial seas. The world is a carcass.
 
+> ln order to operate effectively, OGU must first of all deny the existence of magical war itself. There is only one reality: its own.
 
-
-
-The world is a carcass.
+The board rooms and the torture tanks of time.
 
 # Shasta
 
@@ -31,6 +30,8 @@ Lemuria would come up in Theosophy; the name would likely have been known to Mar
 > Like a game of telephone, authors built on the story of Lemuria. Madame Blavatsky’s esoteric cosmology posited the Lemurians as a “root race” in human evolution. Australian professor Robert Dixon theorized that Lemuria was a stand in for post-colonial British malaise. Finally, and this is what interested Pynchon, Lemuria was a continent sunken at vague coordinates in the Pacific Ocean. And then the Lemurians came to California.
 
 # Inherent Vice
+
+Newsom: "I had read it I think two times, and he and I had talked about it a number of times maybe a year prior to him ever asking me to be part of the project. We’d had long conversations about our love of the book before I knew that he was directing the movie, actually."
 
 > "There is no avoiding time, the sea of time, the sea of memory and forgetfulness, the years of promise, gone and unrecoverable, of the land almost allowed to claim its better destiny, only to have that claim jumped by evildoers known all too well, and taken instead and held hostage to the future we must live in now forever. May we trust that this blessed ship is bound for some better shore, some undrowned Lemuria, risen and redeemed, where the American fate, mercifully, failed to transpire." (Sortilège)
 
