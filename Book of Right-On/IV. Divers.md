@@ -106,13 +106,6 @@ From _Mender_ to _Divers_, ever record's cover had been a portrait of that recor
 But the music may speak for itself—if never fully yield.
 
 # Tracks
-## Anecdotes
-
-"Anecdotes can't tell..."; the bleed between divination and magic, prophecy and spell-casting, in that one word told; Cassandra an approached asymptote, her mute lack of consequence a horrible fantasy, an impossible freedom from the anxiety of influence. "If a tree falls in a forest..." (the forest hears). _She watched the water ripple ripple ripple ripple light._ Some ripples, amplified by resonance, echo, can last a thousand years without absorption in the mainstream, the maelstrom, still reverberating; sound waves causing shifts in bodies of water.
-
-Coo of a mourning dove, crepuscular, active at dawn and dusk. We will hear the dove again, at album's close: an ending and a new beginning.
-
-Parting song: Eliot's "music heard so deeply / That it is not heard at all, but you are the music / While the music lasts"
 
 ## Sapokanikan
 
