@@ -276,13 +276,13 @@ The companies of men that came west were emissaries of the future. They carried 
 
 *
 
-2025: Chabot Observatory. Trace & track through Pleiades Courtyard, from Spees to Dellum. A fading map and a small golden star: "You Are Here In The Universe." Near Leah, Rachel, and Nellie, cocked skyward in broad daylight for the kids. A childhood haunt? And what coincidence, David's Chabot grade school.^[David as in Andy Samberg, who attended Chabot Elementary.] The long legacy of a 49er, hydraulic miner. 
-
-*
-
-[In 19XX, Old Man Bill Burroughs became obsessed with lemurs...]
+1987: Old Man Bill Burroughs visits the Duke University Lemur Conservation Center, and begins—according to CCRU lore—to have visions and dreams of a Lemurian landscape.
 
 [[(Insert) Lemurian Time War]]
+
+1989: Donald E Brown adds to his list of human universals: "males, on average, travel greater distances over their lifetimes," beside "males engage in more coalitional violence."
+
+2025: Chabot Observatory. Trace & track through Pleiades Courtyard, from Spees to Dellum. A fading map and a small golden star: "You Are Here In The Universe." Near Leah, Rachel, and Nellie, cocked skyward in broad daylight for the kids. A childhood haunt? And what coincidence, David's Chabot grade school.^[David as in Andy Samberg, who attended Chabot Elementary.] The long legacy of a 49er, hydraulic miner. 
 
 
 *

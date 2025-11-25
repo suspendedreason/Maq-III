@@ -192,6 +192,7 @@ Jo:
 somewhere, with your pliers and glue, you make your first incision
 
 taxidermy of the bird echoed in the glass-struck brown bird of Only Skin
+- 
 
 long face, long ears, burro: donkey themes
 
@@ -260,6 +261,12 @@ A skinlessness, a sensitization needed, to get an album written. Now she takes a
 *
 
 Shallow waters—kneedeep—trudging—stretch every direction—high tide, p'haps, the gulls overhead, calling the song of a beckoning west; announcing shore to the sea, and sea to the shore. Sandripples underfoot, settled by the waterfrills, by footsteps cloud-dispersed. Non-fatal, drudgery, trudgery, but tiring & sunexposed, p'haps pecked & harrassed. 
+
+*
+
+re: Frost poem, Nabokov invocation, glass-slain bird: (And twenty years later, the image would hold, Winter singing "You were born to break my big hairy football arms / Like clean windows kill the birds" in London's St Matthias's Church.)
+
+*
 
 ## Cosmia
 
