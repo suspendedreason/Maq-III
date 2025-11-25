@@ -278,6 +278,7 @@ The companies of men that came west were emissaries of the future. They carried 
 
 1987: Old Man Bill Burroughs visits the Duke University Lemur Conservation Center, and begins—according to CCRU lore—to have visions and dreams of a Lemurian landscape.
 
+
 [[(Insert) Lemurian Time War]]
 
 1989: Donald E Brown adds to his list of human universals: "males, on average, travel greater distances over their lifetimes," beside "males engage in more coalitional violence."
