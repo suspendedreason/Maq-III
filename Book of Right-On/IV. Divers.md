@@ -9,6 +9,8 @@
 
 _En promenade_ across West Village tobacco fields. A brief crack of light between two symmetric eternities of darkness. Aura, Utro; Aušra, Ushas; Ora, Eos: Many names for dawn, but only one dawn, Héwsōs, in golden hues of rough-hewn prehistoric races. A slim margin between sea and sky and the land at shore.^[Newsom, on her kora style of harp playing: "The idea is that the left hand is very grounded, playing a steady one-two-three-four beat, and that's the earth. But your right hand is doing a one-two-three that never grounds, never resolves, and that's heaven... Heaven and earth come together every 12 beats."] Winter had come to the Nor'east. Icarus, we must recall, was trapped in tower long before he fell.
 
+## Divers (thematic, not the song)
+
 She'd sung of divers before, but glancingly. "Emily," from _Ys_, treats sinking stones:
 > I dreamed you were skipping little stones across the surface of the water 
 > Frowning at the angle where they were lost, and slipped under forever
@@ -24,6 +26,10 @@ And on _Ys Street Band_'s "Colleen":
 The diving important, sure, but equally so, the medium moved through; the substrate swum through; the process as well as product of diving. Geologic layers mined and drilled; an archive excavated; skyfall and pearlplunge. 
 
 The shifting bodies of water had been there from the beginning: Swimminghole and wavespray^["Only Skin"]. The creeks^["Soft as Chalk," "Good Day"] and riverbank (perhaps the Yuma's)^["In California," "Erin," "Emily"]; the clearsweet spring,^["Ribbon Bows"] the mudded flow^["'81"], the waters deep^["Jackrabbit"], the waters raging^["Cassiopeia"]; the fog^["Easy," "Flying a Kite," "Good Intentions"] and boat-sheared San Francisco Bay.^["Emily"]
+
+Siouxsie Sioux's "Slowdive" would braid death and sex, a variant on _le petit mort_^["some small death," "Only Skin"]: "It's a slow dive / When you die slow."
+
+## Birds
 
 And birds, all the birds: The waxwing of "Autumn," the little white dove of "Only Skin" ("made with love, made with glue, and a glove, and some pliers"). loon^["Autumn] & lark"^["Emily"] & chimchooree^["Emily"], swan & sparrow^["Emily," "Sawdust & Diamonds"], goose^["Go Long" & "Baby Birch"] and grouse^["Emily"] and gull^["You and Me, Bess"], jay^["Go Long"] and kingfisher^["Kingfisher"], blackbirds^["Monkey & Bear"], hawks and cuckoos^["In California," via imitated birdsong], turkey^["Cassiopeia"] & vulture^["Jackrabbits"]. A superfan drew up a bestiary: the albatross of "Flying A Kite," the finch of "Only Skin."  
 
@@ -121,15 +127,11 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 - Time sanding—not just down, with grit—but covering up with shifting desert dunes. The _Wake_ had practiced an archaeology of language, tracing the histories of words back through time, embedding linguistic cladograms in its lines. And Freud—though mocked and scorned in Joyce's pages—had found the metaphor of temporal layers similar indispensible. Sedimentation. Archaeology. The mind was topographic, a realm of relic & ruin. Sigmund envied Schliemann above all other men, for his discovery of Troy. "There were Atlantises sunken in the psyche as well as in the ocean."^[Donald Kuspit] Layer after layer, to the deepest—and most valuable—of buried treasures. (Tolkien's Mines of Moria offer a moderating parable, as to the dangers of delving a deep.) 
 	- The analyst had filled his home office, over decade, with prints, sculptures, totems, relics surveyed from world civilizations. A painting of Oedipus and the Sphinx hung over Freud's Benvenisti-gifted, Qashqa'i-draped divan. A terracotta statue of a sphinx perched nearby.  _Four in the morning; two at noon; and three in the evening._ Psychoanalysis was a practice of solving the sphinx's riddle, or else excavating and unearthing the submerged layers beneath the sand. And there was always the pervasive possibility—nay, inevitability—of misinterpreting the damaged & partial fragments found. 
 
-- Traveling through the stars, past doper's planet, past the planet of rude surprises. "There is no avoiding time. The sea of time."^[Sortilège] The island of memory. The waves of forgetfulness. No regrets, then, Ursula—only the Isle of Now. Known all too well by a biographer whose gram'papa had fallen into Erickson's despair, at end of life, rather than integrity.
-- Ramesses II, known for his military campaigns in the Levant 
-- 1818's missive 
-- Stonework stored in the British Museum 
-- The Younger Memnon
-- Power ephemeral, memory lossily rewritten
-- dominion's faded lustre
-- the colossus wreck
+- Watch her, en promenade: Traveling through time, traveling through the stars: Past doper's planet, past the planet of rude surprises. "There is no avoiding time. The sea of time."^[Sortilège] The island of memory. The waves of forgetfulness. No regrets, then, Ursula—only the Isle of Now. Known all too well by a biographer whose gram'papa had fallen into Erickson's despair, at end of life, rather than integrity.
+
+- 
 - A pentimento, penance
+	- Pentimento: the reapparance of an earlier image under and overlayer. Repaint, and repent.
 - (A flock of sheep, raised and slaughtered and skinned for a single book.)
 	- "And the first till last alshemist wrote over every square inch of the only foolscap available, his own body, till by its corrosive sublimation one continuous present tense integument slowly unfolded all marryvoising moodmoulded cyclewheeling history."
 - a milk or lemon juice wash, the new text layered at a right angle perpendicular
@@ -161,11 +163,11 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 	- The past exists only as memory, or text, conceived broadly as those traces which remain etched in our minds or etched in the landscape. What remains of the Shirtwaist catastrophe? *Text*: new labor laws codified in our books of laws. And these new texts make all the difference.
 	- The Shirtwaist Factory: Fire is what lies between the previous legal code, and the one which follows.
 - The singer resurrects the dead, the written-over, writes their name again. _Lazarus exeunt!_
-- The event lives only in print, black and white and red all over. We have no record of Joanna, poring over newspaper headlines, except for the scraps that she salvaged and perdured. Imagine her like Kenner does Pound, reading and misreading captions "in the light of the archetypes with which [her] mind vibrated, never willing to concede a shift of dimension between crystalline myth and the polymorphous immediate."
+- The event lives only in print, black and white and red all over. We have no record of Joanna, poring over newspaper headlines, except for the scraps that she salvaged and perdured. Imagine her like Kenner does Pound, reading and misreading captions: "in the light of the archetypes with which [her] mind vibrated, never willing to concede a shift of dimension between crystalline myth and the polymorphous immediate."
 	- The event lives on as imprint, as Turin's Shroud and Veronica's Veil. "In glimpses as brief of these [Sappho's] presence lingers, like the afterimage of a face," her phrases rubbing off on other bit of writing "like bits of red dye."[^9]
 	- Andy chattin up Iggy Pop at the Tropicana Motel: "Just sing the newspaper. Just sing what it says in the newspaper."
 	- And the glory of Achilles lives only in print, as the deeds of the father are sung only in the proteins passed to son.
-- An anonymous commenter known as George King IV points out the reference to 1917 Broadway's _Maytime_ in the lines "Do you love me? Will you remember?"; Christopher Laws, in his own text, incorporates the pointer, credit erased in the article body but present still in the discourse buried below.
+-
 - In fragment and scraps (their original order decimated) still lie magical powers and sacred mysterium, the opportunity for new spells composed and combinated; for collage, for defragmentation, fragment multiplied ten-fold into some new whole. So Brahma needs Shiva, so does death's decay compost to life.
 - _New York Tribune_ recounts the crash: _Major Mitchel and his instructor, Lieutenant John McCaffery, went out on the grounds early this morning, and were laughing and talking about New York City politics. Lieutenant McCaffery jokingly remarked he was sorry he did not vote for Mr. Mitchel in the last election, and Major Mitchel, as he climbed into his seat, smilingly replied: “That’s all right; it’s all over now.”_ Fifty years later, Zimmerman (the buried identity, overwritten as Bob), boy mayor of new Greenwich sings "It's Alright (Ma)" and "It's All Over Now"
 	- Dylan'd been discovered by Joan Baez, who brought him along on tour, introducing audiences to an unknown opener, covering Dylan's "It's All Over Now (Baby Blue)" and "(Don't Think Twice) It's All Right" (vouched for as Newsom herself was vouched for by Prince Billy)
@@ -181,10 +183,8 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 	- See the cover of _Freewheelin'_, Dylan with Suze Rotolo down Jones Street, just fifty feet from positively West 4th in the West Village, a Volkswagon van in the backdrop. "He wore a very thin jacket," remembered Rotolo, "because image was all." Rotolo's strong influence on Dylan only recently acknowledged (an introduction to Rimbaud, to Brecht)
 	- Pynchon dedicated _Gravity's Rainbow_ to Richard Fariña, husband of Mimi, of Richard & Mimi; TP had been Richard's best man at their wedding. Richard had been a regular of the White Horse Tavern in Greenwich. Mimi Baez, sister of Joan, had been his second wife; his first Carolyn Hester, is all but forgotten (though she invited Dylan to his first studio session) in part because she took time off from music to raise her two daughters. Was she a rival with the Baez sisters, as Columbia University professor and journalist David Hajdu reports, and Hester contests? 
 	- Mimi & Richard, holed composing with an Appalachian dulcimer in a Carmel cabin, before Fariña was killed in an accident on his Harley largely suspected to be a CIA hit. A few months later, riding his Triumph T100 near Woodstock, Dylan suffered a similar accident; though he survived, he ceased touring for nearly a decade.
-- 20,000 bodies buried; 20,000 protestors marching; Verne's sub plunges 20,000 leagues below the sea; 20,000 pounds deposited at Barings by Phileas Fogg, who circumnavigated the world, now a debt for lost wagers
 - printed headlines of Gutenberg's galaxy
-- “We both do something that relies a lot on dark magic. Something you can’t over-explain or it’ll get killed,” she says.
-- (And Siouxsie Sioux's "Slowdive" would death and sex, a variant on le petit mort)
+- Newsom on Sandberg: “We both do something that relies a lot on dark magic. Something you can’t over-explain or it’ll get killed,” she says.
 - "when I’m improvising music with someone and sitting and listening really carefully and playing off what they’re doing and they’re playing off what I’m doing; it starts feeling like an organism in some way." (wormhole to fit)
 - Roger Babson: Predicted Great Depression with physics equations. Fought gravity. Grandson drowned, Stephen Hawking submitted to the essay contest, in New Statesman she wanted to ban Stephen Hawking for life (did she know about Epstein?). “Gradually, I found that ‘old man Gravity’ is not only directly responsible for millions of deaths each year but also for millions of accidents. Broken hips and other broken bones, as well as numerous circulatory, intestinal, and other internal troubles, are directly due to the people's inability to counteract gravity at a critical moment.”
 - Lucia: for a black swan best flush featherquill down lettrines
@@ -204,7 +204,7 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 - https://www.npr.org/2015/10/24/448996970/joanna-newsom-on-nabokov-songwriting-and-music-journalism
 - http://www.fromamouth.com/milkymoon/viewtopic.php?f=23&t=986
 
-Shelley's "Ozymandias" is the primary influence, of course. Shelley had conducted his own aerial experiments: At dusk, in southern England, the poet had launched a revolutionary tract in a small, hand-glued & silken hot air balloon, and wondered where it would land.
+
 
 ## Leaving the City
 
