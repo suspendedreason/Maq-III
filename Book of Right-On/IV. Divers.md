@@ -1,3 +1,4 @@
+The songs not so much performed as drawn like nets dredging sea— heavy with kelp and flotsam and minnows that flashed before darting again to the deep. The troughs of the waves paw like dogs. Which traces back to creekside sitting and all the lines, the borders fading in her little kingdom, beatific, like a vision of the Tree With Lights In It—come undone, skinless, unbuffered and at the mercy of environ. A wild spot, a circle of stones: three days fasting, lonely nights, doing nought but watch the rivers. “I was a completely different person before I went to the river, and a completely different person after… None of the calluses or borders or walls we put up to protect ourselves from going absolutely insane while experiencing life—none of those stood anymore. They had been worn completely away. I was infantile and dysfunctional, a weepy, drunken mess.” Those who've returned have not returned, for the woman who steps back across the threshold is not the woman who crossed it.
 ## Introduction
 
 > ...A dawn, unmarked, undone, undarked, a god... 
@@ -31,7 +32,7 @@ Siouxsie Sioux's "Slowdive" would braid death and sex, a variant on _le petit mo
 
 ## Birds
 
-And birds, all the birds: The waxwing of "Autumn," the little white dove of "Only Skin" ("made with love, made with glue, and a glove, and some pliers"). loon^["Autumn] & lark"^["Emily"] & chimchooree^["Emily"], swan & sparrow^["Emily," "Sawdust & Diamonds"], goose^["Go Long" & "Baby Birch"] and grouse^["Emily"] and gull^["You and Me, Bess"], jay^["Go Long"] and kingfisher^["Kingfisher"], blackbirds^["Monkey & Bear"], hawks and cuckoos^["In California," via imitated birdsong], turkey^["Cassiopeia"] & vulture^["Jackrabbits"]. A superfan drew up a bestiary: the albatross of "Flying A Kite," the finch of "Only Skin."  
+And birds, all the birds: The waxwing of "Autumn," the little white dove of "Only Skin" ("made with love, made with glue, and a glove, and some pliers"). The Kingfisher was a diver, known for the brilliance of its flame as it plummets. loon^["Autumn] & lark"^["Emily"] & chimchooree^["Emily"], swan & sparrow^["Emily," "Sawdust & Diamonds"], goose^["Go Long" & "Baby Birch"] and grouse^["Emily"] and gull^["You and Me, Bess"], jay^["Go Long"] and blackbirds^["Monkey & Bear"], hawks and cuckoos^["In California," via imitated birdsong], turkey^["Cassiopeia"] & vulture^["Jackrabbits"]. A superfan drew up a bestiary: the albatross of "Flying A Kite," the finch of "Only Skin."  
 
 Here, the birds were characters, people. Perhaps they had always been. Was she the stuffed dove? Was she Bobby's owl, wings spread in blood-red dusk, pulling up from a dive before the glass shatters spring? As with asterisms, Newsom had learned the classify fliers from her parents, on childhood walks. But types and taxonomy mattered less than the feeling: watching swallows, "loose-bodied" and joyful, "fling themselves at the sky" in defiance of gravity, in defiance of laws that "seem to govern and define our [human] lives." The saw-wings swinging sickle-arcs across the Yuba's chasm, from the old 49er crossing to the modern bridge, where passerines build mud nests in the cornered concrete trellis.
 
@@ -191,14 +192,9 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 - Thus did MacCready's *Gossamer* trace a lemniscate and touch the infinite, above the [[Marvel Parsons, Strange Angel#Pasadena history notes|Rose Bowl]] lot. (Gossamer: "goose-summer"; cobwebs soft as goose-down, another link between the flight of birds and the flight of man.)
 	- See also Are.na Leonardo channel for quotes on manmade flight
 	- See also CiaTW discourse on flight
-- The songs not so much performed as drawn like nets dredging sea— heavy with kelp and flotsam and minnows that flashed before darting again to the deep. The troughs of the waves paw like dogs. Which traces back to creekside sitting and all the lines, the borders fading in her little kingdom, beatific, like a vision of the Tree With Lights In It—come undone, skinless, unbuffered and at the mercy of environ. A wild spot, a circle of stones: three days fasting, lonely nights, doing nought but watch the rivers. “I was a completely different person before I went to the river, and a completely different person after… None of the calluses or borders or walls we put up to protect ourselves from going absolutely insane while experiencing life—none of those stood anymore. They had been worn completely away. I was infantile and dysfunctional, a weepy, drunken mess.” Those who've returned have not returned, for the woman who steps back across the threshold is not the woman who crossed it.
-- On Joyce connections:
-	- Close friend Pecknold had taken a sabbatical from Fleet Foxes to study Joyce under Kitchner, and Josephine Foster (who Newsom described as recording "the most incredible, knowing, brilliant songwriting, and always backed by interesting instrumentation and fueled by a true, genuine spirit: uncompromising and not influenced by trends or whatever" for *Stopsmiling Mag*) included an arrangement of Joyce poem "My Dove, My Darling" on 2016's _No More Lamps In The Morning_..  
-		- (This in a steady stream of influences on popular song: Car Seat Head Rest's "The Drum," Tangerine Dream's _Finnegans Wake_, Japandroids _Near to the Wild Heart_, Crystal Castles' "Air War," Wilco's proto-Yankee Hotel Foxtrot _Here Comes Everybody_. John Lennon, patron saint of pop music, half a century prior, called his discovery of Joyce "like finding Daddy.") 
-		- And John Cage was a fan, with '85's _ASLSP_ and “Nowth upon Nacht“
-- Wake: the traces and ripples of a passing object. Wake: a funereal vigil. Wake: the entrance of consciousness, a new beginning. A watchful consciousness in circular motion: springing forward, falling back. A shockwave behind motion that inhibits passage. A clearing cut through obstacle, by motion, that enables passage.
+
+
 - An interviewer from Providence Journal strangely specifies their lunch spot as near "Fountain Avenue and L. Ron Hubbard Drive" in L.A.—a block from Scientology's Big Blue. Chosen for a reason?
-- "Each song is running a leg of the relay and then passing the baton to the next song, but they're all ultimately circumnavigating something."
 - [Emma Nevada](https://noehill.com/nevada_county_california/cal0628.asp) 
 - https://www.youtube.com/watch?v=PMd04jxPMnQ
 - https://www.npr.org/2015/10/24/448996970/joanna-newsom-on-nabokov-songwriting-and-music-journalism
@@ -314,7 +310,7 @@ June 25, 2012 at San Fran’s Warfield—how easily I might have been there in t
 
 She was the diver, searching for pearls, always submerged, punctured by fresh-air kisses. Stringing the pearls together into necklace.
 
-To dive, to die and roll the die, a dire fate gainst diorama.
+To dive, to die and roll the die, a dire fate 'gainst diorama.
 
 “one continuous present tense” so ancient history is current-borne, so Fall eternally recurs and reason infinitely regresses
 
@@ -398,9 +394,7 @@ From the Great Light that shines through a pin-hole
 
 ## Time as a Symptom
 
-Joyce: “Joy! Again, around–a pause, a sound–a song: a way a lone a last a loved a long“.
 
-And every joy announcing its mortality—bittersweetness of bodies that don't keep, but change—which neither fade nor end, but turn to something richly strange—and suffer sea-change.
 
 (The last seconds of the song played backwards: "Somewhere far away / Making friends"
 
@@ -419,14 +413,6 @@ And plung'd all noiseless into the deep night.
 Hyperion! Son of the Earth and the Sky! Father of the Sun, the Moon, and Eos, Dawn! He That Walks On High, The God Above.
 
 What patrimony do you preserve, pass on, and pray for? 
-
-Philip Larkin, riffing on Pound ("What thou lovest well is thy true heritage") would close his "Arundel Tomb": "What will survive of us is love."
-
-## Make Hay
-
-The rarest of all birds, read the press release: a timepiece, the missing minutes of recorded sessions, gifted to divers and delvers to divine.
-
-"make hay while the sun shines"
 
 # Themes
 
