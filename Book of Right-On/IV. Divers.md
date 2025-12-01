@@ -293,47 +293,20 @@ American 101st Airborne
 
 ## The Things I Say
 
-Lucia Joyce in Paris, France (as opposed to Paris, Texas...). Lucia, like Newsom, maybe have lost a child; in neither case do we know; all we have are hints. (All we ever have are hints, but some are more conclusive.)
+Lucia Joyce in Paris, France (as opposed to Paris, Texas...). A girl ground out in urban mill, a casualty of consciencelessness, modern culture, and preoccupation. Perhaps Lucia, perhaps like Newsom, had lost a child; in neither case do we know; all we have are hints. (All we ever have are hints, but some are more conclusive.)
 
 Mastering the art of loss: first place, and person, then passion and pride.
 
-A girl ground out in urban mill, a casualty of consciencelessness, modern culture, and preoccupation.
-
-Lucia in : Some lines aimed at Joyce: “What happened to the man you were, / when you loved somebody before her?”
+And who is the man—James proper, or Sammy Beckett, or someone else entire?
 
 Michael Hicks:
 > My mind goes in a few directions as to why this little bar trick would console. First, the sheer topsy-turviness of it all reminds me of reversal. Streams flowing backwards and all that. Second, I’m drawn to the physics of the match, the heating of air like that in hot air balloons. The last direction, though, is to reflect on what draws the wine in. While already an old idea, vacuum technology developed during the age of industrialization, particularly in conjunction with steam engines to keep miners from drowning. Thomas Edison’s incandescent light bulb also relied on vacuum technology to protect its fragile filament. Others then began to explore how vacuum tubes could amplify sound. In a work so immersed in water, light, and sound waves as Divers, the vacuum clearly plays its part. And we shouldn’t forget another critical wave connected to vacuums: gravity.
 
 ## Divers
 
-June 25, 2012 at San Fran’s Warfield—how easily I might have been there in the flesh!—and Joanna takes to the stage with Phil Glass, playing together to save the old Henry Miller Library, where I’d see Owen Pallett just nine months later. Phil playing _Glassworks_ on piano (how it sounds like rushing water; how loops in its glinting polyrhythmic time, ode to the Glass Age). They do Glass and Suso’s “Orchard” together, and “France”—before rotating individual, Joanna on “Sawdust” and “Sadie” before debuting a new song from _Divers_—erroneously called, in press coverage and leaks, “The Diver’s Wife,” to the consternation of Joanna (“it shifts the meaning entirely”). 
-
-She was the diver, searching for pearls, always submerged, punctured by fresh-air kisses. Stringing the pearls together into necklace.
-
-To dive, to die and roll the die, a dire fate 'gainst diorama.
-
-“one continuous present tense” so ancient history is current-borne, so Fall eternally recurs and reason infinitely regresses
-
 Twinning, gender, the boundary (“cross the border of my heart”) between men and women, ocean and shore. These some of the themes of the new record, whose harps plunge and surface (_Dalloway_), seeming to fall and rise and yet stay in the same place, like a Shepard scale. 
 
 > The little boy had wandered away from his mother, tacking across the grass to the play structure. His mother watched him go, proud, tickled, unaware that every time they toddled away from you, they came back a little different, ten seconds older and nearer to the day when they left you for good. Pearl divers in training, staying under a few seconds longer every time. (Michael Chabon, _Telegraph Avenue_)
-
-Pier-bound Penelope, pearls as dew drops, a shawl spun from dew threads and ocean spray; and the widow on her widow-walk who does not know she is a widow. Some crossings cost everything. Emmet D. Lazarus, a new colossus salutes your weary wagons like galleons crossing seaplains.
-
-Phosphoresce: To absorb light & emit it at lower wavelength, after short delay [TODO: Fact-check vs fluorescence].
-- But also: Phosphorous is the morning star, Venus, i.e. "to see my true love rise." Is her true love, then, some star or planet? Joseph Campbell says that the ocean, symbolizing chaos, is the birthplace & deathplace of the sun, whose energy (Eliade now) organizes chaos into cosmos. Meanwhile, Venus & her girdle give life, by desire, says Lucretius.
-	- Phosphorous, morning star, featuring Tennyson's In Memoriam, subject: a deceased friend returning by ship to England: "All night no ruder air perplex / Thy sliding keel, till Phosphor, bright / As our pure love, thro' early light / Shall glimmer on the dewy decks."
-	- Was such a poem (which consoled even royalty, in its time, and is among Alfred's most famous) perhaps discovered in the wake of earlier, Ys-era morning? "In Memoriam" also features "beneath the clover sod" (Joanna, "Only Skin": "beneath theThe firebreather is beneath the clover") and "Thou bring'st the sailor to his wife" and "I held it truth, with him who sings / To one clear harp in divers tones" and "mirror'd mast" ("double masts") and "reach a hand thro' time." Odds she's read it... 50/50? The eternal Q: Am I projecting a world, or discovering it?
-
-How do you choose your form? How do you choose your name? How do you choose when to kick, exhale, and rise? Exhale, so not to get the bends, in your ascent. And Sortilège: "Change your hair, change your life." The same freedom of Bobby Zimmerman or a Betty James turned Lola. Of a Callahan, playing cowboy Cohen & Cash on _Gold Record_.
-
-"How do you choose your name?" Not Roberta but Joni; not Zimmerman but Dylan; and all Dicky Fariña's fibs, gee whiz. Andy be David now; and Betty James Lola. 
-
-Diver; sailor; woman on the pier. Among the warmbloods, mother sits the roost and father forages. As two might keep a fire burning: one to tend, and one to forage wood. (_And it is terribly good to carry water & chop wood._)
-- As **eggs**, being the choosy party, are a selection force on sperm, gatekeepers to continued play, and wait, with nutrient intensity, working that internal metabolism, that inner fire stoked by father-foraged resource.
-
-"Doubled hull, double mast": The hull a bulwark against the sea: a boundary, a membrane against chaos. While the mast is an upright individual, a prayer of a cross, bare element in the algebra of structure: tall & strong & straight, to keep ahold of billowing sails. The erect backbone of the ship, in Sitka spruce, Norway pine, or Douglas fir. 
-- Nabokov too speaks of "mists and masts": the primordial nebulosity, and the human cross, the grid, the tower, the phallus—all these symbols of the constructive and ordering impulse, and the murky in which it steers kubernetes
 
 ## Same Old Man
 
