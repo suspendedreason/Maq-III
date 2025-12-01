@@ -293,11 +293,6 @@ American 101st Airborne
 
 ## The Things I Say
 
-Lucia Joyce in Paris, France (as opposed to Paris, Texas...). A girl ground out in urban mill, a casualty of consciencelessness, modern culture, and preoccupation. Perhaps Lucia, perhaps like Newsom, had lost a child; in neither case do we know; all we have are hints. (All we ever have are hints, but some are more conclusive.)
-
-Mastering the art of loss: first place, and person, then passion and pride.
-
-And who is the man—James proper, or Sammy Beckett, or someone else entire?
 
 Michael Hicks:
 > My mind goes in a few directions as to why this little bar trick would console. First, the sheer topsy-turviness of it all reminds me of reversal. Streams flowing backwards and all that. Second, I’m drawn to the physics of the match, the heating of air like that in hot air balloons. The last direction, though, is to reflect on what draws the wine in. While already an old idea, vacuum technology developed during the age of industrialization, particularly in conjunction with steam engines to keep miners from drowning. Thomas Edison’s incandescent light bulb also relied on vacuum technology to protect its fragile filament. Others then began to explore how vacuum tubes could amplify sound. In a work so immersed in water, light, and sound waves as Divers, the vacuum clearly plays its part. And we shouldn’t forget another critical wave connected to vacuums: gravity.
