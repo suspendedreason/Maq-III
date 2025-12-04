@@ -12,6 +12,8 @@ _En promenade_ across West Village tobacco fields. A brief crack of light betwee
 
 ## Divers (thematic, not the song)
 
+Twinning, gender, the boundary (“cross the border of my heart”) between men and women, ocean and shore. These were some of the themes of the new record, whose harps plunge and surface (_Dalloway_), seeming to fall and rise and yet stay in the same place, like a Shepard scale. Diving below.
+
 She'd sung of divers before, but glancingly. "Emily," from _Ys_, treats sinking stones:
 > I dreamed you were skipping little stones across the surface of the water 
 > Frowning at the angle where they were lost, and slipped under forever
@@ -291,17 +293,6 @@ simulacreage portmanteau: a sory of illusory space
 
 American 101st Airborne
 
-## The Things I Say
-
-
-Michael Hicks:
-> My mind goes in a few directions as to why this little bar trick would console. First, the sheer topsy-turviness of it all reminds me of reversal. Streams flowing backwards and all that. Second, I’m drawn to the physics of the match, the heating of air like that in hot air balloons. The last direction, though, is to reflect on what draws the wine in. While already an old idea, vacuum technology developed during the age of industrialization, particularly in conjunction with steam engines to keep miners from drowning. Thomas Edison’s incandescent light bulb also relied on vacuum technology to protect its fragile filament. Others then began to explore how vacuum tubes could amplify sound. In a work so immersed in water, light, and sound waves as Divers, the vacuum clearly plays its part. And we shouldn’t forget another critical wave connected to vacuums: gravity.
-
-## Divers
-
-Twinning, gender, the boundary (“cross the border of my heart”) between men and women, ocean and shore. These some of the themes of the new record, whose harps plunge and surface (_Dalloway_), seeming to fall and rise and yet stay in the same place, like a Shepard scale. 
-
-> The little boy had wandered away from his mother, tacking across the grass to the play structure. His mother watched him go, proud, tickled, unaware that every time they toddled away from you, they came back a little different, ten seconds older and nearer to the day when they left you for good. Pearl divers in training, staying under a few seconds longer every time. (Michael Chabon, _Telegraph Avenue_)
 
 ## Same Old Man
 
@@ -340,7 +331,6 @@ It is water, though it's frozen
 The mill converts circular, cyclical motion into vertical motion of the saw, as it cuts through timber, which is converted into planks and sawdust.
 
 This record was written during her return to New York. And New York was home to something which, in her early twenties, she'd disdained: music and "artistry" that was "soulless, mindless, watered-down, image-obsessed, [and] artless." A fashion-chasing of "whatever was big in Williamsburg" Brooklyn, performances by "fraudulent vampires" (_Stop Smiling_, 2006). She did not like the fashion industry, although she loved "beautiful garments." "The thing I don’t like about fashion is that it changes so fast. I don’t like disposability. Whenever I have something I love, I want to have it and appreciate it forever. I don’t want to change it. I don’t want to get rid of it. I don’t want it to be suddenly unacceptable to wear it or have in my house," she told _Vogue_ in 2015. Mortality and trends, then, were linked.
-## You Will Not Take My Heart Alive
 
 ## A Pin-Light Bent
 
