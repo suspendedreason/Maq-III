@@ -409,6 +409,8 @@ Every sorry carries the sweetness of being; every joy carries the sorrow of ceas
 The whip-poor-will much-storied, from Dickinson to Frost; Lovecraft's appropriation of American-Indian folklore (nightjar as death-omen, capturing a soul as it flees the body), to Faulkner's "Barn Burning" (the whippoorwill's increasing call an aural announcement, a la bell chime, of approaching dawn). Elton John's "Philadelphia Freedom" features a flute line, mimicking the nightjar's call. 
 
 Was _Divers_ a dream, as the _Wake_ is often thought to be a dream? And were the calls of whip-poor-wills, at close, an omen of a waking dawn?
+
+The nightjar is a ghost of the dark forest, a hidden haunting. And the voices of the old records, squeaking out from a lost world: Those are the voices of ghosts. (It is recording—etching, in stone or clay, wax or vinyl—which preserves the trace externally, an external memory, accessible, learnable. And why the poem, painting, photograph: are forms of time-traveling, as memory and dreams are forms of time-traveling, the only real forms we know.)
 # Overflow
 
 
