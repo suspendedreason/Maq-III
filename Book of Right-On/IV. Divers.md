@@ -12,6 +12,8 @@ _En promenade_ across West Village tobacco fields. A brief crack of light betwee
 
 ## Divers (thematic, not the song)
 
+Toe-grip on the not-too-slick surface: tight-springed & sound.^[Shel Silverstein, "Diving Board"]
+
 Twinning, gender, the boundary (“cross the border of my heart”) between men and women, ocean and shore. These were some of the themes of the new record, whose harps plunge and surface (_Dalloway_), seeming to fall and rise and yet stay in the same place, like a Shepard scale. Diving below.
 
 She'd sung of divers before, but glancingly. "Emily," from _Ys_, treats sinking stones:
