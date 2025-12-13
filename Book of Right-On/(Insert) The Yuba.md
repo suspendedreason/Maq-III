@@ -20,7 +20,7 @@ Steamboats ran these river-runs—either shipped around the Horn & reassembled i
 
 *
 
-The life-giving Uba, giving rise to redmaids, winecups, sticky Chinese houses. To manroot, milkmaids, and milkweed. To dogwood, knotted clover, and golden fleece; snowdrop, tufted poppy, Henderson's shooting star; miner's lettuce and wild cuke; fiddleneck & spider lupine & pretty faces. 
+The life-giving Uba, giving rise to redmaids, winecups, sticky Chinese houses. To manroot, milkmaids, and milkweed. To "virgins like dogwood, milkweed"^[_The Sound & the Fury_], to knotted clover and golden fleece; snowdrop, tufted poppy, Henderson's shooting star; miner's lettuce and wild cuke; fiddleneck & spider lupine & pretty faces. 
 
 Jackrabbits run, long-eared, under brush and over burrows. Sleeping in blinded "forms," scraped and camouflaged depressions. (Hiding from kayauts, natch. Not how rare you are, but how hard you are to see.) Hares, really, the jackrabbit. large and strong-legged, pale-underbellied.
 
