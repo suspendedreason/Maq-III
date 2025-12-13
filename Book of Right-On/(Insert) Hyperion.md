@@ -1,5 +1,9 @@
 _See also [[(Insert) Lemurian Time War]]_
 
+> The datumplane analog of Brawne Lami and her retrieval persona lover strike the surface of the megasphere like two cliff divers striking the surface of a turbulent sea. There is a quasi-electrical shock, a sense of having passed through a resisting membrane...^[_The Fall of Hyperion_
+
+> 
+
 _Hyperion_ opens with a Ballardian Jurassic, all reptilian swamp, regression primeval—and launches into a pilgrimage perhaps back through time, to some ancient or future source of terror. Travel as time travel.
 
 A nested frametale, oft stacked three four five levels deep, and in the ancient lineage: from the _Kalilah Wa Dimnah_ to Boccaccio's _Decameron_ to Chaucer's _Cantebury Tales_ (the "Knight's Tale" borrowed, an Italian export^[From Boccaccio's _Teseida_, natch.]) A future, space-exploring civilization worshipping St. Teilhard de Chardin, or practicing the post-poetics of a Zen Gnostic. The characters exploring labyrinthine worlds, left by some unknown Promethean maker: the text will not yield; the makers' presence leaving no traces beyond the stone mazes in a planetary crust, or the sphinx at the Time Tombs, where shielded in anti-entropic fields, which move steadily backwards against the greater temporal currents.
