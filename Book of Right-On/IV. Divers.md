@@ -151,6 +151,7 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 		- In that rich earth a richer dust concealed;
 		- The arch briefly electrified with thousands of bulbs for the 1909 Tricentennial of Hudson's arrival
 		- 1958 Last Car Thru Washington Square
+			- From Fifth Avenue, you could see the Twin Towers, squared & framed, through the Washington Arch.
 		- Lovecraft, in his twenties walks, had exhaustively surveyed Greenwich—a "living past" with "labyrinthine ways"—which he prized for its old stately architecture and public monuments (though Minetta he called "distinctly squalid" and Bleecker a "tortuous Italian slum").
 	- Colonel Viele's 1874 map of watery idyls still the engineers' authority, traces passed and perdured from the Zelig-like Egbert (see his pyramidal mauseoleum at West Point, guarded by sphinxes, and a buzzer installed in the coffin in case of animate burial.)
 	- A mile south, the County Courthouse constantly pumping out the old pond, ever on the verge of deluge 
