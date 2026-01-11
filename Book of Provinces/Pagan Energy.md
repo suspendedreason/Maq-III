@@ -7,7 +7,7 @@ Notes: "See also: The Sublime, Herakles slays his children, Joseph Banks in Tahi
 Related entries:
   - "[[The Way of Water]]"
   - "[[3. A Western Diary]]"
-  - "[[To The Thin Red Line]]"
+  - "[[The Thin Red Line]]"
   - "[[Wond'ring, Wand'ring (The Scientist & The Sublime)]]"
   - "[[Another Green World]]"
   - "[[Surfin' Safari]]"
