@@ -147,6 +147,7 @@ Snowfall'n, the snomelt reflex & glints the sunlite. Nearby, cost-cutting contra
 - Rimless floods, unfettered leewardings.
 - Minuit's minuet minute in memory, now on the Minettas's charming corso swerve'n'bend where Mannette brook once ran. (Shine a flashlight down the Victorian manhole, or a grate in the Law School basement, you'll see the stream still flowing through the sewers.)
 	- occasionally bubbling up through a glass tube installed at 2 5th Avenue? (Or is it mere publicity stunt, tap water diverted? The mineral deposits and soil stains accumulated in the wake of its anti-gravity travels doth attest a verisimilitude.) 
+	- Lenape population of Manhattan originally centered on this creek
 	- babbling from Union through Washington Square, passing under arch's inscribed Tuckahoe marble and exiting downingstream and seaward. A drain diverting the stream round the new burial ground of 1808, a wooden culvert westward rerouting, water washing
 		- In that rich earth a richer dust concealed;
 		- The arch briefly electrified with thousands of bulbs for the 1909 Tricentennial of Hudson's arrival
