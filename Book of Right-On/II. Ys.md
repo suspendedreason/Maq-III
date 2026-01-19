@@ -142,6 +142,8 @@ Images, objects, and symbols of her homeland return regularly throughout the rec
 
 The Pharisees dredging the tall grass, dragging a comb through the meadow (an Ace over the Moon of Vega)
 
+Pharisees: Costumed in the holy, the garbs of the priestly, to elevate their status. Men of letters, who lack spirit. Box-checkers and opticrats, all of 'em.
+
 There are cycles to this thing. Persephone spends half the year beneath ground and Earth becomes a wasteland; Persephone arises, is reunited with Demeter. (A sun that banishes winter.) 
 
 Jo, On Emily: "She likes to feel the sunlight on her face."

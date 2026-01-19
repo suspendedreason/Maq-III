@@ -226,6 +226,8 @@ The old veil of desire—a broken bone, recast—a splinted shell—a fallen fra
 
 A kingdom falls; all its lines reconfigures.
 
+Spruce Goose: Hughes H-4 Hercules colossus, built for WW2
+
 Michael Hicks on "Goose Eggs":
 > Throughout Divers, we see things descending to earth: little leaves, poor flight attendants, hotdogging loons, daredevilish pilots. At first glance, however, “Goose Eggs” appears to focus more on taking flight, lifting off, rather than landing.  
   
