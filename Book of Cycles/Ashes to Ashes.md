@@ -1,6 +1,8 @@
 ---
 Related entries:
   - "[[Waste]]"
+  - "[[Rot]]"
+Notes: On death, fire, rebirth, and dust.
 ---
 > In my periphery the relic glows. Muscle becomes lake and bone boils to dust. Harvest me. A sorceress once wrote _I do not want to create immortality. Must be a real end. I am tired of listening to lectures from the pulpit about rebirth, and hope._ _There is no tragedy in the passage of structures and the things they contain; the most devastating part of humanity is its undying will to lose no part of itself...[^6]
 

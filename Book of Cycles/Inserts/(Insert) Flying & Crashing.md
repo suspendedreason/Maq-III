@@ -1,3 +1,14 @@
+---
+aliases:
+  - the exquisite science
+tags:
+  - dissensus
+  - heronbone
+  - the-exquisite-science
+---
+_The blue deep thou wingest,  
+And singing still dost soar, and soaring ever singest._^[PB Shelley, "To a Skylark"]
+
 other_life
 is a poet a wonderworker, luke?
 

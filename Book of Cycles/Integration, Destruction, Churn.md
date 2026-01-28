@@ -6,7 +6,6 @@ tags:
 Book candidates:
   - Cycles
 ---
-
 Sky-touched we are, animals of mud touched by the sky, touched by Apollo's clear blue clarity... 
 
 Animal earth newly reanimated, a rising and a falling. Into consciousness into self-consciousness with all its gnosticmuddle, damned we are by knowledge, elevated and sent below... By spice we are converted, by lightning strike, by thunderword. A benighting and beknighting, and enlightening that radiating burns the skin.

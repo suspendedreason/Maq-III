@@ -5,6 +5,7 @@ tags:
   - rot
   - decay
   - decadence
+Notes: First published in Leo Kim's Empty Set, as the lead-off essay of the lead-off issue 01.
 ---
 To understand the rotting fruit, we must know the fertile flower. 
 
