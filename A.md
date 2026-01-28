@@ -22,8 +22,10 @@ The firefly still blinking, in the stomach of the frog that's eat it.
 
 *
 
-They're our popolo, the cabbie explained. We all share a father Pope.
+A bully, a brat, & a blacksheep start a band. Seacrowd singing. Bag'o'bones beneath the Pavement. Queer means oblique, hence _Slanted & Enchanted._
 
 *
 
-A bully, a brat, & a blacksheep start a band. Seacrowd singing. Bag'o'bones beneath the Pavement. Queer means oblique, hence _Slanted & Enchanted._
+Larvae of _hemeroplanes triptolemus_: Oz materializes, some wormtongue feigning forktongue, playing snake & asking starling: Which way, Western passerine? And passerine, pondering sphinxlike.
+
+*
