@@ -1,0 +1,3 @@
+We call celebrities "stars" because of an old Greek notion, catasterism: mortals winning an immortal place in the skies through earthly dead. The constellations of Herakles, Orion, Castor. Even on earth, these figures seem to shine with an inner light, perhaps this is an illusion, and they only reflect the light we cast upon them. Bright, perhaps, but distant. Hollywood evolved into a star system, just as a sporting offense may be heliocentric.
+
+And indeed, we are guided, & steer by these stars, in social learning. [NB: Social learning = Girardian mimesis + Bourdieusean distinction, i.e. a barberpole model of fashion.]

@@ -3,6 +3,8 @@
 1. The `wordcount` alias can be called from within any folder to recursively fetch total words nested within all that folder's MD files.
 
 As of 260128, it appears, on consultation with Cristóbal, that the best technological approach for the Maqamat is to build it out of Markdown files, with custom code to demarcate links (wormholes, campaigns, and so on), and then building a MD to TEX compiler.
+- Some system for managing keywords (==stream==, ==pearl==) and a glossary
+- Some system for indexing
 
 ## Relationship to Maqamat ecosystem
 
@@ -25,6 +27,8 @@ Metadata is organized alphabetically, except for "Notes" which always comes last
 Tags are always lowercase and hyphenated, e.g. `los-angeles`.
 
 ## Campaigns
+
+Open Q: How do campaigns differ from index entries, e.g. 'California entries.'
 
 ### By experience
 
