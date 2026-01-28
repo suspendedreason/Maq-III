@@ -18,6 +18,7 @@ tags:
   - the-zapotec
   - the-mexica
   - j-h-prynne
+Notes: "There are a ton of emails and letters that could go in the Maqamat... The Incorporation emails with Cris & Chris; the 2024 American roadtrip & 2025 Brazil letters; the End of Critique megathread... One question is: Why include any of them? Why not pack up a correspondence collection midway through life, instead of putting their talky, transient exuberance in a book that's hypercompressive and a bit more chiseled-in-stone?"
 ---
 Anyways, some of you have heard this story before but I was talking to Anteros recently, I was saying how I was talking to Lucy Jakub and Sam Fentress at a party decently? And I was saying how I'm still learning to read, how I don't know how to read half of what I pick up these days and the half I can read I only half know how to read it.
 

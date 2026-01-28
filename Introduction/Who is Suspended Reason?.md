@@ -1,3 +1,5 @@
+---
+---
 And me—a wandering ronin, a man'o'the waves. Pragmatist by temperament; bridge engineer by way of aspiration.
 
 "A man of no fortune, and with a name to come."

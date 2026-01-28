@@ -1,5 +1,6 @@
-_Note: Consider restructuring, starting with mood cycles (the most instantly relatable model) and then, via "mood as weather forecasting," move on to objective calibration cycles, and how mood tracks prediction error._
-
+---
+Notes: Consider restructuring, starting with mood cycles (the most instantly relatable model) and then, via "mood as weather forecasting," move on to objective calibration cycles, and how mood tracks prediction error.
+---
 ### On structure
 
 All ==structure== that is concerned with conserving or harnessing ==energy== (work) is infrastructure… Anyone involved in the production of structure, insofar as it is not pathological or “for its own sake”—anyone involved in the contestation of structure, the restructuring and even destructuring of structure—is concerned with managing the world’s ==energy flows==...
@@ -102,18 +103,18 @@ Amidst his metaphors, our cyclical form:
 ### The Cycle
 
 
-    There is a girl in New York City  \
+There is a girl in New York City  \
 Who calls herself the human trampoline  \
 And sometimes when I’m falling, flying  \
 Or tumbling in turmoil I say \
 “Whoa, so this is what she means”  \
-She means we’re bouncing into Graceland \
- \
-—“Graceland,” Paul Simon
+She means we’re bouncing into Graceland^[“Graceland,” P Simon]
 
 We can imagine the cycle as hill-climbing or flying; we are indifferent… Ascent (travel against gravity) is effortful, directed at desired states. Descent (travel with gravity) is dangerously effortless, happens “on its own”…  A bird, flying, flaps to rise and glides its fall. (Or is raised, with luck, on karmic thermals, a causal momentum…)
 
 [Here, an image illustrating the flap-and-glide flight pattern of birds.]
+
+_See also [[(Insert) Flying & Crashing]]_
 
 Between the sinewave hills the mountaintroughs; between the local maxima of a fitness landscape, local minima where the water settles… Pulled and trapped by gravity, “islands” they’ called, ecologically speaking… Island: any strongly bounded subenvironment… It can be a body of water stranded in land, or a body of land stranded in water… Desert oasis as island. 
 

@@ -56,9 +56,9 @@ I am greedy and choose to not choose.
 I have no respect for components without subcomponents.
 
 I resent never having made love in a Quizno's
-Or at least a McDonals.
+Or at least a McDonalds.
 I resent my inability to do anything but make love
-When I'me having sex with people.
+When I'm having sex with people.
 
 When I was young, I resented waking up with
 A sunnny disposition and a giggle,
