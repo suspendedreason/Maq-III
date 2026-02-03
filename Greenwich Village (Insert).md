@@ -22,6 +22,8 @@ A few decades later, Sam Shepard waited tables at the Village Gate jazz club off
 
 Kerouac lived here, visiting Wha and Reggio and White Horse; as did Pollock, with Lee Krasner, visiting Cedar Tavern alongside de Kooning and Rothko, incubating AbEx. Basquiat was found dead on Great Jones Street, of overdose. Willa Cather lived here, and Sid Vicious died here, both on Bank Street, and Joseph Wood Krutch resided just downtown off Barrow. Theodore Dreiser was just south of the Square, down the block from James Agee and Gregory Corso, half a century later. 
 
+San Remo at 93 Macdougal was chronicled by Kerouac as a place where "they are intellectual as hell and know all about Pound"; its tables hosted meetings between Beats, New York School poets, and members of the Living Theater.
+
 Stonewall, 1969, began the modern gay rights movement
 
 But the city is no longer a "glorious jewel, blazing with the thousand rich and brilliant facets" (Wolfe).
