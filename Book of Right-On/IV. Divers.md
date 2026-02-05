@@ -1,4 +1,6 @@
 The songs not so much performed as drawn like nets dredging sea— heavy with kelp and flotsam and minnows that flashed before darting again to the deep. The troughs of the waves paw like dogs. Which traces back to creekside sitting and all the lines, the borders fading in her little kingdom, beatific, like a vision of the Tree With Lights In It—come undone, skinless, unbuffered and at the mercy of environ. A wild spot, a circle of stones: three days fasting, lonely nights, doing nought but watch the rivers. “I was a completely different person before I went to the river, and a completely different person after… None of the calluses or borders or walls we put up to protect ourselves from going absolutely insane while experiencing life—none of those stood anymore. They had been worn completely away. I was infantile and dysfunctional, a weepy, drunken mess.” Those who've returned have not returned, for the woman who steps back across the threshold is not the woman who crossed it.
+
+At All The Birds, feminist scholars Melissa Marturano and Rachel Parent speculate there is a "chiastic structure" to Divers, with each song having a pair. (Chiasmatic structures are X-shaped; in rhetoric they take the form of ABBA; in anatomy, they signify crossings or intersections.)
 ## Introduction
 
 > ...A dawn, unmarked, undone, undarked, a god... 
