@@ -84,5 +84,8 @@ Or leave.
 
 *
 
+He always wondered if he could've been a film director, if he hadn't been a coward.
+
+He worked in the wilderness—which, he liked to quip, was where civilization came from.
 
 *
