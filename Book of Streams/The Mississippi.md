@@ -1,3 +1,5 @@
+"Mississippi!—the word winds with chutes" [W. Whitman]
+
 ## Meta & plan
 
 - Siege of Vicksburg

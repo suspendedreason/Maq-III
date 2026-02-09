@@ -27,6 +27,12 @@ The Pittsburgh Plate Glass Co. and Pittsburgh Corning Corp collaborating on the 
 
 > Within the past twenty or thirty years, however, glass manufacture has been transformed from an art into an exact science; from a handicraft into a mechanized industry. The spirit of the days when all the glass factories were moved to a closely guarded Mediterranean island and glass workers kept virtual prisoners is definitely gone; replaced by an era of intensive scientific research and experiment, with resulting discoveries pooled by glass makers all over the world.
 
+*
+
+1964/65: the Festival of Gas, at New York's World's Fair
+
+*
+
 
 ---
 

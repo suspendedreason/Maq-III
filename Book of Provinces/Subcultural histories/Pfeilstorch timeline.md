@@ -42,7 +42,7 @@ April X 2022
 Neil, Hito, and Suspended meet up in Dogpatch, San Francisco for drinks, shitake jerky, play pool and smoke a spliff walking through downtown
 
 May 29 2022
-Suspended & Hito go for a walk along Mississippi, talking about representation obscuring details, the stability of environment and evolved heuristics
+Suspended & Hito go for a walk long the winding chutes of the Mississippi, talking about representation obscuring details, the stability of environment and evolved heuristics
 
 
 
