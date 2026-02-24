@@ -33,6 +33,8 @@ the old Dutch Canal
 
 ### Greenwood
 
+Monk parakeets in the gatehouse stoney gothic spires, import of the Andes...
+
 The structure is the affordance, lichen on the century-old tombstones making the worn marble faces visible by selectively occupying shaded grooves and avoiding sunny protrusions. The topography of the marble becomes the topography of sunlight, and the topography of plant growth, in stacked layers...  
   
 The only reason the cemetery is here is cuz of the Ice Age. We're standing right at the old glacial front of the Laurentide Ice Sheet, an ancient boundary between land and ice, an endless stretching sheet tall as a skyscraper. Here, in the "terminal moraine," there is an enormous outwash over the bedrock, an enormous rocky ridge of deposited debris upturned and pushed down by the advancing glacier. The bedrock of Brooklyn and Long Island is below sea level; it is only because of the terminal moraine that the land is now above the sea and habitable. And it is because of how difficult it is to build on terminal moraine, with all its scattered rocky debris, that areas like Greenwood and Prospect and Highwood were originally designated a cemetery and public parks, respectively. Those dispersed stones, smooth and round and polished from the glacial melt-water, were collected and used to line the dug paths of the cemetery. Small pockets and dales had been carved from the glacier's path, filled with melted ice water, and they became ponds to house painted turtles which remain in the cemetery to this day.  

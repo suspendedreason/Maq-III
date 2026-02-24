@@ -224,6 +224,8 @@ Let the Spirit move you again"
 
 ## Goose Eggs
 
+"Oh the wild geese a-flying a-flying a-flying... The wild geese a-swimming upon the grey sea... They will never return, for the white horse has scunnered... The white horse has scunnered upon the green lea." [_Master and Commander_]
+
 The old veil of desire—a broken bone, recast—a splinted shell—a fallen frame—an integrity shattered—in shards, in shards—a frame, a form, a world, a life—Humpty's tos't tumbled accompanied by popcorn-police gossip—but the eggy proteins make tomorrow's monsters.
 
 A kingdom falls; all its lines reconfigures.
