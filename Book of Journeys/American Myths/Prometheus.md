@@ -1,3 +1,5 @@
+_See also screenshots in Movie Stills Are.na chan_
+
 One thing I've been thinking a lot about lately is the very prevalent three-tiered world model, very robustly cross-cultural, that there is some sort of underworld Hades, and some form of sky-heaven, and humans live in the world between. In its dust and its mud. In the middle Earth, in the center of things—the same instinct that backs geocentrism.  
   
 Often the spatial Y-axis of this world-model pairs with Time. The past is buried below, and belongs to the underworld. What is in the sky is what’s to come: the prophecies of stars; the tidal tug of the moon; the vaporization of water, and the coming of rainclouds.  
