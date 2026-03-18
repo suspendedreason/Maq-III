@@ -10,3 +10,5 @@
 - [[(Insert) The Other Newsoms]]
 - [[V. Moorcrest]]
 - [[Book of Coins]]
+
+_and see the [are.na channel](https://www.are.na/suspended-reason/california-1512100808)_
