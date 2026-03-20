@@ -67,7 +67,7 @@ Patricia Storace, "Queen of the Night":
 
 *
 
-From sea to forest, from forest to sea, following the path of the cetacean. From the downhill trickle of a mountain stream to the upright structure of a tree—gravity-defying, Babel-like—and back into the stream. <Wormhole to Auden on counterforce, the stream & the tree> >Wormhole to LoTR section: “Legolas Greenleaf, long under tree / In joy thou hast lived. Beware of the Sea! / If thou hearest the cry of the gull on the shore, / Thy heart shall then rest in the forest no more.” >
+From sea to forest, from forest to sea, following the path of the spindle-celled cetacean. From the downhill trickle of a mountain stream to the upright structure of a tree—gravity-defying, Babel-like—and back into the stream. <Wormhole to Auden on counterforce, the stream & the tree> >Wormhole to LoTR section: “Legolas Greenleaf, long under tree / In joy thou hast lived. Beware of the Sea! / If thou hearest the cry of the gull on the shore, / Thy heart shall then rest in the forest no more.” >
 
 *
 
