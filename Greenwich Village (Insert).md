@@ -1,3 +1,7 @@
+---
+aliases:
+  - Greenwich
+---
 Hangman's Elm, or the Hanging Tree: from when Washington Square was a public gallows and potter's field (largely for yellow fever victims). Forty meters tall, and 350 years old, perhaps Manhattn's oldest, older even than Peter Stuyvesant's pear, on his sprawling country home property east. But it is well-doubted whether than were hanged there. Highwaymen may have been executed, for the entertainment of Marquis de Lafayette. Then the Square was a parade ground for the National Guard, horse-drawn artillery sinking into the marshy graves. McKim Mead & White's design for a wooden arch, replaced soon-after by a limestone replica & face. Harry Kendall Thaw would be tried for the killing of White, in the Jefferson Market Courthouse, from whose current-day library basement this line of text is being composed.
 
 Here a stonecutters guild, here the invention of Samuel Morse's telegraph, and Samuel Colt's six-shooter. A few blocks north, Edison leased his headquarters, the first lit fully by electric power. Here the Union general Daniel Butterfield composed Taps, and Old Fuss & Feathers was gifted a brownstone, and the engine for the ironclad _Monitor_ was manufactured at Delamater Works.  To the south, in Collect Pond, John Fitch tinkered with his steamboat. 
