@@ -32,6 +32,8 @@ Her relationship has a bad engine. It breaks down right outside his garage. He s
 
 When he sees her it’s “electric.” When he sees her, his past, present, and future come together, in a flash of a 4D time. The rest is logistics. “Why does the tail of the comet always face the sun?” Because it’s not a tail. It is the burningbright dust of the rock as it flies through the sky, burning itself out, gassing out and dying its brilliant evaporative death, knocked out of its tweaked billionyear stable orbit and sent toward the sun. “Yahoo!” 
 
+She is from a family of thinkers. They are the greatest minds of the 20th century. They cannot change a lightbulb.
+
 He introduces himself to her surrogate father. He climbs the Tall Tree, defying gravity. He proves himself as steersman, upon the twin engines of his Harley KH. The King's Choice: 888cc, hydraulic shocks. Just shya 40 horse powers: the power of forty pulling horses are in those engines. Cylinder heads for improved cooling cuz ya can't overheat. A proper American-made engine—a new, and not an old-world marque. He shows himself capable of flight, and steady landing. 
 
 While the Rat Man, the Rodent King, in his laboratorture basement, hooks electrodes to the genitals of rats: This is the man she will marry, and it is because she is all mind and no heart, and because she doesn’t know what she wants, and because she doesn’t believe in herself.
