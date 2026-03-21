@@ -1,7 +1,6 @@
 [
-  "obsidian-footnotes",
   "metaedit",
   "obsidian-git",
-  "obsidian-tidy-footnotes",
-  "automatic-table-of-contents"
+  "automatic-table-of-contents",
+  "quickadd"
 ]
