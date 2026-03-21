@@ -6,6 +6,8 @@ Book candidates:
 ---
 _The past is in a hole in the ground, where the air is cool, and unmoving..._
 
+"WE ARE LIVING TUBES (WORMS). The world flows in through one of our openings (the mouth) to flow out again through the other opening (the anus)."^[Vilém Flusser] We come into the world through a uterine tunnel; and go out through a tunnel of life. We go out worm-bitten and decomposing, tunneled-into... 
+
 Burrowing (by earthworms, rodents, reptiles) mixes earth-sediments, a process known as bioturbation—aerating, irrigating, and sifting sediments and soils. (Good for ==Gardeners==.)
 
 Below, in the sinkholes and the hollowed-out karst, the flowing process of dripping water, small amounts of calcium carbonate ==accumulate==, forming the great ==towers== of stalactites and stalagmites in the cave. What noun will this verb a-mount to?
@@ -26,9 +28,13 @@ But not just the down & out, not merely the Mole-Men in Riverside Park.
 
 But dwarves who delve too deep, discovering a Balrog in the depths, and barring the doors, for final stand & Domesday. They had headed the wrong direction, lured by gold, a false & second sun. (A ring cycle.)
 
+Not just a metaphor:
+
+> In South Africa, in India, and in South Dakota, the gold mines extend so deeply into the earth’s crust that they are hot. The rock walls burn the miners’ hands. The companies have to air-condition the mines; if the air conditioners break, the miners die. The elevators in the mine shafts run very slowly, down, and up, so the miners’ ears will not pop in their skulls. When the miners return to the surface, their faces are deathly pale.^[A. Dillard]
+
 # Psychoanalysis
 
-So too as metaphor for psychoanalytic excavation. Jung was haunted by dreams in which he wandered labyrinthine caves, seeking gemstones. Freud was preoccupied, first and foremost, by archaeology, and metaphors of excavation: a Sphinx, in shifting desert sands; the buried past. 
+So too as metaphor for psychoanalytic excavation. Jung was haunted by dreams in which he wandered [[3. Garden of Forking Paths|labyrinthine]] caves, seeking gemstones. He wished to find the center of himself, and of his world. Freud was preoccupied, first and foremost, by archaeology, and metaphors of excavation: a Sphinx, in shifting desert sands; the buried past. 
 
 The risk is always destroying yourself, digging out your foundations...
 
