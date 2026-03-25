@@ -1,7 +1,17 @@
 ---
 Notes: Consider restructuring, starting with mood cycles (the most instantly relatable model) and then, via "mood as weather forecasting," move on to objective calibration cycles, and how mood tracks prediction error.
 ---
-### On structure
+```table-of-contents
+title: 
+style: nestedList # TOC style (nestedList|inlineFirstLevel)
+minLevel: 0 # Include headings from the specified level
+maxLevel: 0 # Include headings up to the specified level
+includeLinks: true # Make headings clickable
+debugInConsole: false # Print debug info in Obsidian console
+```
+
+
+## On structure
 
 All ==structure== that is concerned with conserving or harnessing ==energy== (work) is infrastructure… Anyone involved in the production of structure, insofar as it is not pathological or “for its own sake”—anyone involved in the contestation of structure, the restructuring and even destructuring of structure—is concerned with managing the world’s ==energy flows==...
 
@@ -15,7 +25,7 @@ Art, properly imagined: structures for re-channeling ==energy==, for intervening
 
 Capital (==structure==) is built using surplus energy… As the amount of surplus energy available increases, the system’s capacity for producing structure increases in turn… 
 
-### On structure: a visual introduction
+## On structure: a visual introduction
 
 
 > Back in his village, Vavilov had found it extraordinarily difficult to obtain a small pane of glass, a batch of factory-made bricks, window catches for the hospital windows, awnings to put over the school doors, or an iron girder for a mill they were building. Nails were in such short supply that they were accounted for individually rather than by weight. It had been difficult to obtain dry, seasoned wood, rather than still-damp spruce, for the school roof. A new floor for the village school had been a source of constant anxiety and taken an inordinate amount of time to complete. A building roofed with corrugated iron had seemed like a mansion.
@@ -26,20 +36,20 @@ Capital (==structure==) is built using surplus energy… As the amount of surplu
 
 <p style="text-align: right">
 Grossman—<em>Stalingrad</em>—via Lysford</p>
-### On papyrus
+## On papyrus
 
 Information: something transmitted by structure (physical patterning) through time. Meaning degrades as the total context in which it made sense degrades… All computation occurs in context, the treatment of a part by a whole… We can translate a Sumerian joke word-for-word, but the punchline forever eludes us… Sapphic papyrus made newly information-carrying by the invention of X-ray fluorescence… 
 
 “A linguistic idea is not a ‘pure’ representation of reality, but an intervention in a history of discourse.” Once-novel, once-shocking ideas no longer shock. Metaphors ==fossilize==. The idea must be made new again. 
 
 
-### Joyce
+## Joyce
 
 Kenner saw Joyce’s _Ulysses_ as progressing from 19C naturalism to a parodic critique of modernist objectivity… The novel begins in the abandoned Martello Tower…  
 
 To Eco, Joyce’s life was an ontological journey marked by belief, disillusionment, and reimagination… The young, Jesuitical Joyce of early _Portrait_ perceives the universe as “organized, systematic whole.” Over _Portrait_’s course, he ==falls== out of faith, is plunged into crisis, and recovers into a modernist individualism of self-as-creator. (The pattern echoed half-a-century later in hippy cults of ==freedom==…) Tradition is extended by individual talent in _Ulysses_—the structure is mythological and archetypal, convened and mustered by cultural participants, rather than inherent, essential, divine…  
 
-### The Tower
+## The Tower
 
 Ford and Martel: “The Tower [card in Tarot]… encapsulates Genesis, the concept of the Fall… The Tower [symbolizes] the failure of systematizing processes, of attempts at capturing the totality in some kind of man-made artifact, whether it be a philosophical system or a civilization. The things of this world cannot contains things of the Other World, and if they try, they will eventually come up against the Real, symbolized in this card by the ==lightning== bolt.”
 
@@ -54,7 +64,7 @@ The lesson of the Tower: there will be no final solution… The lesson of the To
 The Fall of the Tower is a chance to rebuild: to erect a newer, stabler structure with the rubble of the old. The collapse of the Tower is proof that the Tower no longer stands up to the forces it is tasked with defying. Death is an evolutionary strategy for passing information through time…  
 
 
-### On scripts
+## On scripts
 
 Between periods of scriptedness, periods of scriptlessness… The script is a learned pattern (structure) of behavior that conserves energy and supports its own survival… Habit is self-reinforcing, creating the conditions in which it thrives. 
 
@@ -65,7 +75,7 @@ When the environment is disrupted, the script fails and the habit collapses…  
 Therapeutic healing is a process of rewriting personal text. Fabrics need unweaving before they may be rewoven. The reweaving is necessary to accomodate new threads, or the tearing of old threads… Conservation of matter: There are no new materials, only new arrangements. (…_everything a remix, so: this there, that here…_)_ _
 
 
-### On a One-God Universe
+## On a One-God Universe
 
 Dreyfus on Melville: _Moby-Dick_ a “polytheistic” text, in contrast with the monotheism of a (Christian, rationalist, modernistic) One-God Universe…  
 
@@ -74,7 +84,7 @@ This is where post-rationalism wanted to go, in discursive reaction to LessWrong
 The counter-force goes by many names. Pragmatism. Metarationality. Formless empiricism. Hard-light (versus soft-heavy). Timely forms of a timeless and formless path… Every synthesis of accounts is an old joke about technical standards proliferating. “14 standards? Ridiculous. We need one universal standard that covers everyone’s use cases.” (Jump-cut to 15 competing standards…)
 
 
-### On lightning
+## On lightning
 
 > In this mean world of wretchedness and misery, I thought that for once a ray of sunlight had broken upon my life. Alas, it was not sunlight, but a passing gleam, a falling star, which flashed upon me. In its light, in the course of a second, of a single moment, I beheld all the wretchedness of my existence and apprehended the glory and splendor of the star. After, that brightness disappeared again in the whirlpool of darkness in which it was bound inevitably to disappear. I was unable to retain that passing gleam.
 
@@ -87,7 +97,7 @@ Its collapse is terrifying and liberating. The lightning is the epiphany that wa
 Awakening-by-novelty… that-which-is-outside-the-tower, awakening-by-estrangement… the defamiliarization of the schema creates a self-consciousness which is at once a Fool’s Fall from innocence, from hubris, and also an ascension… The kinetic energy of downward motion provides the that momenumtum which swings us upward again… Diving and floating, ascending and descending, are yin and yangs each contained in each other, and none can say where transcendence ends and death begins…  
 
 
-### On romance
+## On romance
 
 Part of the legacy of literary romance and picaresque, whereby a protagonist roams inter- and intra-world, is an adventurer unmoored and unconstrained by a single social system… This is how Joyce saw himself, first to Trieste, then Zürich, now Paris… The hero must adapt himself anew, to each new ecologic, each system of social convention… The wandering protagonist may wander because he has been cast out from a garden, exiled from the social system he calls home… Or he wanders from an unquenchable desire which leads him to renounce the garden which he cannot call home… In crossing rivers (in crossing rivals) he must build bridges; the structure perseveres long after he passes… Sciutto to bat: 
 
@@ -100,7 +110,7 @@ Amidst his metaphors, our cyclical form:
     The sudden agile leap of the poet-philosopher who raises himself above the weight of the world, showing that with all his gravity he has the secret of lightness… 
 
 
-### The Cycle
+## The Cycle
 
 
 There is a girl in New York City  \
@@ -116,6 +126,8 @@ We can imagine the cycle as hill-climbing or flying; we are indifferent… Ascen
 
 _See also [[(Insert) Flying & Crashing]]_
 
+Living is waking work, and dying is sleeping rest. The scraggled Alpine tree which rises up, says Auden, in defiance of gravity, requires the cascade downflow of the mountain spring, and the downbeating power of the sun. And Karl Friston, Pope of Free Energy, says that if a drop of ink fell onto a page, and puddled spreading out, we would consider it a normal state of affairs. But if a drop of ink, dispersed, gathered itself up, and leapt  in the air, we would consider it very peculiar, indeed, almost like a living thing.
+
 Between the sinewave hills the mountaintroughs; between the local maxima of a fitness landscape, local minima where the water settles… Pulled and trapped by gravity, “islands” they’ called, ecologically speaking… Island: any strongly bounded subenvironment… It can be a body of water stranded in land, or a body of land stranded in water… Desert oasis as island. 
 
 So that for example a rock formation, protruding from a crater lake, is an island within an island, doubly separated and doubly bounded… And species’ genetic pools, parted mitotically and held separate by mountain range, begin their algorithmic divergence—similar to the way a river, splitting a valley's people, creates _rivals_—as, for instance, iguanas might & have when castaway a thousand kilos from mainland, washed from mangrove to on magma de Ecuador… 
@@ -127,7 +139,7 @@ Complexity and disruption cast us out—topple the Towers of our labored-for str
 We are Icarus, our wax wings melted at the moment of our greatest (manic) joy. (Lightness, euphoria, clouds.) And dissolved at our moment of greatest ecstasy—==plunged== into the ==sea== below. (Another of Father’s experiments…) From light into darkness, thin air to heavy water: crashing and diving into underworld… From Heavenly faith to the Hellish infidelity, a crisis of consciousness. Pulled by gravity, sucked by downdraught, whisked by whirlpool drowned. The heavens are a high-flying mania, the ecstasy of low entropies and immaculate conceptions—the world simplified, seeming (as a crack of light between the darkness) to fit a simple model—while Pluto mans the melancholia entropy reasserted, never defeated, the Pit of all that which escapes our models… 
 
 
-### On species of cycle
+## On species of cycle
 
 At the top of the cycle is Love: Plunging into hell, the periods post-breakup, between relationships, the death of a child, _entre deux amours_. 
 
@@ -136,7 +148,7 @@ At the top of the cycle is Faith. At the top of the cycle is Order. At the top o
 A dopaminergic cycle… 
 
 
-### On faith
+## On faith
 
 Fidelity, like stability, questioned gives way to plummeting, plunging into faithlessness. Godelian incompleteness: the premises which undergird a system cannot be proven by that system, they must be taken on faith. Enchantment gives way to disenchantment, soaring peak to sucking pit, religious ontologies to depressive ontologies, whose ashy empty space clears way for new religion. Meanings explode and are reduced and explode again, the world compressible but irreducible, and every compression falling out of fitness.  
 
@@ -156,11 +168,11 @@ Where do these systems come from; where and why does the author project them? Bo
 
 All that is up to us is the extending of these schemas, and the realignment of these schemas, so that they are not degenerate, do not fall apart, are not suicidal.
 
-### Icarus
+## Icarus
 
 At too high an altitude… in the vacuum of space… the ==water== pulled out of your cells, tearing the cell walls’ structure. Ebullient, evaporating, desiccating. Oxygen expanding rupturing the lungs; blood boiling and bubbling (the Bends—like rising too fast from the depths of the ==sea==). The body exposed to extreme temperature fluctuations, where skin melts and freezes. We men are fitted to the mesa-, and are mesa-optimizers; the great heights are not ours to inhabit; in their polarity is their similarity.
 
-### Crashing early crashing often
+## Crashing early crashing often
 
 Fearing a ==crash== we cling too long… We are so busy holding together we do not notice the structure is not worth holding together… 
 
@@ -169,19 +181,19 @@ If we cannot return, perhaps we can lean into the crash. So says Venkatesh: “I
 At the beginning of our fall: compulsive tics, denial, delusion, the false half-bliss of aspired ignorance. To accelerate into a crash: to regain, perhaps, some modicum of control. 
 
 But none of this is what a pilot does when the power is cut to his propeller. (When the power is cut to the wind turbine which keeps him aloft.) 
-### The Sea
+## The Sea
 
 _Wittgenstein, “Notes on Frazer’s Golden Bough”: “Again and again I must submerge myself in the water of doubt.”_
 
 The Sea, the Sea—the unmarked and unstructured, the ever-shifting, the renewing chaos from which all life is born and into which all life dissolves. Violent uterine of blood… Blood is the Sea taken inside ourselves, the ancestral environ replicated within skinsuit… Here in the trough where water has settled—the unsimulatable Sea—is the opportunity for rebirth… Menace and carress. Ashen-faced and animated by water. Only in storing up energy, and devising a new form, can combat gravity again, tame entropy again, reach such great heights again… Here at rock-bottom, some Pearl of insight must be retrieved, some realization about the raw reality one has been exposed to. Perhaps with such a shining Pearl’s light will we rise again—ascend, awaken to higher faculties and upper airs… 
 
 Undersea, the weight of water crushes us to death, crumples our lungs, forces water into us until our cells split. In the dark and the cold, homeostasis approaches hypothermia. 
-### The Hero
+## The Hero
 
 The Hero ventures deliberately into the trough, the underworld… Dives into the deep Sea… Exchanges garden for wilderness… Descends from the tower into the canyon… He does this to find a Pearl… The Pearl will renew the Garden… This is why the pearl is a fertility symbol… The pearl is the little moon at the bottom of the ocean… 
 
 The Hero’s circular journey transforms identically onto the sinewave cycle of Fall and Resurrection… 
-### On cycles’ progress
+## On cycles’ progress
 
 A wheel, if it keeps contact with a surface, will move forward linearly as it turns… A windmill, as it turns, produces an accumulating stock of grain as byproduct… The gears of a clock, as they turn, track of time, and toll the hours across town…  
 
@@ -190,7 +202,7 @@ The basic human cycle is day and night, labor and rest. Awake, asleep; “living
 New structures must be built by cannibalizing the materials of previous structure. New patterns with old materials. Eliot: “Art never improves, but the material of art is never quite the same.” For our purposes it is the opposite. The same parts recycled, but their composition evolving toward complexity… Every work of art is a model… Every biography is a parable… Learning across generations, an accumulation of information stored in structure… This is not just art’s arrow—it is life’s arrow, evolution’s arrow. There is progress through oscillation… 
 
 
-### On calibration
+## On calibration
 
 Progress through cycling: linear change through repetition: modeled through the feedback of a sine wave… 
 
@@ -203,7 +215,7 @@ A Goldilocks zone… The Cybernetic Tao of steering through Scylla and Charybdis
 Communal discourse dialectically evolves through the peaks of positive thesis, and the troughs of antithesis. In the process, language and ontology emerge as byproduct. Institutional structure (conceptual structure, organizational structure) is not a “pure” enactment of intent, but a historied process of evolution… Clauses are tacked on a contract as amendments are tacked on a Constitution… A linguistic idea is not a “pure” representation of reality, but an intervention in a history of discourse…  The “sense” of the sentence is a product of total context… All computation requires context insofar as “context” is a grammatical abstraction resulting from the isolation of a part within a whole system… 
 
 
-### On dry brain and wet
+## On dry brain and wet
 
 Peak and trough alike make claim to reality. “In reality,” each is an equivalent and inverse picture, yin and yang. 
 
@@ -217,7 +229,7 @@ Manic ontology—the ontology of the peak, as opposed to to the trough—is the 
 Peak and trough bothmake claim to reality; peak and trough are equivalent inversions… Lucas’s _THX 1138_ encodes this in its mythic structure, a hybrid of Plato’s Cave and the Biblical Fall… In a classic midcentury depiction of future dystopia—clonal, insectoid unity, vaguely oriental—top-down, drugged-up, and deindividualized[^2]—Eve’s LUH ceases THX Adam’s sedative regime. Having bitten-by-unbiting (it is like unclenching a muscle) THX no longer fits within the system; even as he is “awoken” or “enlightened” he becomes maladapted. “I can’t work this way… I can’t go on like this…” (It is like the attention-deficient off his stimulants; it is like an acid dropout…) Cast out of the underground garden, exiled in the wilderness of the outer shell,[^3] he eventually climbs endless rungs (the manhole-like hatch, from underground, resembles a tower) until he surfaces. Light streams in from the dark, as THX emerges from steel and concrete caverns. Above ground, the sun beats hellish and orange. A bird (is it Noah’s dove?) flies across the screen, before the film cuts to black… Flood and fire are the same… Forms of renewing the Earth… 
 
 
-### On epiphany
+## On epiphany
 
 Enthusiasm waxes and wanes, a time-lapse moon. Davis citing Joyce: _The Dedalus-patented alternating current of “soaring in an air beyond the world” and “Oh cripes, I'm drownded.” _
 
@@ -242,7 +254,7 @@ Wet brain: the condition of Fool’s Gold.
     > Dud, our Holy Fool, enchants everything he touches; he’ll step off a cliff because he’s busy starting at the stars; he embodies an eternally optimistic, energized and eager belief. (See e.g. the gorgeous golden Volkswagen he drives, which lacks both seatbelts and airbags.) “I kinda feel like I’m floating on air,” Dud tells surfer-girl Alice; while Dud speaks, in the backdrop, we can see the enforcer for local loan-shark Burt, patiently waiting for him. Liz is terrified that Dud will get killed, or kill himself, the way Dad went. That the compound interest of living inside a fantasy will keep on piling, til it buries him alive.[^4]
 
 
-### The Pit
+## The Pit
 
 The Pit is a perfect inversion of the Tower. It is a photonegative, a platinum print, an underworld. It is a black star. This is the descent into the Pit, as described by Dillard:
 
@@ -266,12 +278,12 @@ I turned back to the sun. It was going. The sun was going, and the world was wro
     > From all the hills came screams. A piece of sky beside the crescent sun was detaching. It was a loosened circle of evening sky, suddenly lighted from the back. It was an abrupt black body out of nowhere; it was a flat disk; it was almost over the sun. That is when there were screams. At once this disk of sky slid over the sun like a lid. The sky snapped over the sun like a lens cover. The hatch in the brain slammed. Abruptly it was dark night, on the land and in the sky. In the night sky was a tiny ring of light. The hole where the sun belongs is very small. A thin ring of light marked its place. There was no sound. The eyes dried, the arteries drained, the lungs hushed. There was no world. We were the world’s dead people rotating and orbiting around and around, embedded in the planet’s crust, while the earth rolled down. Our minds were light-years distant, forgetful of almost everything. Only an extraordinary act of will could recall to us our former, living selves and our contexts in matter and time. We had, it seems, loved the planet and loved our lives, but could no longer remember the way of them. We got the light wrong. In the sky was something that should not be there. In the black sky was a ring of light. It was a thin ring, an old, thin silver wedding band, an old, worn ring. It was an old wedding band in the sky, or a morsel of bone. There were stars. It was all over.
 
 
-### The Pearl and the Eclipse
+## The Pearl and the Eclipse
 
 In the Pit is the Eclipse. In the Pit is a Pearl. Retrieve the pearl; swim to the surface. Not quite. The pearl is not appraised below sea. Gastropod shells are chosen for their surrogacy, their concomitance with pearl quality—namely size. Only back on the surface is the shell prised open…  
 
 
-### The Snake and the Eagle
+## The Snake and the Eagle
 
 The eagle, soaring in the airs above this world, is a symbol of Apollonian self-discipline and heavenly order. The snake, slithering in the mudded tall grass, a gnostic worm, is a symbol of chaos and Fall… Like a thunderbolt, an eagle falls... 
 
@@ -282,14 +294,14 @@ The triumph of Eagle over Snake is a symbol of Humanity overcoming Animality… 
 Vico’s giants began as animals—creatures of the mudded earth—and are touched by a piece of the sky… The sky is a shard of mirror, giving them self-consciousness… In this enlightenment there is also a Fall, a fall from the garden of unselfconsciousness, a fall from the grace of ignorance, awakened by the pomegranate of truth plucked from a Tree of Knowledge… Man is a skytouched claymation mobile. His chaotic impulses are ordered by the civilizing process that begins with consciousness (an awareness of time).
 
 
-### On Vico’s giants
+## On Vico’s giants
 
 Dansereau, word-dancing cannabaceae, namedrops McKenna’s stoned ape: Man, the psilocybe-touched animal… Jack trips over a candlestick, hits his head, enters a golden eternity… 
 
 Me, I’m a Margulis guy—stoned ape sounds a lot like “endosymbiote,” and the illicit science of self-improvement which alchemists call transhuman, and Viennese analysts call alchemy… Prophets always seem to end up stoned—which is a great cope if you’re primed for a pile-on or just like getting loaded… 
 
 
-### On vortices
+## On vortices
 
 What pulls us into the pit? Gravity, yes, but also vortex… 
 
@@ -300,7 +312,7 @@ Pound himself a vortex, an organizing energetic force which pulled in proximate 
 Cue Dylan: “Girl by the whirlpool / Lookin’ for a new fool / Don’t follow leaders / Watch the parkin’ meters…” Dorothy was airlifted (in her dreams, naturally) by a sky vortex til she wasn’t in Kansas anymore… 
 
 
-### Eddies and counter-eddies
+## Eddies and counter-eddies
 
 Fry-Richardson: “Big whirls have little whirls / That feed on their velocity, / And little whirls have lesser whirls / And so on to viscosity.” 
 
@@ -308,7 +320,7 @@ As flowing water encounters an obstacle, friction slows “inner” particles, n
 
 [Eddies and energy dissipation illustration]
 
-### Other metaphors for vorticism
+## Other metaphors for vorticism
 
 The metaphor of gravitational force… the force which we have been using to understand falling, crashing, flying… Pound is a large body pulling smaller bodies into orbit; a sun organizing planets, or a planet organizing moons. The sun-charisma of prophets and artists—charismatic worldbuilders—pull you into their world-logics, pull you out of previous social orbits… Their lackeys, priests and bureaucrats (charisma cyclically deadened, routinized) initiate outsiders into structure-systems… The liminal periods between world-orbits—_entre deux mondes_; _entre deux étoiles_—when one is just drifting, floating off in time… 
 
