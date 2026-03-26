@@ -16,6 +16,10 @@ Related entries:
   - "[[6. Process Philosophy]]"
 Book candidates:
 ---
+Neuroscientists today speak in ancient metaphors: They say that the brain is "canalized" or "grooved" by habits, and that psychological pathology is maladaptive grooving. Or they speak of ossification, and a loss of plasticity; or of a tightened grip, a clinging inability to move freely and move on; or a stagnation, a cessation of flow, the damming of a stream. There is a machine-like routinization. A loss of supple green livingness, as the old stalks of the vine lignify, and harden, and at last become [[10. Vines & Trellis|trellis]].
+
+*
+
 Darwinian evolution was not the only 19th century development that marked an aroused interest in process, change, and origins. Philology, too, began to stress historical usage, examining ancient texts the same way the life sciences were studying fossils and sedimentary layers. The idealizing, a priori forms of the eighteenth century linguistic study was gradually left behind, in favor of a new emphasis on messy actuality, on historical contingency, development, and the "life stories" of words. The dictionary editor was suddenly more akin to an astronomer, a [[There Is No Anti-Memetics Division|zoologist]], or a botanist than to a philosopher.
 
 R. C. Trench, 1851 lecture for the London Philological Society:
