@@ -25,3 +25,9 @@ Nick Gall, "Fruitionism": «The key lies in the change from Two Truths to Three 
 _The Buddha's teachings like a raft, used to cross a river; once the river is crossed, the raft may be discarded. As Wittgenstein's propositions were a lader used to climb beyond the need of a ladder, and then discarded._
 
 No raft is final, for the Universe never stays put, is always moving and changing, and no raft can weather every season and sea. We are always drifting, always getting used to.
+
+*
+
+TD: Hydroelectric & water mill allsuion, punning on "watts" (watter) as in [[Energy]].
+
+*
