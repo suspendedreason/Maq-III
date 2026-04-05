@@ -10,7 +10,7 @@ In the Dreaming, all was eternal and uncreated. And the Spirits passed over the 
 
 Oceans away, the deathless ones hovered over Ilium, and Athens as she crumbled, and Roman pasture as she grew. And the rutting of the deer, in heat, is the movement of these spirits, returned again in spring, endless recurrence. Mortal flesh may perish, but the spirits of desire, emotion; the moods and weathers; the roles that inhabit them never do.
 
-Colonizers land on a distant shore and erect monuments to their own God, territorializing the virgin with their systems of grid. 
+Colonizers land on a distant shore and erect monuments to their own God, territorializing the virgin with their systems of ==grid==. 
 
 Nietzsche, in _Zarathustra_, speaks of eternal recurrence like the barrel organs, as if played by begging monkeys—some hurdy-gurdy song, the cranked cylinder not so far from a player piano. "Bear would sway on her hind legs / The organ would grind dregs of song  / For the pleasure of the children who'd shriek / Throwing coins at her feet and recoiling in terror."
 
