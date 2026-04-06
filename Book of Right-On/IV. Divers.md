@@ -30,9 +30,11 @@ And on _Ys Street Band_'s "Colleen":
 > And I dive for my child with a wildness in me,
 > And am so sweetly there received.
 
-The diving important, sure, but equally so, the medium moved through; the substrate swum through; the process as well as product of diving. Geologic layers mined and drilled; an archive excavated; skyfall and pearlplunge. (The pearl-diving macaques of Thailand.)
+The diving important, sure, but equally so, the medium moved through; the substrate swum through; the process, as well as the product, of diving. Geologic layers mined and drilled; an archive excavated; skyfall and pearlplunge. 
 
-The shifting bodies of water had been there from the beginning: Swimminghole and wavespray^["Only Skin"]. The creeks^["Soft as Chalk," "Good Day"] and riverbank (perhaps the Yuma's)^["In California," "Erin," "Emily"]; the clearsweet spring,^["Ribbon Bows"] the mudded flow^["'81"], the waters deep^["Jackrabbit"], the waters raging^["Cassiopeia"]; the fog^["Easy," "Flying a Kite," "Good Intentions"] and boat-sheared San Francisco Bay.^["Emily"]
+Epidermis^[Wormhole to [[Book of Gardens/0. TOC|Book of Gardens]].], exoskeleton, architecture, armor^[Wormhole to [[AMNH (American Natural History Museum)#Bio Armor|AMNH]].]. The pearl-diving macaques of Thailand. Smash the shells with stones, to get the flesh out. Hammer and anvil... Caught between a rock & hardplace, form is made to yield. (And form the armor of a...)
+
+Shifting spray. For shifting bodies of water had been there from the first place: Swimminghole and wavespray^["Only Skin"]. The creeks^["Soft as Chalk," "Good Day"] and riverbank (perhaps the Yuma's)^["In California," "Erin," "Emily"]; the clearsweet spring,^["Ribbon Bows"] the mudded flow^["'81"], the waters deep^["Jackrabbit"], the waters raging^["Cassiopeia"]; the fog^["Easy," "Flying a Kite," "Good Intentions"] and boat-sheared San Francisco Bay.^["Emily"]
 
 Siouxsie Sioux's "Slowdive" would braid death and sex, a variant on _le petit mort_^["some small death," "Only Skin"]: "It's a slow dive / When you die slow."
 
