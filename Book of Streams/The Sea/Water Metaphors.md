@@ -36,7 +36,7 @@ To Watts, zen was not “a philosophy in our [Western] sense, that is to say a s
 
 From the water we are born; into water we dissolve. All structure is eventually weathered down and must be built again to resist the sea. All structure is in some sense provisional. Our attempts to find a single, final, and non-provisional description of the world—rather than collect a polytheism of practice, a contingent ecology of systems and stances—are as hopeless as Ahab’s pursuit of his Whale. (Dreyfus would tell us they are the same pursuit.) Or to use Watts’s metaphor, “the problem of making sense out of the seeming chaos of experience reminds me of my childish desire to send someone a parcel of water in the mail.”
 
-And all these insights and archetypal associations were present for Melville in his composition of _Moby Dick_, a story centering on the sea. Dreyfus: 
+And all these insights and archetypal associations were present for Melville the engineer, in his composition of _Moby Dick_, a story centering on the sea. Dreyfus: 
 
 > The basic dichotomy of the book, the sea and the land, is the way [Melville] expresses on the one hand the indeterminate chaos, and on the other hand the need for something solid, something you can take a stand on and count on.
 > 
