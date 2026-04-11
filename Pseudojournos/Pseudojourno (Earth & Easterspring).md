@@ -1,6 +1,13 @@
 ---
+Related entries:
+  - "[[Pseudojourno (Ditmas Spring)]]"
+  - "[[Pseudojourno (Prospect Park Spring)]]"
+Book candidates:
+  - Games
+  - Cycles
 tags:
   - spring
+  - nyc
 ---
 
 Happygogusty Easterspring berthday. First a reading circle on the Wake ambijacent to fools jungenolde. Wanna talk chimeric dreamform hybrids, anhow bys will be bys lustsleuthin for trouble in a boobytrap til they live in peat. Wiki wands an Reddithreads, Fricken gossip—Calder's circus jumpin to Christies purchase the old Met Brewer & whoworkswhere&whore. Alda waste prodjucts of worldlythings fertilizing thru Miss Recognition theart otha new. Swap mythsan legends, People Mag for intellekshuals, what Sam said of Jim, and Joe, and Jim of Bill, all a smatterafact. None of the text itself no, nevermind that... World rebuilt on Ms. Re', an discorso afloating on straws...  

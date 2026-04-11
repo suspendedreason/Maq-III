@@ -1,3 +1,12 @@
+---
+Book candidates:
+  - Journeys
+tags:
+  - nyc
+  - christmas
+  - whit-stillman
+---
+
 The week before Christmas, we saw a dance performance at the Park Armory. The streets were opulent and old world, lights on all the trees, torches in the meridians, ball globe lights and backlit leaden glass, brick towers. Inside the armory, dark-wood millwork and chandeliers. What I thought was a wall turned out to be a tunnel, and we passed into the great black-metal hanger, the old barracks gym and drill hall, snippets of conversation like birdsong ("...Did you read the New York Times review? I took cliff notes..." "...We don't live in a democracy, dear...")
 
 ---
@@ -34,9 +43,6 @@ Well, there's a scene before, Audrey's scene. The scene that preemptively punctu
 Tom takes Serena out to the 21 Club, that expensive, now-shuttered restaurant where yours truly—en route between a Prohibition-era wine cellar, and a cowboys and Western-themed banquet room—once saw not one but two presidential candidates dining. In other words: expensive. Afterward, they talk about how Serena tossed out all the letters sent her. Serena's made out to be superficial, but Stillman has the poise to make her stance reasonable—even more reasonable than our sympathetic, wronged protagonist Tom. "I don't wanna go through the rest of my life with mail I got when I was 16." "If someone goes to the trouble of writing you a real letter, I save it. People don't write many personal letters any more." "People in boarding school do." "And what if someone who wrote you becomes famous? Those letters could be the only record of what they were thinking at the time, crucial for their biographers." "Anyone who writes me and expects to become famous should keep carbons." Point for point, the whole film is Tom seeing his strongly held and weakly informed opinions demolished.  
   
 Nick and Rick are warring social heads, with their own sense of ethics, and their ethics and their influence, their desire to be shepherds and paters, blur. From Metropolitan to Damsels In Distress, Whit's films tend to portray friend groups as microcosms, bounded in space and time, that typically form near the film's beginning, and dissolve with its ending; in between, everything feels predestined and eternal. These groups, internally, are sorts of micro-economies or ecologies with roles and routines, sets of games commonly played, and strategies employed, of behavioral standards and voiced opinions. As in Last Days of Disco, some central meeting location, here Sally's apartment, cerves to coordinate the group's meeting point. (The disco club is a sort of church.) Nick, outspoken and "snobby," with his strength of conviction serves to bind the group and rescue them from relativism. Whenever he leaves, that relativism and chaos emerges in the vacuum. But because he understands he's playing a load-bearing role, he can have fun with it, without the self-seriousness or reification of a Tom. And as a result, he can also see past his snobbiness and standards to recognize a Tom. In erecting standards, he also sets the group (the ratpack) against other cliques and metagames, like Slonecker's, which is both motivated and sincere. But he is also a son, in addition to a Pater, and is subjugated by a tyrant of his own, an unwinnable social game against a stepmother. So he understands what it means to feel like a precarious family member.  
-  
-  
-  
   
 [https://docs.google.com/document/d/1g7TL-Kn7FBeX9lo2w2vTMxv1CFKQn6OUPxwwm8nu8Gk/edit](https://docs.google.com/document/d/1g7TL-Kn7FBeX9lo2w2vTMxv1CFKQn6OUPxwwm8nu8Gk/edit?authuser=0)  
   

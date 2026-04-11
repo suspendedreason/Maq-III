@@ -2,10 +2,13 @@
 Related entries:
   - "[[Pseudojourno (Ditmas Halloween)]]"
   - "[[Pseudojourno (Prospect Park Spring)]]"
+  - "[[Pseudojourno (Earth & Easterspring)]]"
 Book candidates:
   - Gardens
 tags:
   - spring
+  - ditmas-park
+  - nyc
 ---
 Spring sprung forward til [[Pseudojourno (Prospect Park Fall)|fall back]], eh. To gush; to burst forth; to leap; to free oneself, and be freed, eh.
 
@@ -24,6 +27,7 @@ And the yards are tended by battalions of Latin landscapers, arriving weekday mo
 And all the exotic plants are pest-free, because the bugs have not yet learned to eat them. (Not so far from the way that Macbooks once were free of virus—being rare enough they were not worth predators' optimizing.) For it is not the interlock of an ecosystem: these plants have been brought together, within a generation, assembled from every corner of the globe, and chosen for color and flare, and kept alive by fertilizer and pesticide.
 
 In the fresh-poured, suburban sidewalk concrete there were left ghostly impression fossils left from where a falling leave stuck in the wet cement—its branching highways of vasculature perfectly intact—and where a helicopter seed pod (technical name "samara," folk name "whirlybird") had fallen, infertile on impact, encased in stone.
+
 # Neighborhood & History
 
 We lived right on the tracks that split working class Flatbush from upper class Ditmas, and our demographics were accordingly mixed.  
@@ -52,7 +56,7 @@ The period homes of Ditmas are mostly gablefront, but some have gambrel roofs, a
 
 Here the streets are named things like Buckingham, Marlborough, Rugby, Argyle, Westminster, Stratford, Albemarle and Dorchester. Or as Paul Fussell parodies, in _Class_:
 
-> ..the appeal of Anglophilia to even the middle class should never be underestimated. I say this on the evidence of a correspondence I once had with a friend of mine, a developer or mass house contractor who built whole new towns at once. Having run out of names for his treets, he solicited my help... He asked me to supply him with an alphabetical list of classy—that is, British—street names that would attract the eminently middle-class buyers of his house. Knowing how important this was for the self-respect and even mental health of his clients, I sent him a list immediately, which started like this: Albemarle, Berkeley, Cavendish, Devonshire, Exeter, Fanshawe, etc... 
+> ..the appeal of Anglophilia to even the middle class should never be underestimated. I say this on the evidence of a correspondence I once had with a friend of mine, a developer or mass house contractor who built whole new towns at once. Having run out of names for his treets, he solicited my help... He asked me to supply him with an alphabetical list of classy—that is, British—street names that would attract the eminently middle-class buyers of his house. Knowing how important this was for the self-respect and even mental health of his clients, I sent him a list immediately, which started like this: Albemarle, Berkeley, Cavendish, Devonshire, Exeter, Fanshawe, etc...
 
 There are no pedestrian smiles, no greeting rites among walkers in this town. Just pretend you don't see them, and carry along...  
 
@@ -60,11 +64,11 @@ There are no pedestrian smiles, no greeting rites among walkers in this town. Ju
 
 I walked across the neighborhood, to the coffeeshop, and saw a lending library, and silly as it was, it was also pitiful, and I took the time to right it, to dust off the books and set them upright on their shelf. And I thought:  
   
-*There is something in the world which knocks over lending libraries, and there is something in the world which sets them right.*  
+_There is something in the world which knocks over lending libraries, and there is something in the world which sets them right._  
   
 And as I bent over, I smelled the musk of the earth, and the piss of a dog, and my own bodily odor, and it struck me with such clarity, that:  
   
-*There is a cloud around all matter, a cloud of particles emitted from that matter, and it is that cloud which we sample when we smell.*
+_There is a cloud around all matter, a cloud of particles emitted from that matter, and it is that cloud which we sample when we smell._
 
 The lending library had titles like Amy Schumer "The Girl With the Lower Back Tattoo," a La Leche League International publication "The Womanly Art of Breast Feeding," the Murkoff classic "What To Expect When You're Expecting," _Harry Potter & the Order of the Phoenix,_ "Flaubert's Paris," and a comic book anthology about people who work in creative industries entitled "Creative Lives" edited by Ed Murphy.
 
@@ -79,6 +83,7 @@ On a wall, a mandatory NYC nutrition poster grabs customer attention with its br
 Next to it is a printout titled Dreamwood Writers, advertising "Online Creative Writing Workshops for Women-Identified Writers of Color," a 5-6 week course in writing fiction to the tune of $625. A large circular photograph shows several women of color, holding up a phone camera for a group selfie, big white smiles.
 
 In the refrigerated display cases, sparkling waters and artisinal sodas. Savouré parsnip urfa biber orange. Breckenridge Blackberry Rocky Mountain Soda Co. Kombucha-infused "Live Seltzer" in the ginger energy flavor, cold-brewed in Bellingham Washington. The Savouré carrot silk chili seltzer ("carotte, piment de soie" 355ml), the Loveland Lemon-Lime all-natural Rock Mountain Soda Pop. The Fizzy & Gutsy probiotic culture pop soda in ginger lemon & turmeric. A'Siciliana Limonata de Sicilia in blood orange and regular. A girl in line had sweatpants with large, particolored stripes in navy blue, magenta, and yellow, with floral prints and giant pink carnations weaving between the sedimentary-style banded layers. At her hip, a woven canvas bag with kiki-style, angular diamond tribal patterns in clementine orange and sky blue. He's wearing moccasins and a Carhartt.
+
 ## Errand to Flatbush
 
 Someone's tagged "ugly child" on half of the buildings, and as if in response, someone else has tagged the remaining half with "beautiful child."  

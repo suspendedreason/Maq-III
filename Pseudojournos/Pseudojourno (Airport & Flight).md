@@ -1,3 +1,7 @@
+---
+Book candidates:
+  - Journeys
+---
 Car to a shuttle to a bus to a plane to a bus to a train to a car.
 
 Car to a shuttle to a train to a bus to a plane to a bus to a train to a plane to a car. Terminal migraine.
@@ -10,9 +14,9 @@ Before the flight, the stewards and stewardesses perform a choreography—nearly
 
 *
 
-Squares of countryside cloth below, hemmed and stitched with corduroy rows, green stained with yellow dye. 
+Squares of countryside cloth below, hemmed and stitched with corduroy rows, green stained with yellow dye.
 
-(On clouds.) It was like traveling through milk in the world's teacup. 
+(On clouds.) It was like traveling through milk in the world's teacup.
 
 *
 
