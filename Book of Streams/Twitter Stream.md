@@ -1,3 +1,7 @@
+---
+status: drafted
+---
+
 _When the child was a child, it walked with its arms swinging. It wanted the stream to be a river, the river a torrent, and this puddle to be the sea. When the child was a child, it didn't know it was a child. Everything was full of life, and all life was one. When the child was a child, it had no opinion about anything, no habits. It often sat cross-legged, took off running, had a cowlick in its hair and didn't make faces while photographed._
 
 Damiel perched on a tower. _At last mad, no longer alone. At last mad, at last redeemed. At last mad, at last at peace. At last a fool. At last an inner light._

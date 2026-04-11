@@ -1,3 +1,7 @@
+---
+status: drafted
+---
+
 We begin with the ripple—material embodiment of energy as it passes through a field or system. Water rises and falls, perpendicular to the traveling ripple, remaining in place. (But a surfer, sliding downhill on particles as they rise, can glide effortless indefinite til the wave breaks.)
 
 The ripple originates in a disturbance—sea breezes, sure, or the plop of a falling Icarus. From the vertical drop, a radial epicenter, dissipating energy through the field as it travels. (Perhaps the disturbances are regularly; perhaps their ripples join, and travel a thousand Pacific miles til crashing violent on the shore.[^1]) And a calm, in the epicenter, surrounded by ripples, may require the inference of a disruption now absent.
