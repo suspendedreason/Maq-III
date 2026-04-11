@@ -1,4 +1,5 @@
 ---
+status: drafted
 tags:
   - energy
   - degrowth

@@ -4,6 +4,7 @@ aliases:
   - MacArthur
 Related entries:
   - "[[Fool's Gold]]"
+status: drafted
 tags:
   - hyperstition
   - world-war-two

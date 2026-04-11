@@ -1,0 +1,5335 @@
+{
+  "generated": "2026-04-10T22:22:22.503Z",
+  "vaultPath": "/Users/suspendedreason/Git/Maq III",
+  "summary": {
+    "totalFiles": 413,
+    "totalWordCount": 392873,
+    "chapterFiles": 343,
+    "insertNoteFiles": 70,
+    "statusCounts": {
+      "untagged": 343
+    }
+  },
+  "folders": [
+    {
+      "path": "/",
+      "fileCount": 4,
+      "wordCount": 1605,
+      "chapterFileCount": 4,
+      "statusCounts": {
+        "untagged": 4
+      }
+    },
+    {
+      "path": "Big Now",
+      "fileCount": 9,
+      "wordCount": 5683,
+      "chapterFileCount": 9,
+      "statusCounts": {
+        "untagged": 9
+      }
+    },
+    {
+      "path": "Big Now/Apocalypse",
+      "fileCount": 6,
+      "wordCount": 6684,
+      "chapterFileCount": 6,
+      "statusCounts": {
+        "untagged": 6
+      }
+    },
+    {
+      "path": "Big Now/Inserts",
+      "fileCount": 8,
+      "wordCount": 16919,
+      "chapterFileCount": 0,
+      "statusCounts": {}
+    },
+    {
+      "path": "Big Now/Modern Myth",
+      "fileCount": 8,
+      "wordCount": 12359,
+      "chapterFileCount": 6,
+      "statusCounts": {
+        "untagged": 6
+      }
+    },
+    {
+      "path": "Book of Arrows",
+      "fileCount": 6,
+      "wordCount": 9244,
+      "chapterFileCount": 6,
+      "statusCounts": {
+        "untagged": 6
+      }
+    },
+    {
+      "path": "Book of Coins",
+      "fileCount": 1,
+      "wordCount": 0,
+      "chapterFileCount": 1,
+      "statusCounts": {
+        "untagged": 1
+      }
+    },
+    {
+      "path": "Book of Cycles",
+      "fileCount": 14,
+      "wordCount": 17811,
+      "chapterFileCount": 14,
+      "statusCounts": {
+        "untagged": 14
+      }
+    },
+    {
+      "path": "Book of Cycles/Inserts",
+      "fileCount": 7,
+      "wordCount": 3951,
+      "chapterFileCount": 0,
+      "statusCounts": {}
+    },
+    {
+      "path": "Book of Divination",
+      "fileCount": 10,
+      "wordCount": 7209,
+      "chapterFileCount": 10,
+      "statusCounts": {
+        "untagged": 10
+      }
+    },
+    {
+      "path": "Book of Divination/Builds",
+      "fileCount": 2,
+      "wordCount": 142,
+      "chapterFileCount": 2,
+      "statusCounts": {
+        "untagged": 2
+      }
+    },
+    {
+      "path": "Book of Divination/Tarot",
+      "fileCount": 5,
+      "wordCount": 1009,
+      "chapterFileCount": 5,
+      "statusCounts": {
+        "untagged": 5
+      }
+    },
+    {
+      "path": "Book of Games",
+      "fileCount": 14,
+      "wordCount": 27318,
+      "chapterFileCount": 14,
+      "statusCounts": {
+        "untagged": 14
+      }
+    },
+    {
+      "path": "Book of Games/Encyclopedia",
+      "fileCount": 81,
+      "wordCount": 3140,
+      "chapterFileCount": 81,
+      "statusCounts": {
+        "untagged": 81
+      }
+    },
+    {
+      "path": "Book of Games/Gaming For Artists",
+      "fileCount": 3,
+      "wordCount": 2892,
+      "chapterFileCount": 3,
+      "statusCounts": {
+        "untagged": 3
+      }
+    },
+    {
+      "path": "Book of Games/Inserts",
+      "fileCount": 6,
+      "wordCount": 3134,
+      "chapterFileCount": 0,
+      "statusCounts": {}
+    },
+    {
+      "path": "Book of Gardens",
+      "fileCount": 21,
+      "wordCount": 48632,
+      "chapterFileCount": 18,
+      "statusCounts": {
+        "untagged": 18
+      }
+    },
+    {
+      "path": "Book of Journeys",
+      "fileCount": 9,
+      "wordCount": 6691,
+      "chapterFileCount": 9,
+      "statusCounts": {
+        "untagged": 9
+      }
+    },
+    {
+      "path": "Book of Journeys/American Myths",
+      "fileCount": 7,
+      "wordCount": 2949,
+      "chapterFileCount": 7,
+      "statusCounts": {
+        "untagged": 7
+      }
+    },
+    {
+      "path": "Book of Journeys/Inserts",
+      "fileCount": 2,
+      "wordCount": 730,
+      "chapterFileCount": 0,
+      "statusCounts": {}
+    },
+    {
+      "path": "Book of Journeys/Mexico",
+      "fileCount": 2,
+      "wordCount": 3539,
+      "chapterFileCount": 2,
+      "statusCounts": {
+        "untagged": 2
+      }
+    },
+    {
+      "path": "Book of Journeys/St. Petersburg",
+      "fileCount": 5,
+      "wordCount": 2362,
+      "chapterFileCount": 4,
+      "statusCounts": {
+        "untagged": 4
+      }
+    },
+    {
+      "path": "Book of Magic",
+      "fileCount": 13,
+      "wordCount": 17918,
+      "chapterFileCount": 13,
+      "statusCounts": {
+        "untagged": 13
+      }
+    },
+    {
+      "path": "Book of Magic/Force & Communication",
+      "fileCount": 1,
+      "wordCount": 606,
+      "chapterFileCount": 0,
+      "statusCounts": {}
+    },
+    {
+      "path": "Book of Names",
+      "fileCount": 10,
+      "wordCount": 8431,
+      "chapterFileCount": 9,
+      "statusCounts": {
+        "untagged": 9
+      }
+    },
+    {
+      "path": "Book of Pearls",
+      "fileCount": 3,
+      "wordCount": 567,
+      "chapterFileCount": 3,
+      "statusCounts": {
+        "untagged": 3
+      }
+    },
+    {
+      "path": "Book of Proverbs",
+      "fileCount": 1,
+      "wordCount": 1485,
+      "chapterFileCount": 1,
+      "statusCounts": {
+        "untagged": 1
+      }
+    },
+    {
+      "path": "Book of Provinces",
+      "fileCount": 9,
+      "wordCount": 15991,
+      "chapterFileCount": 9,
+      "statusCounts": {
+        "untagged": 9
+      }
+    },
+    {
+      "path": "Book of Provinces/Subcultural histories",
+      "fileCount": 3,
+      "wordCount": 3155,
+      "chapterFileCount": 3,
+      "statusCounts": {
+        "untagged": 3
+      }
+    },
+    {
+      "path": "Book of Right-On",
+      "fileCount": 48,
+      "wordCount": 51473,
+      "chapterFileCount": 11,
+      "statusCounts": {
+        "untagged": 11
+      }
+    },
+    {
+      "path": "Book of Streams",
+      "fileCount": 20,
+      "wordCount": 25079,
+      "chapterFileCount": 18,
+      "statusCounts": {
+        "untagged": 18
+      }
+    },
+    {
+      "path": "Book of Streams/The Sea",
+      "fileCount": 7,
+      "wordCount": 10455,
+      "chapterFileCount": 7,
+      "statusCounts": {
+        "untagged": 7
+      }
+    },
+    {
+      "path": "Book of the Wilderness",
+      "fileCount": 8,
+      "wordCount": 2992,
+      "chapterFileCount": 8,
+      "statusCounts": {
+        "untagged": 8
+      }
+    },
+    {
+      "path": "Book of Tunnels",
+      "fileCount": 1,
+      "wordCount": 701,
+      "chapterFileCount": 1,
+      "statusCounts": {
+        "untagged": 1
+      }
+    },
+    {
+      "path": "Campaigns",
+      "fileCount": 10,
+      "wordCount": 36,
+      "chapterFileCount": 10,
+      "statusCounts": {
+        "untagged": 10
+      }
+    },
+    {
+      "path": "Central California Travel Guide",
+      "fileCount": 4,
+      "wordCount": 2992,
+      "chapterFileCount": 4,
+      "statusCounts": {
+        "untagged": 4
+      }
+    },
+    {
+      "path": "Introduction",
+      "fileCount": 3,
+      "wordCount": 1664,
+      "chapterFileCount": 3,
+      "statusCounts": {
+        "untagged": 3
+      }
+    },
+    {
+      "path": "Local Media",
+      "fileCount": 1,
+      "wordCount": 2305,
+      "chapterFileCount": 1,
+      "statusCounts": {
+        "untagged": 1
+      }
+    },
+    {
+      "path": "Notes",
+      "fileCount": 4,
+      "wordCount": 13532,
+      "chapterFileCount": 4,
+      "statusCounts": {
+        "untagged": 4
+      }
+    },
+    {
+      "path": "Pseudojournos",
+      "fileCount": 24,
+      "wordCount": 36962,
+      "chapterFileCount": 24,
+      "statusCounts": {
+        "untagged": 24
+      }
+    },
+    {
+      "path": "Pseudojournos/Great American Road Trip",
+      "fileCount": 6,
+      "wordCount": 9387,
+      "chapterFileCount": 6,
+      "statusCounts": {
+        "untagged": 6
+      }
+    },
+    {
+      "path": "Sundry & Stamps",
+      "fileCount": 7,
+      "wordCount": 3139,
+      "chapterFileCount": 7,
+      "statusCounts": {
+        "untagged": 7
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "Big Now/Apocalypse/Big Now (AI).md",
+      "folder": "Big Now/Apocalypse",
+      "filename": "Big Now (AI).md",
+      "isInsertOrNote": false,
+      "wordCount": 1544,
+      "lastModified": "2025-08-05T02:51:40.304Z",
+      "frontmatter": {
+        "Campaigns": "Apocalypse"
+      }
+    },
+    {
+      "path": "Big Now/Apocalypse/Big Now (Asia).md",
+      "folder": "Big Now/Apocalypse",
+      "filename": "Big Now (Asia).md",
+      "isInsertOrNote": false,
+      "wordCount": 41,
+      "lastModified": "2024-08-09T18:22:51.820Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Apocalypse/Big Now (Climate Change).md",
+      "folder": "Big Now/Apocalypse",
+      "filename": "Big Now (Climate Change).md",
+      "isInsertOrNote": false,
+      "wordCount": 689,
+      "lastModified": "2024-08-17T18:11:27.483Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Apocalypse/Big Now (Dystopia).md",
+      "folder": "Big Now/Apocalypse",
+      "filename": "Big Now (Dystopia).md",
+      "isInsertOrNote": false,
+      "wordCount": 1119,
+      "lastModified": "2025-08-05T02:53:19.980Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Apocalypse/Big Now (Pandemic Journal).md",
+      "folder": "Big Now/Apocalypse",
+      "filename": "Big Now (Pandemic Journal).md",
+      "isInsertOrNote": false,
+      "wordCount": 63,
+      "lastModified": "2024-01-30T23:47:37.393Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Apocalypse/Predator, Prophet, & Prototype.md",
+      "folder": "Big Now/Apocalypse",
+      "filename": "Predator, Prophet, & Prototype.md",
+      "isInsertOrNote": false,
+      "wordCount": 3228,
+      "lastModified": "2024-06-24T19:35:52.238Z",
+      "frontmatter": {
+        "tags": [
+          "philip-k-dick",
+          "apocalypse",
+          "science-fiction",
+          "entropy",
+          "hillclimbing"
+        ],
+        "Related entries": [
+          "[[Cycling in a Tiered World]]"
+        ],
+        "Book candidates": [
+          "Cycles",
+          "Journeys"
+        ]
+      }
+    },
+    {
+      "path": "Big Now/Big Now (Cocooning).md",
+      "folder": "Big Now",
+      "filename": "Big Now (Cocooning).md",
+      "isInsertOrNote": false,
+      "wordCount": 201,
+      "lastModified": "2025-11-02T14:21:53.947Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Big Now (Everyday Bathroom Products).md",
+      "folder": "Big Now",
+      "filename": "Big Now (Everyday Bathroom Products).md",
+      "isInsertOrNote": false,
+      "wordCount": 441,
+      "lastModified": "2024-02-04T00:31:21.490Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Big Now (Fashion).md",
+      "folder": "Big Now",
+      "filename": "Big Now (Fashion).md",
+      "isInsertOrNote": false,
+      "wordCount": 130,
+      "lastModified": "2024-01-30T23:54:24.012Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Big Now (Idyllwild FWB Fest Report).md",
+      "folder": "Big Now",
+      "filename": "Big Now (Idyllwild FWB Fest Report).md",
+      "isInsertOrNote": false,
+      "wordCount": 2352,
+      "lastModified": "2024-10-24T23:47:04.949Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Coins",
+          "Wilderness"
+        ],
+        "tags": [
+          "blockchain",
+          "crypto",
+          "party-report",
+          "scene-report",
+          "scenius"
+        ]
+      }
+    },
+    {
+      "path": "Big Now/Big Now (Intro).md",
+      "folder": "Big Now",
+      "filename": "Big Now (Intro).md",
+      "isInsertOrNote": false,
+      "wordCount": 1087,
+      "lastModified": "2024-02-05T06:12:55.658Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Big Now (Le'Sleaze).md",
+      "folder": "Big Now",
+      "filename": "Big Now (Le'Sleaze).md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-01-28T21:00:20.944Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Big Now (Medievalism).md",
+      "folder": "Big Now",
+      "filename": "Big Now (Medievalism).md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-01-28T21:04:46.106Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Big Now (Met).md",
+      "folder": "Big Now",
+      "filename": "Big Now (Met).md",
+      "isInsertOrNote": false,
+      "wordCount": 1204,
+      "lastModified": "2024-02-19T03:31:00.749Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Big Now (State of Literature).md",
+      "folder": "Big Now",
+      "filename": "Big Now (State of Literature).md",
+      "isInsertOrNote": false,
+      "wordCount": 268,
+      "lastModified": "2024-02-18T05:07:00.546Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Inserts/(Insert) Commonsense Media Reviews.md",
+      "folder": "Big Now/Inserts",
+      "filename": "(Insert) Commonsense Media Reviews.md",
+      "isInsertOrNote": true,
+      "wordCount": 1945,
+      "lastModified": "2026-03-21T20:32:25.039Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Inserts/(Insert) Drug Megalist.md",
+      "folder": "Big Now/Inserts",
+      "filename": "(Insert) Drug Megalist.md",
+      "isInsertOrNote": true,
+      "wordCount": 2694,
+      "lastModified": "2024-02-18T04:45:47.644Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Inserts/(Insert) History of the 104th.md",
+      "folder": "Big Now/Inserts",
+      "filename": "(Insert) History of the 104th.md",
+      "isInsertOrNote": true,
+      "wordCount": 3749,
+      "lastModified": "2024-02-04T01:00:23.806Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Gardens",
+          "Glass"
+        ],
+        "Related entries": [
+          "[[(Insert) Shuttering of Daraku Rome Laboratory]]",
+          "[[(Insert) House of Yes]]"
+        ]
+      }
+    },
+    {
+      "path": "Big Now/Inserts/(Insert) House of Yes.md",
+      "folder": "Big Now/Inserts",
+      "filename": "(Insert) House of Yes.md",
+      "isInsertOrNote": true,
+      "wordCount": 1199,
+      "lastModified": "2024-02-04T01:00:14.552Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[(Insert) History of the 104th]]",
+          "[[(Insert) Shuttering of Daraku Rome Laboratory]]"
+        ],
+        "Book candidates": [
+          "Gardens",
+          "Glass"
+        ]
+      }
+    },
+    {
+      "path": "Big Now/Inserts/(Insert) I, Pencil.md",
+      "folder": "Big Now/Inserts",
+      "filename": "(Insert) I, Pencil.md",
+      "isInsertOrNote": true,
+      "wordCount": 827,
+      "lastModified": "2024-01-28T20:58:08.973Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Inserts/(Insert) Junkhost.md",
+      "folder": "Big Now/Inserts",
+      "filename": "(Insert) Junkhost.md",
+      "isInsertOrNote": true,
+      "wordCount": 883,
+      "lastModified": "2024-08-13T20:27:08.961Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Inserts/(Insert) Metaphysics & Spirituality.md",
+      "folder": "Big Now/Inserts",
+      "filename": "(Insert) Metaphysics & Spirituality.md",
+      "isInsertOrNote": true,
+      "wordCount": 1491,
+      "lastModified": "2024-02-27T00:09:50.101Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Inserts/(Insert) Shuttering of Daraku Rome Laboratory.md",
+      "folder": "Big Now/Inserts",
+      "filename": "(Insert) Shuttering of Daraku Rome Laboratory.md",
+      "isInsertOrNote": true,
+      "wordCount": 4131,
+      "lastModified": "2024-02-04T01:00:34.224Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[(Insert) History of the 104th]]",
+          "[[(Insert) House of Yes]]"
+        ],
+        "Book candidates": [
+          "Gardens",
+          "Glass"
+        ]
+      }
+    },
+    {
+      "path": "Big Now/Modern Myth/(Insert) Batman Begins.md",
+      "folder": "Big Now/Modern Myth",
+      "filename": "(Insert) Batman Begins.md",
+      "isInsertOrNote": true,
+      "wordCount": 70,
+      "lastModified": "2025-11-16T17:56:26.992Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Modern Myth/(Insert) Speedball.md",
+      "folder": "Big Now/Modern Myth",
+      "filename": "(Insert) Speedball.md",
+      "isInsertOrNote": true,
+      "wordCount": 310,
+      "lastModified": "2024-10-25T00:37:27.265Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Big Now/Modern Myth/1. Intro.md",
+      "folder": "Big Now/Modern Myth",
+      "filename": "1. Intro.md",
+      "isInsertOrNote": false,
+      "wordCount": 1164,
+      "lastModified": "2025-01-19T04:46:22.725Z",
+      "frontmatter": {
+        "tags": [
+          "modernity",
+          "myth",
+          "modern-myth",
+          "big-now",
+          "complexity",
+          "compression",
+          "joseph-campbell"
+        ]
+      }
+    },
+    {
+      "path": "Big Now/Modern Myth/2. Metahumans & Super Gods.md",
+      "folder": "Big Now/Modern Myth",
+      "filename": "2. Metahumans & Super Gods.md",
+      "isInsertOrNote": false,
+      "wordCount": 5598,
+      "lastModified": "2026-01-28T03:19:34.929Z",
+      "frontmatter": {
+        "tags": [
+          "comics",
+          "superheroes",
+          "grant-morrison",
+          "mcu",
+          "modern-myth",
+          "myth",
+          "apocalypse",
+          "big-now",
+          "hybridity",
+          "mimesis",
+          "nyc",
+          "magic",
+          "transhumanism",
+          "cold-war",
+          "fantasy"
+        ],
+        "Book candidates": [
+          "Games",
+          "Journeys"
+        ],
+        "Notes": "|-",
+        "Related entries": [
+          "[[X. Misfits of Empire]]"
+        ]
+      }
+    },
+    {
+      "path": "Big Now/Modern Myth/3. A Western Diary.md",
+      "folder": "Big Now/Modern Myth",
+      "filename": "3. A Western Diary.md",
+      "isInsertOrNote": false,
+      "wordCount": 3572,
+      "lastModified": "2024-11-20T22:50:12.407Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[4. Rockies, Rustlers, & Mountain Rangers]]",
+          "[[Wild West]]",
+          "[[intrinsic]]",
+          "[[extrinsic]]"
+        ],
+        "tags": [
+          "westerns",
+          "the-west",
+          "wild-west",
+          "wilderness",
+          "opticracy",
+          "extrinsic-vs-intrinsic"
+        ],
+        "Campaigns": [
+          "Wild West"
+        ],
+        "Notes": "Concept: A diary of watching various Westerns, interspersed with entries reflecting on larger themes."
+      }
+    },
+    {
+      "path": "Big Now/Modern Myth/4. Alien.md",
+      "folder": "Big Now/Modern Myth",
+      "filename": "4. Alien.md",
+      "isInsertOrNote": false,
+      "wordCount": 1,
+      "lastModified": "2026-03-21T20:30:01.938Z",
+      "frontmatter": {
+        "aliases": [
+          "_Alien_"
+        ],
+        "Notes": null,
+        "Related entries": [
+          "[[Prometheus]]"
+        ]
+      }
+    },
+    {
+      "path": "Big Now/Modern Myth/X. Misfits of Empire.md",
+      "folder": "Big Now/Modern Myth",
+      "filename": "X. Misfits of Empire.md",
+      "isInsertOrNote": false,
+      "wordCount": 1172,
+      "lastModified": "2024-11-04T19:51:46.845Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[2. Metahumans & Super Gods]]",
+          "[[Farscape]]"
+        ],
+        "Book candidates": [
+          "Journeys"
+        ],
+        "tags": [
+          "big-now",
+          "superheroes",
+          "modern-myth",
+          "myth",
+          "film",
+          "outer-space",
+          "guardians-of-the-galaxy",
+          "mcu"
+        ]
+      }
+    },
+    {
+      "path": "Big Now/Modern Myth/Y. To-do, notes, meta.md",
+      "folder": "Big Now/Modern Myth",
+      "filename": "Y. To-do, notes, meta.md",
+      "isInsertOrNote": false,
+      "wordCount": 472,
+      "lastModified": "2024-11-05T03:31:43.075Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Arrows/AMNH (American Natural History Museum).md",
+      "folder": "Book of Arrows",
+      "filename": "AMNH (American Natural History Museum).md",
+      "isInsertOrNote": false,
+      "wordCount": 5039,
+      "lastModified": "2026-03-25T19:18:29.559Z",
+      "frontmatter": {
+        "aliases": [
+          "AMNH",
+          "Natural History Museum"
+        ],
+        "Book candidates": [
+          "Arrows",
+          "Cycles"
+        ],
+        "Campaigns": [
+          "Dioramas",
+          "[[Museum Mile]]"
+        ],
+        "Related entries": [
+          "[[(Transcript) Coney Aquarium]]",
+          "[[The Way of Water]]",
+          "[[Book of Gardens/1. Intro|1. Intro]]"
+        ],
+        "Notes": "Significant \"gardens need walls\" themes. Deals with coordination, conflict, hierarchical organization, weaponry and armor. Precursor to \"Avatar: Way of Water\" discussion."
+      }
+    },
+    {
+      "path": "Book of Arrows/Energy.md",
+      "folder": "Book of Arrows",
+      "filename": "Energy.md",
+      "isInsertOrNote": false,
+      "wordCount": 3298,
+      "lastModified": "2026-03-11T02:28:32.899Z",
+      "frontmatter": {
+        "tags": [
+          "energy",
+          "degrowth",
+          "evolution",
+          "mr-and-mrs-psmith",
+          "olivia-judson",
+          "fermis-paradox",
+          "photosynthesis",
+          "multicellularity",
+          "coordination"
+        ],
+        "Notes": "TODO: Update links from URIs to local wiki-style pointers"
+      }
+    },
+    {
+      "path": "Book of Arrows/From the Last of Solid Land.md",
+      "folder": "Book of Arrows",
+      "filename": "From the Last of Solid Land.md",
+      "isInsertOrNote": false,
+      "wordCount": 126,
+      "lastModified": "2025-10-16T10:25:45.063Z",
+      "frontmatter": {
+        "Notes": "On acceleration, orthodox horrorism vs gnonic vitalism, and applied gnon theology."
+      }
+    },
+    {
+      "path": "Book of Arrows/New Cosmology.md",
+      "folder": "Book of Arrows",
+      "filename": "New Cosmology.md",
+      "isInsertOrNote": false,
+      "wordCount": 428,
+      "lastModified": "2025-10-17T15:20:14.510Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Holy Text]]"
+        ],
+        "Notes": "cf Columbian Exchange, islands, gardens and walls and bridges and gates"
+      }
+    },
+    {
+      "path": "Book of Arrows/The Future Nauseous.md",
+      "folder": "Book of Arrows",
+      "filename": "The Future Nauseous.md",
+      "isInsertOrNote": false,
+      "wordCount": 171,
+      "lastModified": "2026-01-28T21:44:12.703Z",
+      "frontmatter": {
+        "tags": [
+          "modernity",
+          "science-fiction",
+          "metaphor",
+          "conceptual-metaphor",
+          "venkatesh-rao"
+        ]
+      }
+    },
+    {
+      "path": "Book of Arrows/The Tower.md",
+      "folder": "Book of Arrows",
+      "filename": "The Tower.md",
+      "isInsertOrNote": false,
+      "wordCount": 182,
+      "lastModified": "2026-01-28T21:50:29.123Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Book of Divination/Tarot/The Tower|The Tower]]",
+          "[[Cycling in a Tiered World]]"
+        ],
+        "Book candidates": [
+          "Cycles",
+          "Arrows"
+        ]
+      }
+    },
+    {
+      "path": "Book of Coins/Book of Coins.md",
+      "folder": "Book of Coins",
+      "filename": "Book of Coins.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2026-01-28T21:45:41.699Z",
+      "frontmatter": {
+        "Notes": "Does this really belong in the Maqamat? See e.g. the Notes section of The Way of Water entry. This ostensibly goes for Ex Machina (\"The Book of Machines\") too. Recaps, novels, may just be an expansive & longform medium that doesn't fold neatly into this text."
+      }
+    },
+    {
+      "path": "Book of Cycles/1. Intro.md",
+      "folder": "Book of Cycles",
+      "filename": "1. Intro.md",
+      "isInsertOrNote": false,
+      "wordCount": 3574,
+      "lastModified": "2026-04-10T15:03:17.289Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Cycles/Accomplish Escape Velocity.md",
+      "folder": "Book of Cycles",
+      "filename": "Accomplish Escape Velocity.md",
+      "isInsertOrNote": false,
+      "wordCount": 138,
+      "lastModified": "2026-01-28T20:18:00.771Z",
+      "frontmatter": {
+        "Notes": "Into the Wilderness. Will there be a back again?",
+        "Related entries": [
+          "[[There and Back Again]]"
+        ]
+      }
+    },
+    {
+      "path": "Book of Cycles/Ashes to Ashes.md",
+      "folder": "Book of Cycles",
+      "filename": "Ashes to Ashes.md",
+      "isInsertOrNote": false,
+      "wordCount": 1913,
+      "lastModified": "2026-03-20T15:27:39.099Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Waste]]",
+          "[[Rot]]"
+        ],
+        "Notes": "On death, fire, rebirth, and dust."
+      }
+    },
+    {
+      "path": "Book of Cycles/Cycling in a Tiered World.md",
+      "folder": "Book of Cycles",
+      "filename": "Cycling in a Tiered World.md",
+      "isInsertOrNote": false,
+      "wordCount": 7030,
+      "lastModified": "2026-03-25T17:08:31.928Z",
+      "frontmatter": {
+        "Notes": "Consider restructuring, starting with mood cycles (the most instantly relatable model) and then, via \"mood as weather forecasting,\" move on to objective calibration cycles, and how mood tracks prediction error."
+      }
+    },
+    {
+      "path": "Book of Cycles/Inserts/(Insert) Caillois, Book of Stones.md",
+      "folder": "Book of Cycles/Inserts",
+      "filename": "(Insert) Caillois, Book of Stones.md",
+      "isInsertOrNote": true,
+      "wordCount": 272,
+      "lastModified": "2024-02-18T05:15:53.187Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Cycles/Inserts/(Insert) Dansereau Letters.md",
+      "folder": "Book of Cycles/Inserts",
+      "filename": "(Insert) Dansereau Letters.md",
+      "isInsertOrNote": true,
+      "wordCount": 1410,
+      "lastModified": "2024-12-18T03:20:46.243Z",
+      "frontmatter": {
+        "tags": [
+          "correspondence",
+          "james-joyce",
+          "vico",
+          "columbia"
+        ]
+      }
+    },
+    {
+      "path": "Book of Cycles/Inserts/(Insert) Decadence & Ovid.md",
+      "folder": "Book of Cycles/Inserts",
+      "filename": "(Insert) Decadence & Ovid.md",
+      "isInsertOrNote": true,
+      "wordCount": 369,
+      "lastModified": "2025-07-01T16:28:15.183Z",
+      "frontmatter": {
+        "tags": [
+          "decadence"
+        ]
+      }
+    },
+    {
+      "path": "Book of Cycles/Inserts/(Insert) Eliot, Four Quartets.md",
+      "folder": "Book of Cycles/Inserts",
+      "filename": "(Insert) Eliot, Four Quartets.md",
+      "isInsertOrNote": true,
+      "wordCount": 0,
+      "lastModified": "2024-02-18T04:59:12.223Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Cycles/Inserts/(Insert) Flying & Crashing.md",
+      "folder": "Book of Cycles/Inserts",
+      "filename": "(Insert) Flying & Crashing.md",
+      "isInsertOrNote": true,
+      "wordCount": 692,
+      "lastModified": "2026-01-28T19:04:15.693Z",
+      "frontmatter": {
+        "aliases": [
+          "the exquisite science"
+        ],
+        "tags": [
+          "dissensus",
+          "heronbone",
+          "the-exquisite-science"
+        ]
+      }
+    },
+    {
+      "path": "Book of Cycles/Inserts/(Insert) Poem for the Old.md",
+      "folder": "Book of Cycles/Inserts",
+      "filename": "(Insert) Poem for the Old.md",
+      "isInsertOrNote": true,
+      "wordCount": 239,
+      "lastModified": "2025-11-16T17:32:12.453Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Cycles/Inserts/(Insert) The Leynerverse.md",
+      "folder": "Book of Cycles/Inserts",
+      "filename": "(Insert) The Leynerverse.md",
+      "isInsertOrNote": true,
+      "wordCount": 969,
+      "lastModified": "2026-01-28T20:34:57.598Z",
+      "frontmatter": {
+        "tags": [
+          "superheroes",
+          "modern-myth",
+          "myth",
+          "mark-leyner",
+          "big-now",
+          "cosmology"
+        ],
+        "Book candidates": [
+          "Cycles",
+          "Names"
+        ]
+      }
+    },
+    {
+      "path": "Book of Cycles/Integration, Destruction, Churn.md",
+      "folder": "Book of Cycles",
+      "filename": "Integration, Destruction, Churn.md",
+      "isInsertOrNote": false,
+      "wordCount": 936,
+      "lastModified": "2026-01-28T20:20:09.001Z",
+      "frontmatter": {
+        "tags": [
+          "charisma",
+          "routinization",
+          "charles-olsen"
+        ],
+        "Book candidates": [
+          "Cycles"
+        ]
+      }
+    },
+    {
+      "path": "Book of Cycles/Modernity.md",
+      "folder": "Book of Cycles",
+      "filename": "Modernity.md",
+      "isInsertOrNote": false,
+      "wordCount": 751,
+      "lastModified": "2026-01-28T20:36:55.382Z",
+      "frontmatter": {
+        "tags": [
+          "modernism",
+          "modernity",
+          "nostalgia",
+          "genius"
+        ],
+        "Notes": "Pairs with Nostalgia entry vis-a-vis cultural progression and time. (These themes may equally belong to the Book of Arrows as the Book of Cycles.)",
+        "Related entries": [
+          "[[Nostalgia]]"
+        ],
+        "Book candidates": [
+          "Arrows",
+          "Cycles"
+        ]
+      }
+    },
+    {
+      "path": "Book of Cycles/Nostalgia.md",
+      "folder": "Book of Cycles",
+      "filename": "Nostalgia.md",
+      "isInsertOrNote": false,
+      "wordCount": 602,
+      "lastModified": "2026-01-28T20:37:49.793Z",
+      "frontmatter": {
+        "tags": [
+          "nostalgia"
+        ],
+        "Notes": "Pairs with Modernity entry vis-a-vis cultural progression and time. (These themes may equally belong to the Book of Arrows as the Book of Cycles.)",
+        "Book candidates": [
+          "Arrows",
+          "Cycles"
+        ],
+        "Related entries": [
+          "[[Modernity]]"
+        ]
+      }
+    },
+    {
+      "path": "Book of Cycles/Pseudojourno (Cycles).md",
+      "folder": "Book of Cycles",
+      "filename": "Pseudojourno (Cycles).md",
+      "isInsertOrNote": false,
+      "wordCount": 51,
+      "lastModified": "2024-07-20T16:36:34.909Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Cycles/Return to the Beginning.md",
+      "folder": "Book of Cycles",
+      "filename": "Return to the Beginning.md",
+      "isInsertOrNote": false,
+      "wordCount": 52,
+      "lastModified": "2024-02-26T18:41:26.075Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Cycles/Rot.md",
+      "folder": "Book of Cycles",
+      "filename": "Rot.md",
+      "isInsertOrNote": false,
+      "wordCount": 1615,
+      "lastModified": "2026-01-28T18:48:12.936Z",
+      "frontmatter": {
+        "tags": [
+          "fruit",
+          "flowers",
+          "rot",
+          "decay",
+          "decadence"
+        ],
+        "Notes": "First published in Leo Kim's Empty Set, as the lead-off essay of the lead-off issue 01."
+      }
+    },
+    {
+      "path": "Book of Cycles/The Dead.md",
+      "folder": "Book of Cycles",
+      "filename": "The Dead.md",
+      "isInsertOrNote": false,
+      "wordCount": 528,
+      "lastModified": "2026-04-04T15:13:11.186Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Cycles/The Wheel.md",
+      "folder": "Book of Cycles",
+      "filename": "The Wheel.md",
+      "isInsertOrNote": false,
+      "wordCount": 58,
+      "lastModified": "2025-12-13T01:01:08.952Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Cycles",
+          "Gardens",
+          "Streams"
+        ],
+        "Related entries": [
+          "[[(Insert) Bill Callahan]]",
+          "[[(Insert) Wind engines, water engines]]",
+          "[[Integration, Destruction, Churn]]"
+        ],
+        "aliases": [
+          "wheel",
+          "wheels",
+          "wheeling"
+        ]
+      }
+    },
+    {
+      "path": "Book of Cycles/There and Back Again.md",
+      "folder": "Book of Cycles",
+      "filename": "There and Back Again.md",
+      "isInsertOrNote": false,
+      "wordCount": 62,
+      "lastModified": "2026-01-28T20:15:15.753Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Book of Gardens/1. Intro|1. Intro]]"
+        ],
+        "tags": [
+          "monomyth"
+        ],
+        "Notes": "On leaving and returning; on the hero's journey; on the way things stay the same and subtly change. Into the wilderness, and back to the garden. Ghosts and benedictions. Greetings and farewells. Aloha means hello and goodbye."
+      }
+    },
+    {
+      "path": "Book of Cycles/Waste.md",
+      "folder": "Book of Cycles",
+      "filename": "Waste.md",
+      "isInsertOrNote": false,
+      "wordCount": 501,
+      "lastModified": "2025-10-21T14:55:10.260Z",
+      "frontmatter": {
+        "aliases": [
+          "excrement"
+        ]
+      }
+    },
+    {
+      "path": "Book of Divination/1519 (Tenochitlan).md",
+      "folder": "Book of Divination",
+      "filename": "1519 (Tenochitlan).md",
+      "isInsertOrNote": false,
+      "wordCount": 214,
+      "lastModified": "2026-01-28T21:53:04.630Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[The Way of Water]]"
+        ],
+        "tags": [
+          "new-world",
+          "mexica",
+          "aztec"
+        ],
+        "Book candidates": [
+          "Divination"
+        ],
+        "Notes": "See also the series of omens which announce the downfall of another peoples, the Anglish in The Wake."
+      }
+    },
+    {
+      "path": "Book of Divination/1939 World's Fair.md",
+      "folder": "Book of Divination",
+      "filename": "1939 World's Fair.md",
+      "isInsertOrNote": false,
+      "wordCount": 1606,
+      "lastModified": "2026-02-09T19:35:41.201Z",
+      "frontmatter": {
+        "Campaigns": "[[Museum Mile]]"
+      }
+    },
+    {
+      "path": "Book of Divination/Book of Divination — Sundry.md",
+      "folder": "Book of Divination",
+      "filename": "Book of Divination — Sundry.md",
+      "isInsertOrNote": false,
+      "wordCount": 1915,
+      "lastModified": "2023-01-22T20:32:15.321Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Divination/Builds/The Prophet.md",
+      "folder": "Book of Divination/Builds",
+      "filename": "The Prophet.md",
+      "isInsertOrNote": false,
+      "wordCount": 39,
+      "lastModified": "2024-04-05T00:04:32.373Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Divination/Builds/The Wizard.md",
+      "folder": "Book of Divination/Builds",
+      "filename": "The Wizard.md",
+      "isInsertOrNote": false,
+      "wordCount": 103,
+      "lastModified": "2024-04-05T00:01:30.377Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Divination/Intro.md",
+      "folder": "Book of Divination",
+      "filename": "Intro.md",
+      "isInsertOrNote": false,
+      "wordCount": 31,
+      "lastModified": "2024-02-05T06:09:42.193Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Divination/Magic.md",
+      "folder": "Book of Divination",
+      "filename": "Magic.md",
+      "isInsertOrNote": false,
+      "wordCount": 2168,
+      "lastModified": "2026-03-21T01:24:50.736Z",
+      "frontmatter": {
+        "aliases": [
+          "Silence"
+        ],
+        "Notes": "|-",
+        "Book candidates": [
+          "Magic",
+          "Cycles"
+        ]
+      }
+    },
+    {
+      "path": "Book of Divination/Maps.md",
+      "folder": "Book of Divination",
+      "filename": "Maps.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2026-01-28T21:47:35.847Z",
+      "frontmatter": {
+        "Notes": "Formerly \"The Book of Maps.\" See also The Book of the Wilderness. If The Sea is the unchartable, the Wilderness is the uncharted.",
+        "Related entries": [
+          "[[10. Vines & Trellis]]",
+          "[[Following the Map]]"
+        ]
+      }
+    },
+    {
+      "path": "Book of Divination/Stars.md",
+      "folder": "Book of Divination",
+      "filename": "Stars.md",
+      "isInsertOrNote": false,
+      "wordCount": 100,
+      "lastModified": "2026-01-28T21:52:28.036Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Divination/Stormcrow Fallacy.md",
+      "folder": "Book of Divination",
+      "filename": "Stormcrow Fallacy.md",
+      "isInsertOrNote": false,
+      "wordCount": 455,
+      "lastModified": "2024-02-18T04:34:37.495Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Divination/Tarot/Magician.md",
+      "folder": "Book of Divination/Tarot",
+      "filename": "Magician.md",
+      "isInsertOrNote": false,
+      "wordCount": 71,
+      "lastModified": "2023-11-07T00:40:56.954Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Divination/Tarot/Priest.md",
+      "folder": "Book of Divination/Tarot",
+      "filename": "Priest.md",
+      "isInsertOrNote": false,
+      "wordCount": 14,
+      "lastModified": "2023-11-07T02:17:58.182Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Divination/Tarot/Prophet.md",
+      "folder": "Book of Divination/Tarot",
+      "filename": "Prophet.md",
+      "isInsertOrNote": false,
+      "wordCount": 483,
+      "lastModified": "2023-11-07T21:30:20.106Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Divination/Tarot/The Tower.md",
+      "folder": "Book of Divination/Tarot",
+      "filename": "The Tower.md",
+      "isInsertOrNote": false,
+      "wordCount": 441,
+      "lastModified": "2024-11-20T22:09:38.418Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Divination/Tarot/Ungulate.md",
+      "folder": "Book of Divination/Tarot",
+      "filename": "Ungulate.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T15:33:51.922Z",
+      "frontmatter": {
+        "aliases": [
+          "ungulates",
+          "ruminant",
+          "ruminants",
+          "ungulate"
+        ]
+      }
+    },
+    {
+      "path": "Book of Divination/Virality & Reproduction.md",
+      "folder": "Book of Divination",
+      "filename": "Virality & Reproduction.md",
+      "isInsertOrNote": false,
+      "wordCount": 48,
+      "lastModified": "2024-04-03T20:52:10.958Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Divination/Wond'ring, Wand'ring (The Scientist & The Sublime).md",
+      "folder": "Book of Divination",
+      "filename": "Wond'ring, Wand'ring (The Scientist & The Sublime).md",
+      "isInsertOrNote": false,
+      "wordCount": 672,
+      "lastModified": "2025-06-28T00:15:17.739Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Pagan Energy]]",
+          "[[Another Green World]]",
+          "[[Surfin' Safari]]"
+        ],
+        "Notes": "Picks up where \"Polynesian Pop\" leaves off.",
+        "Book candidates": [
+          "Journeys",
+          "Divination"
+        ]
+      }
+    },
+    {
+      "path": "Book of Games/0. Preface.md",
+      "folder": "Book of Games",
+      "filename": "0. Preface.md",
+      "isInsertOrNote": false,
+      "wordCount": 194,
+      "lastModified": "2024-02-18T03:02:18.104Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/00. Meta structure.md",
+      "folder": "Book of Games",
+      "filename": "00. Meta structure.md",
+      "isInsertOrNote": false,
+      "wordCount": 521,
+      "lastModified": "2024-07-13T17:02:38.807Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/1. Intro.md",
+      "folder": "Book of Games",
+      "filename": "1. Intro.md",
+      "isInsertOrNote": false,
+      "wordCount": 1556,
+      "lastModified": "2024-10-24T18:46:44.647Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/10. To Make Oneself A Rock.md",
+      "folder": "Book of Games",
+      "filename": "10. To Make Oneself A Rock.md",
+      "isInsertOrNote": false,
+      "wordCount": 1299,
+      "lastModified": "2024-06-24T22:33:20.589Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/11. Pseudojourno I (Ridgewood).md",
+      "folder": "Book of Games",
+      "filename": "11. Pseudojourno I (Ridgewood).md",
+      "isInsertOrNote": false,
+      "wordCount": 6464,
+      "lastModified": "2026-03-21T17:15:07.119Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/12. Opticracy.md",
+      "folder": "Book of Games",
+      "filename": "12. Opticracy.md",
+      "isInsertOrNote": false,
+      "wordCount": 4219,
+      "lastModified": "2024-08-09T18:56:24.338Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/2. A History of Games.md",
+      "folder": "Book of Games",
+      "filename": "2. A History of Games.md",
+      "isInsertOrNote": false,
+      "wordCount": 736,
+      "lastModified": "2025-10-24T12:06:26.510Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/3. A Frame to a Game.md",
+      "folder": "Book of Games",
+      "filename": "3. A Frame to a Game.md",
+      "isInsertOrNote": false,
+      "wordCount": 810,
+      "lastModified": "2024-02-18T12:05:53.553Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/4. Aqueduct Racetrack.md",
+      "folder": "Book of Games",
+      "filename": "4. Aqueduct Racetrack.md",
+      "isInsertOrNote": false,
+      "wordCount": 629,
+      "lastModified": "2024-08-09T15:28:26.529Z",
+      "frontmatter": {
+        "tags": [
+          "pseudojourno",
+          "games",
+          "gambling",
+          "prophet",
+          "nyc"
+        ]
+      }
+    },
+    {
+      "path": "Book of Games/5. Racing.md",
+      "folder": "Book of Games",
+      "filename": "5. Racing.md",
+      "isInsertOrNote": false,
+      "wordCount": 867,
+      "lastModified": "2024-02-18T03:16:12.645Z",
+      "frontmatter": {
+        "tags": [
+          "racing",
+          "gambling",
+          "games"
+        ]
+      }
+    },
+    {
+      "path": "Book of Games/6. Builds.md",
+      "folder": "Book of Games",
+      "filename": "6. Builds.md",
+      "isInsertOrNote": false,
+      "wordCount": 5628,
+      "lastModified": "2025-01-08T23:45:32.475Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/7. Contradictory Platitudes (Tactical Indexicality).md",
+      "folder": "Book of Games",
+      "filename": "7. Contradictory Platitudes (Tactical Indexicality).md",
+      "isInsertOrNote": false,
+      "wordCount": 368,
+      "lastModified": "2024-02-18T03:18:23.358Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/8. Pseudojourno III (SoHo).md",
+      "folder": "Book of Games",
+      "filename": "8. Pseudojourno III (SoHo).md",
+      "isInsertOrNote": false,
+      "wordCount": 4027,
+      "lastModified": "2026-03-25T19:14:52.709Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/All Communication is Manipulation.md",
+      "folder": "Book of Games",
+      "filename": "All Communication is Manipulation.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2025-10-24T11:50:00.323Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/PIG optimality.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "PIG optimality.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:49:34.392Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/PvE and PvP.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "PvE and PvP.md",
+      "isInsertOrNote": false,
+      "wordCount": 297,
+      "lastModified": "2024-08-09T18:55:08.459Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/alignment.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "alignment.md",
+      "isInsertOrNote": false,
+      "wordCount": 5,
+      "lastModified": "2024-03-10T20:12:27.828Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/anti-inductive.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "anti-inductive.md",
+      "isInsertOrNote": false,
+      "wordCount": 40,
+      "lastModified": "2024-08-09T19:00:42.672Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/antistructure.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "antistructure.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:47:01.014Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/associative tainting.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "associative tainting.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:39:28.477Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/automaticity.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "automaticity.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:14:46.547Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/bargaining.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "bargaining.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-17T18:23:21.591Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/capital.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "capital.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:24:26.298Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/capture, audience.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "capture, audience.md",
+      "isInsertOrNote": false,
+      "wordCount": 95,
+      "lastModified": "2024-07-26T16:53:47.616Z",
+      "frontmatter": {
+        "aliases": "audience capture"
+      }
+    },
+    {
+      "path": "Book of Games/Encyclopedia/capture, system.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "capture, system.md",
+      "isInsertOrNote": false,
+      "wordCount": 228,
+      "lastModified": "2024-08-09T18:57:47.899Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/capture, value.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "capture, value.md",
+      "isInsertOrNote": false,
+      "wordCount": 236,
+      "lastModified": "2024-07-13T18:15:28.877Z",
+      "frontmatter": {
+        "aliases": [
+          "value capture"
+        ]
+      }
+    },
+    {
+      "path": "Book of Games/Encyclopedia/cargocult.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "cargocult.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:46:54.413Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/commitment.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "commitment.md",
+      "isInsertOrNote": false,
+      "wordCount": 64,
+      "lastModified": "2024-08-09T18:44:47.211Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/communication.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "communication.md",
+      "isInsertOrNote": false,
+      "wordCount": 23,
+      "lastModified": "2024-08-09T18:52:59.647Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/compatibilism.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "compatibilism.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:47:31.795Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/convention.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "convention.md",
+      "isInsertOrNote": false,
+      "wordCount": 22,
+      "lastModified": "2024-08-17T18:23:07.423Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/deception, self-.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "deception, self-.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:46:01.919Z",
+      "frontmatter": {
+        "aliases": [
+          "strategic ignorance"
+        ]
+      }
+    },
+    {
+      "path": "Book of Games/Encyclopedia/decision-rule.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "decision-rule.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:13:57.550Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/degeneracy, -ion.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "degeneracy, -ion.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:45:17.720Z",
+      "frontmatter": {
+        "aliases": [
+          "degenerate play"
+        ]
+      }
+    },
+    {
+      "path": "Book of Games/Encyclopedia/deontologization.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "deontologization.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:14:09.532Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/discursive warfare.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "discursive warfare.md",
+      "isInsertOrNote": false,
+      "wordCount": 2,
+      "lastModified": "2024-03-10T20:12:48.080Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/distinction.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "distinction.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:13:24.566Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/dramaturgical loyalty.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "dramaturgical loyalty.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:12:13.948Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/ecology of practice.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "ecology of practice.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:47:10.848Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/economy of consciousness.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "economy of consciousness.md",
+      "isInsertOrNote": false,
+      "wordCount": 395,
+      "lastModified": "2024-03-10T19:44:40.231Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/empowerment.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "empowerment.md",
+      "isInsertOrNote": false,
+      "wordCount": 4,
+      "lastModified": "2024-08-09T18:42:45.363Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/erisology.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "erisology.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:47:18.411Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/extrinsic.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "extrinsic.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:13:13.514Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/fashion.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "fashion.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:14:41.030Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/feedback.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "feedback.md",
+      "isInsertOrNote": false,
+      "wordCount": 36,
+      "lastModified": "2024-08-09T17:52:46.321Z",
+      "frontmatter": {
+        "aliases": [
+          "Matthew Effect",
+          "compound interest"
+        ]
+      }
+    },
+    {
+      "path": "Book of Games/Encyclopedia/fingertrap.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "fingertrap.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:13:53.679Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/focal points.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "focal points.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-17T18:22:59.455Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/frame.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "frame.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:11:46.964Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/frequency dependence.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "frequency dependence.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:45:33.032Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/games, selection.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "games, selection.md",
+      "isInsertOrNote": false,
+      "wordCount": 48,
+      "lastModified": "2024-08-09T18:57:00.820Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/gamification.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "gamification.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:15:05.733Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/generalized reading.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "generalized reading.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:11:21.566Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/habitus.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "habitus.md",
+      "isInsertOrNote": false,
+      "wordCount": 38,
+      "lastModified": "2024-08-24T18:24:49.766Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/haram.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "haram.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:05:55.347Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/home court advantage.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "home court advantage.md",
+      "isInsertOrNote": false,
+      "wordCount": 246,
+      "lastModified": "2024-08-09T18:53:17.058Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/indeterminacy (species of).md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "indeterminacy (species of).md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:14:51.249Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/intrinsic.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "intrinsic.md",
+      "isInsertOrNote": false,
+      "wordCount": 8,
+      "lastModified": "2024-10-24T23:36:36.311Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/justification.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "justification.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:49:29.477Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/legibility.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "legibility.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:49:23.192Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/legitimacy.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "legitimacy.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:48:23.314Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/lemon market.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "lemon market.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:14:36.551Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/lifestyle.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "lifestyle.md",
+      "isInsertOrNote": false,
+      "wordCount": 146,
+      "lastModified": "2024-08-09T18:58:27.507Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/literalism.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "literalism.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:13:10.218Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/lithification.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "lithification.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:48:36.375Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/memetic maximalism.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "memetic maximalism.md",
+      "isInsertOrNote": false,
+      "wordCount": 29,
+      "lastModified": "2024-08-09T19:00:38.541Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/mimesis.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "mimesis.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:23:51.699Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/mixed-motive games.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "mixed-motive games.md",
+      "isInsertOrNote": false,
+      "wordCount": 36,
+      "lastModified": "2024-07-13T16:56:55.673Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/mops, geeks, sociopaths.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "mops, geeks, sociopaths.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:50:54.492Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/naturalization.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "naturalization.md",
+      "isInsertOrNote": false,
+      "wordCount": 62,
+      "lastModified": "2024-08-09T18:52:42.049Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/niche construction.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "niche construction.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:14:25.263Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/opticracy.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "opticracy.md",
+      "isInsertOrNote": false,
+      "wordCount": 215,
+      "lastModified": "2024-11-14T23:18:52.121Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/player, dead.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "player, dead.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:49:08.729Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/player, live.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "player, live.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:49:02.276Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/practical coherence.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "practical coherence.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:05:59.029Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/preference falsification.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "preference falsification.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:23:57.297Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/red-teaming.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "red-teaming.md",
+      "isInsertOrNote": false,
+      "wordCount": 4,
+      "lastModified": "2026-03-21T22:59:39.720Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/reification.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "reification.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:14:28.732Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/reputation.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "reputation.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:13:28.750Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/sacrifice.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "sacrifice.md",
+      "isInsertOrNote": false,
+      "wordCount": 149,
+      "lastModified": "2024-08-09T18:52:32.353Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/selecting yourself out.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "selecting yourself out.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-07-05T18:44:13.666Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/self-deception.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "self-deception.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:15:10.449Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/signal.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "signal.md",
+      "isInsertOrNote": false,
+      "wordCount": 2,
+      "lastModified": "2024-03-10T20:14:07.587Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/space of possibles.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "space of possibles.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:15:36.980Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/status.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "status.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:24:23.564Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/sticky heuristic.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "sticky heuristic.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:06:29.115Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/strategic ignorance.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "strategic ignorance.md",
+      "isInsertOrNote": false,
+      "wordCount": 10,
+      "lastModified": "2024-03-10T20:16:29.761Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/surrogate, -ion.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "surrogate, -ion.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T19:10:59.379Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/symbolic taxes.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "symbolic taxes.md",
+      "isInsertOrNote": false,
+      "wordCount": 8,
+      "lastModified": "2024-03-10T19:11:42.996Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/tainting.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "tainting.md",
+      "isInsertOrNote": false,
+      "wordCount": 9,
+      "lastModified": "2024-08-09T18:48:19.066Z",
+      "frontmatter": {
+        "aliases": [
+          "associative tainting"
+        ]
+      }
+    },
+    {
+      "path": "Book of Games/Encyclopedia/termism, -short.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "termism, -short.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T18:46:22.860Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/termism, long-.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "termism, long-.md",
+      "isInsertOrNote": false,
+      "wordCount": 577,
+      "lastModified": "2024-08-09T18:56:45.639Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/torque.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "torque.md",
+      "isInsertOrNote": false,
+      "wordCount": 3,
+      "lastModified": "2024-03-10T20:13:08.527Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/typification.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "typification.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:13:39.717Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/value capture.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "value capture.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-03-10T20:14:21.952Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Encyclopedia/zero-sum.md",
+      "folder": "Book of Games/Encyclopedia",
+      "filename": "zero-sum.md",
+      "isInsertOrNote": false,
+      "wordCount": 103,
+      "lastModified": "2024-08-09T18:56:06.133Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Gaming For Artists/Duveen and Berenson, Salesman & Authenticator.md",
+      "folder": "Book of Games/Gaming For Artists",
+      "filename": "Duveen and Berenson, Salesman & Authenticator.md",
+      "isInsertOrNote": false,
+      "wordCount": 1158,
+      "lastModified": "2024-06-27T17:59:51.301Z",
+      "frontmatter": {
+        "tags": [
+          "artworld",
+          "opticracy",
+          "extrinsic-vs-intrinsic",
+          "reputation",
+          "tuscany"
+        ]
+      }
+    },
+    {
+      "path": "Book of Games/Gaming For Artists/Gamer's Guide for Artists.md",
+      "folder": "Book of Games/Gaming For Artists",
+      "filename": "Gamer's Guide for Artists.md",
+      "isInsertOrNote": false,
+      "wordCount": 1543,
+      "lastModified": "2024-08-09T18:58:45.835Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Gaming For Artists/Weberian cycles.md",
+      "folder": "Book of Games/Gaming For Artists",
+      "filename": "Weberian cycles.md",
+      "isInsertOrNote": false,
+      "wordCount": 191,
+      "lastModified": "2024-08-09T18:52:04.243Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[mops, geeks, sociopaths]]",
+          "[[Prophet]]",
+          "[[The Prophet]]"
+        ]
+      }
+    },
+    {
+      "path": "Book of Games/Inserts/(Insert) Art Bollocks.md",
+      "folder": "Book of Games/Inserts",
+      "filename": "(Insert) Art Bollocks.md",
+      "isInsertOrNote": true,
+      "wordCount": 1391,
+      "lastModified": "2024-02-18T03:20:23.265Z",
+      "frontmatter": {
+        "tags": [
+          "visual-art",
+          "artworld"
+        ]
+      }
+    },
+    {
+      "path": "Book of Games/Inserts/(Insert) Brangelina.md",
+      "folder": "Book of Games/Inserts",
+      "filename": "(Insert) Brangelina.md",
+      "isInsertOrNote": true,
+      "wordCount": 516,
+      "lastModified": "2026-01-28T21:51:39.135Z",
+      "frontmatter": {
+        "tags": [
+          "sex",
+          "glamour",
+          "fame",
+          "celebrity",
+          "big-now",
+          "modern-myth",
+          "decadence",
+          "mimetic-models"
+        ],
+        "Book candidates": [
+          "Names"
+        ]
+      }
+    },
+    {
+      "path": "Book of Games/Inserts/(Insert) End Poem.md",
+      "folder": "Book of Games/Inserts",
+      "filename": "(Insert) End Poem.md",
+      "isInsertOrNote": true,
+      "wordCount": 146,
+      "lastModified": "2024-02-18T06:20:32.060Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Inserts/(Insert) Literary Credentials.md",
+      "folder": "Book of Games/Inserts",
+      "filename": "(Insert) Literary Credentials.md",
+      "isInsertOrNote": true,
+      "wordCount": 653,
+      "lastModified": "2024-02-18T03:14:54.592Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Inserts/(Insert) M. Ghorbani.md",
+      "folder": "Book of Games/Inserts",
+      "filename": "(Insert) M. Ghorbani.md",
+      "isInsertOrNote": true,
+      "wordCount": 246,
+      "lastModified": "2024-02-18T04:13:40.799Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Games/Inserts/(Insert) Rules of Thumb.md",
+      "folder": "Book of Games/Inserts",
+      "filename": "(Insert) Rules of Thumb.md",
+      "isInsertOrNote": true,
+      "wordCount": 182,
+      "lastModified": "2024-02-18T04:38:33.114Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Gardens/(Insert) Freewheelin Ellison.md",
+      "folder": "Book of Gardens",
+      "filename": "(Insert) Freewheelin Ellison.md",
+      "isInsertOrNote": true,
+      "wordCount": 929,
+      "lastModified": "2024-04-21T20:16:21.375Z",
+      "frontmatter": {
+        "tags": [
+          "knowledge-logistics",
+          "accumulation",
+          "collage",
+          "ralph-ellison",
+          "hybridity",
+          "cosmopolitanism"
+        ],
+        "Related entries": [
+          "[[6. Hybrids]]"
+        ]
+      }
+    },
+    {
+      "path": "Book of Gardens/(Insert) Pasadena, Garden City.md",
+      "folder": "Book of Gardens",
+      "filename": "(Insert) Pasadena, Garden City.md",
+      "isInsertOrNote": true,
+      "wordCount": 553,
+      "lastModified": "2024-04-21T20:18:50.735Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Marvel Parsons, Strange Angel]]"
+        ],
+        "Campaigns": "[[California Dreamin']]",
+        "Notes": "Excerpted from George Pendle, \"Strange Angel",
+        "tags": [
+          "los-angeles"
+        ]
+      }
+    },
+    {
+      "path": "Book of Gardens/(Transcript) Coney Aquarium.md",
+      "folder": "Book of Gardens",
+      "filename": "(Transcript) Coney Aquarium.md",
+      "isInsertOrNote": true,
+      "wordCount": 2830,
+      "lastModified": "2026-03-21T19:33:08.926Z",
+      "frontmatter": {
+        "tags": [
+          "aquarium",
+          "frame-sync",
+          "triangulation",
+          "pseudojourno"
+        ],
+        "Book candidates": [
+          "Glass",
+          "Sea",
+          "Pearls",
+          "Gardens"
+        ]
+      }
+    },
+    {
+      "path": "Book of Gardens/0. TOC.md",
+      "folder": "Book of Gardens",
+      "filename": "0. TOC.md",
+      "isInsertOrNote": false,
+      "wordCount": 49,
+      "lastModified": "2024-02-24T08:32:52.165Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Gardens/00. Scraps.md",
+      "folder": "Book of Gardens",
+      "filename": "00. Scraps.md",
+      "isInsertOrNote": false,
+      "wordCount": 997,
+      "lastModified": "2026-01-28T03:35:00.199Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Gardens/1. Intro.md",
+      "folder": "Book of Gardens",
+      "filename": "1. Intro.md",
+      "isInsertOrNote": false,
+      "wordCount": 4321,
+      "lastModified": "2026-03-11T02:38:57.590Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Gardens/10. Vines & Trellis.md",
+      "folder": "Book of Gardens",
+      "filename": "10. Vines & Trellis.md",
+      "isInsertOrNote": false,
+      "wordCount": 5289,
+      "lastModified": "2026-04-05T01:26:02.799Z",
+      "frontmatter": {
+        "aliases": [
+          "vine",
+          "trellis",
+          "grid"
+        ],
+        "Related entries": [
+          "[[4. Rectangle Vision (Legibility)]]"
+        ],
+        "tags": [
+          "legibility",
+          "structure",
+          "life",
+          "minerals",
+          "grid",
+          "flora",
+          "conceptual-metaphor"
+        ]
+      }
+    },
+    {
+      "path": "Book of Gardens/11. Fit.md",
+      "folder": "Book of Gardens",
+      "filename": "11. Fit.md",
+      "isInsertOrNote": false,
+      "wordCount": 815,
+      "lastModified": "2024-11-13T01:21:05.832Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Gardens/1b. Simple Intro.md",
+      "folder": "Book of Gardens",
+      "filename": "1b. Simple Intro.md",
+      "isInsertOrNote": false,
+      "wordCount": 110,
+      "lastModified": "2024-12-07T22:32:53.589Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Gardens"
+        ],
+        "Related entries": [
+          "[[Book of Gardens/1. Intro|1. Intro]]"
+        ],
+        "Notes": "After the dense and ambiguous Introduction, this section lays down the basics."
+      }
+    },
+    {
+      "path": "Book of Gardens/2. Walls.md",
+      "folder": "Book of Gardens",
+      "filename": "2. Walls.md",
+      "isInsertOrNote": false,
+      "wordCount": 7971,
+      "lastModified": "2026-04-08T18:09:37.506Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Gardens"
+        ],
+        "Related entries": [
+          "[[Book of Bananas & Glass]]",
+          "[[3. Bridges]]"
+        ]
+      }
+    },
+    {
+      "path": "Book of Gardens/3. Garden of Forking Paths.md",
+      "folder": "Book of Gardens",
+      "filename": "3. Garden of Forking Paths.md",
+      "isInsertOrNote": false,
+      "wordCount": 1349,
+      "lastModified": "2024-08-09T18:39:19.445Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Gardens/4. Rectangle Vision (Legibility).md",
+      "folder": "Book of Gardens",
+      "filename": "4. Rectangle Vision (Legibility).md",
+      "isInsertOrNote": false,
+      "wordCount": 867,
+      "lastModified": "2026-04-05T01:12:52.447Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Gardens/5. Ramification (Wilderness).md",
+      "folder": "Book of Gardens",
+      "filename": "5. Ramification (Wilderness).md",
+      "isInsertOrNote": false,
+      "wordCount": 972,
+      "lastModified": "2024-02-24T08:21:39.358Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Gardens/6. Hybrids.md",
+      "folder": "Book of Gardens",
+      "filename": "6. Hybrids.md",
+      "isInsertOrNote": false,
+      "wordCount": 2707,
+      "lastModified": "2024-10-21T22:03:38.449Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[(Insert) Freewheelin Ellison]]",
+          "[[4a. Accumulation I]]",
+          "[[3. Bridges]]",
+          "[[Pseudojourno (Conceptual Blending & MXE)]]"
+        ],
+        "Notes": "This section begins about hybrids and develops into a paean to diversity that dovetails with accumulation, is fully metatextual (form=content), and bends back to Zach's UW (Randolph Bourne & Ellison on hyphenated Americanisms)."
+      }
+    },
+    {
+      "path": "Book of Gardens/6.5 Aquaman.md",
+      "folder": "Book of Gardens",
+      "filename": "6.5 Aquaman.md",
+      "isInsertOrNote": false,
+      "wordCount": 787,
+      "lastModified": "2024-10-24T23:54:47.708Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Gardens",
+          "Journeys",
+          "Sea"
+        ],
+        "Notes": "May belong with larger discussion of hybrids; may belong with larger discussion of the MCU.",
+        "tags": [
+          "mcu",
+          "superheroes",
+          "myth",
+          "modern-myth",
+          "water",
+          "the-sea-the-sea"
+        ],
+        "Related entries": [
+          "[[6. Hybrids]]",
+          "[[2. Metahumans & Super Gods]]",
+          "[[X. Misfits of Empire]]",
+          "[[(Transcript) Coney Aquarium]]"
+        ]
+      }
+    },
+    {
+      "path": "Book of Gardens/7. Florigelium (Burbank).md",
+      "folder": "Book of Gardens",
+      "filename": "7. Florigelium (Burbank).md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2025-01-01T20:12:37.678Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Gardens"
+        ],
+        "Campaigns": [
+          "[[California Dreamin']]"
+        ],
+        "Related entries": [
+          "[[6. Hybrids]]"
+        ],
+        "Notes": "This entry can potentially be classified in the Personages or \"Book of Names\" campaigns/series, given its focus on Luther Burbank.",
+        "aliases": [
+          "Luther Burbank",
+          "Burbank"
+        ]
+      }
+    },
+    {
+      "path": "Book of Gardens/8. Foreign & Familiar (Sundry).md",
+      "folder": "Book of Gardens",
+      "filename": "8. Foreign & Familiar (Sundry).md",
+      "isInsertOrNote": false,
+      "wordCount": 3543,
+      "lastModified": "2024-12-18T05:15:19.530Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Gardens/9. Return of the 60s (All You Need Is Love).md",
+      "folder": "Book of Gardens",
+      "filename": "9. Return of the 60s (All You Need Is Love).md",
+      "isInsertOrNote": false,
+      "wordCount": 2081,
+      "lastModified": "2022-12-24T06:32:43.919Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Gardens/Book of Bananas & Glass.md",
+      "folder": "Book of Gardens",
+      "filename": "Book of Bananas & Glass.md",
+      "isInsertOrNote": false,
+      "wordCount": 11751,
+      "lastModified": "2026-03-21T23:07:48.228Z",
+      "frontmatter": {
+        "tags": [
+          "materials",
+          "big-now"
+        ]
+      }
+    },
+    {
+      "path": "Book of Gardens/Ecosystem Engineering.md",
+      "folder": "Book of Gardens",
+      "filename": "Ecosystem Engineering.md",
+      "isInsertOrNote": false,
+      "wordCount": 104,
+      "lastModified": "2024-08-09T19:52:21.682Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Gardens/Spaceship Earth, Silent Running.md",
+      "folder": "Book of Gardens",
+      "filename": "Spaceship Earth, Silent Running.md",
+      "isInsertOrNote": false,
+      "wordCount": 607,
+      "lastModified": "2022-12-24T06:31:32.604Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/American Myths/A Few Good Men.md",
+      "folder": "Book of Journeys/American Myths",
+      "filename": "A Few Good Men.md",
+      "isInsertOrNote": false,
+      "wordCount": 243,
+      "lastModified": "2026-04-04T14:12:38.607Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/American Myths/Apollo 13.md",
+      "folder": "Book of Journeys/American Myths",
+      "filename": "Apollo 13.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2026-03-10T22:29:02.633Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/American Myths/Bugonia.md",
+      "folder": "Book of Journeys/American Myths",
+      "filename": "Bugonia.md",
+      "isInsertOrNote": false,
+      "wordCount": 1015,
+      "lastModified": "2026-03-21T23:47:38.635Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/American Myths/I.Q..md",
+      "folder": "Book of Journeys/American Myths",
+      "filename": "I.Q..md",
+      "isInsertOrNote": false,
+      "wordCount": 907,
+      "lastModified": "2026-03-21T17:12:09.672Z",
+      "frontmatter": {
+        "tags": [
+          "zoom",
+          "science-fiction",
+          "spring",
+          "superheroes",
+          "remarriage-plot",
+          "hybridity",
+          "space-travel",
+          "the-space-age",
+          "motorcycles",
+          "astronomy",
+          "stars",
+          "marriage",
+          "flight",
+          "tiered-world",
+          "meg-ryan",
+          "romantic-comedy",
+          "heart-v-brain"
+        ]
+      }
+    },
+    {
+      "path": "Book of Journeys/American Myths/Misery.md",
+      "folder": "Book of Journeys/American Myths",
+      "filename": "Misery.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2026-03-10T22:29:07.397Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/American Myths/Prometheus.md",
+      "folder": "Book of Journeys/American Myths",
+      "filename": "Prometheus.md",
+      "isInsertOrNote": false,
+      "wordCount": 784,
+      "lastModified": "2026-03-21T20:42:13.157Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/American Myths/The Truman Show.md",
+      "folder": "Book of Journeys/American Myths",
+      "filename": "The Truman Show.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2026-03-10T22:28:56.165Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/Exploration.md",
+      "folder": "Book of Journeys",
+      "filename": "Exploration.md",
+      "isInsertOrNote": false,
+      "wordCount": 941,
+      "lastModified": "2022-06-21T01:15:55.160Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/Explore-exploit.md",
+      "folder": "Book of Journeys",
+      "filename": "Explore-exploit.md",
+      "isInsertOrNote": false,
+      "wordCount": 274,
+      "lastModified": "2025-06-28T15:47:25.250Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/Following the Map.md",
+      "folder": "Book of Journeys",
+      "filename": "Following the Map.md",
+      "isInsertOrNote": false,
+      "wordCount": 2004,
+      "lastModified": "2022-08-02T19:46:45.491Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/Furiosa.md",
+      "folder": "Book of Journeys",
+      "filename": "Furiosa.md",
+      "isInsertOrNote": false,
+      "wordCount": 928,
+      "lastModified": "2025-07-29T19:34:33.873Z",
+      "frontmatter": {
+        "tags": [
+          "apocalypse",
+          "myth",
+          "matriarchy",
+          "nomads",
+          "barbarians",
+          "Australia"
+        ]
+      }
+    },
+    {
+      "path": "Book of Journeys/Inserts/(Insert) Propp Fairytale Morphology.md",
+      "folder": "Book of Journeys/Inserts",
+      "filename": "(Insert) Propp Fairytale Morphology.md",
+      "isInsertOrNote": true,
+      "wordCount": 342,
+      "lastModified": "2024-08-09T15:30:53.374Z",
+      "frontmatter": {
+        "tags": [
+          "myth",
+          "monomyth",
+          "archetype"
+        ],
+        "Book candidates": [
+          "Cycles",
+          "Gardens"
+        ]
+      }
+    },
+    {
+      "path": "Book of Journeys/Inserts/(Insert) The Grail.md",
+      "folder": "Book of Journeys/Inserts",
+      "filename": "(Insert) The Grail.md",
+      "isInsertOrNote": true,
+      "wordCount": 388,
+      "lastModified": "2023-10-22T16:56:07.311Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/Latino, A Pastoral.md",
+      "folder": "Book of Journeys",
+      "filename": "Latino, A Pastoral.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2025-07-29T19:28:53.392Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/Mad Max.md",
+      "folder": "Book of Journeys",
+      "filename": "Mad Max.md",
+      "isInsertOrNote": false,
+      "wordCount": 57,
+      "lastModified": "2024-10-21T22:08:48.091Z",
+      "frontmatter": {
+        "tags": [
+          "desert",
+          "nomads"
+        ],
+        "Related entries": null,
+        "Campaigns": [
+          "Wild West",
+          "Recaps",
+          "Desert Journeys"
+        ]
+      }
+    },
+    {
+      "path": "Book of Journeys/Mexico/Mercado Sonora.md",
+      "folder": "Book of Journeys/Mexico",
+      "filename": "Mercado Sonora.md",
+      "isInsertOrNote": false,
+      "wordCount": 618,
+      "lastModified": "2024-08-09T15:28:17.366Z",
+      "frontmatter": {
+        "Campaigns": "Big Now",
+        "tags": [
+          "list",
+          "big-now",
+          "mexico"
+        ]
+      }
+    },
+    {
+      "path": "Book of Journeys/Mexico/Mexico.md",
+      "folder": "Book of Journeys/Mexico",
+      "filename": "Mexico.md",
+      "isInsertOrNote": false,
+      "wordCount": 2921,
+      "lastModified": "2026-04-01T05:12:15.096Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/Monomyth.md",
+      "folder": "Book of Journeys",
+      "filename": "Monomyth.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-11-21T00:37:43.514Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/Pirates of the Caribbean.md",
+      "folder": "Book of Journeys",
+      "filename": "Pirates of the Caribbean.md",
+      "isInsertOrNote": false,
+      "wordCount": 537,
+      "lastModified": "2025-07-29T19:37:00.036Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/Saj' for Suspended Reason.md",
+      "folder": "Book of Journeys",
+      "filename": "Saj' for Suspended Reason.md",
+      "isInsertOrNote": false,
+      "wordCount": 1950,
+      "lastModified": "2025-07-29T19:30:44.847Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Journeys"
+        ]
+      }
+    },
+    {
+      "path": "Book of Journeys/St. Petersburg/(Insert) Ingo's Reading List.md",
+      "folder": "Book of Journeys/St. Petersburg",
+      "filename": "(Insert) Ingo's Reading List.md",
+      "isInsertOrNote": true,
+      "wordCount": 174,
+      "lastModified": "2024-03-20T14:56:10.455Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/St. Petersburg/The Breakfast Table.md",
+      "folder": "Book of Journeys/St. Petersburg",
+      "filename": "The Breakfast Table.md",
+      "isInsertOrNote": false,
+      "wordCount": 222,
+      "lastModified": "2024-03-20T16:48:40.789Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/St. Petersburg/The Dinner Table.md",
+      "folder": "Book of Journeys/St. Petersburg",
+      "filename": "The Dinner Table.md",
+      "isInsertOrNote": false,
+      "wordCount": 328,
+      "lastModified": "2024-03-20T16:35:29.849Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/St. Petersburg/The Mangroves.md",
+      "folder": "Book of Journeys/St. Petersburg",
+      "filename": "The Mangroves.md",
+      "isInsertOrNote": false,
+      "wordCount": 1582,
+      "lastModified": "2024-03-23T19:57:33.951Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Journeys/St. Petersburg/_Meta.md",
+      "folder": "Book of Journeys/St. Petersburg",
+      "filename": "_Meta.md",
+      "isInsertOrNote": false,
+      "wordCount": 56,
+      "lastModified": "2024-03-20T14:58:48.162Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Magic/ACiM.md",
+      "folder": "Book of Magic",
+      "filename": "ACiM.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-07-13T17:05:14.580Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Magic/Fool's Gold.md",
+      "folder": "Book of Magic",
+      "filename": "Fool's Gold.md",
+      "isInsertOrNote": false,
+      "wordCount": 17,
+      "lastModified": "2025-01-18T00:05:39.667Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Magic/Force & Communication/(Insert) Paglia, biography of Lucas.md",
+      "folder": "Book of Magic/Force & Communication",
+      "filename": "(Insert) Paglia, biography of Lucas.md",
+      "isInsertOrNote": true,
+      "wordCount": 606,
+      "lastModified": "2024-04-13T16:56:27.878Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Magic/Fossil Poems.md",
+      "folder": "Book of Magic",
+      "filename": "Fossil Poems.md",
+      "isInsertOrNote": false,
+      "wordCount": 565,
+      "lastModified": "2026-04-03T14:22:54.600Z",
+      "frontmatter": {
+        "tags": [
+          "evolution",
+          "process-philosophy",
+          "flux",
+          "stratification",
+          "sedimentation",
+          "ezra-pound",
+          "ralph-waldo-emerson",
+          "philology",
+          "memetics",
+          "hugh-kenner",
+          "hubert-dreyfus"
+        ],
+        "Related entries": [
+          "[[4a. Accumulation I]]",
+          "[[6. Process Philosophy]]"
+        ],
+        "Book candidates": null
+      }
+    },
+    {
+      "path": "Book of Magic/Geometric Vision.md",
+      "folder": "Book of Magic",
+      "filename": "Geometric Vision.md",
+      "isInsertOrNote": false,
+      "wordCount": 1481,
+      "lastModified": "2025-07-21T19:07:27.390Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Vox Libre]]"
+        ]
+      }
+    },
+    {
+      "path": "Book of Magic/Infohazards.md",
+      "folder": "Book of Magic",
+      "filename": "Infohazards.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-07-13T17:05:08.362Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Magic/L. Ron Hubbard & Scientology.md",
+      "folder": "Book of Magic",
+      "filename": "L. Ron Hubbard & Scientology.md",
+      "isInsertOrNote": false,
+      "wordCount": 1037,
+      "lastModified": "2023-11-01T22:52:54.452Z",
+      "frontmatter": {
+        "Related entries": "Marvel Parsons"
+      }
+    },
+    {
+      "path": "Book of Magic/Marvel Parsons, Strange Angel.md",
+      "folder": "Book of Magic",
+      "filename": "Marvel Parsons, Strange Angel.md",
+      "isInsertOrNote": false,
+      "wordCount": 6048,
+      "lastModified": "2026-03-18T16:55:48.029Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Names",
+          "Journeys",
+          "Cycles"
+        ],
+        "Campaigns": [
+          "[[California Dreamin']]"
+        ],
+        "tags": [
+          "los-angeles"
+        ]
+      }
+    },
+    {
+      "path": "Book of Magic/Meme, Metaphor, Meter.md",
+      "folder": "Book of Magic",
+      "filename": "Meme, Metaphor, Meter.md",
+      "isInsertOrNote": false,
+      "wordCount": 2073,
+      "lastModified": "2025-01-22T23:30:38.959Z",
+      "frontmatter": {
+        "tags": [
+          "less-wrong",
+          "rationalism",
+          "post-rationalism",
+          "magic",
+          "herman-melville",
+          "james-c-scott",
+          "seeing-like-a-state",
+          "scott-alexander",
+          "slate-star-codex",
+          "heuristics",
+          "memetics",
+          "leave-words",
+          "discursive-warfare",
+          "dialectic",
+          "poet-stutterer",
+          "demonology",
+          "paganism",
+          "psychedelics",
+          "wandering",
+          "the-occult"
+        ],
+        "Related entries": [
+          "[[4. Rectangle Vision (Legibility)]]",
+          "[[Water Metaphors]]",
+          "[[Water & Watts]]",
+          "[[discursive warfare]]",
+          "[[The Lizard King]]"
+        ]
+      }
+    },
+    {
+      "path": "Book of Magic/Permapoetics.md",
+      "folder": "Book of Magic",
+      "filename": "Permapoetics.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2025-11-16T17:50:02.085Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Magic/The Lizard King.md",
+      "folder": "Book of Magic",
+      "filename": "The Lizard King.md",
+      "isInsertOrNote": false,
+      "wordCount": 3618,
+      "lastModified": "2026-01-11T17:14:27.849Z",
+      "frontmatter": {
+        "aliases": [
+          "Jim Morrison",
+          "The Doors"
+        ],
+        "Related entries": [
+          "[[Meme, Metaphor, Meter]]"
+        ],
+        "tags": [
+          "the-doors",
+          "the-beats",
+          "jim-morrison",
+          "lsd",
+          "shamanism",
+          "the-master",
+          "terrence-malick",
+          "jack-kerouac",
+          "lightning",
+          "enchantment",
+          "meaning",
+          "the-occult",
+          "california",
+          "venice-west",
+          "boredom",
+          "interestingness",
+          "attention",
+          "somnambulism",
+          "hymn-of-the-pearl",
+          "satan",
+          "paganism",
+          "rock-and-roll",
+          "poet-stutterer",
+          "bob-dylan",
+          "patti-smith",
+          "william-blake",
+          "collin-wilson",
+          "magic",
+          "lawrence-of-arabia",
+          "demonology",
+          "parasitism",
+          "hamlet",
+          "fire",
+          "neal-cassady",
+          "light-rays",
+          "annunciation",
+          "romanticism",
+          "tall-grass",
+          "synchronicity"
+        ]
+      }
+    },
+    {
+      "path": "Book of Magic/There Is No Anti-Memetics Division.md",
+      "folder": "Book of Magic",
+      "filename": "There Is No Anti-Memetics Division.md",
+      "isInsertOrNote": false,
+      "wordCount": 720,
+      "lastModified": "2025-08-06T21:50:34.438Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Magic/Transfer Phenomena.md",
+      "folder": "Book of Magic",
+      "filename": "Transfer Phenomena.md",
+      "isInsertOrNote": false,
+      "wordCount": 2294,
+      "lastModified": "2024-07-13T17:04:49.521Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Magic/Vox Libre.md",
+      "folder": "Book of Magic",
+      "filename": "Vox Libre.md",
+      "isInsertOrNote": false,
+      "wordCount": 65,
+      "lastModified": "2025-07-21T19:27:10.410Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Geometric Vision]]",
+          "[[Well OK So]]"
+        ]
+      }
+    },
+    {
+      "path": "Book of Names/(Insert) Earl McGrath’s scene.md",
+      "folder": "Book of Names",
+      "filename": "(Insert) Earl McGrath’s scene.md",
+      "isInsertOrNote": true,
+      "wordCount": 462,
+      "lastModified": "2025-01-19T04:43:34.371Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Names/Abrão.md",
+      "folder": "Book of Names",
+      "filename": "Abrão.md",
+      "isInsertOrNote": false,
+      "wordCount": 2136,
+      "lastModified": "2025-11-10T19:06:53.253Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Names"
+        ],
+        "Campaigns": [
+          "Big Now"
+        ],
+        "tags": [
+          "poetry"
+        ]
+      }
+    },
+    {
+      "path": "Book of Names/Awad.md",
+      "folder": "Book of Names",
+      "filename": "Awad.md",
+      "isInsertOrNote": false,
+      "wordCount": 232,
+      "lastModified": "2026-01-28T18:44:35.927Z",
+      "frontmatter": {
+        "aliases": [
+          "Osama Bin Laden",
+          "Afghanistan"
+        ]
+      }
+    },
+    {
+      "path": "Book of Names/Big Chief.md",
+      "folder": "Book of Names",
+      "filename": "Big Chief.md",
+      "isInsertOrNote": false,
+      "wordCount": 754,
+      "lastModified": "2026-01-28T18:56:08.620Z",
+      "frontmatter": {
+        "aliases": [
+          "Douglas MacArthur",
+          "MacArthur"
+        ],
+        "Related entries": [
+          "[[Fool's Gold]]"
+        ],
+        "tags": [
+          "hyperstition",
+          "world-war-two",
+          "the-pacific"
+        ]
+      }
+    },
+    {
+      "path": "Book of Names/Clinton Ignatov.md",
+      "folder": "Book of Names",
+      "filename": "Clinton Ignatov.md",
+      "isInsertOrNote": false,
+      "wordCount": 829,
+      "lastModified": "2026-03-25T19:00:01.184Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Names/Dawnland.md",
+      "folder": "Book of Names",
+      "filename": "Dawnland.md",
+      "isInsertOrNote": false,
+      "wordCount": 645,
+      "lastModified": "2026-01-28T18:44:52.527Z",
+      "frontmatter": {
+        "aliases": [
+          "pilgrims",
+          "Plymouth"
+        ]
+      }
+    },
+    {
+      "path": "Book of Names/Heronbone.md",
+      "folder": "Book of Names",
+      "filename": "Heronbone.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2025-07-21T19:23:40.968Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Names/Leary.md",
+      "folder": "Book of Names",
+      "filename": "Leary.md",
+      "isInsertOrNote": false,
+      "wordCount": 102,
+      "lastModified": "2026-01-28T18:54:14.045Z",
+      "frontmatter": {
+        "aliases": [
+          "Timothy Leary"
+        ],
+        "Notes": "As of 260128, notes taken from My Psychedelic Love Story, on the Harcourt-Smith x Leary romance. Note also Leary's time in 93401's California Men's Colony."
+      }
+    },
+    {
+      "path": "Book of Names/Lucia.md",
+      "folder": "Book of Names",
+      "filename": "Lucia.md",
+      "isInsertOrNote": false,
+      "wordCount": 2377,
+      "lastModified": "2025-12-01T10:54:57.044Z",
+      "frontmatter": {
+        "tags": [
+          "#james-joyce",
+          "lucia-joyce"
+        ],
+        "Related entries": [
+          "[[IV. Divers]]",
+          "[[Cycling in a Tiered World]]"
+        ],
+        "Book candidates": [
+          "Names",
+          "Cycles",
+          "Journeys"
+        ]
+      }
+    },
+    {
+      "path": "Book of Names/The Martyrdom of Ariel.md",
+      "folder": "Book of Names",
+      "filename": "The Martyrdom of Ariel.md",
+      "isInsertOrNote": false,
+      "wordCount": 894,
+      "lastModified": "2026-02-05T19:35:29.654Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Names"
+        ],
+        "tags": [
+          "ari-holzman",
+          "biography",
+          "the-inexact-sciences",
+          "pfeilstorch"
+        ]
+      }
+    },
+    {
+      "path": "Book of Pearls/Book of Pearls.md",
+      "folder": "Book of Pearls",
+      "filename": "Book of Pearls.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-01-14T18:12:56.698Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Pearls/Detectorists.md",
+      "folder": "Book of Pearls",
+      "filename": "Detectorists.md",
+      "isInsertOrNote": false,
+      "wordCount": 529,
+      "lastModified": "2022-08-24T23:52:52.228Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Pearls/NB.md",
+      "folder": "Book of Pearls",
+      "filename": "NB.md",
+      "isInsertOrNote": false,
+      "wordCount": 38,
+      "lastModified": "2025-10-07T19:07:50.469Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Proverbs/Holy Text.md",
+      "folder": "Book of Proverbs",
+      "filename": "Holy Text.md",
+      "isInsertOrNote": false,
+      "wordCount": 1485,
+      "lastModified": "2026-01-28T20:40:10.125Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[New Cosmology]]"
+        ]
+      }
+    },
+    {
+      "path": "Book of Provinces/Another Green World.md",
+      "folder": "Book of Provinces",
+      "filename": "Another Green World.md",
+      "isInsertOrNote": false,
+      "wordCount": 37,
+      "lastModified": "2025-06-28T00:12:55.709Z",
+      "frontmatter": {
+        "Notes": "Adapted from 2017 Ribbonfarm essay. Should take a form similar to e.g. Pagan Energy, and connect up to many of the themes: primitivism, the renewal of the core by means of the provinces, the renewal of the modern by means of the ancient. But also touching on post-apocalyptic visions of the rewilding and re-greening of cities—The Earth After Man.",
+        "Related entries": [
+          "[[Wond'ring, Wand'ring (The Scientist & The Sublime)]]",
+          "[[Pagan Energy]]",
+          "[[Surfin' Safari]]"
+        ],
+        "Book candidates": [
+          "Provinces"
+        ]
+      }
+    },
+    {
+      "path": "Book of Provinces/Book of Provinces Intro — Worlds.md",
+      "folder": "Book of Provinces",
+      "filename": "Book of Provinces Intro — Worlds.md",
+      "isInsertOrNote": false,
+      "wordCount": 2836,
+      "lastModified": "2025-08-04T01:55:20.723Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Provinces/California Tiki, Polynesian Pop (drink list).md",
+      "folder": "Book of Provinces",
+      "filename": "California Tiki, Polynesian Pop (drink list).md",
+      "isInsertOrNote": false,
+      "wordCount": 330,
+      "lastModified": "2025-01-18T00:05:39.688Z",
+      "frontmatter": {
+        "Related entries": "[[Pagan Energy]]"
+      }
+    },
+    {
+      "path": "Book of Provinces/Center, Periphery.md",
+      "folder": "Book of Provinces",
+      "filename": "Center, Periphery.md",
+      "isInsertOrNote": false,
+      "wordCount": 2512,
+      "lastModified": "2024-08-09T18:40:58.795Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Provinces/James Rebanks on the Shepherd's Life.md",
+      "folder": "Book of Provinces",
+      "filename": "James Rebanks on the Shepherd's Life.md",
+      "isInsertOrNote": false,
+      "wordCount": 560,
+      "lastModified": "2023-10-10T23:47:14.438Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Provinces/Madison Pseudojournal.md",
+      "folder": "Book of Provinces",
+      "filename": "Madison Pseudojournal.md",
+      "isInsertOrNote": false,
+      "wordCount": 1006,
+      "lastModified": "2022-09-23T17:09:58.337Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Provinces/Pagan Energy.md",
+      "folder": "Book of Provinces",
+      "filename": "Pagan Energy.md",
+      "isInsertOrNote": false,
+      "wordCount": 8505,
+      "lastModified": "2026-03-20T15:28:19.947Z",
+      "frontmatter": {
+        "aliases": [
+          "California Tiki, Pagan Paradise"
+        ],
+        "Campaigns": [
+          "[[California Dreamin']]"
+        ],
+        "Notes": "See also: The Sublime, Herakles slays his children, Joseph Banks in Tahiti, PTA's The Master, Conrad's Heart of Darkness, Malick's Thin Red Line. Leaving the garden, finding another garden, and returning.",
+        "Related entries": [
+          "[[The Way of Water]]",
+          "[[3. A Western Diary]]",
+          "[[The Thin Red Line]]",
+          "[[Wond'ring, Wand'ring (The Scientist & The Sublime)]]",
+          "[[Another Green World]]",
+          "[[Surfin' Safari]]"
+        ],
+        "tags": [
+          "romance",
+          "surfing",
+          "exotica",
+          "the-sea-the-sea",
+          "nostalgia",
+          "bali-hai",
+          "dropping-out",
+          "fantasy",
+          "the-space-age",
+          "the-west",
+          "california",
+          "surfing-uncertainty",
+          "van-dyke-parks",
+          "joseph-banks",
+          "romanticism",
+          "fred-neil",
+          "j-g-ballard",
+          "beats",
+          "venice-west",
+          "john-c-lilly",
+          "humphry-davy",
+          "the-sixties",
+          "les-baxter",
+          "martin-denny",
+          "jim-morrison",
+          "lizard-brain",
+          "nuclear-weapons",
+          "cold-war",
+          "vietnam",
+          "herman-melville",
+          "paganism",
+          "captain-cook",
+          "southern-california",
+          "los-angeles",
+          "tiki",
+          "donn-beach",
+          "hollywood",
+          "westerns",
+          "tahiti"
+        ],
+        "Book candidates": [
+          "Provinces"
+        ]
+      }
+    },
+    {
+      "path": "Book of Provinces/S.I. Hayakawa.md",
+      "folder": "Book of Provinces",
+      "filename": "S.I. Hayakawa.md",
+      "isInsertOrNote": false,
+      "wordCount": 112,
+      "lastModified": "2023-11-24T15:48:27.846Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Provinces/Subcultural histories/Pfeilstorch timeline.md",
+      "folder": "Book of Provinces/Subcultural histories",
+      "filename": "Pfeilstorch timeline.md",
+      "isInsertOrNote": false,
+      "wordCount": 237,
+      "lastModified": "2026-02-09T20:08:31.981Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Provinces/Subcultural histories/Post-rationality.md",
+      "folder": "Book of Provinces/Subcultural histories",
+      "filename": "Post-rationality.md",
+      "isInsertOrNote": false,
+      "wordCount": 889,
+      "lastModified": "2023-11-01T22:31:16.405Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Provinces/Subcultural histories/UK para-academic history.md",
+      "folder": "Book of Provinces/Subcultural histories",
+      "filename": "UK para-academic history.md",
+      "isInsertOrNote": false,
+      "wordCount": 2029,
+      "lastModified": "2023-12-08T19:56:10.040Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Provinces/The Big Sort.md",
+      "folder": "Book of Provinces",
+      "filename": "The Big Sort.md",
+      "isInsertOrNote": false,
+      "wordCount": 93,
+      "lastModified": "2024-08-09T18:21:40.466Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Albatross.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Albatross.md",
+      "isInsertOrNote": true,
+      "wordCount": 378,
+      "lastModified": "2024-07-12T17:56:45.493Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Bas Jan Ader & Donald Crowhurst.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Bas Jan Ader & Donald Crowhurst.md",
+      "isInsertOrNote": true,
+      "wordCount": 815,
+      "lastModified": "2025-11-15T18:28:28.986Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Bill Callahan.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Bill Callahan.md",
+      "isInsertOrNote": true,
+      "wordCount": 1632,
+      "lastModified": "2025-06-16T20:58:09.239Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Bolinas.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Bolinas.md",
+      "isInsertOrNote": true,
+      "wordCount": 852,
+      "lastModified": "2024-05-07T20:23:26.774Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Grass Valley Mining.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Grass Valley Mining.md",
+      "isInsertOrNote": true,
+      "wordCount": 439,
+      "lastModified": "2025-07-09T22:13:50.599Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Hyperion.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Hyperion.md",
+      "isInsertOrNote": true,
+      "wordCount": 625,
+      "lastModified": "2025-12-13T00:44:50.524Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Jenny Diver.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Jenny Diver.md",
+      "isInsertOrNote": true,
+      "wordCount": 390,
+      "lastModified": "2024-05-07T15:03:11.665Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) John.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) John.md",
+      "isInsertOrNote": true,
+      "wordCount": 162,
+      "lastModified": "2025-06-11T22:30:24.832Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Lemurian Time War.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Lemurian Time War.md",
+      "isInsertOrNote": true,
+      "wordCount": 1296,
+      "lastModified": "2025-11-25T19:22:34.894Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Lola Montez.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Lola Montez.md",
+      "isInsertOrNote": true,
+      "wordCount": 2499,
+      "lastModified": "2025-08-01T03:14:26.469Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Los Angeles.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Los Angeles.md",
+      "isInsertOrNote": true,
+      "wordCount": 9,
+      "lastModified": "2025-11-25T17:44:50.470Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) New York City.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) New York City.md",
+      "isInsertOrNote": true,
+      "wordCount": 28,
+      "lastModified": "2025-11-25T20:50:51.906Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Ozymandias.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Ozymandias.md",
+      "isInsertOrNote": true,
+      "wordCount": 456,
+      "lastModified": "2025-11-30T16:59:01.082Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Pastoralism.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Pastoralism.md",
+      "isInsertOrNote": true,
+      "wordCount": 141,
+      "lastModified": "2025-12-31T23:00:30.776Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Pee-Wee Herman.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Pee-Wee Herman.md",
+      "isInsertOrNote": true,
+      "wordCount": 84,
+      "lastModified": "2025-07-08T20:11:47.868Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) The Forking Path.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) The Forking Path.md",
+      "isInsertOrNote": true,
+      "wordCount": 47,
+      "lastModified": "2025-06-28T00:51:29.284Z",
+      "frontmatter": {
+        "Notes": "See 6/25/25 recording w Gianni & transcribe"
+      }
+    },
+    {
+      "path": "Book of Right-On/(Insert) The Other Newsoms.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) The Other Newsoms.md",
+      "isInsertOrNote": true,
+      "wordCount": 587,
+      "lastModified": "2024-05-07T16:53:57.788Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) The Yuba.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) The Yuba.md",
+      "isInsertOrNote": true,
+      "wordCount": 929,
+      "lastModified": "2025-12-13T01:00:12.823Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Insert) Wind engines, water engines.md",
+      "folder": "Book of Right-On",
+      "filename": "(Insert) Wind engines, water engines.md",
+      "isInsertOrNote": true,
+      "wordCount": 908,
+      "lastModified": "2025-07-08T20:44:48.388Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Against The Day.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Against The Day.md",
+      "isInsertOrNote": true,
+      "wordCount": 200,
+      "lastModified": "2025-08-05T21:23:01.644Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Andy Samberg.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Andy Samberg.md",
+      "isInsertOrNote": true,
+      "wordCount": 41,
+      "lastModified": "2025-06-29T20:20:59.101Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Bill Callahan.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Bill Callahan.md",
+      "isInsertOrNote": true,
+      "wordCount": 386,
+      "lastModified": "2025-08-24T03:27:52.234Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Eternal Return.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Eternal Return.md",
+      "isInsertOrNote": true,
+      "wordCount": 603,
+      "lastModified": "2026-04-05T01:11:40.317Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Faulkner.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Faulkner.md",
+      "isInsertOrNote": true,
+      "wordCount": 171,
+      "lastModified": "2025-12-13T01:04:51.208Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Harp.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Harp.md",
+      "isInsertOrNote": true,
+      "wordCount": 11,
+      "lastModified": "2025-01-04T19:58:24.177Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Holbrooke Hotel 3-MeO-PCP.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Holbrooke Hotel 3-MeO-PCP.md",
+      "isInsertOrNote": true,
+      "wordCount": 1154,
+      "lastModified": "2026-03-25T16:52:20.974Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Joanna Newsom.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Joanna Newsom.md",
+      "isInsertOrNote": true,
+      "wordCount": 219,
+      "lastModified": "2024-06-29T19:09:58.161Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) John Purroy Mitchel.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) John Purroy Mitchel.md",
+      "isInsertOrNote": true,
+      "wordCount": 36,
+      "lastModified": "2026-01-11T19:31:32.515Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Joy.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Joy.md",
+      "isInsertOrNote": true,
+      "wordCount": 26,
+      "lastModified": "2025-07-09T04:28:17.088Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Lolita.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Lolita.md",
+      "isInsertOrNote": true,
+      "wordCount": 245,
+      "lastModified": "2025-06-29T18:01:51.703Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) M. Joyce.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) M. Joyce.md",
+      "isInsertOrNote": true,
+      "wordCount": 190,
+      "lastModified": "2025-11-30T16:59:40.414Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Noah Georgeson.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Noah Georgeson.md",
+      "isInsertOrNote": true,
+      "wordCount": 806,
+      "lastModified": "2024-07-12T18:20:16.862Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Sandy Denny.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Sandy Denny.md",
+      "isInsertOrNote": true,
+      "wordCount": 29,
+      "lastModified": "2025-07-22T13:18:03.686Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Tammany Hall.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Tammany Hall.md",
+      "isInsertOrNote": true,
+      "wordCount": 179,
+      "lastModified": "2026-01-11T19:56:16.341Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Test Crash.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Test Crash.md",
+      "isInsertOrNote": true,
+      "wordCount": 13,
+      "lastModified": "2025-07-22T13:50:15.507Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) The Last Unicorn.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) The Last Unicorn.md",
+      "isInsertOrNote": true,
+      "wordCount": 2594,
+      "lastModified": "2025-07-24T17:16:17.543Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/(Notes) Will Oldham.md",
+      "folder": "Book of Right-On",
+      "filename": "(Notes) Will Oldham.md",
+      "isInsertOrNote": true,
+      "wordCount": 18,
+      "lastModified": "2024-06-28T18:29:17.500Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/Conclusion.md",
+      "folder": "Book of Right-On",
+      "filename": "Conclusion.md",
+      "isInsertOrNote": false,
+      "wordCount": 49,
+      "lastModified": "2025-07-03T22:42:32.455Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/I. A Kite Unspools.md",
+      "folder": "Book of Right-On",
+      "filename": "I. A Kite Unspools.md",
+      "isInsertOrNote": false,
+      "wordCount": 8366,
+      "lastModified": "2026-01-19T21:28:55.282Z",
+      "frontmatter": {
+        "tags": [
+          "joanna-newsom"
+        ]
+      }
+    },
+    {
+      "path": "Book of Right-On/II. Ys.md",
+      "folder": "Book of Right-On",
+      "filename": "II. Ys.md",
+      "isInsertOrNote": false,
+      "wordCount": 6515,
+      "lastModified": "2026-01-19T18:31:48.917Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/III. Have One On Me.md",
+      "folder": "Book of Right-On",
+      "filename": "III. Have One On Me.md",
+      "isInsertOrNote": false,
+      "wordCount": 3784,
+      "lastModified": "2025-07-24T18:01:15.384Z",
+      "frontmatter": {
+        "tags": [
+          "joanna-newsom"
+        ]
+      }
+    },
+    {
+      "path": "Book of Right-On/IV. Divers.md",
+      "folder": "Book of Right-On",
+      "filename": "IV. Divers.md",
+      "isInsertOrNote": false,
+      "wordCount": 10597,
+      "lastModified": "2026-04-06T22:41:50.938Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/V. Moorcrest.md",
+      "folder": "Book of Right-On",
+      "filename": "V. Moorcrest.md",
+      "isInsertOrNote": false,
+      "wordCount": 1605,
+      "lastModified": "2025-10-24T12:06:44.745Z",
+      "frontmatter": {
+        "tags": [
+          "joanna-newsom",
+          "heaven",
+          "transhumanism",
+          "transcendence",
+          "cults"
+        ]
+      }
+    },
+    {
+      "path": "Book of Right-On/VI. 2025 Album.md",
+      "folder": "Book of Right-On",
+      "filename": "VI. 2025 Album.md",
+      "isInsertOrNote": false,
+      "wordCount": 353,
+      "lastModified": "2024-11-13T00:34:11.015Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/Z. Runoff & Notes.md",
+      "folder": "Book of Right-On",
+      "filename": "Z. Runoff & Notes.md",
+      "isInsertOrNote": false,
+      "wordCount": 573,
+      "lastModified": "2024-11-20T22:40:01.133Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/_Archives research.md",
+      "folder": "Book of Right-On",
+      "filename": "_Archives research.md",
+      "isInsertOrNote": false,
+      "wordCount": 13,
+      "lastModified": "2025-06-16T20:48:04.238Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/_Interview Qs.md",
+      "folder": "Book of Right-On",
+      "filename": "_Interview Qs.md",
+      "isInsertOrNote": false,
+      "wordCount": 296,
+      "lastModified": "2025-11-25T11:56:44.555Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Right-On/_Meta.md",
+      "folder": "Book of Right-On",
+      "filename": "_Meta.md",
+      "isInsertOrNote": false,
+      "wordCount": 124,
+      "lastModified": "2025-06-16T20:38:58.439Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/(Insert) Song Poems.md",
+      "folder": "Book of Streams",
+      "filename": "(Insert) Song Poems.md",
+      "isInsertOrNote": true,
+      "wordCount": 1046,
+      "lastModified": "2024-03-06T20:49:48.429Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/(Insert) Ulysses.md",
+      "folder": "Book of Streams",
+      "filename": "(Insert) Ulysses.md",
+      "isInsertOrNote": true,
+      "wordCount": 488,
+      "lastModified": "2024-02-19T04:29:03.845Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/0. TOC.md",
+      "folder": "Book of Streams",
+      "filename": "0. TOC.md",
+      "isInsertOrNote": false,
+      "wordCount": 30,
+      "lastModified": "2024-02-23T18:46:37.174Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/1. Intro.md",
+      "folder": "Book of Streams",
+      "filename": "1. Intro.md",
+      "isInsertOrNote": false,
+      "wordCount": 4900,
+      "lastModified": "2026-03-21T17:36:45.637Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/11. Quabbin.md",
+      "folder": "Book of Streams",
+      "filename": "11. Quabbin.md",
+      "isInsertOrNote": false,
+      "wordCount": 289,
+      "lastModified": "2026-03-27T01:09:55.271Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/2. Source, Spring, Delta.md",
+      "folder": "Book of Streams",
+      "filename": "2. Source, Spring, Delta.md",
+      "isInsertOrNote": false,
+      "wordCount": 1318,
+      "lastModified": "2024-10-21T22:02:52.209Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/3. Bridges.md",
+      "folder": "Book of Streams",
+      "filename": "3. Bridges.md",
+      "isInsertOrNote": false,
+      "wordCount": 1000,
+      "lastModified": "2024-10-13T05:07:38.348Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/4a. Accumulation I.md",
+      "folder": "Book of Streams",
+      "filename": "4a. Accumulation I.md",
+      "isInsertOrNote": false,
+      "wordCount": 2506,
+      "lastModified": "2026-02-09T20:40:01.614Z",
+      "frontmatter": {
+        "aliases": [
+          "accumulation"
+        ]
+      }
+    },
+    {
+      "path": "Book of Streams/4b. Accumulation II.md",
+      "folder": "Book of Streams",
+      "filename": "4b. Accumulation II.md",
+      "isInsertOrNote": false,
+      "wordCount": 2264,
+      "lastModified": "2026-01-28T05:18:19.282Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/5. Turbulence along the Channel.md",
+      "folder": "Book of Streams",
+      "filename": "5. Turbulence along the Channel.md",
+      "isInsertOrNote": false,
+      "wordCount": 1273,
+      "lastModified": "2026-03-25T16:59:01.328Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/6. Process Philosophy.md",
+      "folder": "Book of Streams",
+      "filename": "6. Process Philosophy.md",
+      "isInsertOrNote": false,
+      "wordCount": 1218,
+      "lastModified": "2024-02-24T08:31:12.911Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/7. Gone Fishing.md",
+      "folder": "Book of Streams",
+      "filename": "7. Gone Fishing.md",
+      "isInsertOrNote": false,
+      "wordCount": 258,
+      "lastModified": "2024-03-27T20:37:26.657Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/Copypasta repository.md",
+      "folder": "Book of Streams",
+      "filename": "Copypasta repository.md",
+      "isInsertOrNote": false,
+      "wordCount": 548,
+      "lastModified": "2022-09-17T16:04:28.460Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/Linguistic Drift.md",
+      "folder": "Book of Streams",
+      "filename": "Linguistic Drift.md",
+      "isInsertOrNote": false,
+      "wordCount": 1586,
+      "lastModified": "2024-02-19T04:09:09.517Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/Memes, chain letters, boilerplate.md",
+      "folder": "Book of Streams",
+      "filename": "Memes, chain letters, boilerplate.md",
+      "isInsertOrNote": false,
+      "wordCount": 833,
+      "lastModified": "2022-09-17T16:28:23.564Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/Ripple.md",
+      "folder": "Book of Streams",
+      "filename": "Ripple.md",
+      "isInsertOrNote": false,
+      "wordCount": 717,
+      "lastModified": "2025-01-19T04:23:45.141Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/The Mississippi.md",
+      "folder": "Book of Streams",
+      "filename": "The Mississippi.md",
+      "isInsertOrNote": false,
+      "wordCount": 1753,
+      "lastModified": "2026-04-04T14:11:15.617Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/The Sea/1. Intro (To The Sea).md",
+      "folder": "Book of Streams/The Sea",
+      "filename": "1. Intro (To The Sea).md",
+      "isInsertOrNote": false,
+      "wordCount": 388,
+      "lastModified": "2025-07-01T14:50:02.061Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/The Sea/Lucky Dragon 5.md",
+      "folder": "Book of Streams/The Sea",
+      "filename": "Lucky Dragon 5.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-08-09T17:06:33.237Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Pseudojourno (Eclipse)]]"
+        ],
+        "Notes": "Part of the \"Apocalypse\" series, along with a Big Now entry on polycrisis, and the Eclipse chapter.",
+        "Campaigns": "Apocalypse"
+      }
+    },
+    {
+      "path": "Book of Streams/The Sea/Polytheism, or, an Ecology of Practice.md",
+      "folder": "Book of Streams/The Sea",
+      "filename": "Polytheism, or, an Ecology of Practice.md",
+      "isInsertOrNote": false,
+      "wordCount": 3673,
+      "lastModified": "2024-10-24T22:31:01.082Z",
+      "frontmatter": {
+        "tags": [
+          "ecology-of-practice",
+          "john-vervaeke",
+          "david-chapman",
+          "metarationality",
+          "bargaining",
+          "framing",
+          "frame-sync"
+        ]
+      }
+    },
+    {
+      "path": "Book of Streams/The Sea/Surfin' Safari.md",
+      "folder": "Book of Streams/The Sea",
+      "filename": "Surfin' Safari.md",
+      "isInsertOrNote": false,
+      "wordCount": 2786,
+      "lastModified": "2026-02-05T19:04:25.926Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Pagan Energy]]",
+          "[[Another Green World]]",
+          "[[Wond'ring, Wand'ring (The Scientist & The Sublime)]]"
+        ],
+        "Notes": [
+          "A history of Venice West (drawing on my October 2024 travel notes & photos, as well as Paul Wyld's treatment of Jim Morrison).",
+          "Theories of surfing and tie-ins with surfing uncertainty, surf aesthetics",
+          "The Miki Dora biography I have purchased, and William Finnegan's Barbarian Days, and Jamie Brisick"
+        ],
+        "tags": [
+          "surfing"
+        ]
+      }
+    },
+    {
+      "path": "Book of Streams/The Sea/The Fall of Jordan B. Peterson.md",
+      "folder": "Book of Streams/The Sea",
+      "filename": "The Fall of Jordan B. Peterson.md",
+      "isInsertOrNote": false,
+      "wordCount": 1603,
+      "lastModified": "2024-10-24T22:23:49.328Z",
+      "frontmatter": {
+        "Campaigns": [
+          "Biografía"
+        ],
+        "tags": [
+          "biography",
+          "big-now",
+          "local-victory",
+          "global-victory",
+          "feud",
+          "forgiveness"
+        ],
+        "Book candidates": [
+          "Sea",
+          "Streams"
+        ]
+      }
+    },
+    {
+      "path": "Book of Streams/The Sea/The Way of Water.md",
+      "folder": "Book of Streams/The Sea",
+      "filename": "The Way of Water.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2026-01-28T21:42:40.864Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Streams",
+          "Sea",
+          "Journeys"
+        ],
+        "Campaigns": [
+          "Recaps"
+        ],
+        "Notes": "I think there is some serious doubt whether the full Way Of Water book should be included. Yes, it touches on many of the themes, but it is long and meandering and diluted, very digressive talky and clear and profane, not compressive and ambiguous and mystical and sacred in tone like this text is trying to be. Its massive length will also seriously disproportion the book."
+      }
+    },
+    {
+      "path": "Book of Streams/The Sea/Water Metaphors.md",
+      "folder": "Book of Streams/The Sea",
+      "filename": "Water Metaphors.md",
+      "isInsertOrNote": false,
+      "wordCount": 2005,
+      "lastModified": "2026-04-08T18:10:16.582Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Streams",
+          "Sea"
+        ],
+        "tags": [
+          "metaphor",
+          "water",
+          "the-sea-the-sea",
+          "alan-watts",
+          "hubert-dreyfus",
+          "metarationality",
+          "david-chapman",
+          "john-vervaeke",
+          "ecology-of-practice",
+          "roland-barthes",
+          "moby-dick",
+          "heraclitus"
+        ]
+      }
+    },
+    {
+      "path": "Book of Streams/The Thin Red Line.md",
+      "folder": "Book of Streams",
+      "filename": "The Thin Red Line.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2026-01-11T17:13:50.578Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/Twitter Stream.md",
+      "folder": "Book of Streams",
+      "filename": "Twitter Stream.md",
+      "isInsertOrNote": false,
+      "wordCount": 1924,
+      "lastModified": "2024-08-09T15:29:40.702Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Streams/Water & Watts.md",
+      "folder": "Book of Streams",
+      "filename": "Water & Watts.md",
+      "isInsertOrNote": false,
+      "wordCount": 1128,
+      "lastModified": "2026-03-26T23:54:19.260Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of Tunnels/Excavation.md",
+      "folder": "Book of Tunnels",
+      "filename": "Excavation.md",
+      "isInsertOrNote": false,
+      "wordCount": 701,
+      "lastModified": "2026-03-21T21:07:57.632Z",
+      "frontmatter": {
+        "Notes": "Discussion of gnostic worldview, tiered world, the self-excavation of psychoanalysis, Tolkien's dwarves, and Kerouac's Subterraneans.",
+        "Book candidates": [
+          "Arrows",
+          "Tunnels"
+        ]
+      }
+    },
+    {
+      "path": "Book of the Wilderness/Desert Father Sayings.md",
+      "folder": "Book of the Wilderness",
+      "filename": "Desert Father Sayings.md",
+      "isInsertOrNote": false,
+      "wordCount": 491,
+      "lastModified": "2023-11-10T01:14:45.520Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of the Wilderness/Ecology.md",
+      "folder": "Book of the Wilderness",
+      "filename": "Ecology.md",
+      "isInsertOrNote": false,
+      "wordCount": 153,
+      "lastModified": "2024-08-09T15:31:29.902Z",
+      "frontmatter": {
+        "tags": [
+          "trophic-cascades",
+          "ecology",
+          "ecosystem"
+        ],
+        "Book candidates": [
+          "Gardens",
+          "Wilderness"
+        ]
+      }
+    },
+    {
+      "path": "Book of the Wilderness/For The Roses.md",
+      "folder": "Book of the Wilderness",
+      "filename": "For The Roses.md",
+      "isInsertOrNote": false,
+      "wordCount": 362,
+      "lastModified": "2022-07-18T17:25:31.576Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of the Wilderness/Goessen's.md",
+      "folder": "Book of the Wilderness",
+      "filename": "Goessen's.md",
+      "isInsertOrNote": false,
+      "wordCount": 67,
+      "lastModified": "2023-11-08T21:41:19.746Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of the Wilderness/Intro.md",
+      "folder": "Book of the Wilderness",
+      "filename": "Intro.md",
+      "isInsertOrNote": false,
+      "wordCount": 1108,
+      "lastModified": "2024-10-24T23:38:18.061Z",
+      "frontmatter": {
+        "tags": [
+          "frontier",
+          "extrinsic-vs-intrinsic"
+        ],
+        "Related entries": [
+          "[[intrinsic]]",
+          "[[Dune]]"
+        ],
+        "Notes": "The idea of wilderness connects to related concepts like: desert, frontier, pioneers, Wild West, Afghanistan, the War on Terror, Frank Herbert's Dune, the Donner Party."
+      }
+    },
+    {
+      "path": "Book of the Wilderness/Surrogates.md",
+      "folder": "Book of the Wilderness",
+      "filename": "Surrogates.md",
+      "isInsertOrNote": false,
+      "wordCount": 134,
+      "lastModified": "2022-06-21T02:36:55.890Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Book of the Wilderness/Wild West.md",
+      "folder": "Book of the Wilderness",
+      "filename": "Wild West.md",
+      "isInsertOrNote": false,
+      "wordCount": 14,
+      "lastModified": "2024-10-24T23:57:52.521Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[4. Rockies, Rustlers, & Mountain Rangers]]"
+        ],
+        "tags": [
+          "frontier",
+          "wilderness",
+          "pioneers",
+          "extrinsic-vs-intrinsic",
+          "gold-rush",
+          "westerns",
+          "wild-west",
+          "the-west",
+          "east-vs-west",
+          "modern-myth",
+          "myth"
+        ],
+        "Book candidates": [
+          "Wilderness"
+        ],
+        "Campaigns": [
+          "Wild West"
+        ]
+      }
+    },
+    {
+      "path": "Book of the Wilderness/Wind.md",
+      "folder": "Book of the Wilderness",
+      "filename": "Wind.md",
+      "isInsertOrNote": false,
+      "wordCount": 663,
+      "lastModified": "2023-03-02T19:03:52.890Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Campaigns/Architecture Tour.md",
+      "folder": "Campaigns",
+      "filename": "Architecture Tour.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2025-06-13T17:01:42.666Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Campaigns/California Dreamin'.md",
+      "folder": "Campaigns",
+      "filename": "California Dreamin'.md",
+      "isInsertOrNote": false,
+      "wordCount": 5,
+      "lastModified": "2026-03-18T17:11:54.028Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Campaigns/Couch Potato.md",
+      "folder": "Campaigns",
+      "filename": "Couch Potato.md",
+      "isInsertOrNote": false,
+      "wordCount": 23,
+      "lastModified": "2024-04-21T19:32:17.003Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Campaigns/Museum Mile.md",
+      "folder": "Campaigns",
+      "filename": "Museum Mile.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2023-11-01T22:28:39.570Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Campaigns/Neighborhood Walks.md",
+      "folder": "Campaigns",
+      "filename": "Neighborhood Walks.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-04-21T19:33:07.950Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Campaigns/On The Road.md",
+      "folder": "Campaigns",
+      "filename": "On The Road.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2023-11-01T22:29:57.749Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Campaigns/Parks Department.md",
+      "folder": "Campaigns",
+      "filename": "Parks Department.md",
+      "isInsertOrNote": false,
+      "wordCount": 8,
+      "lastModified": "2024-11-20T21:22:45.581Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Campaigns/Party Circuit.md",
+      "folder": "Campaigns",
+      "filename": "Party Circuit.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2023-11-01T22:30:03.647Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Campaigns/Petting Zoo.md",
+      "folder": "Campaigns",
+      "filename": "Petting Zoo.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2023-11-01T22:29:43.310Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Campaigns/The West.md",
+      "folder": "Campaigns",
+      "filename": "The West.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2024-11-20T22:34:27.050Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Central California Travel Guide/93401.md",
+      "folder": "Central California Travel Guide",
+      "filename": "93401.md",
+      "isInsertOrNote": false,
+      "wordCount": 1870,
+      "lastModified": "2024-12-09T23:15:34.142Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Central California Travel Guide/Hearst Castle.md",
+      "folder": "Central California Travel Guide",
+      "filename": "Hearst Castle.md",
+      "isInsertOrNote": false,
+      "wordCount": 1002,
+      "lastModified": "2026-01-28T20:21:03.415Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[3. Flatland Fairytale]]",
+          "[[Madonna Inn]]",
+          "[[93401]]",
+          "[[San Francisco]]"
+        ],
+        "Notes": "Cf Jordan's House on the Rock, and Alex Madonna's Inn. See maq.hearst GPhotos album for images. Future editing rounds should attempt to link Hearst's Welles-fictionalized Xanadu to Coleridge and Romanticism, and thus by one further step to Ozymandias (thus completing a Joanna Newsom associative loop a la Labatut).",
+        "Campaigns": [
+          "[[California Dreamin']]",
+          "[[Architecture Tour]]"
+        ],
+        "aliases": [
+          "Hearst",
+          "San Simeon",
+          "La Cuesta Encantada"
+        ]
+      }
+    },
+    {
+      "path": "Central California Travel Guide/Madonna Inn.md",
+      "folder": "Central California Travel Guide",
+      "filename": "Madonna Inn.md",
+      "isInsertOrNote": false,
+      "wordCount": 112,
+      "lastModified": "2024-11-20T22:33:22.583Z",
+      "frontmatter": {
+        "Campaigns": [
+          "[[Architecture Tour]]",
+          "[[California Dreamin']]",
+          "[[The West]]"
+        ],
+        "Related entries": [
+          "[[93401]]",
+          "[[Hearst Castle]]"
+        ]
+      }
+    },
+    {
+      "path": "Central California Travel Guide/San Francisco.md",
+      "folder": "Central California Travel Guide",
+      "filename": "San Francisco.md",
+      "isInsertOrNote": false,
+      "wordCount": 8,
+      "lastModified": "2024-11-20T21:43:46.208Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Force & Communication.md",
+      "folder": "/",
+      "filename": "Force & Communication.md",
+      "isInsertOrNote": false,
+      "wordCount": 0,
+      "lastModified": "2026-03-21T20:32:23.815Z",
+      "frontmatter": {
+        "aliases": [
+          "Star Wars"
+        ]
+      }
+    },
+    {
+      "path": "Greenwich Village (Insert).md",
+      "folder": "/",
+      "filename": "Greenwich Village (Insert).md",
+      "isInsertOrNote": false,
+      "wordCount": 1115,
+      "lastModified": "2026-03-21T20:24:09.894Z",
+      "frontmatter": {
+        "aliases": [
+          "Greenwich"
+        ]
+      }
+    },
+    {
+      "path": "Introduction/Acknowledgments.md",
+      "folder": "Introduction",
+      "filename": "Acknowledgments.md",
+      "isInsertOrNote": false,
+      "wordCount": 399,
+      "lastModified": "2024-06-23T01:52:53.453Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Introduction/Pottery, Just Pottery.md",
+      "folder": "Introduction",
+      "filename": "Pottery, Just Pottery.md",
+      "isInsertOrNote": false,
+      "wordCount": 250,
+      "lastModified": "2024-11-13T02:19:10.382Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Introduction/Who is Suspended Reason?.md",
+      "folder": "Introduction",
+      "filename": "Who is Suspended Reason?.md",
+      "isInsertOrNote": false,
+      "wordCount": 1015,
+      "lastModified": "2026-01-28T20:44:10.610Z",
+      "frontmatter": {
+        "Notes": ""
+      }
+    },
+    {
+      "path": "Lenape (Insert).md",
+      "folder": "/",
+      "filename": "Lenape (Insert).md",
+      "isInsertOrNote": false,
+      "wordCount": 329,
+      "lastModified": "2026-02-09T20:02:57.105Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Local Media/Well OK So.md",
+      "folder": "Local Media",
+      "filename": "Well OK So.md",
+      "isInsertOrNote": false,
+      "wordCount": 2305,
+      "lastModified": "2026-01-28T20:43:10.535Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Vox Libre]]"
+        ],
+        "tags": [
+          "vox-libre",
+          "james-joyce",
+          "finnegans-wake",
+          "lucy-jakub",
+          "sam-fentress",
+          "dissensus",
+          "ezra-pound",
+          "mimicry",
+          "mimesis",
+          "james-c-scott",
+          "heronbone",
+          "octavio-paz",
+          "the-maya",
+          "the-zapotec",
+          "the-mexica",
+          "j-h-prynne"
+        ],
+        "Notes": "There are a ton of emails and letters that could go in the Maqamat... The Incorporation emails with Cris & Chris; the 2024 American roadtrip & 2025 Brazil letters; the End of Critique megathread... One question is: Why include any of them? Why not pack up a correspondence collection midway through life, instead of putting their talky, transient exuberance in a book that's hypercompressive and a bit more chiseled-in-stone?"
+      }
+    },
+    {
+      "path": "Meta.md",
+      "folder": "/",
+      "filename": "Meta.md",
+      "isInsertOrNote": false,
+      "wordCount": 161,
+      "lastModified": "2026-01-28T21:49:45.627Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Notes/Forester - Howards End.md",
+      "folder": "Notes",
+      "filename": "Forester - Howards End.md",
+      "isInsertOrNote": false,
+      "wordCount": 1124,
+      "lastModified": "2025-01-21T05:34:03.677Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Notes/Holmes - Age of Wonder.md",
+      "folder": "Notes",
+      "filename": "Holmes - Age of Wonder.md",
+      "isInsertOrNote": false,
+      "wordCount": 4495,
+      "lastModified": "2025-01-19T04:44:10.017Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Notes/Mann - 1491.md",
+      "folder": "Notes",
+      "filename": "Mann - 1491.md",
+      "isInsertOrNote": false,
+      "wordCount": 6072,
+      "lastModified": "2025-01-21T03:45:41.749Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Notes/Wright - Nonzero.md",
+      "folder": "Notes",
+      "filename": "Wright - Nonzero.md",
+      "isInsertOrNote": false,
+      "wordCount": 1841,
+      "lastModified": "2024-12-15T01:50:21.470Z",
+      "frontmatter": {
+        "Notes": "Italicized text is my commentary. One possible use for these notes: Organize them into the margins of the AMNH and Way of Water sections. Or, write a dedicated synopsis to include in the Book of Arrows.",
+        "Book candidates": [
+          "Arrows",
+          "Games"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Great American Road Trip/1. Tribute to the Susquehanna.md",
+      "folder": "Pseudojournos/Great American Road Trip",
+      "filename": "1. Tribute to the Susquehanna.md",
+      "isInsertOrNote": false,
+      "wordCount": 1145,
+      "lastModified": "2024-12-26T22:21:09.244Z",
+      "frontmatter": {
+        "tags": [
+          "geology",
+          "pioneers",
+          "pilgrims",
+          "toponymy"
+        ],
+        "Book candidates": [
+          "Stones",
+          "Journeys"
+        ],
+        "Notes": "Mayflower may tie in with after-the-rain & puddle sections of Ditmas Spring; try wormholing from \"April Showers\" there to \"Mayflower.\" Pioneer discussion here and through the \"Great American Roadtrip\" letters should echo the language of e.g. \"Alien: Romulus,\" pioneer organisms/plants, Farscape pioneer ep, Western frontier, Nevada City sections in order to braid theme."
+      }
+    },
+    {
+      "path": "Pseudojournos/Great American Road Trip/2. Paris in a Prairie.md",
+      "folder": "Pseudojournos/Great American Road Trip",
+      "filename": "2. Paris in a Prairie.md",
+      "isInsertOrNote": false,
+      "wordCount": 707,
+      "lastModified": "2025-01-19T04:46:22.786Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Stones",
+          "Journeys"
+        ],
+        "tags": [
+          "geology"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Great American Road Trip/3. Flatland Fairytale.md",
+      "folder": "Pseudojournos/Great American Road Trip",
+      "filename": "3. Flatland Fairytale.md",
+      "isInsertOrNote": false,
+      "wordCount": 816,
+      "lastModified": "2025-01-21T01:45:59.598Z",
+      "frontmatter": {
+        "tags": [
+          "geology"
+        ],
+        "Book candidates": [
+          "Stones",
+          "Journeys"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Great American Road Trip/4. Rockies, Rustlers, & Mountain Rangers.md",
+      "folder": "Pseudojournos/Great American Road Trip",
+      "filename": "4. Rockies, Rustlers, & Mountain Rangers.md",
+      "isInsertOrNote": false,
+      "wordCount": 2664,
+      "lastModified": "2025-01-08T03:33:01.907Z",
+      "frontmatter": {
+        "tags": [
+          "geology",
+          "yellowstone",
+          "mountains",
+          "american-west",
+          "wild-west"
+        ],
+        "Book candidates": [
+          "Stones",
+          "Journeys"
+        ],
+        "Campaigns": [
+          "Wild West",
+          "Pseudojournos",
+          "Drives"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Great American Road Trip/4.5 Idaho.md",
+      "folder": "Pseudojournos/Great American Road Trip",
+      "filename": "4.5 Idaho.md",
+      "isInsertOrNote": false,
+      "wordCount": 205,
+      "lastModified": "2024-10-19T01:31:14.410Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Great American Road Trip/5. Bracing & Strange.md",
+      "folder": "Pseudojournos/Great American Road Trip",
+      "filename": "5. Bracing & Strange.md",
+      "isInsertOrNote": false,
+      "wordCount": 3850,
+      "lastModified": "2025-07-29T19:58:51.454Z",
+      "frontmatter": {
+        "tags": [
+          "geology"
+        ],
+        "Book candidates": [
+          "Stones",
+          "Journeys"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/NYC Pseudojourno Scraps.md",
+      "folder": "Pseudojournos",
+      "filename": "NYC Pseudojourno Scraps.md",
+      "isInsertOrNote": false,
+      "wordCount": 1387,
+      "lastModified": "2026-03-23T23:02:56.233Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Airport & Flight).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Airport & Flight).md",
+      "isInsertOrNote": false,
+      "wordCount": 270,
+      "lastModified": "2025-12-15T23:05:06.229Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Anteros).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Anteros).md",
+      "isInsertOrNote": false,
+      "wordCount": 524,
+      "lastModified": "2024-07-02T22:24:08.356Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Chicagogo and a New New Yawk).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Chicagogo and a New New Yawk).md",
+      "isInsertOrNote": false,
+      "wordCount": 7902,
+      "lastModified": "2024-04-21T19:55:53.797Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Christmas in the City).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Christmas in the City).md",
+      "isInsertOrNote": false,
+      "wordCount": 1176,
+      "lastModified": "2024-12-09T17:53:05.155Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Columbia Years).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Columbia Years).md",
+      "isInsertOrNote": false,
+      "wordCount": 1137,
+      "lastModified": "2026-02-09T20:26:17.817Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Conceptual Blending & MXE).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Conceptual Blending & MXE).md",
+      "isInsertOrNote": false,
+      "wordCount": 884,
+      "lastModified": "2024-04-21T20:16:21.399Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[6. Hybrids]]"
+        ],
+        "Book candidates": [
+          "Gardens"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Detroit).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Detroit).md",
+      "isInsertOrNote": false,
+      "wordCount": 49,
+      "lastModified": "2024-01-21T21:16:17.389Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Ditmas Halloween).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Ditmas Halloween).md",
+      "isInsertOrNote": false,
+      "wordCount": 335,
+      "lastModified": "2024-02-04T00:44:40.782Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Ditmas Spring).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Ditmas Spring).md",
+      "isInsertOrNote": false,
+      "wordCount": 2352,
+      "lastModified": "2024-12-14T01:01:58.841Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Pseudojourno (Ditmas Halloween)]]",
+          "[[Pseudojourno (Prospect Park Spring)]]"
+        ],
+        "Book candidates": [
+          "Gardens"
+        ],
+        "tags": [
+          "spring"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Earth & Easterspring).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Earth & Easterspring).md",
+      "isInsertOrNote": false,
+      "wordCount": 256,
+      "lastModified": "2024-09-05T21:09:33.371Z",
+      "frontmatter": {
+        "tags": [
+          "spring"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Eclipse).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Eclipse).md",
+      "isInsertOrNote": false,
+      "wordCount": 1973,
+      "lastModified": "2024-10-24T22:13:51.316Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[(Insert) The Pit, to Dillard]]"
+        ],
+        "tags": [
+          "nyc",
+          "eclipse",
+          "pseudojourno",
+          "anteros"
+        ],
+        "Book candidates": [
+          "Journeys",
+          "Cycles"
+        ],
+        "Camp": "Apocalypse"
+      }
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Greenacre & Paley).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Greenacre & Paley).md",
+      "isInsertOrNote": false,
+      "wordCount": 743,
+      "lastModified": "2025-07-29T19:57:57.528Z",
+      "frontmatter": {
+        "Book candidates": [
+          "Gardens"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Groenwijck).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Groenwijck).md",
+      "isInsertOrNote": false,
+      "wordCount": 2752,
+      "lastModified": "2026-03-23T23:00:58.869Z",
+      "frontmatter": {
+        "tags": [
+          "pseudojourno",
+          "reggio"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Inwood Hill Park).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Inwood Hill Park).md",
+      "isInsertOrNote": false,
+      "wordCount": 1382,
+      "lastModified": "2024-01-29T17:16:05.411Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (London).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (London).md",
+      "isInsertOrNote": false,
+      "wordCount": 1085,
+      "lastModified": "2025-07-21T17:19:27.580Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Met Cloisters).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Met Cloisters).md",
+      "isInsertOrNote": false,
+      "wordCount": 363,
+      "lastModified": "2024-06-19T18:36:12.591Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (NYGSI).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (NYGSI).md",
+      "isInsertOrNote": false,
+      "wordCount": 1372,
+      "lastModified": "2025-07-21T16:42:11.603Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Pearl Street).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Pearl Street).md",
+      "isInsertOrNote": false,
+      "wordCount": 337,
+      "lastModified": "2024-01-19T00:29:22.534Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Book of Pearls]]",
+          "[[Pseudojourno (NYGSI)]]"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Prospect Park Fall).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Prospect Park Fall).md",
+      "isInsertOrNote": false,
+      "wordCount": 664,
+      "lastModified": "2025-08-04T17:56:50.465Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Pseudojourno (Prospect Park Spring)]]",
+          "[[Pseudojourno (Ditmas Halloween)]]"
+        ],
+        "Book candidates": [
+          "Gardens"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Prospect Park Spring).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Prospect Park Spring).md",
+      "isInsertOrNote": false,
+      "wordCount": 1739,
+      "lastModified": "2024-10-11T00:34:04.221Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Pseudojourno (Ditmas Spring)]]",
+          "[[Pseudojourno (Prospect Park Fall)]]"
+        ],
+        "Book candidates": [
+          "Gardens"
+        ],
+        "tags": [
+          "spring"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Ragafest).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Ragafest).md",
+      "isInsertOrNote": false,
+      "wordCount": 629,
+      "lastModified": "2024-08-09T15:29:08.371Z",
+      "frontmatter": {
+        "tags": [
+          "pseudojourno",
+          "nyc"
+        ]
+      }
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Reggio Transcript).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Reggio Transcript).md",
+      "isInsertOrNote": false,
+      "wordCount": 5326,
+      "lastModified": "2025-01-18T00:05:39.709Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Pseudojournos/Pseudojourno (Stream of Consciousness).md",
+      "folder": "Pseudojournos",
+      "filename": "Pseudojourno (Stream of Consciousness).md",
+      "isInsertOrNote": false,
+      "wordCount": 2325,
+      "lastModified": "2025-08-12T19:51:52.963Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[IV. Divers]]"
+        ]
+      }
+    },
+    {
+      "path": "Sundry & Stamps/20s Chronologies.md",
+      "folder": "Sundry & Stamps",
+      "filename": "20s Chronologies.md",
+      "isInsertOrNote": false,
+      "wordCount": 639,
+      "lastModified": "2024-03-08T22:47:18.070Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Sundry & Stamps/A Wook Wordbank.md",
+      "folder": "Sundry & Stamps",
+      "filename": "A Wook Wordbank.md",
+      "isInsertOrNote": false,
+      "wordCount": 538,
+      "lastModified": "2024-08-09T15:27:45.368Z",
+      "frontmatter": {
+        "tags": [
+          "subcultural-society",
+          "woo",
+          "big-now"
+        ],
+        "Book candidates": [
+          "Coins"
+        ]
+      }
+    },
+    {
+      "path": "Sundry & Stamps/A.md",
+      "folder": "Sundry & Stamps",
+      "filename": "A.md",
+      "isInsertOrNote": false,
+      "wordCount": 154,
+      "lastModified": "2026-01-28T03:26:05.074Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Sundry & Stamps/Hinge Top 40.md",
+      "folder": "Sundry & Stamps",
+      "filename": "Hinge Top 40.md",
+      "isInsertOrNote": false,
+      "wordCount": 343,
+      "lastModified": "2024-08-09T15:28:05.202Z",
+      "frontmatter": {
+        "tags": [
+          "big-now"
+        ],
+        "Book candidates": [
+          "Coins"
+        ]
+      }
+    },
+    {
+      "path": "Sundry & Stamps/James Cameron, LSD Trip.md",
+      "folder": "Sundry & Stamps",
+      "filename": "James Cameron, LSD Trip.md",
+      "isInsertOrNote": false,
+      "wordCount": 776,
+      "lastModified": "2024-02-04T01:20:29.633Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Sundry & Stamps/The Invisibles.md",
+      "folder": "Sundry & Stamps",
+      "filename": "The Invisibles.md",
+      "isInsertOrNote": false,
+      "wordCount": 309,
+      "lastModified": "2024-01-19T01:24:57.929Z",
+      "frontmatter": {}
+    },
+    {
+      "path": "Sundry & Stamps/The Pink Temple.md",
+      "folder": "Sundry & Stamps",
+      "filename": "The Pink Temple.md",
+      "isInsertOrNote": false,
+      "wordCount": 380,
+      "lastModified": "2025-07-21T19:26:56.852Z",
+      "frontmatter": {
+        "Related entries": [
+          "[[Heronbone]]"
+        ]
+      }
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 aliases:
   - pilgrims
   - Plymouth
+status: drafted
 ---
 
 They called it Dawnland—the shore on which the sun rises. They called themselves People of the First Light. For centuries, nothing appeared on the horizon except that light.

@@ -3,6 +3,7 @@ Book candidates:
   - Names
 Campaigns:
   - Big Now
+status: drafted
 tags:
   - poetry
 ---

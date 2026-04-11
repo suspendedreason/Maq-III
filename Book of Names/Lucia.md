@@ -1,4 +1,5 @@
 ---
+status: drafted
 tags:
   - "#james-joyce"
   - lucia-joyce

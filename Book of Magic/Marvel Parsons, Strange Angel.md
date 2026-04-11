@@ -5,6 +5,7 @@ Book candidates:
   - Cycles
 Campaigns:
   - "[[California Dreamin']]"
+status: drafted
 tags:
   - los-angeles
 ---

@@ -1,6 +1,7 @@
 ---
 aliases:
   - Timothy Leary
+status: drafted
 Notes: As of 260128, notes taken from My Psychedelic Love Story, on the Harcourt-Smith x Leary romance. Note also Leary's time in 93401's California Men's Colony.
 ---
 Chalet. Liquidity. Clearlight LSD. A Porsche, canary yellow. 

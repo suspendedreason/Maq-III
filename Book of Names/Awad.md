@@ -2,6 +2,7 @@
 aliases:
   - Osama Bin Laden
   - Afghanistan
+status: drafted
 ---
 Hid in the mountains, he did. In a cave he did, with a crook and a shepherd-shawl. Old man of the mountains, they called him. Over boulders and under branches. “From there he controls a web of financial, logistical, & strategic assistance to his allies engaged in holy war.” He was guilty as charged.
 
