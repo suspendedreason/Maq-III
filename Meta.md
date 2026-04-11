@@ -6,7 +6,7 @@ As of 260128, it appears, on consultation with Cristóbal, that the best technol
 - Some system for managing keywords (==stream==, ==pearl==) and a glossary
 - Some system for indexing
 
-## Custom Markdown Syntax
+## Markdown Syntax
 
 ### `==term==` — Keyword flagging
 Double equals marks flag a keyword or term for the glossary and/or index. Obsidian renders this as highlight; in the LaTeX compiler it will resolve to an index entry or styled term. Used for recurring conceptual vocabulary (e.g. ==stream==, ==pearl==, ==wormhole==).
