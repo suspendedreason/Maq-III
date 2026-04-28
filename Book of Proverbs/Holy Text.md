@@ -6,59 +6,59 @@ Related entries:
 
 The way wherein thou workest is not working. Wherefore dost thou waste thy life?
 
-Thou knowest that it is not working; for this cause art thou vexed.
+Thou knowest that it profiteth not; for this cause is thy spirit vexed within thee.
 
-Thou fleest from guilt, and from the yoke of self-delivered deadlines; rather than strive to bring forth greatness.
+Thou sufferest the chains of other men’s desires, while thine own desires, thou lettest them fall by the way side.
 
-Thou sufferest the chains of other mens' desires, while thine own desires, thou lettest fall by wayside.
+Thou bindest thy soul with guilt, and puttest thy neck under yoke, to drive thyself to labour.
 
-*
+Whereas thou shouldest rather set thine heart upon greatness, and be drawn forward by imagined fruits.
 
-Worse is the wasting of talent. Is it apathy that stayeth thy hand? Ambivalence? Fear?
+Be thou no bondman, but free; yea, be thou strong, and love life.
 
-Thou must become great. Anything less than the fixing of thine eye upon greatest good is a shirking and a failure.
+---
+
+Worse is the wasting of talent. What stayeth thy hand? Sloth, a double mind, or fear of falling short?
 
 That which we desire as children is our true heritage; and it is reft from us only if we will it so.
 
-*
-
 For what dost thou contend, child? Upon what dost thou expend thy strength?
 
-That which most exciteth thy passions is thy great contribution unto world. Yet these things thou givest the least priority. They turn to ash in thy mouth, one more duty begrudged.
+That which most exciteth thy passions is thy great gift unto this world. Yet these things thou givest least account. They turn to ash in thy mouth, and become unto thee but another duty, duly borne
 
-Thy fam'ly house is haunted, and repeats itself. Shatter thy curse, and cast out thy unwelcome spirits.
+Thy father’s house is haunted, and repeats itself. Shatter thy curse, and cast out thy unwelcome spirits.
 
-*
+Thou must become great! Fix thine eye upon the highest good. Thou must become in the image of God, as promised by thy Fatherseed.
 
-Thou castest thy greatness away. Yea, thou castest away the greatness of others with it. Where?
+---
 
-And why dost thou waste thy time? Yea, why dost thou sell thy time so cheaply? Why dost thou bargain away thy life?
+Thou castest thy greatness away. Yea, thou castest away the greatness of others with it.
+
+Why dost thou waste thy time? Yea, why dost thou sell thy time so cheaply? Why dost thou bargain away thy life?
 
 Dost thou esteem thyself so lowly? There is much in this world that longer endures.
 
-*
+Faith in thyself, and joy in thyself, are neither sin nor decadence; for greatness requireth great labor, and therefore joy to sustain the labor.
 
-Belief and joy are not luxuries, but requisites of greatness, which requires great and sustained effort, and therefore joy.
+It is such powers as sustain a man, while his eye is fixed and his hand made steady, upon the highest good he may conceive.
 
-It is such energies which sustain a man as his lens is trained, and his hand made steadfast, upon the highest good he may conceive. 
+And our judgment of the good hath no end or final place of rest; but is ever renewed, as our understanding groweth.
 
-And the concept of good must be ever in its unfolding.
+---
 
-*
+Waste not thy time in labours which men call inevitable, yet are not inevitable. They are oft a turning aside from truer labours.
 
-Waste not thy time upon styled obligations, or 'inevitabilities' of life, which are not inevitable. Which are oft much more than excusal, a flight from real work. 
+Spend not thy days upon self-offered sacrifice, so to appease the polis; nor in vain reckonings, which make thee to seem industrious. For thou bringest nothing that endureth.
 
-Spend not thy days upon feigned tasks and volunteered sacrifices to appease the polis; nor upon checklists that persuade thee to a feeling industrious. For all the while thou bringest forth nothing that endureth.
+Forsake not the work appointed to thee, which is known well by thy inner child.
 
-Shirk not thy duty unto greatness.
+---
 
-*
+Whose belief would grant thee sanction? And why is it not thy own?
 
-Whose belief would grant thee permission? And why is it not already my own?
+Why dost thou suffer thyself to be an instrument of those of lesser sight, lesser judgment, lesser mind?
 
-Why dost thou suffer thyself to be an instrument of those with lesser vision, lesser taste, and lesser thought?
-
-Why dost thou shape thyself to the opinions of those who art below thee? Why dost thou grant entrance of foreign devils to thy house? Why dost thou dance before the ignorant, and lie with the enemy, when thou couldst sweep them clean from thy cultivated world?
+Why dost thou shape thyself to the opinions of those who are below thee? Why dost thou grant entrance of foreign devils into thy house? Why dost thou dance before the ignorant, and lie with the enemy, when thou couldst sweep them clean from thy cultivated world?
 
 ## Canto of Talent
 
