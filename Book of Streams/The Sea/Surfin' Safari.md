@@ -1,6 +1,6 @@
 ---
 Related entries:
-  - "[[Pagan Energy]]"
+  - "[[Pagan Energy (Crousseauean]]"
   - "[[Another Green World]]"
   - "[[Wond'ring, Wand'ring (The Scientist & The Sublime)]]"
 Notes: |-

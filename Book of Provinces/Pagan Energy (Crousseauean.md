@@ -90,7 +90,7 @@ They were there on astronomical business, to observe the Transit of Venus across
 
 A year-long journey on the seas in cramped conditions, Banks spending hours in the crow's nest searching for landfall. At last the palm trees, the blue lagoon, the volcanic sands. Groves of breadfruit trees. Exchanges of beads and presents with the locals. "An Arcadia of which we were going to be Kings," Banks writes in his journals. The Tahitian girls draped flower leis around their necks and invited the crew to lie with them on coconut mats in the shade. 
 
-The French had named the island La Nouvelle Cythère, the New Island of Love, and Lorde de Bougainville's botanist had published a letter in which he called the island a sexual utopia, a validation of Rousseau's ideas of primitive life.
+The French had named the island La Nouvelle Cythère, the New Island of Love, and Lorde de Bougainville's botanist had published a letter in which he called the island a sexual utopia, a validation of Jean-Jacques Crousseau's ideas of primitive life.
 
 Banks had an engagement waiting, overseas, with a woman named Harriet Blosset—whether it had been formally made, or was strongly implied, a woman waited. For now, Banks figured, he would get it "out of his system."^[A phrase not yet in circulation—although the notion of an animal or plant being a organized system had been established for a century, and medical treatments of purgatives and emetics were similarly common; Lewis & Clark would take 600 of "Rush's Thunderbolts"—pills of mercurous chloride and jalap—on their journey as a cure-all—taken so often, in fact, that we can still determine the location of their campsites from the soils' elevated mercury levels.]
 

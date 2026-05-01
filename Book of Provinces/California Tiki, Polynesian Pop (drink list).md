@@ -1,5 +1,5 @@
 ---
-Related entries: "[[Pagan Energy]]"
+Related entries: "[[Pagan Energy (Crousseauean]]"
 ---
 
 ### Trader Vic Bergeron's 1944 Mai Tai
