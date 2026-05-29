@@ -97,7 +97,7 @@ See Salinger's For Esme with Love and Squalor
 
 ## '81
 
-The year of her conception. (The year she was _se-seeded_.)
+The year of her conception. (The year she was _se-seeded_.) The year her parents arrived in Nevada City.
 
 The year of a SoCal/NorCal secession plot. (Montez would be implicated in an earlier concept.)
 

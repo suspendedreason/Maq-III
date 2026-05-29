@@ -1,3 +1,4 @@
+- Given her love of words, and the strange magic that knits a life, we cannot escape the observation that most of the men, in her life, were Bills—be it father, Faulkner, the bonny Prince, or now Callahan.
 - Separated in late 2007
 	- River Ain't Too Much to Love was recorded late 2004 and already she had played piano on "Rock Bottom Riser" & by summer 2006 taken his press photos
 		- In September 2004, at the London Homefires Festival, she supported him

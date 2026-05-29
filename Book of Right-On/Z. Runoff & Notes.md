@@ -19,7 +19,7 @@ Harp (like a harpoon) of obscure etymological origin, but perhaps linked by the 
 
 At some point in her life, she tried to write a novel, and still holds out a hope that oneday she might.
 
-Will Oldham playing at Nevada City's Magic Theater was slipped her demos and email address
+Will Oldham playing at Nevada City's Magic Theater was slipped her demos and email address by future NC mayor M Kline
 
 likes Sazerac cocktails (rye and absinthe)
 
@@ -35,7 +35,7 @@ In 2006, her influences:
 
 https://www.youtube.com/watch?v=osSPitXrXzw&list=PLoQaIms-NdJO1Th_nPCQSYJ8bxwez179H
 
-Dusted Mag, late 00s: "My favorite authors are Hemingway, Faulkner, Nabokov, Virginia Woolf and Cormac McCarthy." Reading Faulkner with a growing "electric sensation of summoning and possession and resurrection"—walking freely within his symbolic domain, a world somehow more tangible than her own. A moment when (in Carl Sandburg's world now) the fog never could have rolled in on anything besides little cat feet.
+Dusted Mag, late 00s: "My favorite authors are Hemingway, Faulkner, Nabokov, Virginia Woolf and Cormac McCarthy." Reading Faulkner with a growing "electric sensation of summoning and possession and resurrection"—walking freely within his symbolic domain, a world somehow more tangible than her own. A moment (we are in Carl Sandburg's world now) the fog never could have rolled in on anything besides little cat feet.
 
 
 
