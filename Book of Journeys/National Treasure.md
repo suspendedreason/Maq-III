@@ -22,3 +22,5 @@ The son wanted to be a knight. He burned for the destiny and the purpose. He bur
 He had a muscle, and he had a mind.
 
 *
+
+To high treason. The signers would have been hanged, beheaded, drawn and quartered, entrails burned. To the Men who did what was considered wrong, in order to do what they knew was right. This is a declaration of independence
