@@ -24,3 +24,9 @@ He had a muscle, and he had a mind.
 *
 
 To high treason. The signers would have been hanged, beheaded, drawn and quartered, entrails burned. To the Men who did what was considered wrong, in order to do what they knew was right. This is a declaration of independence
+
+*
+
+"You found what they left behind for us to find, and understood the meaning of it."
+
+*
