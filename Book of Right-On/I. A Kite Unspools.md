@@ -2,6 +2,7 @@
 tags:
   - joanna-newsom
 ---
+"Only love can grasp, hold, and be just to them." (Rainer Maria Rilke, on works of art.)
 ## Bierstadt's Country
 
 A skyfall, a submersion. Two legs kicking in an S-shaped scissor. Two lives plunging to the bottom of a body of water. One falling, one diving: this is how we remember her, by the words of a man who hated her, condescended to her family and her father. In Trieste—City of the Wind, a port-market—did Not-Blind-Yet James dub dotter Lux Lucia, after the Saint of Syracuse. Easy to mistake its namesake for Latin *trīstis*, over Celtic *Tergeste*, when its dislocations produced such sorrow: Lucia, who danced bescaled at Bullier[^8] before the chandelier crashed—before the lost child, before Swiss visits and English internments, before the barnacle unstuck and drifted tidal. Shelved she was, at St. Andrew’s, against the wishes of her dear departed, who fifty years prior had made the voyage south to escape that very British tyranny and love of proportion.[^7] And unshelving the story, another half-century passing, Newsom—in the eye of another “research” vortex[^6] (a “lassoing” of the connected, the noose loose but tightening)[^5]—saw resonances with her own themes: concealment, sightlessness, submerged layers and palimpsest, drowning and water metaphor, signoras sacrificed in the name of art. The songs on Divers not so much performed as drawn like nets in a deep-dredging sea—made heavy by flotsam and kelp, and minnows that flashed as they rose from the deep, under wave-troughs pawing like dogs. 
