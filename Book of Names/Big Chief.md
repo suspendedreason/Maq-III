@@ -9,6 +9,7 @@ tags:
   - hyperstition
   - world-war-two
   - the-pacific
+  - douglas-macarthur
 ---
 “The soldier practices the greatest act of religious training: sacrifice. He is the noblest development of man.”
 
@@ -20,7 +21,9 @@ And you may find yourself in the Western’s golden fields.
 
 And you may find yourself with a frontier mama, lonely and longing for the Washington crowd.
 
-And you may find yourself with a captain for a father. Who found his civvy overseers clueless and fat. A poet-soldier. Who believed self-sacrifice the pinnacle of evolution.
+And you may find yourself with a captain for a father, who found his civvy overseers clueless and fat. 
+
+And you may find yourself a poet-soldier. Who believed self-sacrifice the pinnacle of evolution.
 
 And you may find yourself in a Spartan academy, violently hazed, in terrible dilemma.
 

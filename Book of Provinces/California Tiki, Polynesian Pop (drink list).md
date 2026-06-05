@@ -1,7 +1,9 @@
 ---
-Related entries: "[[Pagan Energy (Crousseauean]]"
+Related entries: "[[Pagan Energy (Crousseaueanism)]]"
+tags:
+  - the-pacific
+  - world-war-two
 ---
-
 ### Trader Vic Bergeron's 1944 Mai Tai
 
 - 2oz 17-year J. Wray & Nephew Rum

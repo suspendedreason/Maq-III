@@ -51,6 +51,7 @@ tags:
   - hollywood
   - westerns
   - tahiti
+  - the-pacific
 Book candidates:
   - Provinces
 ---
@@ -160,7 +161,7 @@ There was atavism in the air—Hunter S. Thompson's preferred word, "atavistic e
 
 > Good or bad, it seemed the collective imagination was hungry for something new, alien and other... After the dark days of Hitler, World War II, and the shadow of the mushroom cloud, the midtwentieth century mind seemed to be reaching out for the otherworldly and unearthly. This, of course, could have been nothing more than escapism, a desire to obscure a dreary and dangerous reality with dreams and fantasies... But there seems to have been something in the postwar appetite for the unusual that suggests something more...^[Gary Lachman]
 
-1945: MacArthur—Supreme Commander for all Allied Powers—gives his address to the American people. "The skies no longer rain death... I speak for the thousands of silent lips, forever stilled among the jungles and the beaches and the deep waters of the Pacific." But then the Big Chief shifted tone from relief to a warning. Nuclear weapons had changed the meaning of war forever. Mankind would have to adapt or die. "Military alliances, balances of power, leagues of nations, all in turn failed, leaving the only path to be by way of the crucible of war. We have had our last chance... Armageddon will be at our door. The problem basically is theological and involves a spiritual recrudescence and improvement of human character..." An ongoing experiment: Can we handle our weapons technology?^[Dan Carlin, "Destroyer of Worlds"]
+1945: MacArthur—[[Big Chief]], Supreme Commander for all Allied Powers—gives his address to the American people. "The skies no longer rain death... I speak for the thousands of silent lips, forever stilled among the jungles and the beaches and the deep waters of the Pacific." But then the Big Chief shifted tone from relief to a warning. Nuclear weapons had changed the meaning of war forever. Mankind would have to adapt or die. "Military alliances, balances of power, leagues of nations, all in turn failed, leaving the only path to be by way of the crucible of war. We have had our last chance... Armageddon will be at our door. The problem basically is theological and involves a spiritual recrudescence and improvement of human character..." An ongoing experiment: Can we handle our weapons technology?^[Dan Carlin, "Destroyer of Worlds"]
 
 Sixteen million American men had enlisted or been drafted into the war. Almost four million of them were still engaged in the Pacific at war's end. A billion square feet of perforated steel Marston Mats had been produced for makeshift airstrips, as part of the island-hopping campaign; they were often covered in crush coral from the Pacific beaches: Metal to tame the jungle overgrowth, to pave the beach. (_Sous les pavés, la plage!_, as one slogan for the May '68 youth riots would read. And Mitchell, just eighteen months later and fresh off a plane from Hawaii, would sing "They paved paradise, put up a parking lot.")
 

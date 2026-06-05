@@ -1,6 +1,6 @@
 ---
 Related entries:
-  - "[[Pagan Energy (Crousseauean]]"
+  - "[[Pagan Energy (Crousseaueanism)]]"
   - "[[Another Green World]]"
   - "[[Wond'ring, Wand'ring (The Scientist & The Sublime)]]"
 Notes: |-
@@ -14,8 +14,10 @@ Notes: |-
   - The Miki Dora biography I have purchased, and William Finnegan's Barbarian Days, and Jamie Brisick
 tags:
   - surfing
+  - the-pacific
+Campaigns:
+  - "[[California Dreamin']]"
 ---
-
 # Surfin' Safari
 ### i. Venice West
 

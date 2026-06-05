@@ -1,3 +1,9 @@
+---
+Campaigns:
+  - "[[California Dreamin']]"
+---
+
+
 *Tethered to "Only Skin"*
 
 At the Bolinas Community Center, a blustering Bay Area January, did she looping, cycling sing "Blessing all the birds that died so I could live, be a woman, be a woman." Did she soliloquize all the blossoms broken from rain, the spiders washed down drains. Bolinas was one of the proper nouns she'd listed, in an interview, as a "love." It had managed stayed off maps for years, tearing down any highway sign that announced their offramp, an arcadian pull-off through a stand of cypress, coyote brush, and eucalyptus. Just a few streets really—Elm, Maple, Cherry, Nymph, Mesa, Wharf, Fern Grove—lined with beach shacks, A-frames, Victorians, Western false-fronts, geodesic domes[^8], rusted VWs. And two beaches, Brighton and Agate. Tidepools of starfish and anemones below the Point. It was part of a back-to-the-garden movement living, on the wetlands and Bolinas lagoon with its own miniature island, a haul-out hotspot for harbor seals and pups—all an hour's drive from the Haight and City Lights bookshop. A sort of half-secret Black Mountain, New York School, West Coast zen-hybrid retreat filled with poets and artists (Bolinas was an "unpaved crossroads" for these schools, against a Western sky and the rhythms of the beach.)—Robert Creeley and Ted Berrigan Bill Berkson, Alice Notley ("so many poets it's hard to see the trees"[^5]); Joe Brainard; Frances McDormand and Joel Coen and Harmony Korine; Annie Leibovitz. Newsom'd play there several times over the years—not just at the community center but for the Quiet Quiet festivals hosted in the early 2000s at Smiley's Saloon,

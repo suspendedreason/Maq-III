@@ -1,1 +1,1 @@
-TODO: Create a wormhole between Gauguin section and [[Pagan Energy (Crousseauean]] (both Nosferatu-in-Tahiti theme & Bali Hai concept, "no paradise")
+TODO: Create a wormhole between Gauguin section and [[Pagan Energy (Crousseaueanism)]] (both Nosferatu-in-Tahiti theme & Bali Hai concept, "no paradise")

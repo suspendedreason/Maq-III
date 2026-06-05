@@ -1,6 +1,6 @@
 ---
 Related entries:
-  - "[[Pagan Energy (Crousseauean]]"
+  - "[[Pagan Energy (Crousseaueanism)]]"
   - "[[Another Green World]]"
   - "[[Surfin' Safari]]"
 Notes: Picks up where "Polynesian Pop" leaves off.
