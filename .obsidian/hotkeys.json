@@ -42,5 +42,20 @@
       ],
       "key": "S"
     }
+  ],
+  "loom:complete": [
+    {
+      "modifiers": [
+        "Ctrl"
+      ],
+      "key": " "
+    },
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "L"
+    }
   ]
 }
