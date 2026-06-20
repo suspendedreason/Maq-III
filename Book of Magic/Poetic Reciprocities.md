@@ -19,7 +19,7 @@ tags:
 
 When the Spanish scourged Cornwall half a millennium ago, they wrote that they had scourged several "mosques"—a surprising word, til you remember the Spanish saw the English as heathens, on a footing with Arabs.
 
-We must accomodate the strangeness of the world, if we are to call ourselves poets. It will not do, to preemptively domesticate, assimilate, and categorize according to the schemas of the known. 
+Well, we must accomodate the strangeness of the world, if we are to call ourselves poets. It will not do, to preemptively domesticate, assimilate, and categorize according to the schemas of the known. 
 
 It will not do, this terror of the tendrils of the real. The alien must be brought within, and accomodated, with all the philoxenia of Menelaus, so patient after Paris. Such acts of courage Keats called negative capability, in contrast with a walled-off ego.
 

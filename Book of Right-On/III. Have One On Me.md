@@ -69,6 +69,14 @@ Newsom to bat:
 > 
 > This constant wandering and diminishment of the self through the giving of the self, through performing, and just as the myth grew, the self shrunk until she just died poverty stricken and alone with pneumonia, being cared for by Jesuit priests that she hated. And having these affairs with these incredibly important powerful men, none of who took care of her. The way women were, and the way women are in that sense, is fundamental.
 
+## '81
+
+The year of her conception. (The year she was _se-seeded_.) The year her parents arrived in Nevada City.
+
+The year of a SoCal/NorCal secession plot. (Montez would be implicated in an earlier concept.)
+
+81: Ezra's Canto, "What thou lov'st most..." (a poem which features a DOLORES, and Cabranez who, in breaking an EGG in his pocket, made history.)
+
 ## Good Intentions Paving Co.
 
 Richard & Linda Thompson, "When I Get To The Border"
@@ -78,6 +86,10 @@ The dusty road will smell so sweet
 Paved with gold beneath my feet
 And I'll be dancing down the street
 When I get to the border
+
+## No Provenance
+
+A barn burning from Faulkner's Snopes fam, or Nabokov's Ada, or even the referential Murakami.
 ## Baby Birch
 
 “Told her wherever you go little runaway bunny I will find you” (Baby Birch)
@@ -85,23 +97,18 @@ When I get to the border
 > The plot of [The Runaway Rabbit] deals with a small rabbit, who wants to run away. His mother, however, tells him that "if you run away, I will run after you."
 
 "I saw a rabbit as slick as a knife and as pale as a candlestick /
-And I had thought it'd be harder to do but I caught her and skinned her quick"
+And I had thought it'd be harder to do but I caught her and skinned her quick" (See "Jackrabbits")
+## Jackrabbits
 
-## No Provenance
-
-A barn burning from Faulkner's Snopes fam, or Nabokov's Ada, or even the referential Murakami.
+Loosing, binding, broken necks, encincture.
 
 ## Esme
 
 See Salinger's For Esme with Love and Squalor
 
-## '81
+## Ribbon Bows
 
-The year of her conception. (The year she was _se-seeded_.) The year her parents arrived in Nevada City.
-
-The year of a SoCal/NorCal secession plot. (Montez would be implicated in an earlier concept.)
-
-81: Ezra's Canto, "What thou lov'st most..." (a poem which features a DOLORES, and Cabranez who, in breaking an EGG in his pocket, made history.)
+"Ribbon Bows" came to her all at once in the morning, waking and walking downstairs. Coming to her as if from sleep, the unconscious well, the dream—waking with a song on her lips.
 
 ## Kingfisher
 
@@ -162,21 +169,12 @@ A pagan fertility rite, turned pagan fertility myth, eventually Christianized: a
 
 The Fisherking tale a crisis of phallic faith. The King believes, the King has visions, and his men orient around, take their implicit cues. The King as mimetic model, Christlike center of so many desirings. A celebrity, in the sense Warhol meant it: a copy which is copied, endless, repeating. And like a Bay of Pigs, like Prospero's Island ("tempest-tos't") an internal incoherence, a groin injury, a crisis of confidence, rippling out and down from center, or bottom-up, as networks are wont to do. Every kingdom a fairy kingdom, an enchanted kingdom: Step inside its borders & feel its magic, come under its sway. Compare Newsom, 2014: "Looking in his eyes I was not looking at Joaquin Phoenix, I was looking at Doc. There’s something about that ability that allows everyone else to enter that same space." Paracosmic play, then, as all culture is paracosmic play: A prince is sent from home with padkos, begins to dress as the Egyptians dress, comes under the narcotics of their culture, and forgets he is a King's son, becomes a servent unto the Egyptian King instead. "And from the weight of their victuals I sank down into a deep sleep."^[Wormhole to [[Book of Pearls]].]
 
-*
-
-Bombs & bombrs on Kingfisher, on Goose Eggs, on Only Skin.
-
-*
-
-## Ribbon Bows
-
-"Ribbon Bows" came to her all at once in the morning, waking and walking downstairs. Coming to her as if from sleep, the unconscious well, the dream—waking with a song on her lips.
-
 ---
 
 ## Parts in need of a home
 
 - Rehearsals with Neal Morgan and Ryan Francesconi in a cabin in Big Sur… the dusty woods, wood smoke cabin, too much whiskey, hurt her voice, she was forced to take 2 moths off
+- Bombs & bombers on Kingfisher, on Goose Eggs, on Only Skin.
 - 70s: The singer-songwriter decade, heyday of studio analogies. "You can still feel the hand of the creator because it doesn't live on the computer."
 	- '68: Van Dyke dresses up Newman, and '70: Nilsson sings him, with "every bell and whistle" from the studio—a "winking, tongue-in-cheek" record, and 120 layered vocals. '71 her "favorite year in music": Dalton's _In My Own Time_, Mitchell's _Blue_, Riley and Cale and Roy Harper's _Stormcock_. '72 for Callier's _What Color_; '73 for the Sill's fugal bach epic. Sweeping, cinematic, Webb in '74: sound fx and dramatic keyshift. Newbury's "Let Me Sleep," in '75, which ends by spreading and diffusing, into nothing.
 		- "There are certain songwriters like Kris Kristofferson or Mickey Newbury or Sandy Denny who have – who had, in some cases – the ability to compose a lyrical line that is so perfect, so distilled and clean and pure. That they just can write a set of two lines that just over the course of two sentences can set up a point, make you expect one thing, then hit you with something else, some little turn of phrase that has a double meaning, and then ground it all in something so universal that everyone has always felt it but no one has expressed it in that particular way before. That inspires awe in me. Everything I love has to have something of that to it. I mean, I love a lot of pop music for the same reason."
