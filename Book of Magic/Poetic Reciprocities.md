@@ -14,6 +14,9 @@ tags:
   - romanticism
   - reciprocity-of-perspectives
   - christian-bök
+Related entries:
+  - "[[Space Age Poets]]"
+Notes: Arguably part 1, a setup to the "Space Age Poets" entry.
 ---
 *Perhaps the most influential rhetorical incorporation of perspectival reciprocity was recovered by Tânia Stolze Lima (1999) from the Tupinamba of eastern Brazil: when a peccary looks at a peccary, it sees a human being, but when it looks at a human being, it sees another peccary*.[^2]
 
