@@ -38,6 +38,8 @@ Shifting spray. For shifting bodies of water had been there from the first place
 
 Siouxsie Sioux's "Slowdive" would braid death and sex, a variant on _le petit mort_^["some small death," "Only Skin"]: "It's a slow dive / When you die slow."
 
+To plunge—to dive—to make a decision, like a leap of faith—to go from solid ground to churning ocean. This author's great-great-grandfather, Ralph Hodson, ex-Emerson High, made the long plunge in a Purdue tank—a "wizard" in the tank game, really, at 66 feet—and in his spare hours sang with the glee club.
+
 ## Birds
 
 And birds, all the birds: The waxwing of "Autumn," the little white dove of "Only Skin" ("made with love, made with glue, and a glove, and some pliers"). The Kingfisher was a diver, known for the brilliance of its flame as it plummets. loon^["Autumn] & lark"^["Emily"] & chimchooree^["Emily"], swan & sparrow^["Emily," "Sawdust & Diamonds"], goose^["Go Long" & "Baby Birch"] and grouse^["Emily"] and gull^["You and Me, Bess"], jay^["Go Long"] and blackbirds^["Monkey & Bear"], hawks and cuckoos^["In California," via imitated birdsong], turkey^["Cassiopeia"] & vulture^["Jackrabbits"]. A superfan drew up a bestiary: the albatross of "Flying A Kite," the finch of "Only Skin."  
