@@ -1,4 +1,6 @@
-Orpheus, mythmakers myth, whose lyre lives on in night skies. Is poetry still man’s singular immortality project? So thinks Bök, the Christian Book, the Bible—tinkering at his Xenotext—Bök, gemchiseller, geologist—no jamband poet, no Beat! Inventor of a conlang for the televised Taelons.
+Orpheus, mythmakers myth, whose lyre lives on in night skies. Is poetry still man’s singular immortality project? So thinks Bök, the Christian Book, the Bible—tinkering at his Xenotext—Bök, gemchiseller, geologist—no jamband poet, no Beat! Inventor of a conlang for the televised Taelons, Eunoia.
+
+(The language: sonorous and whispy, between a song and a sigh; semantically polysemous; phasal and processual and fluxing and becoming, without fixed state or singular reality, _teüe tolova_...)
 
 Perhaps all life is text at bottom. Virgil’s _Georgics_ lies inside thale cress cells. Joyce, in all his youth, is watermarked within synthetic genomes. Joe Davis tried to enter all of Wikipedia’s world brain inside an apple—only to find that fruit forbidden by the feds. 
 
