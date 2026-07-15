@@ -21,25 +21,16 @@ Campaigns:
 # Surfin' Safari
 ### i. Venice West
 
-And in Venice Beach? The Beatniks gathering, smoking tea, dreaming of another way of being: something rawer, more intuitive, more in touch with man's animal side. Something Dionysian. Free love. Intoxication. Some antidote to Puritanism.
+For a decade in Venice Beach, the Beatniks had gathered, smoking tea, dreaming of another way of being: something rawer, more intuitive, more in touch with man's animal side. Something Dionysian. Free love. Intoxication. Some antidote to Puritanism.
 
-Though not as established a surf hotspot as Malibu, several miles to the north, George Freeth, an early surfer, gave surfing instructions in the early 20th century at Abbot-Kinney's "Venice of America."
+Venice was a planned community—a resort zone, really. Abbot Kinney had founded in in 1905 as the Venice of America, digging channels and canals in the marshy land, draining the swamp and building miniature railways, and floating gondolas, and building amusements like the Coney of the West. It was not as established a surf hotspot as Malibu, several miles to the north, but George Freeth, an early surfer, gave lessons.
 
-[Quotes from Paul Wyld: [[The Lizard King]]]
+1929, that pivotal year, and streets paved over many of the old canals, the resort zone shuttered and the area merged into the city of Los Angeles—swallowed by a larger grid. Now the Slum by the Sea, squatters and bohos arrived, including the Beats. 
 
-Bliss it was in that dawn, primitives of a future and unknown age. 
+Bliss it was in that dawn, primitives of a future and unknown age. 1965 and Morrison, homeless and broke, reconnects with former classmate Ray Manzarek on the sands of Venice, and together they form the Doors; a mural, off the Speedway, commemorates the moment.
 
-[Phil Ford on Beats: primitives of a future culture unknown]
 
-[The modern & the primitive often went together, the past being a source of alterity for dialectically advancing the present: Modernism & Primativism]
 
-As, in Harvard, Timothy Leary was beginning to experiment with psychedelics. All these ways of dreaming alterity. 
-
-And Orientalism again playing a role: Ginsberg's Zen Buddhism, Big Sur's Esalen. 
-
-Beats would become the 60s counterculture, with many of the same orientalisms, and the longings for the true and weird America
-
-The post-Beatnik Greenwich folk revival, in its obsession with authenticity and tradition, would seek a similar time-travel, a similar transport from the machine-like qualities of midcentury capital.
 
 [Jim Morrison: GKeep notes re: "Break on Through to the other side"]
 
@@ -77,7 +68,7 @@ He watches their luaus, the surfboards stood upright in the sand, in a ring arou
 
 ### iv. The Man, & Dropping Out
 
-Almost Ayn Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy,^[And this author, living in the shadow of his parents pop culture, would spend childhood hours gazing into the massive aquarium at Moondoggy's Surf Shop, in his downtown California hometown.] flexing the philosophy: "The way we see it round here, the Kahuna and me, nobody owes anybody anything. Not if they play it smart, not if they don't let themselves get involved." Henderson & Foshko: "To join Kahuna's beach is to trade in the pressures of the establishment for an idyllic existence that asks very little of escapee."
+Almost Randian, the surfers of _Gidget_'s Malibu. Cue Moondoggy,^[And this author, living in the shadow of his parents pop culture, would spend childhood hours gazing into the massive aquarium at Moondoggy's Surf Shop, in his downtown California hometown.] flexing the philosophy: "The way we see it round here, the Kahuna and me, nobody owes anybody anything. Not if they play it smart, not if they don't let themselves get involved." The natural law of self-interest, guided by reason. The right to exit systems acting contrary to interest. Henderson & Foshko: "To join Kahuna's beach is to trade in the pressures of the establishment for an idyllic existence that asks very little of escapee."
 
 A constant refrain, this—the American man gone native in Polynesia, or dropping out of the gray flannel life for Pacific paradise. 1958's _Enchanted Island_, a Technicolor adaptation of Melville's _Typee_, in which American sailors literally jump ship (floating civilization) to live among cannibals. 1957's _Captain David Grief_, 1959's _Adventures in Paradise_, and 1962's _The Beachcomber_. The 1953 United Artists drama _Return to Paradise_ (also a Michener adaptation) in which Gary Cooper plays an American beachcomber who stays too long in on the shores of Samoa. (Beachcomber: One who wanders the coastline, waiting almost passively for debris which washes up on the beach.) Or Sometimes, "staying too long" means going native; sometimes it means corrupting the natives, as in 1951's _The Bird of Paradise_.
 

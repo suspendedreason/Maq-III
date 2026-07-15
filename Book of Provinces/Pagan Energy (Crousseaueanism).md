@@ -93,7 +93,7 @@ The Sixties are full of such regressions. This was the decade in which neuroscie
 
 J.G. Ballard's prescient 1962 novel *Drowned World* sees rising temperatures and rising sea levels. Increased solar radiation and heat—or some other subtle atmospheric source—causes the scientist Kerans to devolve into some earlier, 'Jurassic' or reptilian brain—heading south, south, south, always south a "second Adam searching for the forgotten paradises of the reborn sun." And Fred Neil? Like Kerans would leave society, abandon human audiences, and take his six-string out on Florida lagoons, playing to the dolphins directly. 
 
-### Interlude
+### Interlude (Three Dots & a Dash)
   
 Iam sitting with Ian "Mvuent" Aloysius—last of the music bloggers, last of the jungle musicians—in a Chicago Tiki Bar named Three Dots and a Dash (... -, Morse Code for "V," and "V" for Victory). It's all very Pacific Islands themed, serving drinks concocted by an island-hopping, beachcombing World War vet from the South Seas. Ian sips a Concrete Bleach, a flaming pineapple drink with a name straight out of Ballard. What do we make, I ask him, of these reversions and relapses, these equatorial pilgrims? Of nostalgic longings for the pastoral and primordial? Of the connection between the tropics and prehistory? Of our projections, onto primitives, of psychic and social peace? "Back to the garden," as Joni sang on "Woodstock"—back to the tropical isle. But what happens when all you find on the isle are reptiles?   
 
@@ -131,7 +131,7 @@ Foreign ideas were washing up on Europe's shores—a Continent already alive wit
  
 The practice of prostituting lower-class ballet dancers was common in Parisian ballet around this time. If there is a lizard brain, it knows all too well the link between power and sex. Pynchon, for his part, becomes increasingly preoccupied with this link, like an original sin, over the course of his career: Frenesi and Brock, Shasta and Mickey. Forbidden fruits, and the Eves who taste of them. How could we purify ourselves by following our desires, if our desires themselves were impure?
 
-### Interlude
+### Interlude (Bhang)
 
 1803: Samuel Taylor Coleridge attempts, by writing, to solicit the bhang, a cannabis product, from Joseph Banks, who is now head of the Royal Botanical Gardens. Not for himself but for his friend Tom Wedgwood, son of Josiah Wedgwood, the famed potter. Tom—a close friend of Humphry Davy—was suffering intestinal maladies, perhaps brought on by his pioneering photographic experiments with silver nitrate. "I write now to ask a little favor of you. There is a preparation of the Indian Hemp, called Bhang, or àang, or Banghee—the same Drug, which the Malays take..." Tom was a patron to Coleridge, providing the poet with a generous annuity. And he was brother-in-law, via sister Emma, of Charles Darwin, who would visit Tahiti in 1835, on his return trip from the Galápagos, and call it a "fallen paradise."
 
@@ -161,7 +161,7 @@ David Icke, the popular conspiracy theorist, would spend the 1990s arguing that 
 
 Cold-bloodedness: perhaps a way of talking about sociopathy, the unemotional calculation of rational self-interest. And the "lizard brain"? Having wormed its way into popular parlance, a way of talking about the primal desires of the unconscious. Legacy of the triune brain hypothesis, which theorized a cognitive nesting, an embedded, evolved reptilian brain in charge of our primal instincts which lay beneath the rational mammalian neocortex.^[Our last common ancestor, with the lizard? A synapside in the Carboniferous, 350 million years ago, when swampy fern forests covered the earth.] Much like the (contested) notion that hiccups originate in the phrenic nerve of aquatic ancestors, a way of closing the lungs against water.
 
-Jim Morrison, in the midst of his own acid trip—and attempting, with his music and poetry, a pagan insurgence against the rational world—would declare himself [[The Lizard King|King of the Lizards]]. Morrison the son of an Admiral Morrison, who had flown missions in the South Pacific at the end of World War 2, and was presently overseeing a major task force in Vietnam. "Shadows of the trees / Witnessing the wild breeze..."^[The Doors, "Not to Touch the Earth"]
+1968, Hollywood Bowl: Jim Morrison, in the midst of his own acid trip—and attempting, with his music and poetry, a pagan insurgence against the rational world—would declare himself [[The Lizard King|King of the Lizards]]. "I can do anything," he crows. Morrison the son of an Admiral Morrison, who had flown missions in the South Pacific at the end of World War 2, and was presently overseeing a major task force in Vietnam. "Shadows of the trees / Witnessing the wild breeze..."^[The Doors, "Not to Touch the Earth"]
 
 > He went down South and crossed the border
 > Left the chaos and disorder...
@@ -183,13 +183,48 @@ Jim Morrison, in the midst of his own acid trip—and attempting, with his music
 > 
 > —Jim Morrison, "The Celebration Of The Lizard"
 
-There was atavism in the air—Hunter S. Thompson's preferred word, "atavistic endeavour" a little coinage he was proud of—just as Kerouac would wax on and on about billion-year boulders in *Big Sur*, and Ginsberg's revelation in Harlem—a harbinger of _Howl_—revolved around the "ancient sky" (and Allen so young, the eaves so young by contrast).
+There was atavism in the air—Hunter S. Thompson's preferred word, "atavistic endeavour" a little coinage he was proud of—just as Kerouac would wax on and on about billion-year boulders in *Big Sur*, and Ginsberg's revelation in Harlem—a harbinger of 1955's _Howl_—revolved around the "ancient sky" (and Allen so young, the eaves so young by contrast).
 
-### Interlude
+### Interlude (Ralph Vaughan Williams)
 
-"Bomb them back to the Stone Age," USAF general Curtis LeMay was reputed to advise, as to the handling of North Vietnam. (Though he forever contested the attribution.) And Einstein, whose breakthroughs in physics now contributed to the nuclear arsenal, had (equally apocraphyally) said that, while he knew not what weapons a third world war might be fought with, he was sure that soldiers in World War IV would battle with sticks and stones.
+1894: The young composer Ralph Vaughan Williams—son of Margaret Wedgwood, and great-grandnephew to Darwin—begins setting words to music in the _lieder_ tradition, composing for voice and piano. His song cycle _Songs of Travel_ would provide armchair listeners a soulflight based on the poems of Robert Louis Stevenson. The British critic J.A. Maitland would describe Williams's 1910 fantasia as lifting the listener "into some unknown region," in which "one is never sure whether one is listening to something very old or very new."  Williams would study under Ravel, then serve in the First World War; 1921's _A Pastoral Symphony_ mourned the ravaged Continental countryside. His last opera was a musical treatment of Bunyan's _Pilgrim's Progress_, a story of an everyman who sets out from the sinful, fallen City of Man to search for spiritual salvation—a better country; a Kingdom of God.
 
-### iv. War in the Pacific
+### iv. Revelry, from Ravel to Rolland
+
+> Heaven is another name for
+> Kuai, Island of Love^[Elvis, _Blue Hawaii_]
+
+The Romanticism and early Modernism of Ravel partook in a broader European interest in fantasy, orientalism, otherness. Rimsky-Korsakov's _Scheherazade_ was based on _One Thousand and One Arabian Nights_. Debussy was influenced by Javanese gamelan encountered at the 1889 Paris Exposition, penning the Southeast Asian-themed _Pagodes_. Ravel had written his own Shéhérazade, and imitated Chinese motifs in 1925's "L'enfant et les sortilèges." All these ways of dreaming alterity. Orientalism would play a role, as well, in the Romanticism of the beatnik and hippy counterculture: Ginsberg's Zen Buddhism, Big Sur's Esalen, the sitar of "Tom"
+
+As, in Harvard, Timothy Leary was beginning to experiment with psychedelics. All these ways of dreaming alterity. 
+
+And Orientalism again playing a role: Ginsberg's Zen Buddhism, Big Sur's Esalen. 
+
+The post-Beatnik Greenwich folk revival, in its obsession with authenticity and tradition, would seek a similar time-travel, a similar transport from the machine-like qualities of midcentury capital.
+
+There were themes from the Mediterranean, which stood to Northwestern Europe much like the Carribbean to America. And from ancient Egypt—the past being a foreign country. Space and time were connected in this way: One could, in sailing across the ocean, also sail back through time, witnessing forms of primitive social organization long forgotten—and only speculated at—by post-Enlightenment Europe. These, and other Romantic forces, conspired to make Modernism—the past a source of alterity, dialectically advancing the present—easily apparent, gazing upon Picasso's collection of African masks.
+
+Soon, anthropology was fulfilling the demand for alien worldviews—what Viktor Shklovsky, in 1917, had called "defamiliarization," and declared as the central function of art. It is 1928, entre-deux-guerres, and Margaret Mead brings back a bombshell from her fieldwork in Samoa—a story much like Banks in Tahiti, and to similar effect. Western sexuality was neurotic, full of blockages and hangups, in contrast with a freer, easier Samoan sensibility. Casual sex was enjoyed by young men and women through their pubescence and early adult years. For forty years, _Coming of Age in Samoa_ was the most-read anthropology text in America; Mead became the most famous anthropologist in the world. Because of the Samoans' status as a primitive people, their sexuality could be used to reason about the "natural" state of human sexuality.
+
+Here, perhaps, was an uncorrupted source. If Greek and Roman thought had helped usher in the Scientific Revolution, which had brought man away from his natural origins, than perhaps Indigenous thought—critical to the revolutionary American Enlightenment—could return man to his maker.
+
+La Nouvelle Cythère, the French had called Tahiti. And Mead's explosive account part of a proper barrage, another revolution in American thought. Historian F.L. Allen, writing in the early 1930s, to bat:
+
+> Like all revolutions, this one was stimulated by foreign propoganda. It came, however, not from Moscow, but from Vienna. Sigmund Freud had published his first book of psychoanalysis at the end of the nineteenth century, and he and Jung had lectured to American psychologists as early as 1909, but it was not until after the war that the Freudian gospel began to circulate to a marked extent among the American lay public.
+
+Concepts like drive, libido, and sublimation had been distorted into a quasi-religious framework, in which man's true nature had at last been unveiled, and could thereby liberate man from the restrictive sexual norms archaic Victorianism. Allen describes the ideological atmosphere:
+
+> Sex, it appeared, was the central and pervasive force which moved mankind. Almost every human motive was attributable to it: if you were patriotic or liked the violin, you were in the grip of sex—in a sublimated form. The first requirement of mental health was to have an uninhibited sex life. If you would be well and happy, you must obey your libido.
+
+This was the new depth psychology, but it was nothing if not Romantic. There were deeper animating currents, which human culture and social structure repressed. Freud would publish _Civilization and Its Discontents_ in German a year after _Samoa_, the year of Black Tuesday, and the start of the global depression that would eventually drive Germany to Hitler. Society demanded conformity, Freud wrote—the disciplining of instinct and pleasure. _Discontents_ opens with a discussion of a religious sensation of wholeness, described by an interlocutor of Freud's, Romain Rolland, as the _sensation océanique_: a sea-like dissolution; a sense of limitless eternity. Love, for instance, involved at least a partial dissolution. This, Freud believed, represented an earlier state of consciousness, before egoic differentiation.
+
+### Interlude (Ernie Gantt)
+
+1937: Ernie Gantt, having rechristened himself Donn the Beachcomber, mixes his first Zombie. At the height of the Depression, he had opened a Polynesian themed bar in the middle of Hollywood, with bamboo walls and pufferfish lights. Now, legend says, he whipped a zombie up on the spot, spontaneous—one of those romantic whiffs of inspiration—but nothing Gantt did was spontaneous. The drink was so strong that customers were limited to two per session. Other signature cocktails at Donn's: the Navy Grog, Dr. Funk, and Beachcomber's Gold. He coded his recipes, to prevent imitation—all the same, a stolen variant was served at the [[1939 World's Fair]] without credit. 
+
+Food at Donn's eaten with chopsticks—the celebrity guests just learning how—but who was in a rush, on those warm Pacific nights, a balmy seabreeze enchanting the veranda?
+
+### v. War in the Pacific
 
 > Good or bad, it seemed the collective imagination was hungry for something new, alien and other... After the dark days of Hitler, World War II, and the shadow of the mushroom cloud, the midtwentieth century mind seemed to be reaching out for the otherworldly and unearthly. This, of course, could have been nothing more than escapism, a desire to obscure a dreary and dangerous reality with dreams and fantasies... But there seems to have been something in the postwar appetite for the unusual that suggests something more...^[Gary Lachman]
 
@@ -209,36 +244,11 @@ And the expectation on return? To be a man in a gray flannel suit, to join the M
 
 A haunting. Or a vector for contagion. The way that Columbus—perhaps; the fact is contested, the topic too politically charged and the record too ambiguous for clarity—brought syphilis to Europe, from his contact in the Carribean. 
 
-### vii. A Romantic Fantasia
+### Interlude (Sticks & Stones)
 
-1894: The young composer Ralph Vaughan Williams—son of Margaret Wedgwood, and great-grandson to Darwin—words to music, the beginning of a practice of writing songs for voice and piano such as 1905's _Songs of Travel_, a song cycle based on the poems of Robert Louis Stevenson. The British critic J.A. Maitland would describe Williams's 1910 fantasia as lifting "one into some unknown region," in which "one is never sure whether one is listening to something very old or very new."  Williams would go on to study under Ravel, and then serve in the First World War; 1921's _A Pastoral Symphony_ mourned the ravaged Continental countryside. His last opera was a musical treatment of Bunyan's _Pilgrim's Progress_, a story of an everyman who sets out from the sinful, fallen City of Destruction to search for spiritual salvation.
+"Bomb them back to the Stone Age," USAF general Curtis LeMay was reputed to advise, as to the handling of North Vietnam. (Though he forever contested the attribution.) And Einstein, whose breakthroughs in physics now contributed to the nuclear arsenal, had (equally apocraphyally) said that, while he knew not what weapons a third world war might be fought with, he was sure that soldiers in World War IV would battle with sticks and stones.
 
-The Romanticism and early Modernism of Ravel was part of a broader European interest in fantasy and otherness. Rimsky-Korsakov's _Scheherazade_ was based on _One Thousand and One Arabian Nights_. Debussy was influenced by Javanese gamelan encountered at the 1889 Paris Exposition, penning the Southeast Asian-themed _Pagodes_. Ravel had written his own Shéhérazade, and imitated Chinese motifs in 1925's "L'enfant et les sortilèges."
-
-There were themes from the Mediterranean, which stood to Northwestern Europe much like the Carribbean to America. And from ancient Egypt—the past being a foreign country. Space and time were connected in this way: One could, in sailing across the ocean, also sail back through time, witnessing forms of primitive social organization long forgotten—and only speculated at—by post-Enlightenment Europe.
-
-### viii. Mead in Samoa
-
-> Heaven is another name for
-> Kuai, Island of Love^[Elvis, _Blue Hawaii_]
-
-1928: Entre-deux-guerres, Margaret Mead brings back from fieldwork in Samoa a story much like Banks in Tahiti, and to similar effect. Western sexuality was neurotic, full of blockages and hangups, in contrast with a freer, easier Samoan sensibility. Casual sex was enjoyed by young men and women through their pubescence and early adult years. For forty years, _Coming of Age in Samoa_ was the most-read anthropology text in America; Mead became the most famous anthropologist in the world. Because of the Samoans' status as a primitive people, their sexuality could be used to reason about the "natural" state of human sexuality.
-
-La Nouvelle Cythère, the French had called Tahiti. And Mead's "bombshell" hand-in-hand with a revolution in American thought. Historian F.L. Allen, writing in the early 1930s, to bat:
-
-> Like all revolutions, this one was stimulated by foreign propoganda. It came, however, not from Moscow, but from Vienna. Sigmund Freud had published his first book of psychoanalysis at the end of the nineteenth century, and he and Jung had lectured to American psychologists as early as 1909, but it was not until after the war that the Freudian gospel began to circulate to a marked extent among the American lay public.
-
-Concepts like drive, libido, and sublimation had been distorted into a quasi-religious framework, in which man's true nature had at last been unveiled, and could thereby liberate man from the restrictive sexual norms archaic Victorianism. Allen describes the ideological atmosphere:
-
-> Sex, it appeared, was the central and pervasive force which moved mankind. Almost every human motive was attributable to it: if you were patriotic or liked the violin, you were in the grip of sex—in a sublimated form. The first requirement of mental health was to have an uninhibited sex life. If you would be well and happy, you must obey your libido.
-
-### ix. Interlude (Gantt)
-
-1937: Ernie Gantt, having rechristened himself Donn the Beachcomber, mixes his first Zombie. Legend says he "whipped it up" on the spot, but nothing Gantt did was spontaneous. The drink was so strong that customers were limited to two per session. Other signature cocktails at Donn's: the Navy Grog, Dr. Funk, and Beachcomber's Gold. He coded his recipes, to prevent imitation—all the same, a stolen variant was served at the [[1939 World's Fair]] without credit. 
-
-Food at Donn's eaten with chopsticks—the celebrity guests just learning how—but who was in a rush, on those warm Pacific nights, a balmy seabreeze enchanting the veranda?
-
-### x. Bali Hai
+### vi. Bali Hai
 
 1951: Harry Truman, the only human in history to order the dropping of a nuclear bomb on human beings, is shown on _Life_ magazine in a Hawaiian shirt with bird-print. Something about the wavelengths of light: the gray flannel suit versus the brights of exotica. Melville's [[Polytheism, or, an Ecology of Practice|rainbow polytheism]].
 
@@ -263,11 +273,11 @@ The fictional Private Witt, in _Thin Red Line_^[wormhole to Malick], would go AW
 
 As punishment for his defection, he would serve as stretcher-bearer [cf R.V.W.] Like Ballard's Kerans: stepping backwards in time, a "second Adam searching for the forgotten paradises of the reborn sun." And what—or who—was Tiki anyway? A Māori concept, part of the cosmology: Tiki the name of the first man—a Polynesian Adam. Carved in wood and stone, or worn in pendant round the neck: a symbol of the ancestors, now used as aquarium decor in American dental offices.
 
-### xi. Interlude (Bikini)
+### Interlude (Bikini)
 
 1946: Louis Réard, just days after the detonation of a nuclear bomb over Bikini Atoll, introduces Paris a new two-piece bathing suit design. By the end of the 20th century, it is the best-selling suit style.
 
-### xii. Paganesian Pop
+### vii. Paganesian Pop
 
 Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. Sweet scent of florals, tongue-sting of pineapple, thick atmosphere of overripe fruit. 
 
@@ -289,11 +299,9 @@ Denny had played as a musician at Don the Beachcomber's Hawaiian location—then
 
 Baxter, Denny, Lyman: these were the big names, commanding massive orchestras. But these are but a few names that have survived the trial of decades. Among their comrades lost to the sea of time: Michael Magne, Elisabeth Waldo, Yma Sumac,^[Henderson & Foshko: "...Sumac remained a star throughout the Exotica period, playing Carnegie Hall and the Hollywood Bowl. The government of Peru even backed up the claim that she was descended from the last Incan emperor, making her a princess of sorts. Her inherent mystery was such a commonplace subject that Walter Winchell theorized in 1951 she was actually a Brooklynite named Amy Camus, and everything else was made up." As Zimmerman would become Dylan, and another Jew—Elliott Adnopoz, son of a Brooklyn dentist—would rename himself Ramblin' Jack and join on Zimmerman's Rolling Thunder Revue.] Tak Shindo, Sondi Sodsai, Sabu Martinez, Tito Puente, Carl Stevens, Frank Hunter, Mike Simpson, Ted Abuletta, Robert Drasnin, Preston Epps, Eden Ahbez, Augie Colon, Paul Conrad, Axel Stordahl, Jack "Mr. Bongo" Costanzo,  the Gene Rains Group, Ihilani & her South Pacificaires, Bill Jaffee & his Islanders, Don Tiare & his Orchestra Exotique, Bob Romeo his Flute & the Jungle Sextet, the South Sea Seranaders, Rex Kona & his Mandarins, Paul Page & the Island Aires.^[And Tahitian records, once ubiquitous in California, are now all but forgotten: The Bonaires, Chango & the Polynesians, Gaston Gilbert, Carlos Rubio, Toti's Tahitians, Nat Mara & his Tahitians, The Royal Polynesians, Eddie Lund Presents, Charles Mauu his Coconut Uke & Roche's Tahitians.]
 
-### xiii. Devil's Paradise
-
 Above all, the music was moody and libidinal. Phil Ford, "Taboo": "The human objects of orientalist perceptions are unreasoning, instinctual, indolent, childish, cruel, sexual—the old colonial hand's half-wishful inversion of his own self-understanding." The "dark" and Dionysian, abandoned in the pursuit of Apollonian administrative ideals. But also the innocence of childhood, given up in pursuit of adulthood. 
 
-These were the devil's temptations: lust, passion, instinct. And yet they were also seemingly paradisal. What if all this civilization, all this self-restraint, shackled, rather than liberating, man? Rousseau's old query. 
+These were the devil's temptations: lust, passion, instinct. And yet they were also seemingly paradisal. What if all this civilization, all this self-restraint, shackled, rather than liberating, man? Rousseau's timeless query. 
 
 The grass always seemed greener, yes, but might we have our civilization and dispose of it too? Imbibe the pagan fruits? Move with pagan energies? A vacation from our problems, a fantasy—in the 50s, sexotica a bit like carnival, a pressure valve, a daydream—modern technologies like the hi-fi set and the film projector allowing us a reprieve from modernity. 
 
@@ -301,11 +309,11 @@ But were longings so easily quenched, or did they only create more desires? Some
 
 In the 60s, some Americans would start asking whether the grass really was greener. Wonder whether pagan energies might not just act as a destination for psychic vacationing, but be integrated into everyday life.
 
-### xiv. Interlude (Second Age of Wonder)
+### Interlude (Second Age of Wonder)
 
 If the _Endeavour_'s 1769 journey to Tahiti had ushered in the first Age of Wonder, here was the second. [[Wond'ring, Wand'ring (The Scientist & The Sublime)|The beauty and terror of the larger world, of nature, of science.]] We wonder at the new, the unknown, the extraordinary, the unsuspected—hence its connection to wandering. War and global trade were bringing all the world's cultures within reach. Science had given us nuclear weaponry and existential threat. It had also brought outerspace within reach. The science-fiction and fantasy novels that began to flourish in the midcentury—these were romances, in every sense of the word.
 
-### xv. SoCal
+### viii. SoCal
 
 Tiki was a distinctly Southern California cultural invention—nestling in with year-round sunshine and the tropical gardens—the bird of paradise flowers, the banana trees, the elephant ears, all planted in garden beds that soon housed tiki torches, lighting backyard luaus. Not so far a stretch—Angelenos already accustomed to thinking of themselves as a garden city, as a paradise; and Hawaiian leis a Pan-Pacific echo of the [[(Insert) Pasadena, Garden City|Pasadena]] Rose Parade. 
 
@@ -323,12 +331,18 @@ And Christmas—somehow even Christmas was tied up, part of the fantastic color,
 
 Fantasies of not-this; romances of the other. SoCal a fantasyland, a total escape, the Valley of Camp. Lalaland: The city which produced and exported these fantasies for a nation.
 
-### xvi. Interlude (transition to surf)
+### Interlude (transition to surf)
 
 Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. And the most powerful exporter was Hollywood, with its South Seas adventures, its film-set dinner decor. But surf culture, too, was begining to crest, and Southern California? Was the wave's tidal epicenter. 1959's _Gidget_, and 1963's _Beach Party_, each spawned a progeny of sequels and remakes: nearly twenty films or series in twenty-odd years.
 
-Surf rock would chase exotica out, buying power slowly shifting away from the Greatest Generation's lounge muzak to Boomers' rock'n'roll—the electric guitars and vocal mics now hooked up to shimmering wet reverb units. Denny and Lyman would cover Dick Dale's surf hit "Misirlou" (itself exotic—based on a Mediterranean folk melody). But by then they were playing catch-up.^[The song later featured in Tarantino's _Pulp Fiction_, whose soundtrack is often crediting for reviving surf rock] 
-### xx. Sex at Dawn
+Surf rock would chase exotica out, buying power slowly shifting away from the Greatest Generation's lounge muzak to Boomers' rock'n'roll—the electric guitars and vocal mics now hooked up to shimmering wet reverb units. Denny and Lyman would cover Dick Dale's surf hit "Misirlou" (itself exotic—based on a Mediterranean folk melody). But by then they were playing catch-up.
+
+
+
+
+### ix. Sex at Dawn
+
+1995: "Misirlou" is featured in Tarantino's _Pulp Fiction_, whose soundtrack is often crediting for reviving surf rock.
 
 2010: _Sex at Dawn: The Prehistoric Origins of Modern Sexuality_ is published, arguing that natural human sexuality consists not of monogamous pair-bonds but promiscuous; that emotions like sexual envy and jealousy are socially constructed; and modern Western sexual practices are downstream of the Agricultural Revolution. Though hotly contested, and criticized by a number of scientific fields, the book is soon the most influential work on human sexuality of the century; while written as an attempt to overturn popular gospel, it becomes a popular gospel in its own right, fueling the rise in polyamory in the 2010s counterculture.
 
@@ -338,16 +352,21 @@ The problem was that indigenous life offered no clear answers. Instead, anthropo
 
 Infanticide had also been common on Tahiti—Island of Love, Paradise in the Pacific. The custom was bound up in group sex practices, _Arreoy_, orgies in which only childless men and women were allowed, so thata  young woman who wished to still participate—or who could not find a man, among the group, who would accept responsibility for the child—would destroy her newborn. 
 
-### xix. Present Day
+Something there is to be gained; something there is to be lost.
+
+### Interlude (TK)
+### x. Present Day
 
 2021: In the midst of the COVID pandemic, a TikTok trend circulates, citing a primordial "diving reflex" triggered by splashing cold water on the face—a cure, the influencers claim, for the anxiety and depression of modern life.
 
 And Tiki still démodé, despite a brief return for the cocktail renaissance of the '90s. Tied up with the whole Red State Margaritaville thing—aging Sunbelt & Midcountry Boomers, indulging in perma-vacay in Florida.
 
+But resurging, as festive Thursday-night carnival for the corporate class.
+
 [Recap final chapter, "Tiki Resurgence" of Foshko & Henderson]
 
 
-### Queen of the Savages
+### Interlude (Queen of the Savages)
 
 Stephen Merrit, _69 Love Songs_:
 > My girl is the queen of the savages
