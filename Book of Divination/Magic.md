@@ -61,8 +61,9 @@ Silence, born of futility, flinch, failure—is a withdrawal of the same flame a
 
 "The fall is into language."^[So said FreuDionyZen mystic Norman O. Brown, _Love's Body_; [[Jim Morrison]] was a fan] (The toppling of Babel a second fall: the fall of a global 'rationalizing' language—a global logic, a global order.^[Wormhole to [[Cycling in a Tiered World]]])
 
-We fall silent, and listen. We are stricken into silence, or paralyzed. Our confidence collapses. Sontag, "The Aesthetics of Silence":
+We fall silent, and listen. We are stricken into silence, or paralyzed. Our confidence collapses. 
 
+Sontag, "The Aesthetics of Silence": ^13d842
 > The scene changes to an empty room. Rimbaud has gone to Abyssinia to make his fortune in the slave trade. Wittgenstein has first chosen schoolteaching, then menial work as a hospital orderly. Duchamp has turned to chess. And, accompanying these exemplary renunciations of a vocation, each man has declared that he considers his previous achievements in poetry, philosophy, or art as trifling, of no importance.
 
 > Behind the appeals for silence lies the wish for a perceptual and cultural clean slate. And, in its most hortatory and ambitious version, the advocacy of silence expresses a mythic project of total liberation.
