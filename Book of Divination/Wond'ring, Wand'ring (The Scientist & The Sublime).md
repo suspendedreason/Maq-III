@@ -1,8 +1,7 @@
 ---
 Related entries:
-  - "[[Pagan Energy (Crousseaueanism)]]"
+  - "[[Pagan Energy]]"
   - "[[Another Green World]]"
-  - "[[Surfin' Safari]]"
 Notes: Picks up where "Polynesian Pop" leaves off.
 Book candidates:
   - Journeys

@@ -2,8 +2,7 @@
 Notes: "Adapted from 2017 Ribbonfarm essay. Should take a form similar to e.g. Pagan Energy, and connect up to many of the themes: primitivism, the renewal of the core by means of the provinces, the renewal of the modern by means of the ancient. But also touching on post-apocalyptic visions of the rewilding and re-greening of cities—The Earth After Man."
 Related entries:
   - "[[Wond'ring, Wand'ring (The Scientist & The Sublime)]]"
-  - "[[Pagan Energy (Crousseaueanism)]]"
-  - "[[Surfin' Safari]]"
+  - "[[Pagan Energy]]"
 Book candidates:
   - Provinces
 ---

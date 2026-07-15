@@ -11,8 +11,7 @@
 - [[V. Moorcrest]]
 - [[Book of Coins]]
 - [[(Insert) Bolinas]]
-- [[Pagan Energy (Crousseaueanism)]]
-- [[Surfin' Safari]]
+- [[Pagan Energy]]
 - [[(Insert) Grass Valley Mining]]
 
 _and see the [are.na channel](https://www.are.na/suspended-reason/california-1512100808)_
