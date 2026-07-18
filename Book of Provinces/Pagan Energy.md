@@ -408,7 +408,7 @@ And yet, as the Hollywood ethics committee repeatedly reminds us, these men are 
 
 (In this, we are still in the 17th century: Even as Crusoe lives out armchair travelers' fantasies, we are repeatedly warned against his foolishness, his wretchedness—told of the superiority of a modest, tranquil, quasi-middleclass life.)
 
-Café Frankenstein sold in 1960—a year after _Gidget_—and the building demolished in 1962—the year before _Beach Party_. All things must pass.
+Café Frankenstein sold in 1960—a year after _Gidget_—and the building demolished in 1962—the year before _Beach Party_. A parking lot was erected in its place. Local lore, transmitted by [one Rob Clements](https://robclements.substack.com/p/cafe-frankenstein-b1b), tells us that Joni Mitchell's "Pave paradise; put up a parking lot" stems from its demolition. All things must pass.
 
 In the wake of the _Beach Party_ and _Gidget_ films (and their endless sequels and TV spinoffs^[_Gidget Goes Hawaiian_, _Gidget Goes to Rome_; _Muscle Beach Party_, _Bikini Beach_, _Pajama Party_, _Beach Blanket Bingo_, _How to Stuff A Wild Bikini_]), Malibu Beach and its "Pit" became the most famous break in the world. And the oldtimers were displaced, moved on. Jamie Brisick on Miki Dora:  
   
