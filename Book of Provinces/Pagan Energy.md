@@ -208,7 +208,7 @@ There was atavism in the air—Hunter S. Thompson's preferred word, "atavistic e
 
 ### Interlude (Ralph Vaughan Williams)
 
-1894: The young composer Ralph Vaughan Williams—son of Margaret Wedgwood, and great-grandnephew to Darwin—begins setting words to music in the _lieder_ tradition, composing for voice and piano. His song cycle _Songs of Travel_ would provide armchair listeners a soulflight based on the poems of Robert Louis Stevenson. The British critic J.A. Maitland would describe Williams's 1910 fantasia as lifting the listener "into some unknown region," in which "one is never sure whether one is listening to something very old or very new."  Williams would study under Ravel, then serve in the First World War; 1921's _A Pastoral Symphony_ mourned the ravaged Continental countryside. His last opera was a musical treatment of Bunyan's _Pilgrim's Progress_, a story of an everyman who sets out from the sinful, fallen City of Man to search for spiritual salvation—a better country; a Kingdom of God.
+1894: The young composer Ralph Vaughan Williams—son of Margaret Wedgwood, and great-grandnephew to Darwin—begins setting words to music in the _lieder_ tradition, composing for voice and piano. His song cycle _Songs of Travel_ would provide armchair listeners a soulflight based on the poems of Robert Louis Stevenson. The British critic J.A. Maitland would describe Williams's 1910 fantasia as lifting the listener "into some unknown region," in which "one is never sure whether one is listening to something very old or very new."  Williams would study under Ravel, then serve in the First World War as a stretcher-bearer. 1921's _A Pastoral Symphony_ mourned the ravaged Continental countryside. His last opera was a musical treatment of Bunyan's _Pilgrim's Progress_, a story of an everyman who sets out from the sinful, fallen City of Man to search for spiritual salvation—a better country; a Kingdom of God.
 
 ### iv. Revelry, from Ravel to Rolland
 
@@ -290,7 +290,7 @@ And the native girls? In Hollywood trope, the "confessor confidant" for an Ameri
 
 The fictional Private Witt, in _Thin Red Line_^[wormhole to Malick], would go AWOL among the Melanesians—gone native, as they say. And playing out a common pattern in American history: the Westerner, leaving the West behind—defecting to indigenous tribes, hoping to live in the nobility of the savage. There was an asymmetry in these defections: American colonists had noted it as early as the 17th century. 
 
-As punishment for his defection, he would serve as stretcher-bearer [cf R.V.W.] Like Ballard's Kerans: stepping backwards in time, a "second Adam searching for the forgotten paradises of the reborn sun." And what—or who—was Tiki anyway? A Māori concept, part of the cosmology: Tiki the name of the first man—a Polynesian Adam. Carved in wood and stone, or worn in pendant round the neck: a symbol of the ancestors, now used as aquarium decor in American dental offices.
+As punishment for his defection, he would serve as stretcher-bearer, like Ralph Vaughn Williams. And like Ballard's Kerans: stepping backwards in time, a "second Adam searching for the forgotten paradises of the reborn sun." And what—or who—was Tiki anyway? A Māori concept, part of the cosmology: Tiki the name of the first man—a Polynesian Adam. Carved in wood and stone, or worn in pendant round the neck: a symbol of the ancestors, now used as aquarium decor in American dental offices.
 
 ### Interlude (Bikini)
 
