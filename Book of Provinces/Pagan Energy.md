@@ -219,6 +219,8 @@ As for Ravel, he would pen a one-handed piano concerto for Ludwig Wittgenstein's
 
 Ravel's late Romantic, early Modernist music partook in a broader European interest in fantasy, orientalism, otherness. Rimsky-Korsakov's _Scheherazade_ was based on _One Thousand and One Arabian Nights_. Ravel had written his own Shéhérazade, and imitated Chinese motifs in 1925's "L'enfant et les sortilèges." Debussy was influenced by Javanese gamelan encountered at the 1889 Paris Exposition, penning the Southeast Asian-themed _Pagodes_. (David Toop, in _Ocean of Sounds_, identifies this as the inaugural moment of Western ambient music, the abandonment of structured architecture for atmospheres and watery flows.)
 
+<!-- TODO: Add China & the Eastern emphasis on flow, hidden energies & balances, chi at a time of electricity & galvanism & magnetism & hypnotism... Energy vs architecture, currents vs structure, that's what this is all about -->
+
 All these ways of dreaming alterity. Gauguin himself would head for Tahiti Orientalism would play a role, as well, in the Romanticism of the beatnik and hippy counterculture: Ginsberg's Zen Buddhism, Big Sur's Esalen, the sitar of "Tomorrow Never Knows" (a track in which tape loops and guitar solos play backwards).
 
 There were themes from the Mediterranean, which stood to Northwestern Europe much like the Carribbean to America. And from ancient Egypt—the past being a foreign country. Space and time were connected in this way: One could, in sailing across the ocean, also sail back through time, witnessing forms of primitive social organization long forgotten—and only speculated at—by post-Enlightenment Europe. These, and other Romantic forces, conspired to make Modernism—the past a source of alterity, dialectically advancing the present—easily apparent, gazing upon Picasso's collection of African masks.
@@ -306,7 +308,7 @@ As punishment for his defection, he would serve as stretcher-bearer, like Ralph 
 
 Not mere camp: a veritable subculture, or at least a genre of experience—a para-cinematic world, the way the Western was a world. Sweet scent of florals, tongue-sting of pineapple, thick atmosphere of overripe fruit. 
 
-A style of drink—themes and variations on the original "rum rhapsodies" and tropical elixirs of Don the Beachcomber's, which in 1996, Beachbum Berry would canonize in _The Grog Log_ and _Sippin' Safari_. (Rum not even Polynesian but Carribean: "Paganesian" perhaps a preferable term to Polynesian; the fantasy more a matter of "not this" than any specific "that.")
+A style of drink—themes and variations on the original "rum rhapsodies" and tropical elixirs of Don the Beachcomber's, which in 1996, Beachbum Berry would canonize in _The Grog Log_ and _Sippin' Safari_. (Rum not even Polynesian but Carribean: "Paganesian" perhaps a preferable term to Polynesian; the fantasy more "not this" than any specific "that.")
 
 A moment in musical cinema: _South Pacific_; Elvis in Hawaii, times three—Presley, like the [[4. Rockies, Rustlers, & Mountain Rangers#^fc4f05|Dakotas' Pettigrew]] having a stake in the new state, being financially invested in Hawaiian resorts and restaurants when he became its promoter and ambassador. (His Pearl Harbor benefit funding the Oahu war memorial.) And paganism so often lumped together: Maria Montez—Queen of Technicolor, 1940s film star of South Seas adventures like _Cobra Woman_, _South of Tahiti_, and _White Savage_—would also play Sheherazade in _Arabian Nights_. ^[Her co-star in several of these films, Sabu Dastagir—who himself fought in the Pacific as a gunner on B-24 Liberators—would play Indian elephant drivers, an Iraqi thief, a Persian acrobat, and an island stowaway.]
 
@@ -462,7 +464,7 @@ The band's "Break On Through (To The Other Side)" would become an anthem of the 
 
 On those beaches, Morrison, chemically assisted, underwent lonely glories and mystical moments of sudden, powerfully felt glimpses into other worlds, other realities. Experienced the dissolution of boundaries, a sense of oneness with the world—an oceanic feeling.
 
-The island of Tahiti is shaped like a figure eight, like infinity—a horizon forever approached, unreachable. Like the mystical Bali Ha'i of Rodgers and Hammerstein's _South Pacific_: a paradise in speculation, in practice unreachable. (The musical piece which accompanies the island borrows its melody from Franz Waxman's bridal motif, in _Bride of Frankenstein_.) On the other side is death. On the other side is always death. The moment of greatest ecstasy. The dissolution of self. Norman O'Brown: "On the other side of the veil is nothing; utopia; the kingdom not of this world." 
+The island of Tahiti is shaped like a figure eight, like infinity—a horizon forever approached, unreachable. Like the mystical Bali Ha'i of Rodgers and Hammerstein's _South Pacific_: a paradise in speculation, in practice unreachable—more Pothos than Eros. (The musical piece which accompanies the island borrows its melody from Franz Waxman's bridal motif, in _Bride of Frankenstein_.) On the other side is death. On the other side is always death. The moment of greatest ecstasy. The dissolution of self. Norman O'Brown: "On the other side of the veil is nothing; utopia; the kingdom not of this world." 
 
 ### Interlude
 
