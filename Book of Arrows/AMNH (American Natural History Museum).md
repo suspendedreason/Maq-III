@@ -146,3 +146,51 @@ And our elephants and cats, our sloths and cattle—were they but a shadow of Ic
 Back by hidden passage, the Hall of Mammals. No, not labyrinthine, I tell myself—no winding to a center, no dead-ends, no intention to disorient. Just a poorly laid out garden—not by original design, but by endless extension and strange modularity. But here, from the original expeditions: the mighty Gaur, tallest of all the wild oxen of the world, traveling in small familial herds, native to India and southeast Asia. Shy vegetarians, eating fruit and grasses, rolling in mud, swimming across streams and rivers, their small polygamous family-unit herds are headed by a dominant male and built of up to several female cows who follow him with their children. A cow’s pregnancy last approximately nine months, the calf weaned after six months but living under the car of the mother for several years. Both bulls and cows sport horns, but the horns of cows are smaller, more slender, and her skin lighter.
 
 The water buffalo, who lives on grassy plains peppered with mud wallows, which are necessary to keep its body temperature down in the hot South Asian climate. Plaque-check: “This buffalo, widely domesticated, is used as a draft animal and for milk production. The flesh is eaten and the hide makes strong leather. The domesticated buffalo has been introduced into… Italy, Hungary, and other sections of southeastern Europe, as well as north Africa, northern South America and Australia.”
+
+# Mineral Evolution
+
+Down the dark passageway to the Hall of Gems... Greeted, at the threshold, by black-tie guardians, and a violet geode twice a man's height, a prize pried and plundered from the Uruguayan bedrock.  Gas bubbles up in the basalt, a billion years back—leaves vesicles in the lava, cavities, formed in the fiery magma. For a thousand thousand years, trickle-flows of meteoric water, and ancient rains percolate through cracks and pores, deposit particles of silica in the womb-like pocket. The quartz crystallizes in the walls of the womb, in the guarded proto-garden of a geode: layer by layer, slow and cold, order emerging in unhurried flow. Trace iron is built into the lattice, and irradiated by the basalt birth-chamber, which turns the clear quartz purple, over a million years. Now pulled out of context—severed from the stream; no longer gamma-exposed—the static lifeless quartz will fade and lose its color over future eons. 
+
+Like dust and gas—condensing into stars, and heavy elements—our minerals evolve. They evolve towards  greater complexity and greater robustness, stability ensuring survival. The positions of minerals relative to one another—the  composition of stars and planets—evolve. Variation and selection, though not the full story of biological evolution, shares much of its character and traits, and rules over all the universe’s matter.
+
+## Origin of Life
+
+<!-- Right now, the origin story is told three times differently. In the first case, it's the warm pond + lightning + clay pore version of the story. The emphasis is on the Goldilocks zone of order and chaos. In the second case, it's the alkaline vent story, emphasizing the way a stony city creates life to create further minerals. In the third case, it's a process philosophy style description of life as a fire, and the fire spreading. -->
+
+In the beginning was energy, bound in an envelope. Perhaps a pore of clay—in a pond warmed by the rising heat of inner-Earth—struck by lightning-bolt born of upper airs. 
+
+The water neither too hot, nor too cold. For in heat, the bonds that bind all matter break; and the world is fluid-flux unstable. And all that's cold is crystal-constant, still and static; changeless, never re-arranging...
+
+For we must be still and still moving—neither ice nor gas but liquid moving. 
+
+And something bound the energy of gasses to a solid structure, synthing the first aminos. For life would ever be lived on criticality's ledge: of order and chaos, cold and heat and gas and solid. 
+
+For narrow is the way.
+
+*
+
+In the beginning, a stream ran through a garden, and turned a millwheel. And rocks made man, so He might make more rocks. 
+
+In the beginning was the gradient. Seabed olivine, reacting with seawater, serpentinizes. The rock rusts, and the rusting splits the water, and the water releases a hydrogen breath. 
+
+In the beginning was a chemical imbalance, awaiting dissipation. Difference, kept by wall; a pressure, held by dam. Needing only a nudge, to flood, homogenize, and mix.
+
+In the beginning was the Lost City. In a prehistoric gloom, the ghostly stones churn clouds to solid sculpture. White towers of chalk and lime rise from the sea floor, issuing a quiet-clear shimmer of heat. Creamy carbonate columns, twenty-story spires invisibly breathing. Flat reflecting pools, below the flanges.
+
+It is the first Epoch of Energy. Life lives off dribbles of hydrogen. Individuals mat together, in a patchy distribution, so that one cell’s waste is another cell’s meal. Slowly, the mats stratify into layered architectures: factory lines for processing throughput, organized by metabolic specialty…
+
+Minerals make new life, and life pauses, turns, and makes new minerals: carbonate stromatolites, banded iron formations, Cambrian seashells. 
+
+Thus earth has an order of magnitude more minerals than any other planet in the star system—forty-four hundred by one count, fifty eight hundred by another; the majority of them brought about by life, either directly as biominerals or indirectly through the great oxidation event, when oxygen bound and rebound to existing minerals.^[The Great Oxidation event is also responsible for our Iron Age; the oxidation of iron particles in ferruginous seas caused them to sink and deposit and sediment in great bands at on the ocean floor. Early, pre-Iron Age iron weapons were hammered from meteorites; only with the development of smelting technology did we learn to extract iron from mineral ores. A few small telluric deposites existed in volcanic blains of basalt in Greenland's Disko Bay, used by the Inuit there to make ulu knives for skinning, scraping, slicing animal carcasses.]
+
+*
+
+Molecules began to metabolize, and mutate.
+
+Life would be a slow fire, Promethean and breathing. 
+
+It burns and is not consumed. Each of us a stick, taken from other fires and spread; each of us, from that first fire; each of us that fire never extinguished. Four billion years, the fire burned. 
+
+And all of us of one hand, all of made left-handed.
+
+The first life incubated, in a linked labyrinth of mineral micropores, heated by a chemical stream. But life had learned to take the fuel within itself, like lanterns—had learned to pile protons within its skin or skein, so that it might wander from that stream, and find new fuel sources.
