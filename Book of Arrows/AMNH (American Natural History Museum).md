@@ -153,13 +153,37 @@ Down the dark passageway to the Hall of Gems... Greeted, at the threshold, by bl
 
 Like dust and gas—condensing into stars, and heavy elements—our minerals evolve. They evolve towards  greater complexity and greater robustness, stability ensuring survival. The positions of minerals relative to one another—the  composition of stars and planets—evolve. Variation and selection, though not the full story of biological evolution, shares much of its character and traits, and rules over all the universe’s matter.
 
+## Origins of Matter
+
+In the beginning, quarks aggregated into nucleons; nucleons aggregated into atoms; electrons were pulled into orbit around the nuclei; and great veils of atomic gas formed and drifted.
+
+The Universe had been a dense and opaque fog. When the electrons bonded, and the atoms formed, the Universe became transparent, as it stays today. It became visible to itself at great distance.
+
+In the beginning, there was only hydrogen and helium. It was a Dark Age of cold, neutral gasses and no new light. All was latent in this near-nothingness. The first molecule was helium hydride, a brief allegiance forged in the cooling fires of a Universe newly transparent. 
+
+The primordial gasses condensed into cloudy nebulas, which condensed into stars. 
+
+Wells of gravity formed, and gas drifted within the wells, cooling and condensing, the clouds compressing until fusion began, and the clouds ignited, and awoke as stars. The stars were larger then; they were giants; and they lived only a million years. Their furnaces transmuted light into heavy elements; and when they died, they scattered carbon, oxygen, silicon, iron, like seeds across a dark and endless soil.
+
+The first solids were formed in the funeral pyres of these dying stars, and the shockwaves of their supernova. Among the solids were diamonds, condensed from the expanding atmospheres of a star. 
+
+Thousands of mineral species began with an original dozen, twelve kings of cosmic dust. Presolar grains of silicon and titanium, carbon and oxygen. There was corundum, spinel, hibonite. There was olivine and pyroxene.
+
+A churning cauldron of a slow-forming sun system, the co-presence of unique elemental mixtures under heat and pressure made new minerals from the merging and melting of existing ones.
+
+A newborn Sun gathered the scattered dust, collided dust with dust. Crystals melted and recrystallized. Pressure married what fire had sundered; heat sundered what pressure had married.
+
 ## Origin of Life
 
 <!-- Right now, the origin story is told three times differently. In the first case, it's the warm pond + lightning + clay pore version of the story. The emphasis is on the Goldilocks zone of order and chaos. In the second case, it's the alkaline vent story, emphasizing the way a stony city creates life to create further minerals. In the third case, it's a process philosophy style description of life as a fire, and the fire spreading. -->
 
 In the beginning was energy, bound in an envelope. Perhaps a pore of clay—in a pond warmed by the rising heat of inner-Earth—struck by lightning-bolt born of upper airs. 
 
-The water neither too hot, nor too cold. For in heat, the bonds that bind all matter break; and the world is fluid-flux unstable. And all that's cold is crystal-constant, still and static; changeless, never re-arranging...
+Man, made of clay—the clay of pottery, dredged from rivers; malleable in the waters, and shaped by the hands of man, and hardened into final form by fire—that clay had made man: the clay of cups, containers, terracotta fountains—_oinochoe_, _amphora_, _chytra_ and _krater_.
+
+_Hā-ʾādām_, Human Adam, formed from out of dust's _hā-ʾădāmâ_: Man, a groundling, earthling; man, a human from the humus. Dust we were; to dust we would return. (Though some would swear, with basis, we were made from stars and stardust—had an inner spark...)
+
+And the water neither too hot, nor too cold. For in heat, the bonds that bind all matter break; and the world is fluid-flux unstable. And all that's cold is crystal-constant, still and static; changeless, never re-arranging...
 
 For we must be still and still moving—neither ice nor gas but liquid moving. 
 
