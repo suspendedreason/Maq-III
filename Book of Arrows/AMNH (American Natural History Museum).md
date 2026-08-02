@@ -177,11 +177,9 @@ A newborn Sun gathered the scattered dust, collided dust with dust. Crystals mel
 
 <!-- Right now, the origin story is told three times differently. In the first case, it's the warm pond + lightning + clay pore version of the story. The emphasis is on the Goldilocks zone of order and chaos. In the second case, it's the alkaline vent story, emphasizing the way a stony city creates life to create further minerals. In the third case, it's a process philosophy style description of life as a fire, and the fire spreading. -->
 
+### Adam Teracotta
+
 In the beginning was energy, bound in an envelope. Perhaps a pore of clay—in a pond warmed by the rising heat of inner-Earth—struck by lightning-bolt born of upper airs. 
-
-Man, made of clay—the clay of pottery, dredged from rivers; malleable in the waters, and shaped by the hands of man, and hardened into final form by fire—that clay had made man: the clay of cups, containers, terracotta fountains—_oinochoe_, _amphora_, _chytra_ and _krater_.
-
-_Hā-ʾādām_, Human Adam, formed from out of dust's _hā-ʾădāmâ_: Man, a groundling, earthling; man, a human from the humus. Dust we were; to dust we would return. (Though some would swear, with basis, we were made from stars and stardust—had an inner spark...)
 
 And the water neither too hot, nor too cold. For in heat, the bonds that bind all matter break; and the world is fluid-flux unstable. And all that's cold is crystal-constant, still and static; changeless, never re-arranging...
 
@@ -192,6 +190,18 @@ And something bound the energy of gasses to a solid structure, synthing the firs
 For narrow is the way.
 
 *
+
+Man, made of clay—the clay of pottery, dredged from rivers; malleable in the waters, and shaped by the hands of man, and hardened into final form by fire—that clay had made man: the clay of cups, containers, terracotta fountains—_oinochoe_, _amphora_, _chytra_ and _krater_. 
+
+And breath is brought within the vessel—wind, or fire, or word.
+
+_Hā-ʾādām_, Human Adam, formed from out of dust's _hā-ʾădāmâ_: Man, a groundling, earthling; man, a human from the humus. Pausanias smelled us in the ruddy soil: Dust we were; to dust we would return. (Though some would swear, with basis, we were made from stars and stardust; had an inner spark...)
+
+Dirt-dweller! With humility, kneel; it brings you nearer to your home of earth. (Some bodies, less than perfect, Obatala molded drunk on palm-wine...)
+
+Cairns-Smith thought man apprentice, once, to clay. From clay, we still are learning. Kneel!
+
+### The Lost City
 
 In the beginning, a stream ran through a garden, and turned a millwheel. And rocks made man, so He might make more rocks. 
 
@@ -207,7 +217,7 @@ Minerals make new life, and life pauses, turns, and makes new minerals: carbonat
 
 Thus earth has an order of magnitude more minerals than any other planet in the star system—forty-four hundred by one count, fifty eight hundred by another; the majority of them brought about by life, either directly as biominerals or indirectly through the great oxidation event, when oxygen bound and rebound to existing minerals.^[The Great Oxidation event is also responsible for our Iron Age; the oxidation of iron particles in ferruginous seas caused them to sink and deposit and sediment in great bands at on the ocean floor. Early, pre-Iron Age iron weapons were hammered from meteorites; only with the development of smelting technology did we learn to extract iron from mineral ores. A few small telluric deposites existed in volcanic blains of basalt in Greenland's Disko Bay, used by the Inuit there to make ulu knives for skinning, scraping, slicing animal carcasses.]
 
-*
+### Fire is a Process Too
 
 Molecules began to metabolize, and mutate.
 
