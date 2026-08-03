@@ -165,13 +165,15 @@ The primordial gasses condensed into cloudy nebulas, which condensed into stars.
 
 Wells of gravity formed, and gas drifted within the wells, cooling and condensing, the clouds compressing until fusion began, and the clouds ignited, and awoke as stars. The stars were larger then; they were giants; and they lived only a million years. Their furnaces transmuted light into heavy elements; and when they died, they scattered carbon, oxygen, silicon, iron, like seeds across a dark and endless soil.
 
-The first solids were formed in the funeral pyres of these dying stars, and the shockwaves of their supernova. Among the solids were diamonds, condensed from the expanding atmospheres of a star. 
+The first solids were formed in the funeral pyres of these dying stars, and the shockwaves of their supernova. Scattered sand, and diamonds, and grains of graphite—condensed from the expanding atmospheres of a star. 
 
 Thousands of mineral species began with an original dozen, twelve kings of cosmic dust. Presolar grains of silicon and titanium, carbon and oxygen. There was corundum, spinel, hibonite. There was olivine and pyroxene.
 
 A churning cauldron of a slow-forming sun system, the co-presence of unique elemental mixtures under heat and pressure made new minerals from the merging and melting of existing ones.
 
 A newborn Sun gathered the scattered dust, collided dust with dust. Crystals melted and recrystallized. Pressure married what fire had sundered; heat sundered what pressure had married.
+
+## Homogeneity Differentiates
 
 ## Origin of Life
 
@@ -215,8 +217,6 @@ It is the first Epoch of Energy. Life lives off dribbles of hydrogen. Individual
 
 Minerals make new life, and life pauses, turns, and makes new minerals: carbonate stromatolites, banded iron formations, Cambrian seashells. 
 
-Thus earth has an order of magnitude more minerals than any other planet in the star system—forty-four hundred by one count, fifty eight hundred by another; the majority of them brought about by life, either directly as biominerals or indirectly through the great oxidation event, when oxygen bound and rebound to existing minerals.^[The Great Oxidation event is also responsible for our Iron Age; the oxidation of iron particles in ferruginous seas caused them to sink and deposit and sediment in great bands at on the ocean floor. Early, pre-Iron Age iron weapons were hammered from meteorites; only with the development of smelting technology did we learn to extract iron from mineral ores. A few small telluric deposites existed in volcanic blains of basalt in Greenland's Disko Bay, used by the Inuit there to make ulu knives for skinning, scraping, slicing animal carcasses.]
-
 ### Fire is a Process Too
 
 Molecules began to metabolize, and mutate.
@@ -228,3 +228,26 @@ It burns and is not consumed. Each of us a stick, taken from other fires and spr
 And all of us of one hand, all of made left-handed.
 
 The first life incubated, in a linked labyrinth of mineral micropores, heated by a chemical stream. But life had learned to take the fuel within itself, like lanterns—had learned to pile protons within its skin or skein, so that it might wander from that stream, and find new fuel sources.
+
+### Shells & striations
+
+Diversification breeds diversification, variety variety, complexity complexity.  The stories recorded in rock, in stacked sedimentary layers like tree rings, in the reddening of oxidation and the chiseling-out of wind. Of changing conditions and changing form, of cyclical processes accumulating in the mire. 
+
+Aquatic life assembles teeth and bones from biominerals synthed within their body. The minerals striated, formed septa and siphuncles, whorled and ribbed—the spires and sutures and shoulders enclosing their soft-fleshy forms. All these rigid anatomies fell, to the seafloor, when the worms ceased their moving; and the fragments broke down into white dust, and sedimented—fertile soil, land, in half a billion years, for plants grow, when inland seas recede.
+
+Thus earth grows an order of magnitude more minerals than any other planet in the star system—forty-four hundred by one count, fifty eight hundred by another; the majority of them brought about by life, either directly as biominerals or indirectly through the great oxidation event, when oxygen bound and rebound to existing minerals.^[The Great Oxidation event is also responsible for our Iron Age; the oxidation of iron particles in ferruginous seas caused them to sink and deposit and sediment in great bands at on the ocean floor. Early, pre-Iron Age iron weapons were hammered from meteorites; only with the development of smelting technology did we learn to extract iron from mineral ores. A few small telluric deposites existed in volcanic blains of basalt in Greenland's Disko Bay, used by the Inuit there to make ulu knives for skinning, scraping, slicing animal carcasses.]
+
+### Bioarmor
+
+```
+An unbroken sheet is undifferentiated and inflexible. Cracking differentiates it into parts that remain integrated as a whole — and the whole is now more capable than before. Differentiation and integration in one stroke, produced by stress. And note the Andersen/Wolf shape: a cooling crust is a frustrated system (it wants to contract, and is pinned), the crack network is the avalanche that resolves the frustration, and the polygonal tiling is the new integrated state. Crack networks are a canonical self-organized-criticality system. Your armor chapter and your criticality spine are the same physics at different scales.
+
+Armor is where life re-mineralizes itself
+
+The exoskeleton is a crust worn on the body, a portable lithosphere. And it cracks the way crusts crack, because it is one. Meanwhile at planetary scale the same event: Earth's crust broken into plates that grind and slide along their joints — which is precisely what keeps the planet geologically alive and, per Hazen, drives the mineral diversification your opening depends on. A planet that cracks is a planet that lives. The dead ones are the ones that stayed whole.
+
+The crust cracked because it shrank; the crocodile cracks because what is under it swells. Opposite hungers, one polygon.
+A young crack meets its elder at a right angle; given depth and time, it relaxes toward the hexagon. Even fracture anneals.
+
+He of many plates, and the Earth too, many-plated.
+```
