@@ -235,7 +235,10 @@ Diversification breeds diversification, variety variety, complexity complexity. 
 
 Aquatic life assembles teeth and bones from biominerals synthed within their body. The minerals striated, formed septa and siphuncles, whorled and ribbed—the spires and sutures and shoulders enclosing their soft-fleshy forms. All these rigid anatomies fell, to the seafloor, when the worms ceased their moving; and the fragments broke down into white dust, and sedimented—fertile soil, land, in half a billion years, for plants grow, when inland seas recede.
 
-Thus earth grows an order of magnitude more minerals than any other planet in the star system—forty-four hundred by one count, fifty eight hundred by another; the majority of them brought about by life, either directly as biominerals or indirectly through the great oxidation event, when oxygen bound and rebound to existing minerals.^[The Great Oxidation event is also responsible for our Iron Age; the oxidation of iron particles in ferruginous seas caused them to sink and deposit and sediment in great bands at on the ocean floor. Early, pre-Iron Age iron weapons were hammered from meteorites; only with the development of smelting technology did we learn to extract iron from mineral ores. A few small telluric deposites existed in volcanic blains of basalt in Greenland's Disko Bay, used by the Inuit there to make ulu knives for skinning, scraping, slicing animal carcasses.]
+Thus earth grows an order of magnitude more minerals than any other planet in the star system—forty-four hundred by one count, fifty eight hundred by another; the majority of them brought about by life, either directly as biominerals or indirectly through the great oxidation event, when oxygen bound and rebound to existing minerals.^[The Great Oxidation's banded iron deposits are also responsible for our Iron Age; the oxidation of iron particles in ferruginous seas caused them to sink and deposit and sediment in great bands at on the ocean floor. Early, pre-Iron Age iron weapons were hammered from meteorites; only with the development of smelting technology did we learn to extract iron from mineral ores. A few small telluric deposites existed in volcanic blains of basalt in Greenland's Disko Bay, used by the Inuit there to make ulu knives for skinning, scraping, slicing animal carcasses.]
+
+Yea, the rocks were here before us, and the rocks will endure when we’re gone; and all our bodies instantiate them; and life is rock’s invention, part of its process of becoming more.
+
 
 ### Bioarmor
 
@@ -251,3 +254,7 @@ A young crack meets its elder at a right angle; given depth and time, it relaxes
 
 He of many plates, and the Earth too, many-plated.
 ```
+
+Ice-wedge polygons in permafrost. Mudcracks in the desert playa. The Devil's Causway.
+
+The quadrilaterals of craquelure. (Each glazed pot a cooling crust in parvo.)
