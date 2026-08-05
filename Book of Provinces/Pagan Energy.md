@@ -271,7 +271,7 @@ A haunting. Or a vector for contagion. The way that Columbus—perhaps; the fact
 
 ### vi. Bali Hai
 
-1951: Harry Truman, the only human in history to order the dropping of a nuclear bomb on human beings, is shown on _Life_ magazine in a Hawaiian shirt with bird-print. Something about the wavelengths of light: the gray flannel suit versus the brights of exotica. Melville's [[Polytheism, or, an Ecology of Practice|rainbow polytheism]].
+1951: Harry Truman, the only human in history to order the dropping of a nuclear bomb on human beings, is shown on _Life_ magazine in a Hawaiian shirt with bird-print. Something about the wavelengths of light: the gray flannel suit versus the brights of exotica. Melville's [[Polytheism, or, an Ecology of Practice|rainbow polytheism]]. (And why *are* there so many songs about rainbows, and what lies on the other side?)
 
 The colorful drinks and leis of Tiki bars and backyard luaus, the exotica of LPs played for cocktail hour, were becoming the primary aesthetic of American recreation. Tiki not mere camp, but a romantic reimagining, a nostalgic fantasy that floats above a heart of darkness, a recontextualization of time spent abroad. For the Man in the Gray Flannel Suit, the Don Draper type who spends his days in offices, sipping hard liquor, cutting deals, writing copy. A pressure valve: exotic and bare-breasted women, primal rhythms, pagan energies.
 
