@@ -157,7 +157,7 @@ Like dust and gas—condensing into stars, and heavy elements—our minerals evo
 
 In the beginning, quarks aggregated into nucleons; nucleons aggregated into atoms; electrons were pulled into orbit around the nuclei; and great veils of atomic gas formed and drifted.
 
-The Universe had been a dense and opaque fog. When the electrons bonded, and the atoms formed, the Universe became transparent, as it stays today. It became visible to itself at great distance.
+The Universe had been a dense and opaque fog, and all that verse glowed bronze. When the electrons bonded, and the atoms formed, the Universe became transparent, as it stays today. It became visible to itself at great distance.
 
 In the beginning, there was only hydrogen and helium. It was a Dark Age of cold, neutral gasses and no new light. All was latent in this near-nothingness. The first molecule was helium hydride, a brief allegiance forged in the cooling fires of a Universe newly transparent. 
 
@@ -173,11 +173,30 @@ A churning cauldron of a slow-forming sun system, the co-presence of unique elem
 
 A newborn Sun gathered the scattered dust, collided dust with dust. Crystals melted and recrystallized. Pressure married what fire had sundered; heat sundered what pressure had married.
 
+```
+Hadean planetesimal alteration by heat, water, and impact adds a hundred mineral forms
+```
+
 ## Homogeneity Differentiates
+
+Let there be light.
+
+CLAUDE:
+```
+By particle count the universe is about 99.9999999% light and a rounding error of matter. Everything that exists — every atom in every star and every one of your cells — is the unburnt remainder of a fire that consumed nearly all of it.
+
+any deviation from perfect smoothness must grow
+
+History is made in the growing divergences & positive feedbacks—small initial differences determine the positions of galaxies & void
+
+Feedback magnifies fluctuations
+```
 
 ## Origin of Life
 
 <!-- Right now, the origin story is told three times differently. In the first case, it's the warm pond + lightning + clay pore version of the story. The emphasis is on the Goldilocks zone of order and chaos. In the second case, it's the alkaline vent story, emphasizing the way a stony city creates life to create further minerals. In the third case, it's a process philosophy style description of life as a fire, and the fire spreading. -->
+
+Every cell from a cell
 
 ### Adam Teracotta
 
@@ -249,12 +268,25 @@ Armor is where life re-mineralizes itself
 
 The exoskeleton is a crust worn on the body, a portable lithosphere. And it cracks the way crusts crack, because it is one. Meanwhile at planetary scale the same event: Earth's crust broken into plates that grind and slide along their joints — which is precisely what keeps the planet geologically alive and, per Hazen, drives the mineral diversification your opening depends on. A planet that cracks is a planet that lives. The dead ones are the ones that stayed whole.
 
+Dead planets have finished crusts.
+
 The crust cracked because it shrank; the crocodile cracks because what is under it swells. Opposite hungers, one polygon.
 A young crack meets its elder at a right angle; given depth and time, it relaxes toward the hexagon. Even fracture anneals.
 
 He of many plates, and the Earth too, many-plated.
+
+Repeated iteration erases the arbitrariness of the initial sequence; the pattern converges on symmetry; history is forgotten. T-intersections become Y-cracks—temporal unfoldings become spatial symmetries
 ```
 
 Ice-wedge polygons in permafrost. Mudcracks in the desert playa. The Devil's Causway.
 
 The quadrilaterals of craquelure. (Each glazed pot a cooling crust in parvo.)
+
+A cracked crust is a living crust, a cycling crust—not made once, and in-tact, resting forever—but churned, transforming, generating a wide range of conditions—temperatures, pressures, compositions, fluidities—morphing minerals into a thousand new shapes. Metals are dissolved, circulated, redeposited, and concentrated.
+
+Mineral diversity, and the constant cycles of carbon and water, make the origins of life more likely. And life terraforms the planets, staining the cliffs red, building up great deposits of hydrocarbons.
+
+Dean & military armor:
+```
+Dean spent 1917–18 trying to pick one point on the protection/mobility/manufacture curve. The modern answer is not to pick — the system is modular and scalable, so the wearer moves along the curve per mission.
+```
