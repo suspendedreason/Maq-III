@@ -258,6 +258,8 @@ Thus earth grows an order of magnitude more minerals than any other planet in th
 
 Yea, the rocks were here before us, and the rocks will endure when we’re gone; and all our bodies instantiate them; and life is rock’s invention, part of its process of becoming more.
 
+Meanwhile, a black hole in the Perseus cluster sounds its B-flat—pressure waves, rippling cresting periods ten million years long. It's being doing this two billion years or more.
+
 
 ### Bioarmor
 
