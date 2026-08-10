@@ -496,6 +496,10 @@ Les Baxter's "movie music without the movie" would become Eno's _Music for [None
 
 [Recap final chapter, "Tiki Resurgence" of Foshko & Henderson]
 
+They say that stars ring, the Sun rings like a bell struck by sand, the sound of endless gases hissing, bubbling, boiling, bursting. Ballard thought as much. Mvuent sends me a passage from _The Drowned World_:
+
+> As the great sun drummed nearer, almost filling the sky itself, the dense vegetation along the limestone cliffs was flung back abruptly, to reveal the black and stone-grey heads of enormous Triassic lizards. Strutting forward to the edge of the cliffs, they began to roar together at the sun, the noise gradually mounting until it became indistinguishable from the volcanic pounding of the solar flares.
+
 ### Postface (Queen of the Savages)
 
 Stephen Merrit, _69 Love Songs_:
