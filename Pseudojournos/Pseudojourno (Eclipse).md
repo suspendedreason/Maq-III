@@ -9,7 +9,7 @@ tags:
 Book candidates:
   - Journeys
   - Cycles
-Camp: Apocalypse
+Campaigns: Apocalypse
 ---
 January 24, 1925. Crowds in New York City gather, bitter-chilled, for a total solar eclipse in zero degrees. The last time there was a total eclipse here, it was not Manhattan but Mannahatta: 1478, fourteen years before Columbus. The Navy sends up the world's greatest airship, the USS Los Angeles, along with two dozen aircraft, to photograph and observe from above the clouds. Cameramen at the Yale Observatory were positioned; the film was to delivered in Manhattan by airplane in time for afternoon matinees. The street lights were on for two hours, as the city went dark and stilled. "The sun may be eclipsed," said the Mayor Hylan from his City Hall stoop, "but New York never." He was too far downtown for the path of totality, which passed through upper Manhattan (slicing at 96th street), Queens, and the Bronx. Telephone communications ceased across Astoria, as stars became visible. "Signs and wonders," scrawled on a photograph.
 

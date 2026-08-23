@@ -14,7 +14,7 @@
             "name": "Make Footnotes Inline",
             "type": "UserScript",
             "id": "ecb8f7c7-9d02-413a-a7f9-6e0163d42c33",
-            "path": "(JS)/Make Footnotes Inline.js",
+            "path": "_Code/Make Footnotes Inline.js",
             "settings": {}
           }
         ]

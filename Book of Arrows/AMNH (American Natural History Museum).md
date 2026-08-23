@@ -149,6 +149,10 @@ The water buffalo, who lives on grassy plains peppered with mud wallows, which a
 
 # Mineral Evolution
 
+> ...gravitation, electromagnetism, light, heat, and the other
+> Flamings, the nerves in the night's black flesh, flow them together; the stars, the winds, and the people: one energy,
+> One existence, one music, one organism, one life, one God...^[Robinson Jeffers, _The Love & the Hate_.]
+
 Down the dark passageway to the Hall of Gems... Greeted, at the threshold, by black-tie guardians, and a violet geode twice a man's height, a prize pried and plundered from the Uruguayan bedrock.  Gas bubbles up in the basalt, a billion years back—leaves vesicles in the lava, cavities, formed in the fiery magma. For a thousand thousand years, trickle-flows of meteoric water, and ancient rains percolate through cracks and pores, deposit particles of silica in the womb-like pocket. The quartz crystallizes in the walls of the womb, in the guarded proto-garden of a geode: layer by layer, slow and cold, order emerging in unhurried flow. Trace iron is built into the lattice, and irradiated by the basalt birth-chamber, which turns the clear quartz purple, over a million years. Now pulled out of context—severed from the stream; no longer gamma-exposed—the static lifeless quartz will fade and lose its color over future eons. 
 
 Like dust and gas—condensing into stars, and heavy elements—our minerals evolve. They evolve towards  greater complexity and greater robustness, stability ensuring survival. The positions of minerals relative to one another—the  composition of stars and planets—evolve. Variation and selection, though not the full story of biological evolution, shares much of its character and traits, and rules over all the universe’s matter.
@@ -199,6 +203,8 @@ Feedback magnifies fluctuations
 Every cell from a cell
 
 ### Adam Teracotta
+
+<!-- Star-fire & rock-strength & sea's cold flow -->
 
 In the beginning was energy, bound in an envelope. Perhaps a pore of clay—in a pond warmed by the rising heat of inner-Earth—struck by lightning-bolt born of upper airs. 
 

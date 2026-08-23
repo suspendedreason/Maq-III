@@ -1,0 +1,24 @@
+{
+	"Maqamat Frontmatter": {
+		"scope": "markdown",
+		"prefix": "maqfm",
+		"body": [
+			"---",
+			"aliases:",
+			"  - $1",
+			"Book candidates:",
+			"  - $2",
+			"Campaigns:",
+			"  - $3",
+			"Related entries:",
+			"  - \"[[$4]]\"",
+			"status: ${5|placeholder,stub,rough,drafted|}",
+			"tags:",
+			"  - $6",
+			"Notes: $7",
+			"---",
+			"$0"
+		],
+		"description": "Full Maqamat metadata frontmatter (all fields — delete lines you don't need). Tab through fields, Esc to stop early."
+	}
+}
