@@ -3,10 +3,10 @@ status: drafted
 tags:
   - "#james-joyce"
   - lucia-joyce
-Related entries:
+related entries:
   - "[[IV. Divers]]"
   - "[[Cycling in a Tiered World]]"
-Book candidates:
+book candidates:
   - Names
   - Cycles
   - Journeys

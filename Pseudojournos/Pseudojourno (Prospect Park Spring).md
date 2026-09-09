@@ -1,8 +1,8 @@
 ---
-Related entries:
+related entries:
   - "[[Pseudojourno (Ditmas Spring)]]"
   - "[[Pseudojourno (Prospect Park Fall)]]"
-Book candidates:
+book candidates:
   - Gardens
 tags:
   - spring

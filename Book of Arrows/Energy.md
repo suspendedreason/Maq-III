@@ -10,7 +10,7 @@ tags:
   - photosynthesis
   - multicellularity
   - coordination
-Notes: "TODO: Update links from URIs to local wiki-style pointers"
+notes: "TODO: Update links from URIs to local wiki-style pointers"
 ---
 > [We are in the center of it now; we are in history…](https://en.wikipedia.org/wiki/Eddington_\(film\))
 

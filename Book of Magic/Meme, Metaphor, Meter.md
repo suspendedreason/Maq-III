@@ -20,7 +20,7 @@ tags:
   - psychedelics
   - wandering
   - the-occult
-Related entries:
+related entries:
   - "[[4. Rectangle Vision (Legibility)]]"
   - "[[Water Metaphors]]"
   - "[[Water & Watts]]"

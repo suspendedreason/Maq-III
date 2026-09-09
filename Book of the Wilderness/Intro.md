@@ -2,10 +2,10 @@
 tags:
   - frontier
   - extrinsic-vs-intrinsic
-Related entries:
+related entries:
   - "[[intrinsic]]"
   - "[[Dune]]"
-Notes: "The idea of wilderness connects to related concepts like: desert, frontier, pioneers, Wild West, Afghanistan, the War on Terror, Frank Herbert's Dune, the Donner Party."
+notes: "The idea of wilderness connects to related concepts like: desert, frontier, pioneers, Wild West, Afghanistan, the War on Terror, Frank Herbert's Dune, the Donner Party."
 ---
 From Latin "foris," (adv) outside, out of doors; out of "foris" (n) doorway, gateway, entrance; into "foreign," outside a country's boundry, and "forest," beyond the fenced-in park, an outside wood
 

@@ -1,8 +1,8 @@
 ---
-Related entries:
+related entries:
   - "[[Book of Divination/Tarot/The Tower|The Tower]]"
   - "[[Cycling in a Tiered World]]"
-Book candidates:
+book candidates:
   - Cycles
   - Arrows
 ---

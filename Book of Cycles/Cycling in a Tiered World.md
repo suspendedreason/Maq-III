@@ -1,5 +1,5 @@
 ---
-Notes: Consider restructuring, starting with mood cycles (the most instantly relatable model) and then, via "mood as weather forecasting," move on to objective calibration cycles, and how mood tracks prediction error.
+notes: Consider restructuring, starting with mood cycles (the most instantly relatable model) and then, via "mood as weather forecasting," move on to objective calibration cycles, and how mood tracks prediction error.
 ---
 ```table-of-contents
 title: 

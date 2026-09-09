@@ -1,8 +1,8 @@
 ---
-Book candidates:
+book candidates:
   - Gardens
   - Glass
-Related entries:
+related entries:
   - "[[(Insert) Shuttering of Daraku Rome Laboratory]]"
   - "[[(Insert) House of Yes]]"
 ---

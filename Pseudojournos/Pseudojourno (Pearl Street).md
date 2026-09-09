@@ -1,5 +1,5 @@
 ---
-Related entries:
+related entries:
   - "[[Book of Pearls]]"
   - "[[Pseudojourno (NYGSI)]]"
 ---

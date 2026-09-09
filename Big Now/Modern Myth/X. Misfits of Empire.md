@@ -1,8 +1,8 @@
 ---
-Related entries:
+related entries:
   - "[[2. Metahumans & Super Gods]]"
   - "[[Farscape]]"
-Book candidates:
+book candidates:
   - Journeys
 tags:
   - big-now

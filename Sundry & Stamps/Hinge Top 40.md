@@ -1,7 +1,7 @@
 ---
 tags:
   - big-now
-Book candidates:
+book candidates:
   - Coins
 ---
 

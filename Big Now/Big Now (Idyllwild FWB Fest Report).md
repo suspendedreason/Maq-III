@@ -1,5 +1,5 @@
 ---
-Book candidates:
+book candidates:
   - Coins
   - Wilderness
 tags:

@@ -1,7 +1,7 @@
 ---
-Related entries:
+related entries:
   - "[[Holy Text]]"
-Notes: cf Columbian Exchange, islands, gardens and walls and bridges and gates
+notes: cf Columbian Exchange, islands, gardens and walls and bridges and gates
 ---
 > Lo, soul, seest thou not God's purpose from the first?
 > The earth be spann'd, connected by network

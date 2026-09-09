@@ -1,5 +1,5 @@
 ---
-Campaigns: "[[Museum Mile]]"
+campaigns: "[[Museum Mile]]"
 ---
 https://www.thepsmiths.com/p/review-1939-by-david-gelernter
 

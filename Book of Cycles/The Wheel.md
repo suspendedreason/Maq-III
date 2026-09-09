@@ -1,9 +1,9 @@
 ---
-Book candidates:
+book candidates:
   - Cycles
   - Gardens
   - Streams
-Related entries:
+related entries:
   - "[[(Insert) Bill Callahan]]"
   - "[[(Insert) Wind engines, water engines]]"
   - "[[Integration, Destruction, Churn]]"

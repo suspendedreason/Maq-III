@@ -40,7 +40,7 @@ Metadata is organized alphabetically, except for "Notes" which always comes last
 
 Tags are always lowercase and hyphenated, e.g. `los-angeles`.
 
-## Campaigns
+## campaigns
 
 Open Q: How do campaigns differ from index entries, e.g. 'California entries.'
 

@@ -2,17 +2,17 @@
 aliases:
   - AMNH
   - Natural History Museum
-Book candidates:
+book candidates:
   - Arrows
   - Cycles
-Campaigns:
+campaigns:
   - Dioramas
   - "[[Museum Mile]]"
-Related entries:
+related entries:
   - "[[(Transcript) Coney Aquarium]]"
   - "[[The Way of Water]]"
   - "[[Book of Gardens/1. Intro|1. Intro]]"
-Notes: 'Significant "gardens need walls" themes. Deals with coordination, conflict, hierarchical organization, weaponry and armor. Precursor to "Avatar: Way of Water" discussion.'
+notes: 'Significant "gardens need walls" themes. Deals with coordination, conflict, hierarchical organization, weaponry and armor. Precursor to "Avatar: Way of Water" discussion.'
 ---
 _==At each stage, the current chapter's subject is treated as a framing device for the developments which follow. E.G., the mineral evolution opening frames life—life is seen as merely an extension of mineral evolution. And then, in the prokaryotic, microbial chapter, the animal kingdom is cast as an extension of microbial life (the Margulis stance). And then humans are cast as animals, and so on.== 
 

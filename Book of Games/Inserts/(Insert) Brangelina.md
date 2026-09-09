@@ -8,7 +8,7 @@ tags:
   - modern-myth
   - decadence
   - mimetic-models
-Book candidates:
+book candidates:
   - Names
 ---
 _Excerpted from Angelica Jade Bastién for VULTURE, 2022. NB: Use as a way to start talking about byproduct, zero-sumness_

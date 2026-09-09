@@ -1,11 +1,11 @@
 ---
 aliases:
   - Silence
-Notes: |-
+notes: |-
   This piece could be broken out for the Book of Cycles, describing the oscillation between babbling (Babel) and silence (crisis in confidence).
 
   This piece arguably is a sub-entry of the Book of Magic.
-Book candidates:
+book candidates:
   - Magic
   - Cycles
 ---

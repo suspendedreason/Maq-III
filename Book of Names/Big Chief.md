@@ -2,7 +2,7 @@
 aliases:
   - Douglas MacArthur
   - MacArthur
-Related entries:
+related entries:
   - "[[Fool's Gold]]"
 status: drafted
 tags:

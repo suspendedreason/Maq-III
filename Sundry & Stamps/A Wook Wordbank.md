@@ -3,7 +3,7 @@ tags:
   - subcultural-society
   - woo
   - big-now
-Book candidates:
+book candidates:
   - Coins
 ---
 - Mother Ayahuasca’s feminine essence

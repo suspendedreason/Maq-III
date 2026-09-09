@@ -14,9 +14,9 @@ tags:
   - romanticism
   - reciprocity-of-perspectives
   - christian-bök
-Related entries:
+related entries:
   - "[[Space Age Poets]]"
-Notes: Arguably part 1, a setup to the "Space Age Poets" entry.
+notes: Arguably part 1, a setup to the "Space Age Poets" entry.
 ---
 *Perhaps the most influential rhetorical incorporation of perspectival reciprocity was recovered by Tânia Stolze Lima (1999) from the Tupinamba of eastern Brazil: when a peccary looks at a peccary, it sees a human being, but when it looks at a human being, it sees another peccary*.[^2]
 
@@ -32,7 +32,7 @@ For it’s foreigners, and foreign winds, which bring the news. And it’s the n
 
 It is the alien-eye view which returns us to a wilder vision, freed from neotenous re-cognizing. The Formalists’ *Ostranenie*; Brecht’s *Verfremdung*—even Hegel’s *Entäußerung*, since all alterity springs from common ancestry, river-riven rivals, bosom foes for brothers, Shem & Shaun as Cain & Abel. 
 
-(Complexification is a two-step dance: integrities differentiated; differences integrated.)
+(Complexification is a two-step dance: integrities differentiated; differences integrated. And Michael Garfield, for Cosmos Institute, calls science's asymptotic approach of objectivity "the ongoing synthesis of disconfirmation of support from ever-more-alien perspectives.")
 
 Much of what was new, in 20th C literature, was addressed either explicitly to alien minds; or claimed to be the received transmission of such minds. “Language is a virus from outer space… Language is a pursuer of covert aims.” 
 

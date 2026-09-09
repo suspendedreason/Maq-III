@@ -1,5 +1,5 @@
 ---
-Campaigns:
+campaigns:
   - Biografía
 tags:
   - biography
@@ -8,7 +8,7 @@ tags:
   - global-victory
   - feud
   - forgiveness
-Book candidates:
+book candidates:
   - Sea
   - Streams
 ---

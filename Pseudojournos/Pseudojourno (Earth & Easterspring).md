@@ -1,8 +1,8 @@
 ---
-Related entries:
+related entries:
   - "[[Pseudojourno (Ditmas Spring)]]"
   - "[[Pseudojourno (Prospect Park Spring)]]"
-Book candidates:
+book candidates:
   - Games
   - Cycles
 tags:

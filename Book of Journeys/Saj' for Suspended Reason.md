@@ -1,5 +1,5 @@
 ---
-Book candidates:
+book candidates:
   - Journeys
 ---
 In golden hills with hungry gulls, where stillness kills and weather lulls, and mission bells ring culture dull; on sunset’s coast a teacher’s son, our host my ghost your medium—Promethean, bohemian, chameleon (qué bien & some)—with happy heart, nor art, the eyes fixed singly on the mark, and swimming laps from dark to dark—suspended, sea-logged, racing barque—yet nagging deep was discontentment: all achievement that was lent him came at cost of such neglection: words forgotten, song unpracticed, “heart of mine so like a cactus.”

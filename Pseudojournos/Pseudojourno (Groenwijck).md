@@ -1,5 +1,5 @@
 ---
-Book candidates:
+book candidates:
   - Streams
 tags:
   - pseudojourno

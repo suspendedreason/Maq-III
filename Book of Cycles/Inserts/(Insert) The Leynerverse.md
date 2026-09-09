@@ -6,7 +6,7 @@ tags:
   - mark-leyner
   - big-now
   - cosmology
-Book candidates:
+book candidates:
   - Cycles
   - Names
 ---

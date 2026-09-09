@@ -1,7 +1,7 @@
 ---
-Related entries:
+related entries:
   - "[[Pseudojourno (Ditmas Spring)]]"
-Book candidates:
+book candidates:
   - Cycles
 tags:
   - harvest

@@ -1,7 +1,7 @@
 ---
-Book candidates:
+book candidates:
   - Names
-Campaigns:
+campaigns:
   - Big Now
 status: drafted
 tags:

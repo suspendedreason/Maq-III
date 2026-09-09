@@ -1,5 +1,5 @@
 ---
-Related entries: "[[Pagan Energy]]"
+related entries: "[[Pagan Energy]]"
 tags:
   - the-pacific
   - world-war-two

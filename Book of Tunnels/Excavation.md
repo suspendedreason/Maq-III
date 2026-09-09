@@ -1,6 +1,6 @@
 ---
-Notes: Discussion of gnostic worldview, tiered world, the self-excavation of psychoanalysis, Tolkien's dwarves, and Kerouac's Subterraneans.
-Book candidates:
+notes: Discussion of gnostic worldview, tiered world, the self-excavation of psychoanalysis, Tolkien's dwarves, and Kerouac's Subterraneans.
+book candidates:
   - Arrows
   - Tunnels
 ---

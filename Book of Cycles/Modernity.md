@@ -4,10 +4,10 @@ tags:
   - modernity
   - nostalgia
   - genius
-Notes: Pairs with Nostalgia entry vis-a-vis cultural progression and time. (These themes may equally belong to the Book of Arrows as the Book of Cycles.)
-Related entries:
+notes: Pairs with Nostalgia entry vis-a-vis cultural progression and time. (These themes may equally belong to the Book of Arrows as the Book of Cycles.)
+related entries:
   - "[[Nostalgia]]"
-Book candidates:
+book candidates:
   - Arrows
   - Cycles
 ---

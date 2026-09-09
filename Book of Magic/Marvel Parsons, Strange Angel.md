@@ -1,9 +1,9 @@
 ---
-Book candidates:
+book candidates:
   - Names
   - Journeys
   - Cycles
-Campaigns:
+campaigns:
   - "[[California Dreamin']]"
 status: drafted
 tags:

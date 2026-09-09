@@ -1,5 +1,5 @@
 ---
-Related entries:
+related entries:
   - "[[Geometric Vision]]"
   - "[[Well OK So]]"
 ---

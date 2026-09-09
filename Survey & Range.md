@@ -1,11 +1,11 @@
 ---
-Book candidates:
+book candidates:
   - Cycles
   - Magic
   - Divination
   - Provinces
   - Journeys
-Related entries:
+related entries:
   - "[[Well OK So]]"
 tags:
   - survey-and-range
@@ -14,7 +14,7 @@ tags:
   - psychotools
   - complexity
   - homogenocene
-Notes: "Triage of surveyandrange.bearblog.dev (29 posts, Jul–Aug 2026) for Maqamat inclusion. Read via Claude on 260821; not yet re-read/verified against the source prose directly, so treat placements as first-pass, not final. Several posts are explicitly notes-toward or first-drafts of ideas that recur across multiple entries (taste, psychotools, neo-Teilhardianism) — these clusters may be better excerpted/synthesized than included whole."
+notes: "Triage of surveyandrange.bearblog.dev (29 posts, Jul–Aug 2026) for Maqamat inclusion. Read via Claude on 260821; not yet re-read/verified against the source prose directly, so treat placements as first-pass, not final. Several posts are explicitly notes-toward or first-drafts of ideas that recur across multiple entries (taste, psychotools, neo-Teilhardianism) — these clusters may be better excerpted/synthesized than included whole."
 ---
 
 _Written by Claude._

@@ -1,8 +1,8 @@
 ---
-Related entries:
+related entries:
   - "[[(Insert) History of the 104th]]"
   - "[[(Insert) Shuttering of Daraku Rome Laboratory]]"
-Book candidates:
+book candidates:
   - Gardens
   - Glass
 ---

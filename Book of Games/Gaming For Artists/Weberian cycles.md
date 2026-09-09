@@ -1,5 +1,5 @@
 ---
-Related entries:
+related entries:
   - "[[mops, geeks, sociopaths]]"
   - "[[Prophet]]"
   - "[[The Prophet]]"

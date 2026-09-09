@@ -1,13 +1,13 @@
 ---
-Related entries:
+related entries:
   - "[[The Way of Water]]"
 tags:
   - new-world
   - mexica
   - aztec
-Book candidates:
+book candidates:
   - Divination
-Notes: See also the series of omens which announce the downfall of another peoples, the Anglish in The Wake.
+notes: See also the series of omens which announce the downfall of another peoples, the Anglish in The Wake.
 ---
 _Broken spears lie in the roads; we have torn our hair in our grief. The houses are roofless now, and their walls are red with blood..._
 

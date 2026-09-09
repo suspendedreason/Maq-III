@@ -1,5 +1,5 @@
 ---
-Related entries: Marvel Parsons
+related entries: Marvel Parsons
 ---
 "Welcome to our Whole New World, where the operative phrase reads 'Exceeding all expectations, transcending all parameters, extending the boundaries beyond any boundary, not to mention Godspeed, lightning speed, and a quantum leap in sheer rapidity of progress up the bridge." David Miscavige, Chairman of the Board, tells the assembled 2013 Clearwater Scientology Gala. “The signpost up ahead reads ‘Next stop, Infinity.’”  
 

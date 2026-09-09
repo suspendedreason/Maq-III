@@ -1,7 +1,7 @@
 ---
 tags:
   - the-pacific
-Notes: For further material, see Steward Brand's treatment in MAINTENANCE (2025).
+notes: For further material, see Steward Brand's treatment in MAINTENANCE (2025).
 ---
 > If you ask anybody about Donald Crowhurst, they will talk, more often than not, about fraud and deceit, and about the man who faked his journey around the world. But the story of Donald Crowhurst is more about integrity than forgery. It is a story about truth. Many times during my research into Crowhurst’s voyage have I considered his final decision and thought about the lie. At the end of Heart of Darkness, Marlow lies to Kurtz’s Intended because the truth, the abominable truth of Kurtz’s death, is too big and too unbearable to tell. He lies in order to preserve her total faith. He lies in order that she might continue to live. I have often thought about Crowhurst in the same light, only he chose the opposite; he chose not to lie. He could have continued to deceive the world – thrown all his logbooks overboard or faked an accident at sea – but he choose the truth, ‘the great beauty of truth’.(…)” ^[Tacita Dean, Teignmouth Electron, 2000]
 

@@ -2,8 +2,8 @@
 tags:
   - desert
   - nomads
-Related entries: 
-Campaigns:
+related entries: 
+campaigns:
   - Wild West
   - Recaps
   - Desert Journeys

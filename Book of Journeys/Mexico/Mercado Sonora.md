@@ -1,5 +1,5 @@
 ---
-Campaigns: Big Now
+campaigns: Big Now
 tags:
   - list
   - big-now

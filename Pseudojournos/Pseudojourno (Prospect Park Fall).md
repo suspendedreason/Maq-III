@@ -1,8 +1,8 @@
 ---
-Related entries:
+related entries:
   - "[[Pseudojourno (Prospect Park Spring)]]"
   - "[[Pseudojourno (Ditmas Halloween)]]"
-Book candidates:
+book candidates:
   - Gardens
 ---
 Long walk around the South of Prospect Park with the Wizard Caliban, who’s here visiting for Columbus Day Weekend. Pick out and name the trees, or try to and then look them up. By the boathouse, the blue-gray limbs of the American Hornbeam, just next to it, the Camperdown Elm, planted in 1872 and celebrated by Marianne Moore. Camperdowns cannot reproduce from seed, and this one was grafted and imported from Scotland, from a tree itself grafted from a mutant branch of a Wych Elm by—not the Earl of Camperdown, as commonly reported, but by his head forester and gardner—and making an enormous bonsai-looking, almost weeping arbor immune to Dutch Elm disease and called, by Moore, the park's "crowning curio," albeit one that could not fit in any cabinet. 

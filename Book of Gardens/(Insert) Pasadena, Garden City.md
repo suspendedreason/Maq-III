@@ -1,8 +1,8 @@
 ---
-Related entries:
+related entries:
   - "[[Marvel Parsons, Strange Angel]]"
-Campaigns: "[[California Dreamin']]"
-Notes: Excerpted from George Pendle, "Strange Angel"
+campaigns: "[[California Dreamin']]"
+notes: Excerpted from George Pendle, "Strange Angel"
 tags:
   - los-angeles
 ---

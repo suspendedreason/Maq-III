@@ -1,8 +1,8 @@
 ---
-Related entries:
+related entries:
   - "[[(Insert) History of the 104th]]"
   - "[[(Insert) House of Yes]]"
-Book candidates:
+book candidates:
   - Gardens
   - Glass
 ---

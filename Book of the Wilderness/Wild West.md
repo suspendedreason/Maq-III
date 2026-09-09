@@ -1,5 +1,5 @@
 ---
-Related entries:
+related entries:
   - "[[4. Rockies, Rustlers, & Mountain Rangers]]"
 tags:
   - frontier
@@ -13,9 +13,9 @@ tags:
   - east-vs-west
   - modern-myth
   - myth
-Book candidates:
+book candidates:
   - Wilderness
-Campaigns:
+campaigns:
   - Wild West
 ---
 - Buffalo Bill

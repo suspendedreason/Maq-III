@@ -1,9 +1,9 @@
 ---
-Related entries:
+related entries:
   - "[[Pagan Energy]]"
   - "[[Another Green World]]"
-Notes: Picks up where "Polynesian Pop" leaves off.
-Book candidates:
+notes: Picks up where "Polynesian Pop" leaves off.
+book candidates:
   - Journeys
   - Divination
 ---

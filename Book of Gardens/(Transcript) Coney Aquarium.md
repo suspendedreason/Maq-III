@@ -4,7 +4,7 @@ tags:
   - frame-sync
   - triangulation
   - pseudojourno
-Book candidates:
+book candidates:
   - Glass
   - Sea
   - Pearls

@@ -1,5 +1,5 @@
 ---
-Campaigns: Apocalypse
+campaigns: Apocalypse
 ---
 Perhaps this is the last great book of men. Perhaps the not-men of tomorrow will insist that they are men, but you and I reader of my now, you and I know what men are. Even if books are still made by men who call themselves men,  they will not be men.
 

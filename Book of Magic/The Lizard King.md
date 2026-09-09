@@ -2,7 +2,7 @@
 aliases:
   - Jim Morrison
   - The Doors
-Related entries:
+related entries:
   - "[[Meme, Metaphor, Meter]]"
 tags:
   - the-doors

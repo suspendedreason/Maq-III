@@ -11,10 +11,10 @@ tags:
   - memetics
   - hugh-kenner
   - hubert-dreyfus
-Related entries:
+related entries:
   - "[[4a. Accumulation I]]"
   - "[[6. Process Philosophy]]"
-Book candidates:
+book candidates:
 ---
 Neuroscientists today speak in ancient metaphors: They say that the brain is "canalized" or "grooved" by habits, and that consciousness is a "stream," and that psychological pathology is maladaptive grooving. Or they speak of ossification, and a loss of plasticity; or of a tightened grip, a clinging inability to move freely and move on; or a stagnation, a cessation of flow, the damming of a stream. There is a machine-like routinization. A loss of supple green livingness, as the old stalks of the vine lignify, and harden, and at last become [[10. Vines & Trellis|trellis]].
 

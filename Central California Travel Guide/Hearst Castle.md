@@ -1,11 +1,11 @@
 ---
-Related entries:
+related entries:
   - "[[3. Flatland Fairytale]]"
   - "[[Madonna Inn]]"
   - "[[93401]]"
   - "[[San Francisco]]"
-Notes: Cf Jordan's House on the Rock, and Alex Madonna's Inn. See maq.hearst GPhotos album for images. Future editing rounds should attempt to link Hearst's Welles-fictionalized Xanadu to Coleridge and Romanticism, and thus by one further step to Ozymandias (thus completing a Joanna Newsom associative loop a la Labatut).
-Campaigns:
+notes: Cf Jordan's House on the Rock, and Alex Madonna's Inn. See maq.hearst GPhotos album for images. Future editing rounds should attempt to link Hearst's Welles-fictionalized Xanadu to Coleridge and Romanticism, and thus by one further step to Ozymandias (thus completing a Joanna Newsom associative loop a la Labatut).
+campaigns:
   - "[[California Dreamin']]"
   - "[[Architecture Tour]]"
 aliases:

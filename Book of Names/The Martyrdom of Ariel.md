@@ -1,5 +1,5 @@
 ---
-Book candidates:
+book candidates:
   - Names
 tags:
   - ari-holzman

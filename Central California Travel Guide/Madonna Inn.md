@@ -1,9 +1,9 @@
 ---
-Campaigns:
+campaigns:
   - "[[Architecture Tour]]"
   - "[[California Dreamin']]"
   - "[[The West]]"
-Related entries:
+related entries:
   - "[[93401]]"
   - "[[Hearst Castle]]"
 ---

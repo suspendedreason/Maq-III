@@ -1,6 +1,6 @@
 ---
-Notes: "Italicized text is my commentary. One possible use for these notes: Organize them into the margins of the AMNH and Way of Water sections. Or, write a dedicated synopsis to include in the Book of Arrows."
-Book candidates:
+notes: "Italicized text is my commentary. One possible use for these notes: Organize them into the margins of the AMNH and Way of Water sections. Or, write a dedicated synopsis to include in the Book of Arrows."
+book candidates:
   - Arrows
   - Games
 ---

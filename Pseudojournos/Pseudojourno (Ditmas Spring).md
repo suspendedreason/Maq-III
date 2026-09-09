@@ -1,9 +1,9 @@
 ---
-Related entries:
+related entries:
   - "[[Pseudojourno (Ditmas Halloween)]]"
   - "[[Pseudojourno (Prospect Park Spring)]]"
   - "[[Pseudojourno (Earth & Easterspring)]]"
-Book candidates:
+book candidates:
   - Gardens
 tags:
   - spring

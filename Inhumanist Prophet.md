@@ -1,16 +1,19 @@
 ---
 aliases:
   - Robinson Jeffries
-Book candidates:
+book candidates:
   - 
-Campaigns:
+campaigns:
   - 
-Related entries:
-  - "[[]]"
+related entries:
+  - "[[Bridge & Tower]]"
+  - "[[AMNH (American Natural History Museum)]]"
+  - "[[(Insert) Ozymandias]]"
+  - "[[Prometheus]]"
 status: placeholder
 tags:
   - 
-Notes: 
+notes: Cosmopoetics, poet as prophet. A foil for Pound, Crane, Frost, and other 20s-40s poets.
 ---
 
 Had'is portrait on _Time_ he did
@@ -51,7 +54,7 @@ He read and heard reports: The dawn
 Of aeroplane, and radio, and autocarriage.
 All around the world moving faster: _Modern Times_, 
 And Crane and Chaplin clowning,
-In a late cafe, in Eastern Greenwich Village.
+In a late cafe, in Eastern [[Greenwich Village (Insert)|Greenwich Village]].
 
 ~~He blamed Rimbaud & Hopkins.~~
 It was a vortex of the wrong sort:
@@ -94,7 +97,7 @@ He wrote of ranch hands crushing horns of panicky steers,
 Caking the cattles' blood-fountains with a burning alum. 
 Hope was not for the wise. And "barbarous" was a bad word.
 
-Yes he was a dark Whitman: flaming nerves in the night's black flesh were flowed together,
+Yes he was a dark Whitman: [[AMNH (American Natural History Museum)|flaming nerves in the night's black flesh were flowed together]],
 The stars, the winds, the people all one energy, one music, God, with
 Star-fire, rock-strength, sea's cold flow...
 
@@ -188,7 +191,8 @@ The Modern Age was wintry gothic, ending, & a summit of the wave, now crashing.
 He wrote rough, theophanous, deifying sketches of the true God
 The God that would replace Christ, the Hanged God,
 Wotan, dangled from the World Tree,
-Promethean, enduring pain for pangs of knowledge,
+[[Prometheus|Promethean]], enduring pain for pangs of knowledge,
+("The trick not minding that it hurts")
 With no righteousness, no mercy, no love,
 Living only for experience, trying with
 Every nerve and fibril, every form of being, 

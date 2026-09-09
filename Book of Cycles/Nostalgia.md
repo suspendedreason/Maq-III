@@ -1,11 +1,11 @@
 ---
 tags:
   - nostalgia
-Notes: Pairs with Modernity entry vis-a-vis cultural progression and time. (These themes may equally belong to the Book of Arrows as the Book of Cycles.)
-Book candidates:
+notes: Pairs with Modernity entry vis-a-vis cultural progression and time. (These themes may equally belong to the Book of Arrows as the Book of Cycles.)
+book candidates:
   - Arrows
   - Cycles
-Related entries:
+related entries:
   - "[[Modernity]]"
 ---
 Levin 2017: Fractured Republic

@@ -3,7 +3,7 @@ tags:
   - myth
   - monomyth
   - archetype
-Book candidates:
+book candidates:
   - Cycles
   - Gardens
 ---

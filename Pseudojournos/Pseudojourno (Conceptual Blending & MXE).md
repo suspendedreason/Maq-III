@@ -1,7 +1,7 @@
 ---
-Related entries:
+related entries:
   - "[[6. Hybrids]]"
-Book candidates:
+book candidates:
   - Gardens
 ---
 > A soundworld can be hostile or docile in many ways. The former can mean disquieting, gloomy, violent... The latter can mean cozy, ethe real, seductive... Sometimes the most compelling music is a heteroge neous mixture of the two. A tropical island shoreline past which you glimpse catacombs obscured by vines. A wasteland of scrap metal populated by Robocop-style toxic sludge mutants, in which you eventually discover a monastic order maintaining an irrigation-channeled garden…^[Mvuent, Aloysius Place]

@@ -5,9 +5,9 @@ tags:
   - science-fiction
   - entropy
   - hillclimbing
-Related entries:
+related entries:
   - "[[Cycling in a Tiered World]]"
-Book candidates:
+book candidates:
   - Cycles
   - Journeys
 ---

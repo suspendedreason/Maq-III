@@ -1,5 +1,5 @@
 ---
-Notes: On acceleration, orthodox horrorism vs gnonic vitalism, and applied gnon theology.
+notes: On acceleration, orthodox horrorism vs gnonic vitalism, and applied gnon theology.
 ---
 Gnon, who is no less than reality! Gnon, what cannot be decided! Gnon, who designates Not! 
 
