@@ -2,3 +2,11 @@ workspace.json
 .obsidian/workspace.json
 */workspace.json
 .DS_Store
+
+# BookMaker (nnbookmaker-vscode) project outputs — generated per book folder
+.nnbookmaker-preview.html
+.nnbookmaker-config-*.mjs
+output/
+_Code/nnbookmaker-vscode/node_modules/
+_Code/nnbookmaker-vscode/dist/
+_Code/nnbookmaker-vscode/*.vsix

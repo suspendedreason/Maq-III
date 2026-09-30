@@ -1,3 +1,20 @@
+---
+aliases:
+  - 
+Book candidates:
+  - 
+Campaigns:
+  - 
+Related entries:
+  - "[[Pagan Energy]]"
+status: placeholder
+tags:
+  - 
+Notes: 
+  - Goes into detail re parts of Banks's life not mentioned in Pagan Energy entry. Perhaps weave in elsewhere.
+---
+
+
 # 1: Joseph Banks in Paradise
 
 ## Childhood

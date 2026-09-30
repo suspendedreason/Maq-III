@@ -159,46 +159,79 @@ Like dust and gas—condensing into stars, and heavy elements—our minerals evo
 
 ## Origins of Matter
 
-In the beginning, quarks aggregated into nucleons; nucleons aggregated into atoms; electrons were pulled into orbit around the nuclei; and great veils of atomic gas formed and drifted.
+In the beginning there was light. There was matter and there was antimatter, twinned presence and negation, equal and opposite. Each consumed and cancelled out the other, in a furnace-flash of mutual destruction; and each of them perished, together, in vengeance. 
 
-The Universe had been a dense and opaque fog, and all that verse glowed bronze. When the electrons bonded, and the atoms formed, the Universe became transparent, as it stays today. It became visible to itself at great distance.
+But by some miracle, some matter remained, unburnt by the fire that consumed all else. And all that we know, and see, and stand on’s made from that remainder. 
 
-In the beginning, there was only hydrogen and helium. It was a Dark Age of cold, neutral gasses and no new light. All was latent in this near-nothingness. The first molecule was helium hydride, a brief allegiance forged in the cooling fires of a Universe newly transparent. 
+And the light of that first fiery flash still falls upon us—washes us in waves of fading light, eternal light, unnoticed.
 
-The primordial gasses condensed into cloudy nebulas, which condensed into stars. 
+In the beginning, all was silent, all was sameness—all a smooth and perfect lattice. But a single dust-speck, misaligned—a single crooked thread upon that loom—began our modern weave. The dense patches grew ever-more dense—the matter attracted to itself, gathering unto itself, by gravity. And the sparse grew ever sparser. _Whosoever hath, to him shall more be given._
 
-Wells of gravity formed, and gas drifted within the wells, cooling and condensing, the clouds compressing until fusion began, and the clouds ignited, and awoke as stars. The stars were larger then; they were giants; and they lived only a million years. Their furnaces transmuted light into heavy elements; and when they died, they scattered carbon, oxygen, silicon, iron, like seeds across a dark and endless soil.
+And where the matter was dense, galaxies grew, and stars blossomed. And where matter had grown sparse, emptiness emerged, and voids grew in the gulfs between the worlds. 
 
-The first solids were formed in the funeral pyres of these dying stars, and the shockwaves of their supernova. Scattered sand, and diamonds, and grains of graphite—condensed from the expanding atmospheres of a star. 
+And the dust—that would one day be flesh—was cast across the dark.
 
-Thousands of mineral species began with an original dozen, twelve kings of cosmic dust. Presolar grains of silicon and titanium, carbon and oxygen. There was corundum, spinel, hibonite. There was olivine and pyroxene.
+*
 
-A churning cauldron of a slow-forming sun system, the co-presence of unique elemental mixtures under heat and pressure made new minerals from the merging and melting of existing ones.
+What are you, Lightbringer?
 
-A newborn Sun gathered the scattered dust, collided dust with dust. Crystals melted and recrystallized. Pressure married what fire had sundered; heat sundered what pressure had married.
+Nought is made of nought; and nought may ever be destroyed; and all that is, will be, and was in cosmic ovum…
 
-```
-Hadean planetesimal alteration by heat, water, and impact adds a hundred mineral forms
-```
+Red radiation ripples. Swirling energy vortex.
 
-## Homogeneity Differentiates
+In the beginning, quarks merged, forming nucleons; and nucleons merged, making nuclei. Electrons brought in haze, to brood around them; then atoms formed, and endless veils of gas emerged and drifted.
 
-Let there be light.
+At first, the Universe had been a dense and opaque fog, and all that verse glowed amber-bronze, and sang out like a bell. Now, when the atoms formed, the Universe became transparent. It became visible to itself at a distance, and it fell silent.
 
-CLAUDE:
-```
-By particle count the universe is about 99.9999999% light and a rounding error of matter. Everything that exists — every atom in every star and every one of your cells — is the unburnt remainder of a fire that consumed nearly all of it.
+In the beginning, the only atoms were hydrogen and helium. Hydrogen, ur-atom; helium, twinned, we call He. Raw stock and simples; all other elements are their forgery. 
 
-any deviation from perfect smoothness must grow
+Slowly, all the Universe cooled, from infernal origins to freezing. It was a Dark Age, lightless. All was latent in the near-Nothing. 
 
-History is made in the growing divergences & positive feedbacks—small initial differences determine the positions of galaxies & void
+And the gyres spun, and what was scattered was gathered, and what was gathered was pressed, and the pressing made a heat. In the deepest cold a fire struck; no hand was there to strike it. And when the stars began to form, and burn, and light the spreading ‘verse, then too appeared first shadow. 
 
-Feedback magnifies fluctuations
-```
+Primordial gas condensed to nebulae, and wells of gravity grew, and gas drifted within the wells, cooling and condensing. And the clouds folded and compressed, until the atoms fused, and the clouds ignited, and re-awoke as stars. 
+
+The stars were larger then than now. They were giants; and their lives were short, a mere one-million years. But their furnaces transmuted the light into the heavy elements; and when at last they died, they scattered carbon, oxygen, silicon, iron like seeds across a dark and endless soil.
+
+Iridescent bruises. Starburst. Perfume-palace nebulae of halo, ray, aurora. Angel lights and spirits in ballet, unwitnessed plumage…
+
+The first solids formed in the funeral pyres of dying stars, and the shockwaves of their supernovae. Scattered sand, and diamonds, and grains of graphite, prepared to pile and etch and write some message new. 
+
+And a thousand mineral species started with a humble dozen: twelve kings of cosmic dust. Presolar grains of silicon and titanium, carbon and oxygen. There was corundum, spinel, hibonite. There was olivine and pyroxene.
+
+And in the churning cauldron of a slow-forming sun system, new element hybrids formed; the dead stars’ leavings seethed together, in heat and pressure; and made new worlds from merging, melting old. 
+
+And a newborn Sun gathered the scattered dust in brooding haze—collided dust with dust. Crystals melted and recrystallized. Pressure married what fire had sundered; and heat would sunder what pressure married…
+
+*
+
+Sheets and rings and corkscrew spirals; spinning disks. Oh Mother.
+
+Strife broke bonds that love rebuilt. And a world formed, of whirling accretion. And the turning drew the drift in on itself. Gravity pulled a spinning cloud of dust and gas together, tighter. Solidity, struck from the float. 
+
+A planet was born. Starlight fell upon its face, and it was the first day. And with the dawn of day came fall of night, from which the day distinguished.
+
+A planet was born, but not done forming. This world-orb was smashed by yet another world, sent and spinning. And from its wound—from the world’s gash, a partner formed—as Eve was Adam’s flesh.
+
+At first the days were short; the Moon loomed near and filled the sky; the tides ran tall as skylines. Slowly since, she’s drawn away—more reticent each volving day. 
+
+Then came Hadean, epic of heat and swirling seas and churning changes. Volcanic crash; red hail in the darkness. A molten, metamorphic world: of basalt and breccia, bolide and batholith. Of billow and bellows; of thrashing and thresh; of boil and blister and belch and blitz. 
+
+A world of violence, and orange atmospheres, and oceans of magma. Subcontinents submerged, in flaming tidal waves; and basins besieged by flaming sky-felled stones. The vast-yawning caverns, velvet red, hot as coolest stars.  
+
+Upon that brimstone, burning stones fell from the void, in a great bombardment; and smashed on barren rock, smoke mingling with steam. All was pungent with the egg-smell of sulfur, and the urine-stenched ammonia. Mountains flowed like rivers; rivers rose like clouds; and clouds rained molten metal on the land. All was arranging itself, and settling in. A hundred new minerals, formed in the pressure and heat.
+
+A billion hammerblows fell from space, and all the surface of the Earth was pocked, and cratered as the Moon. Something there was,  being beaten on that anvil. Something there was, being forged in the fires. Something there was, being set in the firecracked kiln…
 
 ## Origin of Life
 
 <!-- Right now, the origin story is told three times differently. In the first case, it's the warm pond + lightning + clay pore version of the story. The emphasis is on the Goldilocks zone of order and chaos. In the second case, it's the alkaline vent story, emphasizing the way a stony city creates life to create further minerals. In the third case, it's a process philosophy style description of life as a fire, and the fire spreading. -->
+
+Then came water, and the fire was followed by flood. Sinuous, water-carved, growth-ringed rock soft-echoed like a snare drum with a saline trickle .
+
+Like worms, the magma wriggled up from seafloor: convulsing, contorting itself, aquatic, cooling. Red rivers glowed upon black rock. Red ruby hearts in a black furnace. Red coals hardening black, transparent glass or coiled, ropey patties under calming skies.
+
+Compounds dissolved and coagulated. From chance, an order slow emerged. 
 
 Every cell from a cell
 
