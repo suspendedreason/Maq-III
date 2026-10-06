@@ -591,6 +591,8 @@ With surf's popularization, Dora rejects his Malibu haunt, flashing his ass to s
 
 Café Frankenstein's sold in 1960—a year after _Gidget_—and the building is demolished in 1962—the year before _Beach Party_. A parking lot is erected in its place. Local lore, transmitted by [one Rob Clements](https://robclements.substack.com/p/cafe-frankenstein-b1b), tells us that Joni Mitchell's "Pave paradise; put up a parking lot" stems not from her time in Hawaii, but from this demolition. 
 
+Over two centuries, a pagan pleasure practice becomes a state-sponsored sporting spectacle. Paris hosts its 2024 Olympic surfing competition at Teahupo'o, Tahiti. The village's name, in reference to a violent battle past, translates to "wall of skulls"; island locals have suffered a host of health setbacks from French nuclear testing. A French Tahitian wins the gold. And a pro-independence party currently holds the Territorial Assembly.
+
 Dennis Wilson, Beach Boy, dies drunk and diving for [[Book of Pearls|pearls]]. The _SMiLE_ sessions collapse as Brian loses his mind to drugs, and Mike Love badgers Van Dyke Parks over "columnated ruins domino" and other "acid alliterations." The record will wash up on record collectors' shores for the next forty years, flotsam of some colossal wreck. Manson, friends with the band, spends his life and dies in prison. In Vacaville, a fellow inmate pours paint thinner on Manson's body and lights it on fire, claiming Manson had objected to his Hare Krishna chants. 
 
 Morrison dies in Paris at 27 proper, and joins the pantheon a golden youth. Aldous Huxley, author of the utopian _Island_, has the best go of it, passing peacefully on LSD, administered by his wife, the day that Kennedy's killed. The Pneumatic Institution shutters its research after typhus breaks out in Bristol, 1800; Davy departs, to join Banks in Westminster at the Royal Institution. The German-Romantic love of nature, emerging as _Lebensreform_, morphs, in the 20s and 30s, to völkisch blood and soil, celebrating the vitalizing powers of Nordic sun and sky. At Charlottesville, 2017, white supremacists march citronella tiki torches through the UVA campus; a veterans association, condemning the march, cites Shaw: "Liberty means responsibility. That is why most men dread it." All things must pass.
@@ -601,7 +603,7 @@ Gypsy Boots moves into a house and settles down. Interviewer: "Does your wife go
 
 And the "real" Doctor Frankenstein? Teenage imagination at its finest: cloistered, controlled, and acculturated. Philosopher Charles Taylor speaks of an earlier, premodern way of being: of a porous, unbuffered self in a living world, suffused with mind and spirit, strange energies and forces, contagions and currents. (Before the wax of reason buffered their siren song.) Only within this context can we understand the effect, on a 19th C viewer's imagination, of galvanic demonstration: corpses twitching; dead lungs wheezing, blowing out candles; bodies sitting up within their graves...
 
-They were Sixties radicals, the English Romantics. Coleridge planned an egalitarian, peroperty-less commune, in America, on the banks of the post-Revolution Susquehanna. The site had been chosen for its exotic name, and for Priestley's having lived there. But the plan crumbled over differences in vision, and the division of labor. Mary Shelley's father, William Godwin, was himself opposed to the monopoly of marriage—was suspicious of all binding promise and commitment that might limit personal freedom. After his daughter took a similar line, Godwin was visited by second thoughts.
+They were Sixties radicals, the English Romantics. Coleridge planned an egalitarian, property-less commune, in America, on the banks of the post-Revolution Susquehanna. The site had been chosen for its exotic name, and for Priestley's having lived there. But the plan crumbled over differences in vision, and the division of labor. Mary Shelley's father, William Godwin, was himself opposed to the monopoly of marriage—was suspicious of all binding promise and commitment that might limit personal freedom. After his daughter took a similar line, Godwin was visited by second thoughts.
 
 Claire Clairmont, Shelley's stepsister, would have a child with Byron—Byron, Lord Byron, who'd become the moody archetype for later rock'n'rollers. Like Rousseau's before them, Claire & Byron's babe was placed in a convent, later to perish. Clairmont converted to Catholocism, and reflected in old age upon her circle: "Under the influence of the doctrine and belief of free love, I saw the two first poets of England...become monsters... What evil passion free love assured, what tenderness it dissolves; how it abused affections that should be the solace and balm of life into a destroying scourge... The worshipers of free love not only preyed upon one another but also on themselves turning their existence into a perfect Hell."
 
@@ -609,7 +611,7 @@ On the other side is always death.
 
 * * *
 
-No more vacations then. If surf was an attempt at individual exit, the Sixties were the collective attempt. 
+No more vacations then. If surf was an attempt at individual exit, the Sixties were the collective attempt. Timothy Miller estimates tens of thousands of communes, with hundreds of thousands of communards: getting back to the land, trying out ways of living at a village scale.
 
 19th century American Transcendentalism had fused Romantic organicism with Eastern spirit: Schillerian sentiment with a geotemporal index. We Moderns severed from all immediacy.
 
@@ -617,7 +619,7 @@ Then in the 30s, surrealist automatism emerged, lovechild of Freudian free assoc
 
 The Sixties, writes Simon Reynolds, increasingly saw public life "as a realm of falsehood and facade. Against this rallied the conviction that 'the truth will set you free'—the motor behind nearly all the forms of bohemian expression and radical dissent that bubbled up during that decade." The unpremeditated act becomes an index of sincerity. Masks of every sort removed, or playfully rotated. "Teenage Holden Caulfield in _The Catcher in the Rye_ rails constantly against the phoniness of grown-ups, a plaint echoed within a few years by Bob Dylan with 'All is phony' ...A post-Method school of actors and directors emerges, which aspires "to a de-theatricalised form of naturalistic acting, all mumbling and tics." Hair, with its associations to an "Edenic wilderness," became a potent symbol of "natural honesty" in the decade, alongside nudity, which becomes increasingly prominent in theater productions (_Dionysus in 69_, _Paradise Now_) and music (Woodstock, Lennon & Yoko for _Two Virgins_ cover). Lennon enters his "primal scream" era, and releases protest song "Gimme Some Truth."^[All quotes from Simon Reynolds, _Shock & Awe_, 2016.]
 
-Childhood was celebrated on similar grounds. It was Wordsworth—celebrant of spontaneity, having lived in France—who first wrote that the "Child is father of the Man." Nietzsche's _Zarathustra_, meanwhile, teaches three metamorphoses: first into camel, then into lion, and a child at last. The child was the peak of development, like a Fool at the start of a deck.
+Childhood was celebrated on similar grounds. It was Wordsworth—celebrant of spontaneity, having lived in France—who first wrote that the "Child is father of the Man." Nietzsche's _Zarathustra_, meanwhile, teaches three metamorphoses: first into camel, then into lion, and a child at last. The child was the peak of development, like a Fool at the start of a deck. See it on live display in the kool-aid acid tests—all those young men and women just kids really, playing with color, splashing around in the shallow water.
 
 A century later, the Sixties updates Rousseau by way of Freud: the child pre-repressive. Pedagogy sees a wave of anti-coercive, anti-institutional rhetoric: Summerhill, Holt, Laing, Illich. Mental institutions, chronicled by the likes of Judith Malina and Allen Ginsberg, shut down.
 
@@ -635,6 +637,8 @@ Pagans were pre-Christians—primitives, pre-civilization. Which made Polynesian
 > —Van Dyke Parks, lyrics to "Surf's Up"
 
 * * *
+
+<!-- Probably need to cut this section -->
 
 > Overhead the albatross
 > Hangs motionless upon the air
@@ -654,7 +658,23 @@ And in '69, Pink Floyd scores Barbet Schroeder's _More_, depicting a young West 
 
 * * *
 
-Then the inward turn: Esalen, Erhard, Est. The "Me Decade," Lasch's _Culture of Narcissism_. 
+Ballard pens _The Atrocity Exhibition_—released as _Love and Napalm_ by Grove—in reckoning with the violence of those years; the book features a London psychiatrist who slumbers into psychosis, and wages a third world war in his head.
+
+Didion's _Slouching_ documents the idolized children of the Haight: Susan, five, drops acid in lieu of kindergarten. Michael, three, chews an electrical cord while his parents nod off.
+
+The communes fall apart, as their 19th century counterparts had. (Fruitlands, which collapsed due to food shortage; New Harmony, which collapsed due to infighting; Brook Farm, which over-structured and then burned down in a fire.) Free love, like the French Revolution, rots, and is replaced by tyranical structure: hierarchical polyamory and a guru complex. Jim Jones' Peoples Temple—a California collective dreaming of utopia—picks up, moves to South American jungle, and commits collective suicide by electric kool-aid. Infants and children are given the cyanide-laced solution first, before the parents.
+
+The 70s feature the inward turn: Esalen, Erhard, Est. The _Century of the Self_, the "Me Decade," Lasch's _Culture of Narcissism_. What survives the Sixties? Are the tools and machines. Collective exit becomes the personal computer.
+
+_Fear and Loathing_'s most famous passage likens the end of the movement to a cresting wave:
+
+> There was madness in any direction, at any hour. If not across the Bay, then up the Golden Gate or down 101 to Los Altos or La Honda...You could strike sparks anywhere. There was a fantastic universal sense that whatever we were doing was right, that we were winning...
+> 
+> Our energy would simply prevail. There was no point in fighting—on our side or theirs. We had all the momentum; we were riding the crest of a high and beautiful wave.... 
+> 
+> So now, less than five years later, you can go up on a steep hill in Las Vegas and look West, and with the right kind of eyes you can almost see the high-water mark—that place where the wave finally broke and rolled back.
+
+Pynchon becomes the novelist of the break, the crash-out, the moment the wave rolls back. With his global heroin cartels and dental syndicates, his stoner noir set in Manhattan Beach, where George Freeth had first showed Angelanos to surf. His [[(Insert) Lemurian Time War#Shasta]] is named for Lemuria. His Golden Fang, like the truth, is always slipping away to interpretive fog.
 
 * * *
 
@@ -670,16 +690,9 @@ The island of Tahiti is shaped like a figure eight, like infinity—a horizon fo
 
 * * *
 
-Los Angeles, 2024: Venice Beach. Intelligentsia Coffee flush with the MacBook crowd. A cup of coffee costs the federal minimum wage. A cup of coffee with a small baked good is the price of the national median hourly income. All the customers have floofy dogs, more fur than flesh—labradoodles, bichon frisés, chow chows, pomeranians. It is 61F; everyone is wrapped and swaddled in puffer jackets and beanies and scarves, dressed warmer than Minnesotans do below zero. Can't stay here long, competition for seats, so it's on to the library. Stop somewhere for an energy drunk. The only market for a mile, Erewhon, sells camel milk (also at the median hourly) and Big Orgasm adaptogenic mushroom chocolate bars. There are as many security guards as customers. The library is a day shelter for the homeless. They line up to use the bathroom's privacy for their next injective fix. The books are purely decorative; no one peruses the shelves. There are two armed security guards, but no books on Venice Beach. The librarian is surprised and confused when I ask. A man with a Spiderman mask walks in, hiding his face, and punches another man unconscious before leaving. Next door, there is a line of young women, in designer garb, waiting on their açaí bowls.
+Los Angeles, 2024: Venice Beach. Intelligentsia Coffee flush with the MacBook crowd. A cup of coffee costs the federal minimum wage. A cup of coffee with a small baked good is the price of the national median hourly income. All the customers have floofy dogs, more fur than flesh—labradoodles, bichon frisés, chow chows, pomeranians. It is 61F; everyone is wrapped and swaddled in puffer jackets and beanies and scarves, dressed warmer than Minnesotans do below zero. Can't stay here long, competition for seats, so it's on to the library. Stop somewhere for an energy drunk. The only market for a mile, Erewhon, sells camel milk (also at the median hourly) and Big Orgasm adaptogenic mushroom chocolate bars. There are as many security guards as customers. The market is named for Samuel Butler's fictional satire of utopia: "Nowhere," spelled backwards. (A novel whose Book of Machines imagines clankers evolving past us.) 
 
-* * *
-
-
-He becomes the novelist of the break, the crest and the crash, the moment the wave rolls back.
-- Global heroin cartel & dental syndicate
-- Vice's Gordita is fictionalized Manhattan Beach, where George Freeth showed Angelanos to surf
-- The Golden Fang, like the truth, is always slipping away in the fog.
-- See [[(Insert) Lemurian Time War#Shasta]]
+The Venice library? Is a day shelter for the homeless. They line up to use the bathroom's privacy for their next injective fix. The books are purely decorative; no one peruses the shelves. There are two armed security guards, but no books on Venice Beach. The librarian is surprised and confused when I ask. A man with a Spiderman mask walks in, hiding his face, and punches another man unconscious before leaving. Next door, there is a line of young women, in designer garb, waiting on their açaí bowls.
 
 * * *
 
@@ -716,39 +729,31 @@ Near album's end, the South Pacific pleasure-dream's directly treated. Merrit st
 
 The decade lead-up to Y2K had brimmed a mutant green apocalypso. If it wasn't the damn computers, it was the digital biome—genetics, and man-made mutation. History was never ending, merely paused...
 
-Michael Crichton kicks off the 90s with _Jurassic Park_, set on the fog-socked Isla Nublar: setting of a Mesozoic themepark—an isle of serpents. Volcanic mid-sea emergence writhing with reptiles resurrected by science... Repulsive staging of nature's resources... 
+Michael Crichton kicks off the 90s with _Jurassic Park_, set on the fog-socked Isla Nublar: setting of a Mesozoic themepark—an isle of serpents. Volcanic mid-sea emergence writhing with reptiles resurrected by science... 
 
 The labwork done in [[Palo Alto]] natch. Island as time machine: A helicopter shows up at a dig-site, where Drs. Grant and Sattler are busy brushing dust off old fossils. As its lands, its whirling blades wreak havoc upon the dig. The man inside the copter promises the paleontologist pair the real thing: flesh, blood, primordial past. Soon they're drifting back, they're drifting back, in time... 
 
 Back to _The Lost World_. The reptiles sufficiently massive so as to be warmblooded—not sluggish, then, like Darwin's iguanas, but animated and swift. The book a reskinning of Crichton's frontier-themed _Westworld_. Primordial jungles, and lawless American deserts, somehow 'interlinked, interchangeable in the social imaginary'...
 
-And Spielberg's '93 silver-screen, adapted? Now known as the film to kill animatronics, live-action puppets. In favor of a new equilibrium, and a new apex predator: the PC. Michael Garfield—psychedelic theorist of complex systems—to narrate:
+And Spielberg's '93 silver-screen, adapted?  Bob Gurr, a Disney Imagineer, is brought on, in his retirement as an animatronic consultant for Spielberg's film. (Five years later, he'll repeat the act for _Godzilla_.) Gurr had designed Disneyland's early rides—Autopia, Submarine Voyage, the Matterhorn. He had also helped build the company's 1964 animatronic exhibition, for the World's Fair. Later, at Universal Studios, he'd build an animatronic Kong, and a giant serpent for _Conan_. But Spielberg's film is now best known as the movie that killed live-action puppets, in favor of a new equilibrium, and a new apex predator: the PC.^[Michael Garfield—psychedelic theorist of complex systems—to narrate:
 
-> When [Industrial Light & Magic] did the first screening, a test shot of a T-Rex walking through a field on a sunny day... Everyone in the room had a religious experience, because they realized this was the moment where the single cell of celluloid film was no longer something constrained by our ability to manufacture objects in physical space, but had become a canvas of pixels for the instantiation of the imagination in digital space. And this is precisely what happened with [the film] _Jurassic Park_ itself... [Genetics marks the same] crossing of the digital-analogue divide... When I read [_Jurassic Park_], one of the primary things [I see Michael Crichton saying] is that computation—the spike that we're standing on right now, of accelerating computational power—is affording a collapse of the boundaries of space and time, and a collapse of the boundaries between the real and the virtual, or the imagination and the physical... It won't be long before you can prompt ChatGPT to write genetic sequences and have those pushed out in a bio fab-lab somewhere...^[Garfield goes on to quote Crichton directly: "A bare decade after the [nuclear] bomb, we began to have genetic power. And it will be in everyone's hands: it will be in kits for backyard gardeners, experiments for school children, cheap labs for terrorists and dictators. And it will force everyone to ask the same question: What should I do with my power? Which is the very question science says it cannot answer."]
+> When [Industrial Light & Magic] did the first screening, a test shot of a T-Rex walking through a field on a sunny day... Everyone in the room had a religious experience, because they realized this was the moment where the single cell of celluloid film was no longer something constrained by our ability to manufacture objects in physical space, but had become a canvas of pixels for the instantiation of the imagination in digital space. And this is precisely what happened with [the film] _Jurassic Park_ itself... [Genetics marks the same] crossing of the digital-analogue divide... When I read [_Jurassic Park_], one of the primary things [I see Michael Crichton saying] is that computation—the spike that we're standing on right now, of accelerating computational power—is affording a collapse of the boundaries of space and time, and a collapse of the boundaries between the real and the virtual, or the imagination and the physical... It won't be long before you can prompt ChatGPT to write genetic sequences and have those pushed out in a bio fab-lab somewhere..." Garfield goes on to quote Crichton directly: "A bare decade after the [nuclear] bomb, we began to have genetic power. And it will be in everyone's hands: it will be in kits for backyard gardeners, experiments for school children, cheap labs for terrorists and dictators. And it will force everyone to ask the same question: What should I do with my power? Which is the very question science says it cannot answer." Real-life biochemist Kary Mullis, meanwhile—who pioneered the DNA technology which rendered the film's imagined tech at least plausible—credited his discoveries to LSD. He also practiced astrology, and claimed contact with an extraterrestrial in the form of a fluorescent and talking raccoon.]
 
-_Jurassic Park_'s live-action elements are shot on Kauai—"another name for Heaven"—and the location of the '76's _Kong_. If Godzilla was the monster of radiation, and Frankenstein's the monster of electricity, then Crichton's T-Rex was the monster of genetics—the latest Promethean pulse^[Nor should we forget that Oppenheimer was called the American Prometheus.]; the latest causal force, invisible current, discovered by science. 
-
-Real-life biochemist Kary Mullis—who pioneered the DNA technology which rendered the film's imagined tech at least plausible—credited his discoveries to LSD. (Mullis also practiced astrology, and claimed contact with an extraterrestrial in the form of a fluorescent and talking raccoon.)
+_Jurassic Park_'s live-action elements are shot on Kauai—"another name for Heaven"—and the location of the '76's _Kong_. If Godzilla was the monster of radiation, and Frankenstein's the monster of electricity, then Crichton's T-Rex was the monster of genetics—the latest Promethean pulse^[Nor should we forget that Oppenheimer was called the American Prometheus.]; the latest causal force, invisible current, discovered by science.
 
 The theme park's charismatic founder, John Hammond, is a showman, selling exotique to Westerners: an Abbot Kinney or Donn Beach, a Madame Hayes's Tahitian Review, a Carl Denham hauling Kong to Broadway. (Like the classic huckster of frontier culture.) Paradise no longer found but engineered. Though Nature would eventually devour the social- and signifier-gaming man of society—personified in a lawyer cowering on the industrial white of a porcelain toilet, clad in necktie and boxers.
 
 John Arnold, head of ops under Hammaond, had begun his career in aerospace, working for the U.S. defense industry developing missiles. (As Pynchon had begun his working life at Boeing, writing technical docs for their surface-to-air missiles.) Then recruited away to build theme parks: AstroWorld, Magic Mountain, Disney World. Running ops, electrics, computer systems—maybe animatronics. "Arnold contended, only half jokingly, that the entire world was increasingly described by the metaphor of the theme park. 'Paris is a theme park,' he once announced, after a vacation, 'although it's too expensive, and the park employees are unpleasant and sullen.'"
 
-Ian Malcolm, meanwhile, describes Hammond's scientists—and scientists generally—as "raping" nature: "They have to stick their instruments in. They have to leave their mark. They can't just watch. They can't just appreciate. They can't just fit into the naturalorder. They have to make something unnatural happen." Malcolm's hunter-gatherers are in Rousseau's image: "Thirty thousand years ago, when men were doing cave paintings at Lascaux, they worked twenty hours a week toprovide themselves with food and shelter and clothing. The rest of the time, they could play, orsleep, or do whatever they wanted. And they lived in a natural world, with clean air, clean water,beautiful trees and sunsets." 
+<!-- "Thirty thousand years ago, when men were doing cave paintings at Lascaux, they worked twenty hours a week toprovide themselves with food and shelter and clothing. The rest of the time, they could play, or sleep, or do whatever they wanted. And they lived in a natural world, with clean air, clean water,beautiful trees and sunsets."^[Malcolm describes Hammond's scientists—and scientists generally—as "raping" nature: "They have to stick their instruments in. They have to leave their mark. They can't just watch. They can't just appreciate. They can't just fit into the natural order. They have to make something unnatural happen."] -->
 
 Grant & Sattler's visit to the park is itself almost paradisal—until the wrong butterfly flaps its wings, and the tidal currents—vortices, eddies, rivers—of complexity wash upon Isla Nublar's shores. Just before the storm hits, the gang fantasizes about a banana daiquiri, maybe dinner at the park's restaurant, which offers three-star French cuisine.
 
 Hammond will die in the hypothermic warmth of a compy bite—mildly narcoty, feeling "wonderfully peaceful" now—after the electric grid and the network goes down, after the electrified fences shut off, and the lizards escape, post-apocalyptic.
 
-Dying, half-delirious from morphine, Ian Malcolm will rant prophetic about the modern world's lack of humility and self-discipline, in exercising scientific power, and violating nature. Then he will die. "Everything looks different on the other side," he whispers, just before passing. Hammond thinks Malcolm is talking about his own death, but he's talking about the end of a paradigm, a paradigm shift.
+Dying, half-delirious from morphine, complexity scientist Ian Malcolm will rant prophetic about the modern world's lack of humility and self-discipline, in exercising scientific power, and violating nature. Then he will die. "Everything looks different on the other side," he whispers, just before passing. Hammond thinks Malcolm is talking about his own death, but he's talking about the end of a paradigm, a paradigm shift.
 
 And the fate of the island? Napalm, maybe nerve gas. Bomb it back to the Cenozoic. "Grant looked back just once, and saw the island against a deep purple sky and sea, cloaked in a deep mist that blurred the white-hot explosions that burst rapidly, one after another, until it seemed the entire island was glowing, a diminishing bright spot in the darkening night.
-
-* * *
-
-Bob Gurr, a Disney Imagineer, was brought on, in his retirement as a consultant for Spielberg's film. Five years later, he'd repeat the act for _Godzilla_. Gurr had designed Disneyland's early rides—Autopia, Submarine Voyage, the Matterhorn. He had also helped build the company's 1964 animatronic exhibition, for the World's Fair. Later, at Universal Studios, he'd build an animatronic Kong, and a giant serpent for _Conan_. 
-
-As for Schussler, the man who started the Rainforest Cafe? He'd go on to open a variant, the T-Rex Cafe, inspired in part by _Jurassic Park_'s success.
 
 * * *
 
@@ -767,6 +772,54 @@ Something there is to be gained; something there is to be lost.
 * * *
 
 As if there were cycles, to it. 1760s. 1800s, 10s, and 20s. 1860s, 70s, 80s. 1910s and 20s. 1960s. 2010s and 20s. 
+
+- Michael Rockefeller, collecting native art in Dutch New Guinea, would disappear in 1961. All the King's copters and all the King's men, couldn't find Michael in all of that fen. 
+- 2014: Carl Hoffman publishes _Savage Harvest: A Tale of Cannibals, Colonialism, and Michael Rockefeller's Tragic Quest for Primitive Art_, recounting conversations with indigenous men in the area that Rockefeller had been killed and his brains eaten.
+- He is collecting and photographing Asmat art—shields, masks, and in particular bisj poles—an Asmat homage to the dead, for display in New York—and even human skulls, which the Asmat considered art, or at least ritual display.
+- Devoured by the jungle that lures you in (cf Sumac's "Lure of the Unknown Love")
+- Which is what the jungle would become, for the Vietnam generation. Not a light excursion of temporarily losing yourself, but total consuming disintegrating madness. Joseph Conrad shit.
+- Cook is killed by natives, on his third Pacific expedition, in Hawaii's Kealakekua Bay. His body is dismembered and distributed piece by piece among the local chieftains.
+- While circumnavigating the island, Banks and Cook found: At the entrance to a Tahitian longhouse, were fifteen human under-jaw bones, appearing "quite fresh, not one at all damagd even by the loss of a Tooth." War trophies, with hints of cannibalism, and the lack of missing teeth suggesting capture and sacrificial slaughter. They find a wicker man made from basketwork and covered in feathers.
+
+* * *
+
+In _Assays_, Montaigne quotes the jungle-guide Virgil, to describe the dangers of an idle mind. Such a mind's thoughts, he writes, are like the trembling caustics and lurching tiger stripes of light, such as play on a ceiling, over sunlit water. Such a mind is prone to falling into reveries and fantasias—summons impossible chimeras, faraway monsters and beasts. 
+
+Montaigne had been born to dark times. Eight civil wars, beginning in his thirties, and lasting through the end of his life. The French Wars of Religion. A quarter of the country perishes to famine, disease, conflict, and massacre. And yet his is strangely undisturbed by it all, serene and untouched in his country manor.
+
+Writing, for Michel, is a way to encounter and work through the strangeness of his own imaginary. He is foreign even to himself. Salvation lies in attendance and attention; to be responsible is to respond. Writing is a practice of prolonging attention. "Montaigne want[s] to drift away, yet he always want[s] to attach himself to reality... Writing [makes] it possible to do both. Even as he [loses] himself in his reveries, he secretly plant[s] his hooks in everything that happen[s], so that he [can] draw it back at will."^[Huxley took the same view: his unconscious mind is "a dark little cubbyhole with lizards crawling upside down on the ceiling," but "at the heart of the verminous" (and venomous) "darkness sits Enlightenment," attained through careful attention.]
+
+Attention and observation. To be as a child: observant, undecided; attending without ego or factional commitment, to a distant politic or abstract cause. Aldous Huxley's _Island_ utopia, half a millennium later, features trained mynah birds who fly from tree to tree, singing "Attention!" and "Here and now!" They may as well have been mechanical.
+
+* * *
+
+Astonishment and fluidity are among the writer's great qualities, writes Colin Burrow. Montaigne seeks surprise and mystery, writes Hugo Friedrich. 
+
+In this he the Renaissance humanist sits opposite the Enlightenment rationalism of a Descartes or Pascal—as Stephen Toulmin treats extensively in 1990's _Cosmopolis_. Descartes' project is certainty, while Montaigne is all skepticism. Descartes seeks universal and eternal truths, where Montaigne is all localism, pluralism, context. Montaigne commissioned a medallion struck, with Sextus's motto _Epekho_, and a pair of scales, to remind him the merits of ataraxic balance. Pascal had sewn into his clothes a very different text. "FIRE," it read: "Certainty. Certainty. Feeling, Joy, Peace... Oblivion of the world and of everything excepting God. He is found solely by the ways taught in the Gospel."
+
+Even Rousseau, though philosophically distant from Descartes, would share a certain hot-blooded French self-assuredness. The Austrian Zweig would write—exiled to Brazil in World War Two—that Montaigne "has none of the rolling tirades and the beautiful verve of a Schiller or a Lord Byron, none of the aggression of a Voltaire"—and yet possessed more inner freedom than any of them. And Sarah Bakewell—an Englishwoman, and biographer of Montaigne—thus biased writes:
+
+> Rousseau never stops or reverses direction. He sweeps along, and sweeps many readers with him too... Reading a few pages of Rousseau makes one realize just how different he is from Montaigne... Montaigne is saved from flights of primitivist fantasy by his tendency to step aside from whatever he says even as he is saying it. His "though I don't know" always intervenes. Moreover, his overall purpose is different from Rousseau's. He does not want to show that modern civilization is corrupt, but that all human perspectives on the world are corrupt and partial by nature. This applies [equally to the French as] to the Tupnambá visitors, gazing at the French in Rouen... The only hope of emerging from the fog of misinterpretation is to remain alert to its existence: that is, to become wise at one's own expense.^["Rousseau lived in an era," Blakewell continues, "when gushing, inspiration, and _heat_ were admired"—emphasis added—in contrast with "the frigid requirements of civilization."]
+
+The fog of interpretation. And an island of clouds...^[Where Descartes is all geometric solidity, T.S. Eliot describes Montaigne as "a fog, a gas, a fluid, insidious element" who seduces, charms, and enchants atmospherically.]
+
+Montaigne was even unsure of himself. Quoting Heraclitus, he linked his personality and thoughts to a stream, carrying us "now gently, now violently... every day a new fancy, and our humors shift with the shifts in the weather." A Whitmanian idea, the self as plural. As Huxley would write in _Island_: "'I' am a crowd, obeying as many laws / As it has members. Chemically impure / Are all 'my' beings. There's no single cure / For what can never have a single cause."
+
+The Enlightenment project—a project to which German and English Romanticisms react—not that the Romantics were any friend of Montaigne. They, too, felt habits were "fossils"—but they were too hot-blooded for Montaigne's ataraxia: youth who wanted no part in his middle-aged mildness, his love of moderation, his skeptic ambivalence, which knew the winds to be fickle and changing. 
+
+The Enlightenment project—a project which culminates in the modernist architectures and warfare of the 20th century—which is gradually eroded by ecology, anthropology, and philosophy of science—is to build a Cosmopolis: a world of white buildings, a Heaven on earth. It is the progressive vision of applied tekne. Institutions could be rationalized and perfected. Man would build himself a world outside of, and better than, nature. 
+
+Where Montaigne meets the gaze of a cat, or sees the sleeping reveries of a dreaming dog—as Lilly would lock eyes with dolphins, and knows that is is present, conscious, a "non-human person" with an inner world, and a different perception—Descartes saw only soulless machines, automatons without perspective or experience, mere bundles of nerve and neuron. 
+
+Those currents which inflame youth, and the foolish, and the desperate... These winds that sing of change and panacea—sea cure, or the cleansing fire of a fevered kingdom... How little they know of atmospheric balance...
+
+"When error's waves are past / How sweet to reach thy tranquil port at last, / And gently rocked in undulating doubt, / Smile at the sturdy winds which war without!"^[Thomas Moore]
+
+It is this utopian vision of white buildings to which the Rousseau's white sands of paradise lie opposed. And it is the polytheist pluralism of thinkers like Montaigne or Melville which offer a third and ambivalent way.
+
+But immoderates, wrote Nietzsche, do not see the beauty of the moderate's shimmering iridescence, nor the bright white light of every wavelength layered. They are pigment-men, who see all colors mixed to make a muddy, ugly black—the black of compromise and chaos. 
+
+They live in an either-or world. The both-and of _festina lente_ eludes them.
 
 * * *
 
@@ -788,63 +841,19 @@ They say that stars ring, the Sun rings like a bell struck by sand, the sound of
 
 * * *
 
-Over two centuries, a pagan pleasure practice becomes a state-sponsored sporting spectacle. Paris hosts its 2024 Olympic surfing competition at Teahupo'o, Tahiti. The village's name, in reference to a violent battle past, translates to "wall of skulls"; island locals have suffered a host of health setbacks from French nuclear testing. A French Tahitian wins the gold. And a pro-independence party currently holds the Territorial Assembly.
-
-* * *
-
 2025: January. Trump declares that America will pursue its manifest destiny into the stars. Iam again sitting with Ian Aloysius. It is below zero outside, but we are ensconced in the Mall of America, at the original Rainforest Cafe. I order a Mai Thai off the menu. A nine-year-old at a nearby table orders a volcanic cake, which comes with erupting, molten chocolate and star-like sparklers.
 
-The Rainforest Cafe picked up where the tiki bar left off—restaurant as exotic destination and immersive environmen—as "eatertainment." But it left the South Seas behind for some, unspecified African jungle. There are giant animatronic silverback gorillas grunting. Simulated thunderstorms with lightning. Turquoise auroras. Draped vines. Descendents of Disneyfication: The animatronics of 1963's Enchanted Tiki Room leading first to Gurr's's animatronic dinosaurs at the 1964 World's Fair—then to the park's Primeval World exhibit, beginning in '66.
+The Rainforest Cafe picked up where the tiki bar left off—restaurant as exotic destination and immersive environmen—as "eatertainment." But it left the South Seas behind for some, unspecified African jungle. There are giant animatronic silverback gorillas grunting. Simulated thunderstorms with lightning. Turquoise auroras. Draped vines. Descendents of Disneyfication: The animatronics of 1963's Enchanted Tiki Room leading first to Gurr's's animatronic dinosaurs at the 1964 World's Fair—then to the park's Primeval World exhibit, beginning in '66. As for Schussler, the man who founded the Rainforest Cafe? He'd go on to open a variant, the T-Rex Cafe in the oughts, inspired in part by _Jurassic Park_'s success.
 
-Cafe founder Steven Schussler had spent years in his suburban home building waterfalls, mist machines, and electric animals. A Polyphemus in his cave, careful-tending to his flock. Do Androids dream of electric sheep?
-
-* * *
-
-In _Assays_, Montaigne quotes the jungle-guide Virgil, to describe the dangers of an idle mind. Such a mind's thoughts, he writes, are like the trembling caustics and lurching tiger stripes of light, such as play on a ceiling, over sunlit water. Such a mind is prone to falling into reveries and fantasias—summons impossible chimeras, faraway monsters and beasts. 
-
-Writing, for Montaigne, is a way to encounter and work through the strangeness of his own imaginary. He is foreign even to himself. Salvation lies in attendance and attention; to be responsible is to respond. Writing is a practice of prolonging attention. "Montaigne want[s] to drift away, yet he always want[s] to attach himself to reality... Writing [makes] it possible to do both. Even as he [loses] himself in his reveries, he secretly plant[s] his hooks in everything that happen[s], so that he [can] draw it back at will."^[Huxley took the same view: his unconscious mind is "a dark little cubbyhole with lizards crawling upside down on the ceiling," but "at the heart of the verminous" (and venomous) "darkness sits Enlightenment," attained through careful attention.]
-
-Attention and observation. To be as a child: observant, undecided; attending without ego or factional commitment, to a distant politic or abstract cause. Aldous Huxley's _Island_ utopia, half a millennium later, features trained mynah birds who fly from tree to tree, singing "Attention!" and "Here and now!"
-
-* * *
-
-Astonishment and fluidity are among the writer's great qualities, writes Colin Burrow. Montaigne seeks surprise and mystery, writes Hugo Friedrich. 
-
-In this he the Renaissance humanist sits opposite the Enlightenment rationalism of a Descartes or Pascal—as Stephen Toulmin treats extensively in 1990's _Cosmopolis_. Descartes' project is certainty, while Montaigne is all skepticism. Descartes seeks universal and eternal truths, where Montaigne is all localism, pluralism, context. Montaigne commissioned a medallion struck, with Sextus's motto _Epekho_, and a pair of scales, to remind him the merits of ataraxic balance. Pascal had sewn into his clothes a very different text. "FIRE," it read: "Certainty. Certainty. Feeling, Joy, Peace... Oblivion of the world and of everything excepting God. He is found solely by the ways taught in the Gospel."
-
-Even Rousseau, though philosophically distant from Descartes, would share a certain hot-blooded French self-assuredness. The Austrian Zweig would write—exiled to Brazil in World War Two—that Montaigne "has none of the rolling tirades and the beautiful verve of a Schiller or a Lord Byron, none of the aggression of a Voltaire"—and yet possessed more inner freedom than any of them. And Sarah Bakewell—an Englishwoman, and biographer of Montaigne—thus biased writes:
-
-> Rousseau never stops or reverses direction. He sweeps along, and sweeps many readers with him too... Reading a few pages of Rousseau makes one realize just how different he is from Montaigne... Montaigne is saved from flights of primitivist fantasy by his tendency to step aside from whatever he says even as he is saying it. His "though I don't know" always intervenes. Moreover, his overall purpose is different from Rousseau's. He does not want to show that modern civilization is corrupt, but that all human perspectives on the world are corrupt and partial by nature. This applies [equally to the French as] to the Tupnambá visitors, gazing at the French in Rouen... The only hope of emerging from the fog of misinterpretation is to remain alert to its existence: that is, to become wise at one's own expense.^["Rousseau lived in an era," Blakewell continues, "when gushing, inspiration, and _heat_ were admired"—emphasis added—in contrast with "the frigid requirements of civilization."]
-
-An island of clouds...
-
-Montaigne was even unsure of himself. Quoting Heraclitus, he linked his personality and thoughts to a stream, carrying us "now gently, now violently... every day a new fancy, and our humors shift with the shifts in the weather." A Whitmanian idea, the self as plural. As Huxley would write in _Island_: "'I' am a crowd, obeying as many laws / As it has members. Chemically impure / Are all 'my' beings. There's no single cure / For what can never have a single cause."
-
-The Enlightenment project—a project to which German and English Romanticisms react—not that the Romantics were any friend of Montaigne. They, too, felt habits were "fossils"—but they were too hot-blooded for Montaigne's ataraxia: youth who wanted no part in his middle-aged mildness, his love of moderation, his skeptic ambivalence, which knew the winds to be fickle and changing. 
-
-The Enlightenment project—a project which culminates in the modernist architectures and warfare of the 20th century—which is gradually eroded by ecology, anthropology, and philosophy of science—is to build a Cosmopolis: a world of white buildings, a Heaven on earth. It is the progressive vision of applied tekne. Institutions could be rationalized and perfected. Man would build himself a world outside of, and better than, nature. 
-
-Where Descartes is all geometric solidity, T.S. Eliot describes Montaigne as "a fog, a gas, a fluid, insidious element" who seduces, charms, and enchants atmospherically. 
-
-Where Montaigne meets the gaze of a cat, or sees the sleeping reveries of a dreaming dog—as Lilly would lock eyes with dolphins, and knows that is is present, conscious, a "non-human person" with an inner world, and a different perception—Descartes saw only soulless machines, automatons without perspective or experience, mere bundles of nerve and neuron. 
-
-Those currents which inflame youth, and the foolish, and the desperate... These winds that sing of change and panacea—sea cure, or the cleansing fire of a fevered kingdom... How little they know of atmospheric balance...
-
-"When error's waves are past / How sweet to reach thy tranquil port at last, / And gently rocked in undulating doubt, / Smile at the sturdy winds which war without!"^[Thomas Moore]
-
-It is this utopian vision of white buildings to which the Rousseau's white sands of paradise lie opposed. And it is the polytheist pluralism of thinkers like Montaigne or Melville which offer a third and ambivalent way.
-
-But immoderates, wrote Nietzsche, do not see the beauty of the moderate's shimmering iridescence, nor the bright white light of every wavelength layered. They are pigment-men, who see all colors mixed to make a muddy, ugly black—the black of compromise and chaos. 
-
-They live in an either-or world. The both-and of _festina lente_ eludes them.
-
-* * *
-
-2026: Iam in Paradise Lost, tiki speakeasy of the Lower East Side, with Gianni de Falco (with Will Church, with Kid Charlemagne, with Maurice Marion). Iam drinking a pig's blood infusion, and thinking of Circe. Nearby, a table has ordered a flaming head of Frankenstein's monster. The smoke of dry ice snakes and curls through bamboo and palm frond. In the bathrooms, speakers project a recording of Milton's _Paradise Lost_... 
+Schussler had spent years in his suburban home building waterfalls, mist machines, and electric animals. A Polyphemus in his cave, careful-tending to his flock. Do Androids dream of electric sheep?
 
 * * *
 
 If the _Endeavour_'s 1769 journey to Tahiti had ushered in the first Age of Wonder, we find ourselves here in the second. [[Wond'ring, Wand'ring (The Scientist & The Sublime)|The beauty and terror of the larger world, of nature, of science.]] We wonder at the new, the unknown, the extraordinary, the unsuspected. War and global trade bring all the world's cultures within reach. Science brings us terrible powers and threats—and brings outerspace anew within reach. The science-fiction and fantasy novels that began to flourish in the midcentury—these are romances, in every sense of the word.
+
+2026: Iam in Paradise Lost, tiki speakeasy of the Lower East Side, with Gianni de Falco (with Will Church, with Kid Charlemagne, with Maurice Marion). Iam drinking a pig's blood infusion, and thinking of Circe. Nearby, a table has ordered a flaming head of Frankenstein's monster. The smoke of dry ice snakes and curls through bamboo and palm frond. In the bathrooms, speakers project a recording of Milton's _Paradise Lost_... 
+
+* * *
 
 The temperature, like the tides, now rises. 
 
@@ -890,18 +899,6 @@ And we? Are future fossils. Din, din, dawn.
 
 _Stay, Adder; Adder, stay..._
 _Adder stay, Adder..._
-
-# Runoff	
-
-## Dark Side + Michael J Rockefeller
-
-- Michael Rockefeller, collecting native art in Dutch New Guinea, would disappear in 1961. All the King's copters and all the King's men, couldn't find Michael in all of that fen. 
-- 2014: Carl Hoffman publishes _Savage Harvest: A Tale of Cannibals, Colonialism, and Michael Rockefeller's Tragic Quest for Primitive Art_, recounting conversations with indigenous men in the area that Rockefeller had been killed and his brains eaten.
-- He is collecting and photographing Asmat art—shields, masks, and in particular bisj poles—an Asmat homage to the dead, for display in New York—and even human skulls, which the Asmat considered art, or at least ritual display.
-- Devoured by the jungle that lures you in (cf Sumac's "Lure of the Unknown Love")
-- Which is what the jungle would become, for the Vietnam generation. Not a light excursion of temporarily losing yourself, but total consuming disintegrating madness. Joseph Conrad shit.
-- Cook is killed by natives, on his third Pacific expedition, in Hawaii's Kealakekua Bay. His body is dismembered and distributed piece by piece among the local chieftains.
-- While circumnavigating the island, Banks and Cook found: At the entrance to a Tahitian longhouse, were fifteen human under-jaw bones, appearing "quite fresh, not one at all damagd even by the loss of a Tooth." War trophies, with hints of cannibalism, and the lack of missing teeth suggesting capture and sacrificial slaughter. They find a wicker man made from basketwork and covered in feathers.
 
 ## Bill Finnegan
 
