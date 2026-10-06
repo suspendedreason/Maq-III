@@ -454,11 +454,11 @@ Of special note was eden ahbez, of 1960's exotica LP _Eden's Island_, who spelle
 
 Above all, tiki's music was moody and libidinal. Phil Ford, "Taboo": "The human objects of orientalist perceptions are unreasoning, instinctual, indolent, childish, cruel, sexual—the old colonial hand's half-wishful inversion of his own self-understanding." The "dark" and Dionysian, abandoned in the pursuit of Apollonian administrative ideals.^[Anne Carson's rendition of Euripides' _Bakkhai_ brilliantly brings this Bakkhic lust into terms with our contemporary.] But also the innocence of childhood, given up in pursuit of adulthood. 
 
-These were the devil's serpentine temptations: luscious lust and painful passion. Protean forces. Part of the lizard brain, perhaps. And yet seemingly paradisal. What if all this civilization, all this self-restraint, shackled, rather than liberated man? Rousseau's timeless query. 
+These were the devil's serpentine temptations: luscious lust and painful passion. _Wouldst thou like to live deliciously? Remove thy shift..._^[Robert Eggers, _The VVitch_.] Protean forces. Part of the lizard brain, perhaps. And yet seemingly paradisal. What if all this civilization, all this self-restraint, shackled, rather than liberated man? Rousseau's timeless query. 
 
 The grass always _seemed_ greener, yes—but could we have our civilization and dispose of it too? Imbibe the pagan fruits, and move to pagan basslines? A vacation from our problems—a daydream—the hi-fi set and the film projector allowing us a reprieve from adult obligations, the cognitive colonization of modernity. 
 
-But were longings so easily quenched, or did they only create more desires? Some are content with armchair travels; there are others for whom such books are gateways to the actual Amazon. Still, film after Hollywood film depicted the figurative soldier on civilizational AWOL—surfers, beachcombers, drop-outs, men running from their old lives, and responsibility—only to inevitably be persuaded—usually by a woman—to return to his station.
+But were longings so easily quenched, or did they only create more desires? Some are content with armchair travels; there are others for whom such books are gateways to the actual Amazon. _Wouldst thou like to see the world?_^[Robert Eggers, _The VVitch_.] Still, film after Hollywood film depicted the figurative soldier on civilizational AWOL—surfers, beachcombers, drop-outs, men running from their old lives, and responsibility—only to inevitably be persuaded—usually by a woman—to return to his station.
 
 By the 60s, young Americans were asking whether the grass really was greener. Whether pagan energies might not just act as a destination for psychic vacations, but remake American life.
 
