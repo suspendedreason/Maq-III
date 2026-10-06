@@ -87,7 +87,7 @@ The sea cure they called it—in the old days, when patients took to coasts for 
 
 Escape to the Source... Dissolve in a warm pond... Leave the glossy glassy grid behind. Nilsson—rather, Neil: "I'm goin' where the sun keeps shinin'... Bankin' off of the northeast winds. Sailin' on a summer breeze. And skippin' over the ocean like a stone." Even Acker Bilk did a version. It was the 60s' "Over The Rainbow." Following nature's currents to a place more paradisal. Another side, another world.
 
-Everyone seeking that truegeld, heliotropic. Chasing the sunshine—heading south to Mexico, Florida; west to California—past the Gates of Gibraltar—heading to Frisco and the Haight, for a new beginning at the end of the world. Else turning back and back—to timedawn's pagan prelinguistics—back when man was free, before "il est dans les fers." (The shackles.) Blotters like: _Blue Mist, Clear Light, Orange Sunshine_...
+Everyone seeking that truegeld, heliotropic. Finding themselves East of Eden. Chasing the sun, going where it never gets cold. _Why, you can reach out anywhere and pick an orange._^[Steinbeck, _The Grapes of Wrath_.] Heading south to Mexico and Florida; or west to California—past the Gates of Gibraltar—heading to Frisco and the Haight, for a new beginning at the end of the world. Else turning back and back—to timedawn's pagan prelinguistics—back when man was free, before "il est dans les fers." (The shackles.) Blotters like: _Blue Mist, Clear Light, Orange Sunshine_...
   
 "This ole world may never change the way it's been," begins "The Dolphins"—"and all the ways of war can't change it back again." Neil searched, in many lyrics, for some original and lost Pacific pacifism. He wasn't alone in this—Neil Young could make a martyr out of Moctezuma's Aztecs, and his "palace in the sun"—where "Hate was just a legend / And war was never known." 
 
@@ -316,7 +316,7 @@ A kind of mirror-world, equal and opposite. Montaigne would describe the Tupinam
 
 It is fitting, then, that the best contemporary interpretation, of Europe's early encounters with Tahiti, is that the Europeans were shown a careful performance of Tahitian life. The violent backstage of political turmoil and inter-chiefdom war was deliberately hidden from their view. Casual sex was not common among the Tahitian women—rather, women had been given to the Western visitors in their role as honored guests. 
 
-Utopia as mirror-image, as negation. Savages do it too. Melville, in _Typee_, describes the Marquesas as a place of "no foreclosures of mortgages, no protested notes, no bills payable, no debts of honor... no destitute widows... no beggars." Sarah Bakewell's 2010 biography of Montaigne points us to an ancient Sumerian text of similar structure:
+Utopia as mirror-image, as negation. Savages do it too. Melville, in _Typee_, describes the Marquesas as a place of "no foreclosures of mortgages, no protested notes, no bills payable, no debts of honor... no destitute widows... no beggars." Sarah Bakewell's biography of Montaigne points us to an ancient Sumerian text of similar structure:
 
 > Once upon a time, there was no snake, there was no scorpion,
 > There was no hyena, there was no lion,
@@ -325,6 +325,25 @@ Utopia as mirror-image, as negation. Savages do it too. Melville, in _Typee_, de
 > Man had no rival.
 
 The irony was that man's peerless status was precisely a product of his technical progression. Bakewell cites Seneca's fantasy: That in a world without houses, we would sleep better, for lack of groaning timbers in the night to wake us.
+
+* * *
+
+
+England got there first. They called it _die englische Krankheit_, on the Continent. The English were first to the industrial revolution, and they were first to its consequences.^[And the English colonized themselves first, it was often quipped.] Coal smoke absorbs UVB, children are kept in factories (or classrooms) out of the light, and by the 1910s and 20s, many children across Europe have rickets: unmineralized bones and deformed pelvis; bowing legs, and beaded ribs' rachitic rosary. 
+
+A lack of vitamin D. Some were treated technologically, with a quartz Höhensonne—or high-altitude sunlamp. Infants were bathed in their artificial light, on the white sheets of hospitals. Summer in a bulb—as Beddoes and Davy had sought to bottle sea air, in Bristol.^[See also Sunkist, which emerges as a brand in 1907 to represent California citrus growers: selling sunshine in a bottle.] Other children took to the streets, shirtless, or attended Alpine boarding schools, where they sat in boxer briefs at their desks in the snow. Aristocrats and noble women lay like lizards in the sun. Roman solariums were built, for _apricatio_, among Swiss spas, and clinics for surgical TB.^[Davos, host extraordinaire of lizard-men, was a famous site of such sanatoria in the 19th C. Mann's wife Katia was a patient there; his experience visiting her became the basis of _The Magic Mountain_... The novel is also based in the tradition of the Tannhäuser legend, famously adapted by Wagner—Tannhäuser being a knight who discovers the cavern-home of Venus, and is bewitched into pagan revelry—kept in quasi-imprisonment, Calypso-like, unable to leave so rapt is his worshipping of the goddess. Only a thunderbolt shatters his stupor (like some [[Book of Pearls|Egyptian slumber]])... Mann's Mynheer Peeperkorn is worth a study of his own.] 
+
+Suddenly, the semantics of bronze and pallid skin had switched: It was the upper classes who sent their children to such clinics, or to the sea-side, while the working class, though soot-cheeked, would stay as white as snow. (Pallid, like the "Pale warriors, death-pale were they all" of Keats.)
+
+Eventually, the passion for sun cure would fade like a tan, with the discovery of skin cancer—a mutation to cells caused by exposure to the sun's radiation. "Ultraviolet radiation is good for life," quips Ian Malcolm in _Jurassic Park_. "It's powerful energy. It promotes mutation, change. Many forms of life will thrive with more UV radiation," once the ozone's depleted.
+
+* * *
+
+Venice is a planned community—a resort zone, really. Abbot Kinney—who'd made his fortune on the New World crop, tobacco—had founded the settlement in 1905 as the Venice of America, digging channels and canals in the marshy land, draining the swamp and building miniature railways, and floating gondolas, and building amusements like the Coney of the West. It is not as established a surf hotspot as Malibu, several miles to the north, but George Freeth, an early surfer, gives lessons.
+
+1929, that pivotal year, and streets are paved over many of the old canals. Oil is struck on the peninsula, and within months, hundreds of derricks line whatever waterways remain. The resort zone shutters and the area merges into the city of Los Angeles—swallowed by a larger grid. Now the Slum by the Sea, squatters and bohos arrive, including beatniks, and eden ahbez, who performs at coffeehouses with fellow nature boy Robert Wallace. Ray Bradbury, author of rocketship stories for boys, spends the 1940s in Venice writing _The Martian Chronicles_—before moving a few miles inland, and adapting _Moby-Dick_ for Huston and Hollywood.
+
+In 1934, the Works Progress Administration had installed exercise equipment in Santa Monica—the original Muscle Beach. The Nature Boys would drop by sometimes, selling raw foods to the pagan bodycultists off the boardwalk. When it closed, in the 50s, the name migrated to Venice Beach's recreation center, becoming the body-cult Muscle Beach of Schwarzenegger, Ferrigno, and Columbu.
 
 * * *
 
@@ -567,13 +586,7 @@ And yet, as the Hollywood ethics committee repeatedly reminds us, these men are 
 
 (In this, we are still in the 17th century: Even as Crusoe lives out armchair travelers' fantasies, we are repeatedly warned against his foolishness, his wretchedness—told of the superiority of a modest, tranquil, quasi-middleclass life.)
 
-Café Frankenstein's sold in 1960—a year after _Gidget_—and the building is demolished in 1962—the year before _Beach Party_. A parking lot is erected in its place. Local lore, transmitted by [one Rob Clements](https://robclements.substack.com/p/cafe-frankenstein-b1b), tells us that Joni Mitchell's "Pave paradise; put up a parking lot" stems not from her time in Hawaii, but from this demolition. 
-
-Dennis Wilson, Beach Boy, dies drunk and diving for [[Book of Pearls|pearls]]. The _SMiLE_ sessions collapse as Brian loses his mind to drugs, and Mike Love badgers Van Dyke Parks over "columnated ruins domino" and other "acid alliterations." The record will wash up on record collectors' shores for the next forty years, flotsam of some colossal wreck. Manson, friends with the band, spends his life and dies in prison. In Vacaville, a fellow inmate pours paint thinner on Manson's body and lights it on fire, claiming Manson had objected to his Hare Krishna chants. 
-
-Morrison dies in Paris at 27 proper, and joins the pantheon a golden youth. Aldous Huxley, author of the utopian _Island_, has the best go of it, passing peacefully on LSD, administered by his wife, the day that Kennedy's killed. The Pneumatic Institution shutters its research after typhus breaks out in Bristol, 1800; Davy departs, to join Banks in Westminster at the Royal Institution. The German-Romantic love of nature, emerging as _Lebensreform_, morphs, in the 20s and 30s, to völkisch blood and soil, celebrating the vitalizing powers of Nordic sun and sky. At Charlottesville, 2017, white supremacists march citronella tiki torches through the UVA campus; a veterans association, condemning the march, cites Shaw: "Liberty means responsibility. That is why most men dread it." All things must pass.
-
-Gypsy Boots moves into a house and settles down. Interviewer: "Does your wife go along with this beachcombing life? I mean, does she enjoy alfalfa and peanuts and those sorts of things." Boots: "Well, she did for three months but then afterward the mosquitoes got her, and she got tired of peanuts, tired of climbing fig trees for breakfast... I compromised and we got half of a house, I mean a little house, a cottage, a room."
+* * *
 
 In the wake of the _Beach Party_ and _Gidget_ films (and their endless sequels and TV spinoffs^[_Gidget Goes Hawaiian_, _Gidget Goes to Rome_; _Muscle Beach Party_, _Bikini Beach_, _Pajama Party_, _Beach Blanket Bingo_, _How to Stuff A Wild Bikini_]), Malibu Beach with its "Pit" becomes the most famous break in the world. And the oldtimers are displaced, move on. Jamie Brisick on Malibu's Miki Dora, who serves as a stunt double in the _Gidget_ and _Beach Party_ films which stole his break forever:  
   
@@ -585,6 +598,16 @@ With surf's popularization, Dora rejects his Malibu haunt, flashing his ass to s
 
 * * *
 
+Café Frankenstein's sold in 1960—a year after _Gidget_—and the building is demolished in 1962—the year before _Beach Party_. A parking lot is erected in its place. Local lore, transmitted by [one Rob Clements](https://robclements.substack.com/p/cafe-frankenstein-b1b), tells us that Joni Mitchell's "Pave paradise; put up a parking lot" stems not from her time in Hawaii, but from this demolition. 
+
+Dennis Wilson, Beach Boy, dies drunk and diving for [[Book of Pearls|pearls]]. The _SMiLE_ sessions collapse as Brian loses his mind to drugs, and Mike Love badgers Van Dyke Parks over "columnated ruins domino" and other "acid alliterations." The record will wash up on record collectors' shores for the next forty years, flotsam of some colossal wreck. Manson, friends with the band, spends his life and dies in prison. In Vacaville, a fellow inmate pours paint thinner on Manson's body and lights it on fire, claiming Manson had objected to his Hare Krishna chants. 
+
+Morrison dies in Paris at 27 proper, and joins the pantheon a golden youth. Aldous Huxley, author of the utopian _Island_, has the best go of it, passing peacefully on LSD, administered by his wife, the day that Kennedy's killed. The Pneumatic Institution shutters its research after typhus breaks out in Bristol, 1800; Davy departs, to join Banks in Westminster at the Royal Institution. The German-Romantic love of nature, emerging as _Lebensreform_, morphs, in the 20s and 30s, to völkisch blood and soil, celebrating the vitalizing powers of Nordic sun and sky. At Charlottesville, 2017, white supremacists march citronella tiki torches through the UVA campus; a veterans association, condemning the march, cites Shaw: "Liberty means responsibility. That is why most men dread it." All things must pass.
+
+Gypsy Boots moves into a house and settles down. Interviewer: "Does your wife go along with this beachcombing life? I mean, does she enjoy alfalfa and peanuts and those sorts of things." Boots: "Well, she did for three months but then afterward the mosquitoes got her, and she got tired of peanuts, tired of climbing fig trees for breakfast... I compromised and we got half of a house, I mean a little house, a cottage, a room."
+
+* * *
+
 And the real Doctor Frankenstein? Philosopher Charles Taylor speaks of an earlier, premodern way of being: of a porous, unbuffered self in a living world, suffused with mind and spirit, strange energies and forces, contagions and currents. (Before the wax of reason buffered their siren song.) Only within this context can we understand the effect, on a 19th C viewer's imagination, of galvanic demonstration: corpses twitching; dead lungs wheezing, blowing out candles; bodies sitting up within their graves...
 
 They were Sixties radicals, the English Romantics. Coleridge planned an egalitarian, property-less commune, in America, on the banks of the post-Revolution Susquehanna. The site had been chosen for its exotic name, and for Priestley's having lived there. But the plan crumbled over differences in vision, and the division of labor. Mary Shelley's father, William Godwin, was himself opposed to the monopoly of marriage—was suspicious of all binding promise and commitment that might limit personal freedom. After his daughter took a similar line, Godwin was visited by second thoughts.
@@ -593,11 +616,7 @@ Claire Clairmont, Shelley's stepsister, would have a child with Byron—Byron, L
 
 * * *
 
-For a decade in Venice Beach, the Beatniks gather, smoke tea, and dream of another way of being: something rawer, more intuitive, more in touch with man's animal side. Something Dionysian. Free love. Intoxication. Some antidote to Puritanism. All these ways of dreaming alterity. As, in Harvard, Timothy Leary is beginning to experiment with psychedelics. In New York, the post-Beatnik Greenwich folk revival—obsessed with tradition, roots, and authenticity—seeks a similar time-travel, a similar transport from the machine-like qualities of midcentury capital.
-
-Venice is a planned community—a resort zone, really. Abbot Kinney—who'd made his fortune on the New World crop, tobacco—had founded the settlement in 1905 as the Venice of America, digging channels and canals in the marshy land, draining the swamp and building miniature railways, and floating gondolas, and building amusements like the Coney of the West. It is not as established a surf hotspot as Malibu, several miles to the north, but George Freeth, an early surfer, gives lessons.
-
-1929, that pivotal year, and streets are paved over many of the old canals. Oil is struck on the peninsula, and within months, hundreds of derricks line whatever waterways remain. The resort zone shutters and the area merges into the city of Los Angeles—swallowed by a larger grid. Now the Slum by the Sea, squatters and bohos arrive, including beatniks, and eden ahbez, who performs at coffeehouses with fellow nature boy Robert Wallace. Ray Bradbury, author of rocketship stories for boys, spends the 1940s in Venice writing _The Martian Chronicles_—before moving a few miles inland, and adapting _Moby-Dick_ for Huston and Hollywood.
+For a decade in Venice Beach, the Beatniks had gathered to smoke tea and dream of another way of being: something rawer, more intuitive, more in touch with man's animal side. Something Dionysian. Free love. Intoxication. Some antidote to Puritanism. All these ways of dreaming alterity. As, in Harvard, Timothy Leary was beginning to experiment with psychedelics. In New York, the post-Beatnik Greenwich folk revival—obsessed with tradition, roots, and authenticity—seeks a similar time-travel, a similar transport from the machine-like qualities of midcentury capital.
 
 Bliss it was in that dawn, primitives of a future and unknown age. 1965 and Morrison, homeless and broke, reconnects with former classmate Ray Manzarek on the sands of Venice, and together they form The Doors, named for _The Doors of Perception_. A mural, off the Speedway, commemorates the moment.
 
@@ -637,7 +656,7 @@ Pynchon had begun his working life at Boeing, writing technical docs for their s
 
 * * *
 
-1995: "Misirlou" is featured in Tarantino's _Pulp Fiction_, whose soundtrack is often credited for reviving surf rock. And this author, living in the shadow of his parents' pop culture, would spend childhood hours gazing into the massive aquarium at Moondoggy's Surf Shop—named for the _Gidget_ looker—in his downtown California hometown. Perhaps he is wearing his rainbow Birkenstock sandals—a brand dating back to 18th century Germany, but debuting its signature single-buckle sandal in 1963 as a gymnastics or "fitness" sandal, and quickly becoming a symbol of the anti-war movement. He attends SeaWorld, six hours south in San Diego, and the Monterey Aquarium, just two hours north. In high school, he works as a lifeguard, and travels to Oahu.
+1995: "Misirlou" is featured in Tarantino's _Pulp Fiction_, whose soundtrack is often credited for reviving surf rock. And this author, living in the shadow of his parents' pop culture, would spend childhood hours gazing into the massive aquarium at Moondoggy's Surf Shop—named for the _Gidget_ looker—in his downtown California hometown. Perhaps he is wearing his rainbow Birkenstock sandals—a brand dating back to 18th century Germany, but debuting its signature single-buckle sandal in 1963 as a gymnastics or "fitness" sandal, and quickly becoming a symbol of the anti-war movement. He attends SeaWorld, six hours south in San Diego, and the Monterey Aquarium, just two hours north. In high school, he works as a lifeguard, and travels to Oahu. He listends endlessly to a cassette tape of Van Dyke Parks's 1972 _Discover America_—his first substantial contact with Caribbean and calypso musics. 
 
 * * *
 
@@ -652,14 +671,12 @@ Near album's end, the South Pacific pleasure-dream's directly treated. Merrit st
 > Got yams and cabbages
 > She lives in a dome
 > I don't care if I never get home...
-
+> 
 > My girl is the queen of the jungle folk
 > You should see the things
 > We see when we smoke
-> We think all of life is a funny joke
-> She's sharp as a tack
-> I don't care if I never get back...
-
+> We think all of life is a funny joke...
+> 
 > My girl is the queen of ten villages
 > We live on the fruits
 > Of her pillages
@@ -726,7 +743,7 @@ As if there were cycles, to it. 1760s. 1800s, 10s, and 20s. 1860s, 70s, 80s. 191
 
 * * *
 
-2015: The author discovers a cassette tape of Van Dyke Parks's 1972 _Discover America_. It is his substantial real contact with Caribbean and calypso musics. 
+2003: Arnold Schwarzenegger is elected Governor of California. He will serve two consecutive terms.
 
 2021: In the midst of the COVID pandemic, a TikTok trend circulates, citing a primordial "diving reflex" triggered by splashing cold water on the face—a cure, the influencers claim, for the anxiety and depression of modern life.
 
@@ -869,17 +886,6 @@ Dwight Garner:
 
 Finnegan's father producer for _Hawaii Five-O_
 
-- In 1934, the Works Progress Administration had installed exercise equipment in Santa Monica—the original Muscle Beach. The Nature Boys would drop by sometimes, selling raw foods to the pagan bodycultists off the boardwalk. When it closed, in the 50s, the name migrated to Venice Beach's recreation center, becoming the Muscle Beach of Schwarzenegger, Ferrigno, and Columbu.
-
-## Rickets, Sun Cure
-
-- England got there first. They called it _die englische Krankheit_, on the Continent. The English were first to the industrial revolution, and they were first to its consequences.^[And the English colonized themselves first, it was often quipped.] Coal smoke absorbs UVB, children are kept in factories (or classrooms) out of the light, and by the 1910s and 20s, many children across Europe have rickets: unmineralized bones and deformed pelvis; bowing legs, and beaded ribs' rachitic rosary. 
-
-- A lack of vitamin D. Some were treated technologically, with a quartz Höhensonne—or high-altitude sunlamp. Infants were bathed in their artificial light, on the white sheets of hospitals. Summer in a bulb—as Beddoes and Davy had sought to bottle sea air, in Bristol.^[See also Sunkist, which emerges as a brand in 1907 to represent California citrus growers: selling sunshine in a bottle.] Other children took to the streets, shirtless, or attended Alpine boarding schools, where they sat in boxer briefs at their desks in the snow. Aristocrats and noble women lay like lizards in the sun. Roman solariums were built, for _apricatio_, among Swiss spas, and clinics for surgical TB.
-
-^[Davos, host extraordinaire of lizard-men, was a famous site of such sanatoria in the 19th C. Mann's wife Katia was a patient there; his experience visiting her became the basis of _The Magic Mountain_... The novel is also based in the tradition of the Tannhäuser legend, famously adapted by Wagner—Tannhäuser being a knight who discovers the cavern-home of Venus, and is bewitched into pagan revelry—kept in quasi-imprisonment, Calypso-like, unable to leave so rapt is his worshipping of the goddess. Only a thunderbolt shatters his stupor (like some [[Book of Pearls|Egyptian slumber]])... Mann's Mynheer Peeperkorn is worth a study of his own.] Suddenly, the semantics of bronze and pallid skin had switched: It was the upper classes who sent their children to such clinics, or to the sea-side, while the working class, though soot-cheeked, would stay as white as snow. (Pallid, like the "Pale warriors, death-pale were they all" of Keats.)
-
-- Eventually, the passion for sun cure would fade like a tan, with the discovery of skin cancer—a mutation to cells caused by exposure to the sun's radiation. "Ultraviolet radiation is good for life," quips Ian Malcolm in _Jurassic Park_. "It's powerful energy. It promotes mutation, change. Many forms of life will thrive with more UV radiation," once the ozone's depleted.
 
 ## Children
 
