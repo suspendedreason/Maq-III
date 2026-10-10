@@ -959,7 +959,7 @@ Time flows one way. Return pre-empted, there is room for reflection, but none fo
 
 Nor is there paradise, nor panacea, nor purest white. Only meadows, filled with flowers of many colors; and the tangled knot of trellis'd vine; and mountain peaks in fog. In my end is my beginning. Are you sleeping, Brother John?
 
-In the twilight of Man is his new dawn. Sun bleeds red on a hazed horizon.
+In the twilight of Man is hisß dawn. Sun bleeds red on a hazed horizon.
 
 And we? Are future fossils. Din, din, dawn.
 
