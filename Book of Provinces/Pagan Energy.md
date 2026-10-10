@@ -1,3 +1,11 @@
+<!-- 
+
+I should probably cut the Pink Floyd stuff—it feels too peripheral?
+
+I am not sure how I feel about 2020s, Trump contemporary stuff.  
+
+-->
+
 ---
 aliases:
   - California Tiki, Pagan Paradise
@@ -87,8 +95,8 @@ The sea cure they called it—in the old days, when patients took to coasts for 
 
 Escape to the Source... Dissolve in a warm pond... Leave the glossy glassy grid behind. Nilsson—rather, Neil: "I'm goin' where the sun keeps shinin'... Bankin' off of the northeast winds. Sailin' on a summer breeze. And skippin' over the ocean like a stone." Even Acker Bilk did a version. It was the 60s' "Over The Rainbow." Following nature's currents to a place more paradisal. Another side, another world.
 
-Everyone seeking that truegeld, heliotropic. Finding themselves East of Eden. Chasing the sun, going where it never gets cold. _Why, you can reach out anywhere and pick an orange._^[Steinbeck, _The Grapes of Wrath_.] Heading south to Mexico and Florida; or west to California—past the Gates of Gibraltar—heading to Frisco and the Haight, for a new beginning at the end of the world. Else turning back and back—to timedawn's pagan^[_Pagan_, Latin for village and countryside, _campagna_; as "savage" from Latin _silva_, a wild wood.] prelinguistics—back when man was free, before "il est dans les fers." (The shackles.) Blotters like: _Blue Mist, Clear Light, Orange Sunshine_...
-  
+Everyone seeking that truegeld, heliotropic. Finding themselves East of Eden. Chasing the sun, going where it never gets cold. _Why, you can reach out anywhere and pick an orange._^[Steinbeck, _The Grapes of Wrath_.] Heading south to Mexico and Florida; or west to California—past the Gates of Gibraltar—heading to Frisco and the Haight, for a new beginning at the end of the world. Else turning back and back—to timedawn's pagan^[_Pagan_, Latin for village and countryside, _campagna_; as "savage" from Latin _silva_, a wild wood.] prelinguistics—back when man was free, before "il est dans les fers." (The shackles.) _Blue Mist, Clear Light, Orange Sunshine_...
+
 "This ole world may never change the way it's been," begins "The Dolphins"—"and all the ways of war can't change it back again." Neil searched, in many lyrics, for some original and lost Pacific pacifism. He wasn't alone in this—Neil Young could make a martyr out of Moctezuma's Aztecs, and his "palace in the sun"—where "Hate was just a legend / And war was never known." 
 
 "Everybody's Talkin" takes, as its theme, the retreat from urban noise, the peace of inner echoes and sea breezes. The oceans and their marine life—in part thanks to the rise of public aquariums, and theme parks like 1964's SeaWorld—were part of Sixties pastoralism, in a way they'd never figured into earlier arcadias. That sea, the sea, no longer dangerous wilderness, but home of tranquil kelp bed, turquoise waters, colorful reef. H.D.'s _Sea Garden_; Ringo's cephalopodan lair. Jacques Cousteau (_The Silent World_). Verne's _20,000 Leagues_ becomes a Disney film and Magic Kingdom ride, the undersea tamed like the mountains were tamed, out of all subliminity. And when a photo of the whole earth was released to a waiting American public, that precious, precarious, pale blue dot was blue, blue, the blue of the sea. 
@@ -155,7 +163,7 @@ Two marines from the _Endeavour_ abandon their posts, hoping to stay on Tahiti
 
 On reaching London, Banks breaks off his engagement with Harriet Blosset. Holmes: "It was obvious now that, whatever else, his experiences had left Banks utterly unfit for a quiet, regular, married life." Banks becomes infamous for the cancelled engagement and his sexual behaviors post-Tahiti. There are rumors of illegitimate children, rumors that Banks and the Lord Sandwich are cavorting with unmarried young women on Sandwich's estate, even re-enacting Tahitian rites and orgies. But society, and the women in his life, conspire to civilize and settle him. Banks's sister pressures him to become "enlightened with the Bright Sunshine of the Gospel," and encourages his marriage. "The daring young botanist and explorer was slowly turn[ed] into a landlocked collector and administrator."^[Holmes] Banks dons a suit of respectability, ascends through the hierarchies of several scientific society, and never travels again. 
 
-But foreign ideas would find their way to Banks—washing up on Europe's shores—a Continent alive with revolution's fervor, soon to be drenched in revolution's blood. William Wordsworth was present in France when the world fell apart: "Bliss was it in that dawn to be alive, / but to be young was very heaven!" he wrote of his enthusiasm, feeling at the brink of a new age, coincident with his own adulthood. All were "called upon to exercise their skill, / Not in Utopia, subterranean fields, / Or some secreted island, Heaven knows where!" Utopia was still a new word, then—coined by Thomas More, to describe an island in the New World. 
+But foreign ideas would find their way to Banks—washing up on Europe's shores—a Continent alive with revolution's fervor, soon to be drenched in revolution's blood. William Wordsworth was present in France when the world fell apart: "Bliss was it in that dawn to be alive, / but to be young was very heaven!" he wrote of his enthusiasm, feeling at the brink of a new age, coincident with his own adulthood. The West Wind was a "trumpet of prophecy" carrying revolutionary renewal across Europe, and the poet was merely a wind instrument—a medium, an Aeolian harp. All, in this time, were "called upon to exercise their skill, / Not in Utopia, subterranean fields, / Or some secreted island, Heaven knows where!" Utopia was still a new word, then—coined by Thomas More, to describe an island in the New World. 
 
 Tahiti was not the cause of the French Revolution, but it was one in a host of contributing streams. Accounts had been published across Europe of Bougainville and Cook's visits, captivating French and Anglophone armchair travelers alike. Rousseau's ideas enjoy renewed support. Sade's _Aline et Valcour_ features a utopian island kingdom Tamoé based on travelogues of Tahiti. Diderot—having, like Rousseau, read Montaigne's "On Cannibals"—pens 1772's _Supplement to the Voyage of Bougainville_, offering Tahiti as a model for reforming European sexual relations, including the relaxation of marriage, free love among the young, and physical pleasure during sex. The Tahitians, he claimed, were living in a "state of grace," unfallen—almost as if untouched by sin. 
 
@@ -374,7 +382,7 @@ Forests, jungles, and desert isles are frequently sites of Western antistructure
 
 How not to bring it back? Once you've met the monster at the edge of the map—or met the monster that is yourself—how do you keep it from following you home? Herakles, hallucinating—driven lizard-mad by Hera—cannot manage it; he slays his children, believing them enemies, in a mythic portrayal of post-traumatic stress disorder.^[Euripides, _Herakles_, 416BCE.] How to contain a civilizational breakdown? How to stop its spreadings?
 
-And the expectation on return? To be a man in a gray flannel suit, to join the Midtown morning commute, member of the Greatest Generation. A tidy, seamless and suburban existence: to care, again, about games of appearances, about hemlines and speech, and courtly manners, and all the niceties denuded by the war. 
+And the expectation on return? To be a man in a gray flannel suit, to join the Midtown morning commute, member of the Greatest Generation. A tidy, seamless and suburban existence: to care, again, about games of appearances, about hemlines and speech, and courtly manners, and all the niceties denuded by the war. To people the towers of glass and of steel. _There is a time for wind to break the loosened pane..._^[T.S. Eliot, "Prufrock."]
 
 A haunting. Or a vector for contagion. The way Columbus—perhaps; the question contested; the record ambiguous, the topic politically charged—brought syphilis to Europe, from first contact in the Caribbean. 
 
@@ -510,7 +518,9 @@ A Revolution was coming. But before the Summer of Love, there was the Endless Su
 
 [NB: I think I need to research + incl at least a paragraph on Hawaiian history here?]
 
-An anthropologist fresh from Polynesia turns his eyes to L.A. beaches. Professor Sutwell is our Doctor Frankenstein, our Margaret Mead, our Joseph Banks—our scientist, studying alterity. What animating energies, what foreign contagions, had the westerlies blown to American shores? _What wrath hath Fathers brought us back from that Pacific, gifting all the nation's sorry Sons and Daughters?_ Banks had observed surfers in Tahiti; other European observers had noted similar practices on the West African coast. Now, Americans learn of it chiefly through Hawaii. Twain and London had both taken boards out, past Aloha Island break, before that heterotopia was swallowed by Empire. Now, all of Malibu was inflamed, applying bronzer and catching waves.
+An anthropologist fresh from Polynesia turns his eyes to L.A. beaches. Professor Sutwell is our Doctor Frankenstein, our Margaret Mead, our Joseph Banks—our scientist, studying alterity. What animating energies, what foreign contagions, had the westerlies blown to American shores? (As the Polynesians would ask, What tradewinds?) 
+
+_Ye what wrath hath Fathers brought us back from that Pacific, gifting all the nation's sorry Sons and Daughters?_ Banks had observed surfers in Tahiti; other European observers had noted similar practices on the West African coast. Now, Americans learn of it chiefly through Hawaii. Twain and London had both taken boards out, past Aloha Island break, before that heterotopia was swallowed by Empire. Now, all of Malibu was inflamed, applying bronzer and catching waves.
 
 Sutwell float-planes in from Micronesia to the beaches of Malibu—from cannibals to the Cali coast. He is writing a book titled _The Behavior Patterns of the Young Adult and its Relation to Primitive Tribes_. He is a Harvard man. His research materials include Mead's _Coming of Age In Samoa_ plus studies on puberty rites and Aztec fertility ceremonies. Sutwell describes himself as an explorer, searching for "contact." He is an infiltrator of the surf subculture, an outsider who must learn a new dialect, a new set of aesthetic and moral principles, and the sport at their center.
 
@@ -571,15 +581,17 @@ The Professor gazes toward "Big Daddy," who is snoring in the corner. Is there a
 
 For too long, the youth have tended their fires in darkness, at the village edge. Our happy ending, in these films, consists always of the dropouts being brought within the fold again. In Big Daddy finding the right word, and waking up. Sutwell is that speaker, for America, in _Beach Party_. In _Gidget_, the Big Kahuna puts away his board and becomes a commercial pilot—finding a licensed way to fly within corporate hierarchy. The rest of his cult packs up and goes to college, as a young American should. And Gidget? Is gifted a more class-appropriate romantic partner, to cement her social standing.^[A strange monomythic variant. How many infant princes, from Moses to Sargon, Romulus to Oedipus to Skywalker, are exiled to the wilderness? Raised by wolves, or hermits and farmers, and growing strong in the wild—fit to take ownership of the courts. Even Prospero, in Shakespeare's _Tempest_.]
 
-The surfers of _Gidget_'s Malibu are almost Randian in their initial rejection of society and its structure of debt and mutual obligation, in their valorization of freedom as ultimate end. (It is often forgotten, because it complicates our current political boundaries, that Rand's objectivism was influential in hippy counterculture; the movements's worldviews had significant overlap.) Cue Moondoggy, flexing the philosophy: "The way we see it round here, the Kahuna and me, nobody owes anybody anything. Not if they play it smart, not if they don't let themselves get involved." The natural law of self-interest, guided by reason. The right to exit systems acting contrary to interest. "To join Kahuna's beach is to trade in the pressures of the establishment for an idyllic existence that asks very little of escapee"^[Henderson & Foshko.]: Calypso's island.
+* * *
+
+The surfers of _Gidget_'s Malibu echo Rand and Rousseau in their initial rejection of society and its structure of debt and mutual obligation, in their valorization of freedom as ultimate end.^[It is often forgotten, because it complicates our current political boundaries, that Ayn's objectivism was influential in hippy counterculture; the movements's worldviews had significant overlap.] Cue Moondoggy, flexing the philosophy: "The way we see it round here, the Kahuna and me, nobody owes anybody anything. Not if they play it smart, not if they don't let themselves get involved." A time-honored American tradition: the Deist natural law of self-interest guided by reason. The right to exit systems acting contrary to interest. "To join Kahuna's beach is to trade in the pressures of the establishment for an idyllic existence that asks very little of escapee"^[Henderson & Foshko.]: Calypso's island.
 
 A constant refrain, this—the American man gone native in Polynesia, or dropping out of the gray flannel life for Pacific paradise. 1958's _Enchanted Island_, a Technicolor adaptation of Melville's _Typee_, in which American sailors literally jump ship (floating civilization) to live among cannibals. 1957's _Captain David Grief_, 1959's _Adventures in Paradise_, and 1962's _The Beachcomber_. The 1953 United Artists drama _Return to Paradise_ (also a Michener adaptation) in which Gary Cooper plays an American beachcomber who stays too long in on the shores of Samoa.^[Beachcomber: One who wanders the coastline, searching for valuable debris, washed by tides upon the beach, that he might sell or trade. Richard Henry Dana coined the word, but Melville popularized it, in his autobiographical _Omoo_—having spent some time in Hawaii combing beaches himself.] Sometimes, staying too long means corrupting the natives, as in 1951's _The Bird of Paradise_. More often—and problematically, to a Western eye—it looks like going native. Man is a born nomad, but he must be made to settle.
 
 > Je crois qu’un homme est un nomade. Il est fait pour se promener, pour aller voir de l’autre côté de la colline. Je parle de l’homme, du mâle. Je crois vraiment ça. Et je crois que par essence la femme l’arrête. Alors l’homme s’arrête près d’une femme et puis la femme a envie qu’on lui ponde un oeuf, toujours, toutes les femmes du monde ont envie qu’on lui ponde un oeuf, et je comprends ça. Et puis on pond l’oeuf. Alors l’homme il est bien bon – mais il est gentil, il calcule infiniment moins que la femme. Je ne dis pas que la femme est méchante, je dis que l’homme est con. Voilà ce que je dis. Et l’homme, il reste près de cet oeuf. Et alors il faut de la paille en dessous. Alors on met de la paille. L’homme il va chercher de la paille pour mettre en dessous de l’oeuf. Et puis un jour il pleut. Alors là, il va chercher de la paille, et il fait un toit. Et puis après il y a des courants d’air, alors il bâtit des murs. Et puis après il reste là. Et l’homme est un nomade. Et toute sa vie l’homme – je crois – un homme normal, rêve de foutre le camp... vers des espèces d’aventures quelles qu’elles soient, même si le gars est fonctionnaire depuis quarante ans ; quand on le voit un soir et qu’il essaie de se libérer un peu, il vous dit : « J’aurais voulu être pilote, j’aurais voulu être machin. » Tous les hommes ont envie de faire quelque chose. Et les hommes ne sont malheureux que dans la mesure où ils n’assument pas les rêves qu’ils ont. Alors que la femme a un rêve, c’est de garder le gars. C’est pas méchant, c’est un ennemi.^[Jacques Brel. Machine-generated translation: "I believe a man is a nomad. He's made for wandering, for going to see what's on the other side of the hill. I mean man, the male. I really believe that. And I believe that, by her very nature, woman stops him. So the man stops near a woman, and then the woman wants someone to lay her an egg—always, every woman in the world wants someone to lay her an egg, and I understand that. And so we lay the egg. Now the man, he's a good sort—he's kind, he calculates infinitely less than the woman. I'm not saying the woman is wicked, I'm saying the man is a fool. That's what I'm saying. And the man, he stays by that egg. And then there has to be straw underneath. So we put down straw. The man goes off for straw to put under the egg. And then one day it rains. So now he goes for straw and he makes a roof. And then after that there are drafts, so he builds walls. And then after that he stays there. And man is a nomad. And all his life a man—I believe—a normal man dreams of clearing out… toward some kind of adventure, whatever it is, even if the guy's been a civil servant for forty years; when you see him one evening and he's trying to loosen up a bit, he tells you: "I'd have liked to be a pilot, I'd have liked to be this or that." Every man wants to do something. And men are unhappy only to the extent that they don't own up to the dreams they have. Whereas woman has one dream, and that's to keep the guy. There's no malice in it—she's an enemy."]
 
-Woman is cast as a strange sort of siren—as distraction from the hypnagogy of the waves. As a chance to reintegrate. She stands for involvement, the pairing that leads inexorably to children—to responsibility, duty, all the burdens of the straightworld. She stands for the anchor. As the Hollywood ethics committee repeatedly reminds us, these men are unmoored. Ungrounded, just following the sun. Floating like a jellyfish, the ocean's embodiment of the _Tao Te Ching_. "A man needs goals," Gidget tells us—and the surfbums—on repeat, throughout the film—and she, as a vortex of sexual power, is the force which brings these men back to the straightworld, gets Moondoggy back in school and the Kahuna back in the work force, back in gray flannel—the war-torn fabric of civilization temporarily mended.
+Woman is cast as a strange sort of siren—as distraction from the hypnagogy of the waves. As a chance to reintegrate. She stands for involvement, the pairing that leads inexorably to children—to responsibility, duty, all the burdens of the straightworld. She stands for the anchor. As the Hollywood ethics committee repeatedly reminds us, these men are unmoored. Ungrounded, just following the sun. Floating like a jellyfish, the ocean's embodiment of the _Tao Te Ching_. "A man needs goals," Gidget tells us—and tells the surfbums—on repeat, throughout the film, like a broken record. And Gidget, as a vortex of sexual power, is the force which brings these men back to the straightworld, gets Moondoggy back in school and the Kahuna back in the work force, back in gray flannel—the war-torn fabric of civilization temporarily mended.
 
-(In this, we are still in the 18th century: Even as Crusoe lives out armchair travelers' fantasies, we are repeatedly warned against his foolishness, his wretchedness—told of the superiority of a modest, tranquil, quasi-middleclass life.)
+(In this, we are still in the 18th century: Even as Crusoe lives out armchair travelers' fantasies, we are repeatedly warned by Defoe against his foolishness, his wretchedness—told of the superiority of a modest, tranquil, quasi-middleclass life.)
 
 * * *
 
@@ -593,15 +605,17 @@ And we shall neither fly too close, nor volunteer our wings. Peter Pan is not th
 
 * * *
 
-Café Frankenstein's sold in 1960—a year after _Gidget_—and the building is demolished in 1962—the year before _Beach Party_. A parking lot is erected in its place. Local lore, transmitted by [one Rob Clements](https://robclements.substack.com/p/cafe-frankenstein-b1b), tells us that Joni Mitchell's "Pave paradise; put up a parking lot" stems not from her time in Hawaii, but from this demolition. 
+Café Frankenstein is sold in 1960—a year after _Gidget_—and the building is demolished in 1962—just year before _Beach Party_. A parking lot is erected in its place. Local lore, relayed by [one Rob Clements](https://robclements.substack.com/p/cafe-frankenstein-b1b), tells us that Joni Mitchell's "Pave paradise" stems not from her time in Hawaii, but from this demolition. 
 
-Over two centuries, a pagan pleasure practice becomes a state-sponsored sporting spectacle. Paris hosts its 2024 Olympic surfing competition at Teahupo'o, Tahiti. The village's name, in reference to a violent battle past, translates to "wall of skulls"; island locals have suffered a host of health setbacks from French nuclear testing. A French Tahitian wins the gold. And a pro-independence party currently holds the Territorial Assembly.
+Gypsy Boots moves into a house and settles down. Interviewer: "Does your wife go along with this beachcombing life? I mean, does she enjoy alfalfa and peanuts and those sorts of things." Boots: "Well, she did for three months but then afterward the mosquitoes got her, and she got tired of peanuts, tired of climbing fig trees for breakfast... I compromised and we got half of a house, I mean a little house, a cottage, a room."
 
 Dennis Wilson, Beach Boy, dies drunk and diving for [[Book of Pearls|pearls]]. The _SMiLE_ sessions collapse as Brian loses his mind to drugs, and Mike Love badgers Van Dyke Parks over "columnated ruins domino" and other "acid alliterations." The record will wash up on record collectors' shores for the next forty years, flotsam of some colossal wreck. Manson, friends with the band, spends his life and dies in prison. In Vacaville, a fellow inmate pours paint thinner on Manson's body and lights it on fire, claiming Manson had objected to his Hare Krishna chants. 
 
-Morrison dies in Paris at 27 proper, and joins the pantheon a golden youth. Aldous Huxley, author of the utopian _Island_, has the best go of it, passing peacefully on LSD, administered by his wife, the day that Kennedy's killed. The Pneumatic Institution shutters its research after typhus breaks out in Bristol, 1800; Davy departs, to join Banks in Westminster at the Royal Institution. The German-Romantic love of nature, emerging as _Lebensreform_, morphs, in the 20s and 30s, to völkisch blood and soil, celebrating the vitalizing powers of Nordic sun and sky. At Charlottesville, 2017, white supremacists march citronella tiki torches through the UVA campus; a veterans association, condemning the march, cites Shaw: "Liberty means responsibility. That is why most men dread it." All things must pass.
+Morrison passes in Paris, at 27 proper, joining the pantheon a golden youth. Jeff Buckley follows his father Tim into an early exit. Fear death by water. Aldous Huxley, author of the utopian _Island_, has the best go of it, passing peacefully—and at a ripe age—in L.A., on LSD, administered by his wife the day that Kennedy's killed. 
 
-Gypsy Boots moves into a house and settles down. Interviewer: "Does your wife go along with this beachcombing life? I mean, does she enjoy alfalfa and peanuts and those sorts of things." Boots: "Well, she did for three months but then afterward the mosquitoes got her, and she got tired of peanuts, tired of climbing fig trees for breakfast... I compromised and we got half of a house, I mean a little house, a cottage, a room."
+Over two centuries, a pagan pleasure practice becomes a state-sponsored sporting spectacle. Paris hosts its 2024 Olympic surfing competition at Teahupo'o, Tahiti. The village's name, in reference to a violent battle past, translates to "wall of skulls"; island locals have suffered a host of health setbacks from French nuclear testing. A French Tahitian wins the gold. And a pro-independence party currently holds the Territorial Assembly.
+
+The Pneumatic Institute shutters its research after typhus breaks out in Bristol, 1800; Davy departs, to join Banks in Westminster at the Royal Institution. The German-Romantic love of nature, emerging as _Lebensreform_, morphs, in the gay 1920s and 30s, to völkisch blood and soil, celebrating the vitalizing powers of Nordic sun and sky. At Charlottesville, 2017, white supremacists march citronella tiki torches through the UVA campus; a veterans association, condemning the march, cites Shaw: "Liberty means responsibility. That is why most men dread it." All things must pass.
 
 * * *
 
@@ -623,7 +637,9 @@ No more vacations then. If surf was an attempt at individual exit, the Sixties w
 
 Then in the 30s, surrealist automatism emerged, lovechild of Freudian free association and Romantic inspiration. After the war, action painting and abstract expression—all Eastern immediacy—reign. D. T. Suzuki lectures at Columbia on Zen Buddhism—framing its concepts in Anglo-Romantic and Transcendentalist terms—and inspiring Cage, Rauschenberg, and Kerouac's _Dharma Bums_.^[Suzuki, for his part, had lived in Imperial Japan during the War, where he'd written on Zen's role in cultivating an unflinching, suicidal bushidō mindset.] Cage begins his bookish, _I Ching_ orientalism, intended to route around the ego's I. And Olson's 1950 "Projective Verse" manifesto re-conceives poetry as energy passed from poet to reader, by way of the breath.
 
-The Sixties, writes Simon Reynolds, increasingly saw public life "as a realm of falsehood and facade. Against this rallied the conviction that 'the truth will set you free'—the motor behind nearly all the forms of bohemian expression and radical dissent that bubbled up during that decade." The unpremeditated act becomes an index of sincerity. Masks of every sort removed, or playfully rotated. "Teenage Holden Caulfield in _The Catcher in the Rye_ rails constantly against the phoniness of grown-ups, a plaint echoed within a few years by Bob Dylan with 'All is phony' ...A post-Method school of actors and directors emerges, which aspires "to a de-theatricalised form of naturalistic acting, all mumbling and tics." Hair, with its associations to an "Edenic wilderness," became a potent symbol of "natural honesty" in the decade, alongside nudity, which becomes increasingly prominent in theater productions (_Dionysus in 69_, _Paradise Now_) and music (Woodstock, Lennon & Yoko for _Two Virgins_ cover). Lennon enters his "primal scream" era, and releases protest song "Gimme Some Truth."^[All quotes from Simon Reynolds, _Shock & Awe_, 2016.]
+In California, on the far edge of the Western world, staring across the endless blue at China, Zen took even deeper root, flowering in the City Lights poets and Esalen lectures alike. Other Angelanos and Franciscans were more libertine in their aspect. The California bedouins of the American desert, writes Lewis Lapham in [19XX], seek "to rid themselves of all restraint," to find a [[Fool's Gold|font of eternal youth]] concealed from them "in the walled towns of the East..." Ever-renewing spring. Such pilgrims come and go "as effortlessly as the wind," mocking the masquerades of civilization.
+
+The children of the Sixties, writes musicologist Simon Reynolds, increasingly saw public life "as a realm of falsehood and facade. Against this rallied the conviction that 'the truth will set you free'—the motor behind nearly all the forms of bohemian expression and radical dissent that bubbled up during that decade." The unpremeditated act becomes an index of sincerity. Masks of every sort removed, or playfully rotated. "Teenage Holden Caulfield in _The Catcher in the Rye_ rails constantly against the phoniness of grown-ups, a plaint echoed within a few years by Bob Dylan with 'All is phony' ...A post-Method school of actors and directors emerges, which aspires "to a de-theatricalised form of naturalistic acting, all mumbling and tics." Hair, with its associations to an "Edenic wilderness," became a potent symbol of "natural honesty" in the decade, alongside nudity, which becomes increasingly prominent in theater productions (_Dionysus in 69_, _Paradise Now_) and music (Woodstock, Lennon & Yoko for _Two Virgins_ cover). Lennon enters his "primal scream" era, and releases protest song "Gimme Some Truth."^[All quotes from Simon Reynolds, _Shock & Awe_, 2016.]
 
 Childhood was celebrated on similar grounds. It was Wordsworth—celebrant of spontaneity, having lived in France—who first wrote that the "Child is father of the Man." Nietzsche's _Zarathustra_, meanwhile, teaches three metamorphoses: first into camel, then into lion, and a child at last. The child was the peak of development, like a Fool at the start of a deck. See it on live display in the kool-aid acid tests—all those young men and women just kids really, playing with color, splashing around in the shallow water.
 
@@ -643,8 +659,6 @@ Pagans were pre-Christians—primitives, pre-civilization. Which made Polynesian
 > —Van Dyke Parks, lyrics to "Surf's Up"
 
 * * *
-
-<!-- Probably need to cut this section -->
 
 > Overhead the albatross
 > Hangs motionless upon the air
@@ -686,13 +700,22 @@ Pynchon becomes the novelist of the break, the crash-out, the moment the wave ro
 
 For a decade in Venice Beach, the Beatniks had gathered to smoke tea and dream of another way of being: something rawer, more intuitive, more in touch with man's animal side. Something Dionysian. Free love. Intoxication. Some antidote to Puritanism. All these ways of dreaming alterity. As, in Harvard, Timothy Leary was beginning to experiment with psychedelics. In New York, the post-Beatnik Greenwich folk revival—obsessed with tradition, roots, and authenticity—seeks a similar time-travel, a similar transport from the machine-like qualities of midcentury capital.
 
-Bliss it was in that dawn, primitives of a future and unknown age. Lyman had covered Dylan, but by then, a new answer was blowin' in the wind. 1965 and Morrison, homeless and broke, reconnects with former classmate Ray Manzarek on the sands of Venice, and together they form The Doors, named for Huxley's _Doors of Perception_. A mural, off the Speedway, commemorates the moment.
+Bliss it was in that dawn, primitives of a future and unknown age. Lyman had covered Dylan, but by then, a new answer was blowin' in the wind. Picture them from the start: young and beautiful. 1965 and Morrison, homeless and broke, reconnects with former classmate Ray Manzarek on the sands of Venice, and together they form The Doors, named for Huxley's _Doors of Perception_. A mural, off the Speedway, commemorates the moment.
 
 Bliss it was to break through into stardom, burning, or to slip into trance onstage. On the sands of Venice, Morrison first undergoes lonely chemical glories and mystical moments of sudden, powerfully felt glimpses into other worlds, other realities. Experiences the dissolution of boundaries, a sense of oneness with the world—an age of wonder; an oceanic feeling. 
 
-The band's "Break On Through (To The Other Side)" becomes an anthem of the counterculture, with its titular chorus. "We chased our pleasures here / Dug our treasures there... / I found an island in your arms / Country in your eyes / Arms that chain us, eyes that lied / Break on through to the other side." (To the sound of shattering glass—and the beast breaks free.)^[Other side as animating impulse? Or other side as escapist redirection, easing off the pressure valve of revolution? A question as old as Heaven. Gurus likewise debate whether acid hurts or assists in the long path toward Enlightenment, by giving a foretaste.]
+The band's "Break On Through (To The Other Side)" becomes an anthem of the counterculture, with its titular chorus:
 
-The island of Tahiti is shaped like a figure eight, like infinity—a horizon forever approached, unreachable. Like the mystical Bali Ha'i of Rodgers and Hammerstein's _South Pacific_: a paradise in speculation, in practice unreachable—more Pothos than Eros. The musical piece which accompanies the island borrows its melody from Franz Waxman's bridal motif, in _Bride of Frankenstein_. [[Fool's Gold|On the other side is death. On the other side is always death.]] The moment of greatest ecstasy. The dissolution of self. Norman O'Brown: "On the other side of the veil is nothing; utopia; the kingdom not of this world." 
+> We chased our pleasures here
+> Dug our treasures there...
+> I found an island in your arms
+> Country in your eyes
+> Arms that chain us, eyes that lied
+> Break on through to the other side.
+
+To the sound of shattering glass, the beast breaks free. Other side as animating impulse? Or other side as escapist redirection, easing off the pressure valve of revolution? A question as old as Heaven.^[Gurus likewise debate whether acid hurts or assists in the long path toward Enlightenment, by giving a foretaste.]
+
+The island of Tahiti is shaped like a figure eight, like infinity—a horizon forever approached, unreachable. Like the mystical Bali Ha'i of Rodgers and Hammerstein's _South Pacific_: a paradise in speculation, in practice unreachable—more Pothos than Eros. The musical piece which accompanies the island borrows its melody from Franz Waxman's bridal motif, in _Bride of Frankenstein_. [[Fool's Gold|On the other side is death. On the other side is always death.]] The moment of greatest ecstasy. The dissolution of self. "On the other side of the veil is nothing; utopia; the kingdom not of this world."^[Norman O'Brown.]
 
 * * *
 
@@ -702,7 +725,7 @@ The Venice library? Is a day shelter for the homeless. They queue to use the bat
 
 * * *
 
-1995: "Misirlou" is featured in Tarantino's _Pulp Fiction_, whose soundtrack is often credited for reviving surf rock. And a young boy, living in the shadow of his parents' pop culture, would spend childhood hours gazing into the massive aquarium at Moondoggy's Surf Shop—named for the _Gidget_ looker—in his downtown California hometown. Perhaps he is wearing his rainbow Birkenstock sandals—a brand dating back to 18th century Germany, but debuting its signature single-buckle sandal in 1963 as a gymnastics or "fitness" sandal, and quickly becoming a symbol of the anti-war movement. In grade school, he remembers watching Disney's _Fantasia_ in a dark room for music class—the scene when the whales lift out of the water and fly. His parents drive him to SeaWorld, six hours south, in San Diego—or the Monterey Aquarium, two hours north. In high school, he works as a lifeguard, and travels to Oahu. He listends endlessly to a cassette tape of Van Dyke Parks's 1972 _Discover America_—his first substantial contact with Caribbean and calypso musics. 
+1995: "Misirlou" is featured in Tarantino's _Pulp Fiction_, whose soundtrack is often credited for reviving surf rock for a younger generation. And a young boy, living in the shadow of his parents' pop culture, would spend childhood hours gazing into the massive aquarium at Moondoggy's Surf Shop—named for Gidget's dreamy co-star—in his downtown California hometown. Perhaps he is wearing his rainbow Birkenstock sandals—a brand dating back to 18th century Germany, but debuting its signature single-buckle sandal in 1963 as a gymnastics or "fitness" sandal, and quickly becoming a symbol of the anti-war movement. In grade school, he remembers watching Disney's _Fantasia_ in a dark room for music class—the scene when the whales lift out of the water and fly. His parents drive him to SeaWorld, six hours south, in San Diego—or the Monterey Aquarium, two hours north. In high school, he works as a lifeguard, and travels to Oahu. He listends endlessly to a cassette tape of Van Dyke Parks's 1972 _Discover America_—his first substantial contact with Caribbean and calypso musics. 
 
 * * *
 
@@ -767,15 +790,17 @@ And the fate of the island? Napalm, maybe nerve gas. Bomb it back to the Cenozoi
 
 To find, in indigeneity, a "natural" way, without the artificial constructs of culture. A cynic might ask: is an anthill, then, unnatural? But modernity, the neo-Romantics argue, is unnatural in much the way that a high-sugar diet is unnatural. A lifestyle to which our bodies, evolved products of an ancestral world, are poorly suited.
 
-The problem is that "indigenous life"—the so-called natural state—offers no clear answers. Instead, anthropologists encounter heterogeneity. Mead's next assignment is to New Guinea, where she meets and works side-by-side with her future husband, the anthropologist Gregory Bateson—son of Cambridge geneticist William Bateson—who himself later works under John C. Lilly in the Virgin Islands.^[In the Second World War, Bateson works for the Office of Strategic Services on Pacific Front operations, led by "red-hot Freudian" station chief Weston La Barre—concocting elaborate plans to prey on islander psychology; one involves dying Burma's Irrawaddy River yellow, hoping the color's mythological significance to local tribes would cause them to rebel against occupying Japanese.] First she finds the Manus people who are "everything the Samoans [are] not": their sex is secret and shame-ridden; their sexual standards are rigid; skulls hang from the rafters to keep villagers on-guard.^[Thomas Meaney, 2014] Next Mead discovers a people, the Mundugumor, so barbaric, so opposed to her values and sense of human dignity, that she leaves early in loathing disgust. Men and women alike are aggressive, jockeying for power, status, and position. Cannabilism, headhunting, incest, rape, and infanticide are all common; unwanted babies are thrown in the Yuat river, or left in the elements, in view of the village, their cries ignored. 
+The problem is that "indigenous life"—the so-called natural state—offers no clear answers. Instead, anthropologists encounter heterogeneity. Mead's next assignment is to New Guinea, where she meets and works side-by-side with her future husband, the anthropologist Gregory Bateson—son of Cambridge geneticist William Bateson—who himself later works under John C. Lilly in the Virgin Islands.^[In the Second World War, Bateson works for the Office of Strategic Services on Pacific Front operations, led by "red-hot Freudian" station chief Weston La Barre—concocting elaborate plans to prey on islander psychology; one involves dying Burma's Irrawaddy River yellow, hoping the color's mythological significance to local tribes would cause them to rebel against occupying Japanese.] First she finds the Manus people who are "everything the Samoans [are] not": their sex is secret and shame-ridden; their sexual standards are rigid; skulls hang from the rafters to keep villagers on-guard.^[Thomas Meaney, 2014] Next, Mead discovers a people, the Mundugumor, so barbaric, so opposed to her values and sense of human dignity, that she leaves early in loathing disgust. Men and women alike are aggressive, jockeying for power, status, and position. Cannabilism, headhunting, incest, rape, and infanticide are all common; unwanted babies are thrown in the Yuat river, or left in the elements, in view of the village, their cries ignored. SPARAGAMOS.
 
-Infanticide had also been common on Tahiti—Island of Love, Paradise in the Pacific. The custom was bound up in group sex practices, part of the _areoi_ sect: orgies in which only childless men and women were allowed, so that a young woman who wished to still participate—or who could not find a man, among the group, who would accept responsibility for the child—would destroy her newborn.^[An effort, in part, to prevent impure children being conceived between low- and high-caste members.] 
+Infanticide had also been common on Tahiti—Island of Love, Paradise in the Pacific. The custom was bound up in group sex practices, part of the _areoi_ sect: orgies in which only childless men and women were allowed, so that a young woman who wished to still participate—or who could not find a man, among the group, who would accept responsibility for the child—would destroy her newborn.[An effort, in part, to prevent impure children being conceived between low- and high-caste members. And an illustration of vampirism in its purest form: the sacrifice of the young for the so-called infinite life of the libertines.] 
 
 And Rousseau? Had abandoned his children.
 
 Something there is to be gained; something there is to be lost.
 
 * * *
+
+[Outline below]
 
 2026: The Michael J. Rockefeller wing reopens at the Met. [More info/context on why, what updates, history of the wing. Maybe mention the Meade/Boaz hall in AMNH, and similar critiques/updates in cultural anthro in the 2010s/20s.]
 - Michael Rockefeller, collecting native art in Dutch New Guinea, would disappear in 1961. All the King's copters and all the King's men, couldn't find Michael in all of that fen. 
@@ -818,27 +843,27 @@ Even Rousseau, though philosophically distant from Descartes, would share a cert
 
 The fog of interpretation. And an island of clouds...^[Where Descartes is all geometric solidity, T.S. Eliot describes Montaigne as "a fog, a gas, a fluid, insidious element" who seduces, charms, and enchants atmospherically.]
 
-Montaigne was even unsure of himself. Quoting Heraclitus, he linked his personality and thoughts to a stream, carrying us "now gently, now violently... every day a new fancy, and our humors shift with the shifts in the weather." A Whitmanian idea, the self as plural. As Huxley would write in _Island_: "'I' am a crowd, obeying as many laws / As it has members. Chemically impure / Are all 'my' beings. There's no single cure / For what can never have a single cause."
+Montaigne was even unsure of himself. Quoting Heraclitus, he linked his personality and thoughts to a stream, carrying us "now gently, now violently... every day a new fancy, and our humors shift with the shifts in the weather." An American-Romantic idea, the self as plural. As Huxley would write in _Island_: "'I' am a crowd, obeying as many laws / As it has members. Chemically impure / Are all 'my' beings. There's no single cure / For what can never have a single cause."
 
-The Enlightenment project—a project to which German and English Romanticisms react—not that the Romantics were any friend of Montaigne. They, too, felt habits were "fossils"—but they were too hot-blooded for Montaigne's ataraxia: youth who wanted no part in his middle-aged mildness, his love of moderation, his skeptic ambivalence, which knew the winds to be fickle and changing. 
+The Enlightenment project—a project to which German and English Romanticisms will react—not that the Romantics were any friend of Montaigne. They, too, felt habits were "fossils"—but they were too hot-blooded for Montaigne's ataraxia: youth who wanted no part in his middle-aged mildness, his love of moderation, his skeptic ambivalence, which knew the winds to be fickle and changing. 
 
-The Enlightenment project—a project which culminates in the modernist architectures and warfare of the 20th century—which is gradually eroded by ecology, anthropology, and philosophy of science—is to build a Cosmopolis: a world of white buildings, a Heaven on earth. It is the progressive vision of applied tekne. Institutions could be rationalized and perfected. Man would build himself a world outside of, and better than, nature. 
+The Enlightenment project—a Pelagian project, which culminates in the modernist architectures and warfare of the 20th century—which is gradually eroded by ecology, anthropology, and philosophy of science—is to build a Cosmopolis: a world of white buildings, a Heaven on earth. It is the progressive vision of applied tekne. Institutions could be rationalized and perfected. Man would build himself a world outside of, and better than, nature. 
 
-Lilly had locked eyes with dolphins, and knew that they were present: awake, aware, and conscious. And when Montaigne met the gaze of a cat, or watched the sleeping reveries of a dreaming dog—he saw inner world. Descartes, by contrast, had seen only soulless machines, automatons without perspective or experience, mere bundles of nerve and neuron. 
-
-It is this utopian vision of white buildings to which the Rousseau's white sands of paradise lie opposed. And it is the polychrome pluralism of thinkers like Montaigne or Melville which offer a third and ambivalent way. 
-
-But immoderates, wrote Nietzsche, do not see the beauty of the moderate's shimmering iridescence, nor the bright white light of every wavelength layered. They are pigment-men, who see all colors mixed to make a muddy, ugly black—the black of compromise and chaos. 
-
-They live in an either-or world. The both-and of _festina lente_ eludes them.
+Cosmopolis! Cosmopolis! Cult of Cosmopolis! Discluded from cosmic currents! Born of calculation! Calcifying columns! As white and as bleached as the bones of a whale.
 
 * * *
 
-"When error's waves are past / How sweet to reach thy tranquil port at last, / And gently rocked in undulating doubt, / Smile at the sturdy winds which war without!"^[Thomas Moore]
+Lilly had locked eyes with dolphins, and knew that they were present: awake, aware, and conscious. And when Montaigne met the gaze of a cat, or watched the sleeping reveries of a dreaming dog—he saw inner world. Descartes, by contrast, had seen only soulless machines, automatons without perspective or experience, mere bundles of nerve and neuron. 
+
+It is this utopian vision of white buildings to which the Rousseau's white sands of paradise lie opposed. And it is the polychrome pluralism of thinkers like Montaigne or Melville which offer a third and ambivalent way: a garden city, locally ordered, sometimes messy, but living and bound by metis.
+
+But immoderates, wrote Nietzsche, do not see the beauty of the moderate's shimmering iridescence, nor the bright white light of every wavelength layered. They are pigment-men, who see all colors mixed to make a muddy, ugly black—the black of compromise and chaos. 
+
+They live in an either-or world. The both-and of _festina lente_ eludes them. _Questo abrigado tantamucho que canite carousel..._^[The Beatles, "Here Comes the Sun King"]
+
+* * *
 
 2003: Arnold Schwarzenegger is elected Governor of California. He will serve two consecutive terms.
-
-2021: In the midst of the COVID pandemic, a TikTok trend circulates, citing a primordial "diving reflex" triggered by splashing cold water on the face—a cure, the influencers claim, for the anxiety and depression of modern life.
 
 And Tiki still démodé, despite a brief return for the cocktail renaissance of the '90s. Tied up with the whole Red State Margaritaville thing—aging Sunbelt & Midcountry Boomers, indulging in perma-vacay in Florida, listening to "Kokomo." 
 
@@ -884,9 +909,11 @@ Nolan's _Odyssey_ makes an Enya music video of Calypso. Disney's _Moana_ receive
 
 Banks's "bhang" from "Malay" becomes thai sticks, then the global cannabis industry—California the epicenter of a Green Rush. Rates of psychedelic, and magic mushroom consumption, soar to levels exceeding the late 1960s. (Young mothers in Colorado take truffles at beer gardens.) Downtown kiddies dissociate on ketamine, or do lines in Berlin on Hegel's grave. 
 
-Nitrous oxide is mainstreamed as a dental anaesthetic. William James, experimenting in the late 19th century, experiences the meaning of life and scribbles it down on paper. "The smell of petroleum," the note reads, "pervades the room."^[Or was it turpentine? Bertrand Russell's British recollection faulty.] Today it is sold commercially for whipped cream cannisters; Starbucks Coffee—with its _Moby-Dick_ brand name, and logo of a Greek siren—is the gas's largest corporate client. Meanwhile, frat boys and stoners pick up whippets at gas stations and bodegas, seeking the blank-hedonic rush that's stocked with Jungle Juice and Liquid Gold.
+Nitrous oxide is mainstreamed as a dental anaesthetic. William James, experimenting in the late 19th century, experiences the meaning of life and scribbles it down on paper. "The smell of petroleum," the note reads, "pervades the room."^[Or was it turpentine? Bert Russell's British recollective blunder.] Today it is sold commercially for whipped cream cannisters; Starbucks Coffee—with its _Moby-Dick_ brand name, and logo of a Greek siren—is the gas's largest corporate client. Meanwhile, frat boys and stoners pick up whippets at gas stations and bodegas, seeking the blank-hedonic rush that's stocked with Jungle Juice and Liquid Gold.
 
 We are, perhaps, already living in John C. Lilly's world: Lilly, who late in life became convinced of a war between biological life and machine intelligence. Pope Leo, at the Élysée Palace, cautioning against our seduction into a "paradise of machines."
+
+Half the ocean's life floats freely in its currents—but we vertebrates are given the power of choice, and foresight, and locomotion. [TODO: Double-check whether vertebrate is the right anatomical distinction.]
 
 * * *
 
@@ -894,7 +921,27 @@ The idea of a tropical island as re-coupling utopia lives on in reality shows li
 
 * * *
 
-Michael Crichton's fantasies are funded bioscience companies pursuing de-extinction of megafauna.
+"When error's waves are past / How sweet to reach thy tranquil port at last, / And gently rocked in undulating doubt, / Smile at the sturdy winds which war without!"^[Thomas Moore] The [[wind]] which brings the new, which brings the NEWS, and bridges void; which carries perfume, musk, and pheromone—as well monsoon and cyclone. 
+
+The wind: from whose unseen presence the dead and fallen leaves are driven... 
+
+The wind, which pollinates the grasses...
+
+The wind, which stirs and mixes the sun-hot surface, and deep abyssal cold, of lakes, and other waters...
+
+And the wind travels slower near the ground, against the friction of the boundary layer...
+
+Campbell, for his part, described nirvana as a state of "no wind"—complementing Watt, who called it "an exhalation."  (A counterpart to the in-breath's in-spiration. And the London poet Luke Davis, for his part, would call the in-breath _Fascist will_, and the out-breath _Buddhist surrender_._)
+
+The wind, which drives the ships across the sea and wrecks them, on the rocks and reef...
+
+The wind, which dying into doldrums, drives the mates insane...
+
+You want enough wind, then, but not too much of it.
+
+* * *
+
+And Michael Crichton's fantasies are funded bioscience companies pursuing de-extinction of megafauna.
 
 The "Save the Whales" campaign is basically successful. The United Nations places a moratorium on commercial whaling in the eighties. Humpback numbers rebound to pre-whaling numbers.
 
@@ -904,11 +951,13 @@ Cetaceans, for their part, are monochromats. They live in grayscale: all contras
 
 ...As it is with artists, and their art.
 
+_Silence. Let the wind speak. That at last is Paradise._^[Ezra Pound, _Cantos_.]
+
 * * *
 
-Time flows one way. Return pre-empted, there is room for reflection, but none for regret. The work informs us; what we learn reforms us; but what is done may never be undone. For us, there is only forward.
+Time flows one way. Return pre-empted, there is room for reflection, but none for regret. The work informs us; what we learn reforms us; but what is done may never be undone. For us, there is only a way forward.
 
-Nor is there paradise, nor panacea, nor purest white. Only meadows, filled with flowers of many color; and the tangled knot of vine. Only mountain peaks in fog; and every lattice a ladder and prison alike. In my end is my beginning. Are you sleeping, Brother John?
+Nor is there paradise, nor panacea, nor purest white. Only meadows, filled with flowers of many colors; and the tangled knot of trellis'd vine; and mountain peaks in fog. In my end is my beginning. Are you sleeping, Brother John?
 
 In the twilight of Man is his new dawn. Sun bleeds red on a hazed horizon.
 

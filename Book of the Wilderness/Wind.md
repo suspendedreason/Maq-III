@@ -1,5 +1,7 @@
 _All HD quotes from Sea Garden._
 
+_And the wind said..._
+
 Wind, in Marianne Moore's poem-worlds, widens clouds and disperses their vapor. It ripples—causes ripples, creates waves—in fir like wheat like water. It polishes the stone of the mountain, and carries the eagles as they fly. Wind, in Marianne Moore's poem-worlds, widens clouds and disperses their vapor. The East Wind brings the smell of apples and hay, and the West Wind speaks. It sways daisies, and scatters seed.  
   
 In H.D., wind drives the ships, and the helmsman flees inland with his flocks, to pasture them in hollows sheltered from the wind. We are entranced by the inland distinctions; "we parted green from green, we sought further thickets... and the feel of the clefts in the bark [enchanted us], and the slope between tree and tree, and a slender path strung field to field, and wood to wood, and hill to hill, and the forest after it." But the helmsman carries us back, across the Styx again, to that undifferentiated space.  
@@ -25,3 +27,23 @@ Vayu, wind, the tides between earth & sky. Vayu bringeth, and Vayu taketh. Vayu 
 The winds, especially at altitude, weather down trees, stripping them of branches and forcing them to lie against the surface, rather than stand tall erect and proud. And leave their marks on tree ring records.
 
 The wandering violin mantis (Gongylus gongylodes), which mimics the shape of twigs and dead leaves, habitually sways, imitating the movement of a leaf in wind.
+
+*
+
+Apeliotes! Zephyrus! 
+
+*
+
+> Mi dipingevo le mani e la faccia di blue
+> Poi d'improvviso venivo dalvento rapito
+> E incominciavo a volare nel cielo infinito
+> Volare! Cantare! 
+> Nel blu, dipinto di blu...
+> E volavo, volavo felice
+> Più in alto del sole, ed ancora più su
+> Mentre il monde pian piano spariva lontano laggiú...
+
+Fly, Icarus, fly!
+
+*
+

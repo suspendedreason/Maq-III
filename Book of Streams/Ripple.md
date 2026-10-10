@@ -26,3 +26,7 @@ It is by the swell shadow, this grid of intersecting ripples—and by the stars,
 
 [^1]: Some joined ripples which become large enough to self-sustain, even in the absence of further disturbances we call waves; and those waves which travel outside the area of originating disturbances, we call swells. For this, and many other distinctions of worth, I thank Tristan Gooley.
 [^2]: It is in the concomitances of patterns (more than coincidence requiring some causal link, human or otherwise) that all divination proceeds. All things change in their appearance to us, depending how we query them—so stars 'move' through the night sky—and some, like seasonal winds, change even their behavior, dependent on conditions independent of our presence. But it is in the patterning of manifest changes that we discover stabilities; and the context accounted for, the object again becomes a constant. [Wormhole to Book of Divination]
+
+*
+
+Campbell called nirvana a still pool, no ripple.
