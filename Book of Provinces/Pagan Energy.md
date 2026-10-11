@@ -514,7 +514,7 @@ A Revolution was coming. But before the Summer of Love, there was the Endless Su
 
 * * *
 
-1963: _Beach Party_ hits the big screens. The beginnings of a franchise, unsuspected. Part of a wave of surf films, beginning with 1959's _Gidget_. 
+1963: _Beach Party_ hits the big screens. The beginnings of a franchise, unsuspected. Part of a wave of surf films, beginning with 1959's _Gidget_.
 
 [NB: I think I need to research + incl at least a paragraph on Hawaiian history here?]
 
@@ -536,6 +536,22 @@ Eventually he attracts the attention of a "native"—just a child really, as tho
 > Here I am, here I am, waiting to hold you."
 > 
 > —Tim Buckley, "Song to a Siren"
+
+* * *
+
+[TODO: Include Endless Summer screenshots.]
+
+Or see the titular _Endless Summer_. Junior birdmen, flying in the endless blue. Searching for the perfect wave. A Second Adam, following a sun that never sets. Searching for the fountain of youth. Keeping away from the tiburones—the "men in the gray suits."
+
+From Malibu's body culture to Dakar's virgin breaks. "Well-formed little devils. Take em for a ride." To Accra, ambassadors of surf: trading sign language with the natives, in primitive mixer. To Lagos, and warm equatorial waters. Just trying to keep in the curl, stay in the pocket. The flow, the groove. Water dancers, in a pure white wake, trying to stay up, surfing the razor's edge of order and chaos. 
+
+Mingling with the native girls—welcomed guests, but strangers really, threatening status quo. And finally finding it—the infinite life of a perfect wave, which curls forever and never closes. At Cape Francis, Paradiso. Meditating on the ancient waves, unridden, a million years back. And finally getting so sick of it, so bored by immortal perfection "so pleasant it almost made you sick to your stomach.
+
+Or finding wipeout, white-out—the all-and-nothing white noise of a crashing wave. On one South African 
+
+The lads' last stop Tahiti, where the waves rebound off shoreline, turn, and ride on out to sea again. A man can get his thrills by edging out, from land, and coming home again. Or by riding out—out into the unknown, past the Pillars of Herakles.
+
+The closing credits thank King Neptune, for the fortunate waters—thereby putting a ceremonial end to pagan rite.
 
 * * *
 
