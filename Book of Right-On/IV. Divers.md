@@ -229,6 +229,8 @@ Let the Spirit move you again"
 
 ## Goose Eggs
 
+https://en.wikipedia.org/wiki/Geese_in_Chinese_poetry
+
 "Oh the wild geese a-flying a-flying a-flying... The wild geese a-swimming upon the grey sea... They will never return, for the white horse has scunnered... The white horse has scunnered upon the green lea." [_Master and Commander_]
 
 > The French Egg (l'oeuf): The most popular theory is that it derives from l'oeuf, the French word for "egg". A zero visually resembles an egg, similar to how American baseball fans use the term "goose egg".

@@ -981,3 +981,23 @@ And we? Are future fossils. Din, din, dawn.
 
 _Stay, Adder; Adder, stay..._
 _Adder stay, Adder..._
+
+---
+
+
+# Overflow
+
+Tim Buckley, "Jungle Fire":
+> Somewhere old memories
+> Echoed from the street in a
+> Crying hole
+> Just a song from long ago
+> When I lost my easy gods to the
+> Harlem insect laws
+> I heard your baited moans and the passing cars and the swirling
+> songs and the black man's bones
+> Through the walls and the stalls and the cackling calls
+> You were there
+> You were an island behind the sun
+> Yes an island
+> Where my love could live and life breathes
