@@ -512,6 +512,8 @@ To avoid tea dribbling out of a teapot's spout, one must pour calmly and decisiv
 
 梱, a threshold.
 
+Missionaries stole silkworms from China in the hollowed-out cage of their canes. White men posed as Han in Hangzhou, smuggling tea plants and their secrets into Britain. A man named Fortune, with his pigtail queue and and his hairdo Manchurian—a gardener, by trade.
+
 Cold Mountain:
 > Two turtles aboard an ox cart 
 > took part in a highway drama
