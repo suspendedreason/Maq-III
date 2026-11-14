@@ -1,33 +1,36 @@
 > Then flew I across Pacific channel
 > Challenge tho it were. 
 > For a chance to check on Chinese lands 
-> And change time's sands forevermore.^[Gray House 灰舍]
+> And change mine mind forevermore.^[Gray House 灰舍]
 
-θίν! چین! རྒྱ་ནག! Tabgach! Σῆρες of silk, Seres of sericulture! Qin of China! Kitay! Sungsong, land against prevailing current!
+θίν! چین! Tabgach! རྒྱ་ནག! Σῆρες of silk, Seres of sericulture! Qin of China! Китай! Sungsong! Land against prevailing currents!
 
-Unknowable endlessness. The Black Expanse. The Great White Giant. Celestial Empire. Central Fluorescence.
+Unknowable endlessness. The Black Expanse. The Great White Giant. Celestial Empire, and Central Fluorescence.
 
 > And the overcoded coasts, eroded...^[ibid.]
 
-I mere man 人, in Middle 中 State 國. And the state 國 a garden walled, a 囗 wéi enclosure with a halberdier 戈 to parapet. 
+I mere man 人, in Middle 中 State 國. And the state 國 a garden walled, an enclosure 囗 with a halberdier 戈 at parapet. 
 
 > And not the lifetime of one man only
 > But of old stones that cannot be deciphered.
+
+Come, let us examine the stones. Let us take their scratchmark grid as pure affordance, and not be jailbirds 囚 to their prism. Let us not be tree enclosed 困 and lifeless, in a garden whose stream's gone stagnant.
+
 > There is a time for the evening under starlight,
 > A time for the evening under lamplight
-> (The evening with the photograph album).
-> Love is most nearly itself
-> When here and now cease to matter.^[T.S. Eliot]
+> (The evening with the photograph album).^[T.S. Eliot]
 
 # I. Ěryuán 洱源
 
-Descent. White windmills dot the Yunnan mountains, snaking long the ridges like a great wall. Silver, straight-edged plates of water, like mail, upon the valley. Silver, straight-edges plates of sun-cells lay like mail upon the valley. And the ruddy cliffs bronze shields in the sunrise.
+And translation, 囮? Is a live bird, tied with silk 絲 cordage, to lure the wild birds to capture. A captive who speaks to those outside.^[Not so far from _Traduttore, traitor._]
 
-Taking morning cerealia, vestigial rite. Join the milk-puppies in the restroom—washing their faces, applying their scrubs, their creams, their lotions.
+Descend through clouds. White windmills dot the Yunnan mountains, snaking long the ridges like a long great wall. Silver, straight-edged plates of water, like mail, upon the valley. Silver, straight-edges plates of sun-cells lay like mail upon the valley. And the ruddy cliffs bronze shields in the sunrise.
+
+Take the morning cerealia, vestigial rite. Join the milk-puppies in the restroom—washing their faces, applying their scrubs, their creams and lotions.
 
 Then up and out, toward the exit: 出口, feet moving out an aperture, foot-leaving-hollow. The same pictograph for aperture and enclosure: form is emptiness; a mouth is a bounded opening. 
 
-Thus derives the prisoner 囚, or a tree within enclosure 困—besieged, distressed, exhausted. Or a lake with its water drained; or a garden whose stream runs dry. And a translation, 囮? Is a live bird, tied with silk 絲 cordage, to lure the wild birds to capture. A captive who speaks to those outside.^[Not so far from _Traduttore, traitor._]
+
 
 Into Eryuán on the ear-lake, with its sulfur springs. Bai country, back country. Timber frames with fired tiles. Flying eaves and upturned corners. Screen walls with family mottoes. Vernacular house-painting, gate 門 plaques. White 白 wall, grey tile. 
 
@@ -439,7 +442,7 @@ Life is brief, and the river is endless, yet life passes like the water: Always 
 
 Nothing is lost. Nature knows nothing of extinction. All of life is transformation. "Everything science has taught me, and continues to teach me, strengthens my belief in the continuity of our spiritual existence after death."^[Wernher von Braun] 
 
-And how our feelings flux. No stable state or status. We alternate our love and scorn. We idolize and judge. Small our minds. We must keep the whole in view.
+And how our feelings flux. No stable state or status. We alternate our love and scorn. We idolize and judge. Small our minds. We must keep the whole in view. "Love is most nearly itself / When here and now cease to matter."^[T.S. Eliot]
 
 * * *
 
