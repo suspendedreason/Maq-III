@@ -59,9 +59,11 @@ Clouds blown west, across the sky. So go I, so go I.
 
 Or prowling the night markets: Roasted duck bills, skewered crickets. Sumatran scale-skin snakefruits. Sugar-sweetened sub-Saharan spiny-horned melons, drinken with a straw. August-burst akebia. Black-tiger schisandras, like crimson pinecones, with their five simultaneous flavors. Malay wax apples, brought by the Dutch. 
 
+* * *
+
 Summer is strength, autumn justice, and winter a time for works. Harvest across the province. Golden ripe the growing rice. Corn falls from the eaves in golden kernel curtains. Soon first frosts descend. 
 
-_Beng-beng-beng_, the engines of the 三 three-wheeled bèngzis, long the highways, laden with bundles 來 of fresh-threshed straw. And the rice straw fed to dairy cows, or bedded down... The milk made into milk fans, curdled, on sour papaya...
+_Bèng-bèng-bèng_, the engines of the 三 three-wheeled bèngzis, long the highways, laden with bundles 來 of fresh-threshed straw. And the rice straw fed to dairy cows, or bedded down... The milk made into milk fans, curdled, on sour papaya...
 
 Snakeskin soundbox of the two-stringed erhu 二胡, bowed barbarian's fiddle. Agriculture is the root-business: a tree, 木, with a mark at its root, 本. _Honour 重 the root 本, restrain 抑 the branch 末._ Confucian conservatives! Yet a wisdom prevails...
 
@@ -73,7 +75,7 @@ Or gridded rows of New World corn  田. Endless plains and hillsides filled with
 
 Maize arrived with pumpkin's southern melon—with sweet potato, and the flower-born peanut—somewhere in the 1500s. The Qing population spiked, soon after, glutted on corn-calories. So too came tobacco, and the chili pepper. Before the Columbian Exchange, Chinese food lacked spice—the black pepper of barbarous India, at best. 
 
-Before the Columbian Exchange, the Chinese never smoked. But here the Bai have water bongs, great bamboo pipes a meter tall, and wide as a fist. You rip a full-packed bowl, all at once, and it's enough to make a Westerner spin with stars.^[Cathay is the world's largest tobacco consumer and producer—all of it through a state monopoly, latest in a long line. Guan Zhong, 7th C BCE minister, made the argument first: the mountains' iron, and the seas' salt, should rest under state control. The Song would add tea, saltpeter, alum, and wine some centuries later.]
+Before the Columbian Exchange, the Chinese never smoked. But here the Bai have water bongs, great bamboo pipes a meter tall, and wide as a fist. You rip a full-packed bowl, all at once, and it's enough to make a Westerner spin with stars.^[Cathay the world's largest tobacco consumer and producer—all of it through a state monopoly, latest in a long line. Guan Zhong, 7th C BCE minister, made the argument first: the mountains' iron, and the seas' salt, should rest under state control. The Song would add tea, saltpeter, alum, and wine some centuries later.]
 
 Their name may mean white 白, but the skin of the Bai is dark from the sun on the fields. 
 
@@ -255,7 +257,7 @@ If you die before you die, you'll never die, a wise man said.
 
 Early dynasties clustered either around the fertile Yellow River, or a little west, where the mountains were more defensible against raiding nomads. The Han and Tang alike would keep twin, western and eastern, capitals, Cháng'ān and Luòyáng. The second character in Cháng'ān, 安, shows a woman beneath a roof: safety, protection, insurance. An aspirational name, given by an emperor for his descendants. Far to the east, guarding the narrow corridor between the Qinling and the Yellow River, stood the Tongguan and Hangu Pass 函谷關, the main gates 門 into Guanzhong 關中, "land within the passes." Qin held it against coalition after coalition; even the Japanese could not break it. The Hangu Pass, incidentally, is where Laotzu, by legend, birthed _Daodejing_. Then he headed west.
 
-Cháng'ān's form was roughly square, but distorted for astrological reasons: the northern boundary was built in the twisted shape of the Celestial Emperor's Carriage (our Big Dipper), to accomplish harmony between heaven, earth, and man 天人合一. (Some scholars claim the twisting boundary is pragmatic, and follows the Weishui 渭水, the Wei River.)
+Cháng'ān's form was roughly square, but distorted for astrological reasons: the northern boundary was built in the twisted shape of the Celestial Emperor's Carriage (our Big Dipper), to accomplish harmony between heaven, earth, and man 天人合一. (Other scholars claim the twisting boundary is pragmatic, and follows the Wèishuǐ 渭水, the waters Wèi.)
 
 It was a kind of extended motte and bailey. The mountains were well-defended, with narrow passes; and the plains were fertile with grain. China was founded, says Red Pine 赤松, on grain^[_Grain_, from _granum_: the kernel or seed. Of sand or salt or truth. Then, from the particle to the particulate, from part to whole: the grain of a hide, or a fabric; the grain of wood or jade.] and salt. 
 
@@ -313,9 +315,9 @@ Warm breeze blows the hair of pleasure-seekers. Hills beyond hills 山, towers b
 
 Ancient Hángzhōu a walled city with a wild landscape beside it. But the two came to resemble each other: Within the Deshou palace gardens, a Little West Lake 小西湖 was built, with replicas of local scenery. And in the heart of the real West Lake, a nested gridden garden assembled, a ringed ecology: a lake, within an island, within a lake. A man-made isle, of dredged silt—arrayed in a cardinal grid. They call it 三潭印月, Three Pools Mirroring the Moon.  But it takes the form of a gridded farm-field 田, or a window upon the water. Fishing was banned here, in the 11th century, and crowds began to release their captured birds and fish at the site, in Buddhist ritual.
 
-Little Yingzhou, they call it, Xiao Yingzhou. The original Yingzhou was a mirage, in the Bohai sea, like Penglai. From a distance, it looked like clouds, but when any dared approached, they were pushed, by the wind, away, or else the isles sunken under. The Qi and the Yan, and the First Emperor, sent expeditions: some returned empty handed, some were lost forever. 
+Little Yǐngzhōu, they call it, Xiāo Yǐngzhōu. The original Yǐngzhōu was a mirage, in the Bohai sea, like Pénglái. From a distance, it looked like clouds, but when any dared approached, they were pushed, by the wind, away, or else the isles sunken under. The Qi and the Yan, and the First Emperor, sent expeditions: some returned empty handed, some were lost forever. 
 
-But the First Emperor built a pool, in his garden, from the River Wei, and a replica of Penglai. The Seventh Han Emperor, Wu, followed suit, in his Taiye pool, with Penglai and Yingzhou alike. Later capitals emulated the layout, until it became a formula: one pool 一池, 三山 hills, three islands rising from the water. Thus did magistrate Nie Xintang, in 1607, build an artificial island, Little Yingzhou, after that first mirage—as if all the lake were a pool 池, and all the world a landscaped park 园林. Art imitates life imitates art.
+But the First Emperor built a pool, in his garden, using the waters Wèi, with a replica of Pénglái. The Seventh Han Emperor, Wu, followed suit, in his Taiye pool, with Pénglái and Yǐngzhōu alike. Later capitals emulated the layout, until it became a formula: one pool 一池, 三山 hills, three islands rising from the water. Thus did magistrate Nie Xintang, in 1607, build an artificial island, Little Yǐngzhōu, after that first mirage—as if all the lake were a pool 池, and all the world a landscaped park 园林. Art imitates life imitates art.
 
 Gardens have always worked this way in China. Penjing and scholar's stones alike: a sealed paradize, a landscape in miniature. A world inside a gourd 壶中天地. Thus the retreat of the failed official.
 
