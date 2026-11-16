@@ -176,7 +176,7 @@ Beacons in the Foggy City. Ideals Firm as the Three Red Rocks...
 
 Synchronous flying of swallows, in the hills, at dusk, from moon-viewing towers. 
 
-Then down, down the old alley-pass. Steep mountainside step. Past the party library, stopping for stationary. Past the generals' stained-glass manors, where pearls drape from careful embroidery. 
+Then down, down the old alley-pass, past black and damp damask. Steep mountain's step: Past party library, stopping for stationary. Past the generals' stained-glass manors, where pearls drape from careful embroidery... 
 
 Tickle the ivory. Bashful. All those cameras. 出口.
 
