@@ -292,6 +292,13 @@ Cassandra Elizabeth Schley-May. June 11 2004, at age 22, to a drunk-driver. She 
 - And fire, like steel, helps create meadowland: it was the controlled burning of indigenous peoples which maintained the "coastal prairies and montane meadows" of California^[Kat Anderson, _Tending the Wild_ (2005).] Just as the great meadows and pastureland of Tuscany are kept clear of oaks, and forest, by the motorized scythe.
 - Newsom to Davis: "There are three specific stories on _Ys_, and maybe five specific characters. There were two major losses and the knell, the ringing knell of another loss which is continuing, an illness basically." (_The chemist said it would be all right, but I've never been the same._)
 
+Marianne Moore, echoing the bell off the dock:
+
+> and the ocean, under the pulsation of lighthouses and noise of bellbuoys,
+> advances as usual, looking as if it were not that ocean in which dropped things are bound to sink—
+> in which if they turn and twist, it is neither with volition nor consciousness.
+
+The sea, for Moore, is death.
 
 [^1]: Currituck Co.’s Kevin Barker
 [^2]: Sargent
