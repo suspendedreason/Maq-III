@@ -126,7 +126,7 @@ Yellow brick against a dreary sky. Sprinkle of rain 雨. Streets of red dust. �
 
 A hundred highrises, each a hundred stories high. Just a village really. We are still on the outskirts of town. Moth-browed Éméi in the distance rising 山—white its downy peaks.
 
-O City of Hibiscus. City of the Mechanized Panda. And many more traces of home: “Oh Susanna” loops on local ice cream and tea shops, Alabama apparent in a Chinese dress. As “Auld Lang Syne” sang out, on zither, during our deplaning. Song of friendship. And Songbie’s farewell? Is a Massachusetts number, made Japanese school song, imported to Chinese class.
+O City of Hibiscus. City of the Mechanized Panda. And many more traces of home: “Oh Susanna” loops on local ice cream and tea shops, Alabama apparent in a Chinese dress. As “Auld Lang Syne” sang out, on zither, during our deplaning. Song of friendship. And Sòngbié’s farewell? Is a Massachusetts number, made Japanese school song, imported to Chinese class.
 
 A running question, this trip: Are they the barbarians? Or am I? And the answer of course is both. And really it's about the spread, which is wider than the west: more civilization, and more barbarity side by side. In the tea-tavern, a man with a headlamp uses a microspatula to remove earwax from drinkers' ears. He knocks the spatula with his finger, to clear it, and little crumbs of wax fall onto shirts and tables, while a man on stage juggles tea kettles.
 
@@ -317,7 +317,7 @@ Water shimmers 水光 in the sun. Sandy white causeway; the shade of green willo
 
 Warm breeze blows the hair of pleasure-seekers. Hills beyond hills 山, towers beyond towers 樓. Lóngjǐng tea, and sticky lotus root, stuffed with rice and soaked in osmanthus syrups. To avoid the tea dribbling down a teapot's spout, one must pour with calm decision and bravery. Uncertainty is the only enemy. A timid pour, hoping to avoid a spill, nigh guarantees it. 
 
-Boatto the heart of the West Lake—a gridded, nested garden assembled in a ringed ecology. A lake, within an island, within a lake. A man-made isle, of dredged silt—arrayed in a cardinal grid 田, or the shape of a window upon the water.^[Fishing was banned here, in the 11th century, and crowds began to release their captured birds and fish at the site, in Buddhist ritual.]
+Float to the heart of the West Lake—a gridded, nested garden assembled in a ringed ecology. A lake, within an island, within a lake. A man-made isle, of dredged silt—arrayed in a cardinal grid 田, or the shape of a window upon the water.^[Fishing was banned here, in the 11th century, and crowds began to release their captured birds and fish at the site, in Buddhist ritual.]
 
 And sit on the silt, before a spirit stone—a water-weathered tàihú, lean and laky. Many such stones were faked—were farmed within the lakes—their patterns of weathering made by human hand, and hammer; ground and carved by chisel—before being placed, again, in the waters, so currents would wear at the cuts, and hide the artifice. Then gifted, as inheritance, after waiting generations in the waters.
 
@@ -331,7 +331,7 @@ Hángzhōu, city of silk! The silk which spun so many sentiments and concepts...
 
 For the silk loom gives the grid of the world: the warp thread 经 lent to longitudes, the weft threads 纬 to the lats. And an ideal capital's city plan? Nine 九 north-south 经 against nine 九 east-west 纬 aves? Is a woven cloth 九经九纬.
 
-And the Han weft-books 纬书 are apocrypha woven crosswise against the 经 classics. And the ordering of the world? Is to weave heaven and earth, 经天纬地. [[Sanxingdui|As if to fit]] a round peg of heaven in a square hole of earth (the cóng of jade). The curve belongs to God; the square and straight to Man. So follow the designs of the Chinese chariot, the Han divination board, the Temple of Heaven, and the Forbidden City. (And rules? Are a compass and a square 規矩. And coins?)
+And the Han weft-books 纬书 are apocrypha woven crosswise against the 经 classics. And the ordering of the world? Is to weave heaven and earth, 经天纬地. [[Sanxingdui|As if to fit]] a round peg of heaven in a square hole of earth (the cóng of jade). The curve belongs to God; the square and straight to Man. So obey the Chinese chariot, the Temple of Heaven, Forbidden City, and Han divination board. (And rules? Are a compass and a square 規矩. And coins?)
 
 Tǒng 统 the leading thread lends system 系统, tradition 传统, unification 统. The heddle 综 of the loom lends synthesis 综合, organisation 组织. A silk-knot 结 gives _conclusion_ 结论. And a silk-hem 缘 gives us fate 缘分. 
 
@@ -365,9 +365,9 @@ Into the mudded delta, its superhighways and suburbs. A million dark red rooves,
 
 # IV. Shànghǎi-pon-the-Sea
 
-The Bamboo Fish Trap 滬. Pearl of the Orient. Paris of the East. Magical, monstrous city, of vertical ambition, and capital pulse. "I knew a man who was a tower. Now he is a pile of dust."^[Cold Mountain.]
+The Bamboo Fish Trap 滬. Pearl of the Orient. Paris of the East. Magical, monstrous city, of vertical ambition, and capital pulse. "I knew a man who was a tower. Now he is a pile of dust."^[Cold Mountain, trans Red Pine, adapted.]
 
-And stay at Hudec's Park Hotel,^[I.M. Pei fell in love with architecture, gazing up on this, the highest building in the Far East.] on the corner of yesteryear's Bubbling Well. The race-course now a public park.^[The [[Mexico|Countess's Hipódromo]].] A bust of Abraham Lincoln, is set on the concierge counter, beside a pastoral painting. This was Asia's tallest building til '63, and Shànghǎi's til the 80s. Here in the lobby is the city's zero-point, the center of Shànghǎi's coordinate system. Nearby is the Grand Cinema—also Hudec—off Nánjīng Road. Here the Hongkong Shànghǎi Banking Corp, HSBC. The book shop has Rooney and Rilke.
+And stay at Hudec's Park Hotel,^[I.M. Pei fell in love with architecture gazing upon it—the highest building in the Far East.] on the corner of yesteryear's Bubbling Well. Not a Han name. The race-course now a public park.^[The [[Mexico|Countess's Hipódromo]].] A black bust of Abraham Lincoln sits on the concierge counter beside a pastoral picture. This was Asia's tallest building til '63, and Shànghǎi's til the 80s. Here in the lobby is the city's zero-point, the center of Shànghǎi's coordinate system. Nearby is the Grand Cinema—also Hudec—off Nánjīng Road. Here the Hongkong Shànghǎi Banking Corp, HSBC. The book shop has Rooney and Rilke.
 
 For lunch, brined tofu, peppered peanuts, coconut sagos. 
 
@@ -391,7 +391,7 @@ And eat plumsoaked pumpkin that night, and jellied passionfruit, and tripe. Huā
 
 The render distance was low, that night, from the Tower.
 
-Here, in the mesh of LEDs, came China's the first gas lamp, first noble neon, first electric lights and tram and tap-water... Its first amusement park...
+Here, in the mesh of LEDs, came China's first gas lamp, first noble neon, first electric lights and tram and tap-water... Its first amusement park...
 
 * * *
 
@@ -417,7 +417,7 @@ Rites grow in stability and sophistication: dǐng, dòu, dǐng. Tools specialize
 
 Tán Jiǒngchéng 谈炯程—a poet from the provinces, come to Shànghǎi to seek his fortunes—joins us on the lawn. He is well-dressed and well-read in the Western poets—Celan, above the rest. But he speaks fluently of Whitman, Hart Crane, Eliot, and Robert Bly, whom he has written about in the _Beijing Book Review Weekly_. He runs a press, and practices the leaping poetics of association celebrated by Bly He describes his work as "post-modern." He has written three books. _Platform_ 站臺. _Maze Therapy_ 迷宫疗法. _Bait & Anti-Theft Door_ 鱼饵与防盗门. His spoken English is halting. He has a date later in the night. 
 
-We drink, and wash off our white-leaden artifice. In a whispering gallery—in an echoing, outdoor amphitheater—we read aloud poems. I choose Hopkins' "Leaden Echo," for its assonance. Jiǒngchéng, his own work. Owen reads a prose-poem about powder-dressed, jade-built snows, and the leaden-red clouds which precede them. Misha performs a poem from his heartland, full of pathos and homesickness. We are ex-pats and exiles, all of us, but the Russians moreso. 
+We drink, and wash off our white-leaden artifice. In a whispering gallery—in an echoing, outdoor amphitheater—we read aloud poems. I choose Hopkins’ “Leaden Echo,” for its assonance. Jiǒngchéng, from his own work. Owen reads a prose-poem about powder-dressed, jade-built snows, and the leaden-red clouds which precede them. Misha performs a poem from the heart-land, and his speech is full of pathos and homesickness. We are ex-pats and exiles all of us, but the Russians more than the rest. 
 
 > Стрекот аэропланов! Беги автомобилей!
 > Ветропросвист экспрессов! Крылолет буеров!
@@ -501,7 +501,7 @@ Lime and pineapple stewed in coconut milk and jasmine tea jelly...
 
 The aging cats along the terrace had sad, sage-like faces: long whiskers, flat wise looks, and downturned corners of their mouths. Bred for skull compression, and a perma-furrowed brow, leading to air- and tear-duct issues. One of the cats couldn't open its eyes, all stuckswollen shut with sugarbrown discharge and crystallized pus. It wheezed and purred against our legs for a pet.
 
-The hills, behind a haze of mist, were matted blue—a color I'd never seen, nor hence.
+The hills, behind a haze of mist, were matted blue—a color I'd never seen, nor since.
 
 Then walked the evening markets, along the lakeside, in the moonlit dark. Speaking of suicides, and Russian friends conscripted in the useless war,^[Ukrainians call the Russians orcs, says Vasya. And Moscow, Mordor.] and memories of before...
 
@@ -509,7 +509,7 @@ And I am teary-eyed at the songs of Shěn Xiǎocén^[Xiǎocén a construction wo
 
 * * *
 
-他山之石，可以攻玉: Stones from other hills 山 can polish jade 玉. We must learn from foreigners; we must learn, us foreigners. Not to defeat, but learn to live beside.^[Constructive strategic stability, to Xi.] We must learn to read 相 the grain, the fellow faces, the distant lands; and the lands will learn us in turn, the faces.
+他山之石，可以攻玉: Stones from other hills 山 can polish jade 玉. We must learn from foreigners; we must learn, us foreigners. Not to defeat, but learn to live beside.^[Constructive strategic stability, to Xí.] We must learn to read 相 the grain, the fellow faces, the distant lands; and the lands will learn us in turn, the faces.
 
 The Romans had a great deal in common, with the Chinese.  And the Chinese, in turn, called the Romans _Daqin_, the Great Qin, for their stature and prowess. They were counterparts, of East and West. They gridded their towns and army camps. They obsessed over securing frontiers from nomadic threats. They performed great feats of engineering: not only walls but water logistics, and endless roads all placid-planed.
 
@@ -527,9 +527,7 @@ Life is brief, and the river is endless. Yet life itself passes like water: Alwa
 
 * * *
 
-And how our feelings flux. No stable state or status. We alternate our love and scorn. We idolize and judge. Small our minds. We must keep the whole in view. "Love is most nearly itself / When here and now cease to matter."^[T.S. Eliot]
-
-This is the meaning of nobility.
+And how our feelings flux. No stable state or status. We alternate our love and scorn. We idolize and judge. Small our minds. We must keep the whole in view. "Love is most nearly itself / When here and now cease to matter."^[T.S. Eliot] So it means, to be noble of heart.
 
 * * *
 
@@ -539,4 +537,4 @@ Oh beautiful and ordinary world! Outside the long pavilion, long the ancient rou
 
 Let the wind carry the years.
 
-—悬空理性, 261101
+—悬空理性, 261117
