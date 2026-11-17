@@ -196,17 +196,19 @@ Gold-fringed black, the buildings, like black-lacquered cabinets.
  
 Gold-fringed black, the shimmering waters' lampglade. Burnish'd throne, burned upon the water.
 
-Golden city of glowing barges—of floating pagodas! State barge, pleasure barge, houseboat, showboat! Towerships and riverboat casinos! Golden galleons and aureate arks! Bullion bucentaurs, bejewelled junks!
+Golden city of glowing barges... Of floating pagodas! State barge, pleasure barge, houseboat, showboat! Towerships and riverboat casinos! Golden galleons and aureate arks! Bullion bucentaurs, bejewelled junks!
 
-Bulbed battlements, pink carnival diodes and carp-scaled ceilings. Tungsten terraces, sequins sodium-orange. 
+Bulbed battlements, pink carnival diodes and carp-scaled ceilings! Tungsten terraces, sequins sodium-orange!
 
 Tiered ziggurats, halated houses, layer on layer 层层叠叠! Millefeuille markets, milling millions among the manors! 
 
-City of claustrophobic crowds and pointilist pleasures! A million marquee bulbs, like rivet rosettes on a brigandine. Lamé, and glinting lamellae, and bright-light armor 明光铠.
+City of claustrophobic crowds and pointilist pleasures! A million marquee bulbs the rivet rosettes on a brigandine! Lamé, and glinting lamellae, and bright-light armor 明光铠!
 
 * * *
 
 Then retire to repair...
+
+Sinese television is full of moral exemplars, genuinely virtuous men and women.^[Their Americans, meanwhile are mad, brash, arrogant, full of disrespect.] Where Western entertainment is obsessed with the antihero, with flawed and fallen men. _Governing by virtue is like the polestar: it keeps its place and all the stars turn round it..._ 
 
 The hotel toilets are motion activated, lids opening on approach, shutting and flushing on departure. Disco lights flash within the bowl, and music warbles, over speakers...
 
@@ -227,33 +229,37 @@ Vast is the Yangtze! East, she rolls! And Máo—who'd been a librarian once—s
 > The mountain goddess, if she is still there,
 > Will marvel at a world so changed.
 
-Chinese swimmers still reenact Mao's crossing.
+And Chinese swimmers still reenact Mao's crossing. Whether the goddess remains an open question.
 
-Once, before the Three Gorges Dam, and its drowned towns, and its great ships elevator, trackers would haul and porter the boats upstream by hand. Towing barefoot, with tow ropes, along the rocky towpath. Often naked—the clothes would soak, and skin-chafe. And yoked together, keeping time with the river-work songs.
+Once, before the Three Gorges Dam—and its drowned towns, and its great ships' elevator—trackers would haul and porter the boats upstream by hand. Towing barefoot, with tow ropes, along the rocky towpath. Often naked, for any clothes would soak and skin-chafe. And yoked together, the whole sicked crew, keeping time with the work songs.
 
 * * *
 
-At night, watch _Flourished Peony_, set in the time of the Tang, when time was split between two capitals. Luòyáng, city of the Peony 牡丹, medicinal mountain flower. And Cháng'ān, of the Flower Envoy.  
+At night, watch _Flourished Peony_, set in the time of the Tang, when power was shared between twin capitals: Luòyáng, city of the Peony 牡丹, medicinal mountain flower. And Cháng'ān, of the Flower Envoy.  
 
-Copilots they are—Jiǎng Chángyáng and Mǔ Dān 牡丹—by the stars of reason 理, grace, good faith. Her face serene in public, and sweating in private. And she a freedom fighter, a wild goose—she'll [[Fool's Gold|jump clear off the boat]]—no one and nothing can hold her.
+Copilots they are—Jiǎng Chángyáng and Mǔ Dān 牡丹—by the stars of reason 理, grace, good faith. Her face serene and dry in public, wet with sweat and tears, in private. And she a freedom fighter, a wild goose—she'll [[Fool's Gold|jump clear off the boat]]—no one and nothing can hold her.
 
-Jiǎng, for his part, only poses as a playboy. Where the ordinary man strives for a clear public reputation, and is privately muddy and crooked in deed, the extraordinary man accepts the dirty public image, so to work great deeds in private.
+Jiǎng, for his part, only poses as a playboy. Where the ordinary man strives for a clear public reputation, but is privately muddy and crooked in deed, the extraordinary man welcomes the dirty public image, as the price of working deeds in private.
 
-Both play the faces. Both know the changing of masks.
+Both Jiǎng and Peony play the faces. Both Jiǎng and Peony know the art of changing masks.
 
-Or watch the Pure Consort, favored consort of the Emperor, arriving in her high bun, of false and padded hair. With a gold phoenix 鳳 crown 冠, emblems set in the turquoise feathers of a kingfisher, iridescent: tian-tsui, from the Khmers, which funded Angkor Wat. Heavy the head, that's yoked with all that metal. Bu'yáo bead curtains sway around her plumb-blossom makeup and false dimples, her heavy rouge and her lead-white powder. And when the bones of the Chinese royals are excavated, they will contain lead levels one-hundred times higher than the baselines for neurological damage, passed in the breast milk of mothers to infants.
+And here comes the Pure Consort, favored consort of the Emperor, arriving in her high-bun of false and padded hair. With a gold phoenix 鳳 crown 冠, emblems set in the turquoise feathers of a kingfisher, iridescent: tian-tsui, from the Khmers, which funded Angkor Wat. Heavy the head, that's yoked with all that metal. Bu'yáo bead curtains sway around her plumb-blossom makeup and false dimples, her heavy rouge and her lead-white powder. And when the bones of the Chinese royals are excavated, they will contain lead levels one-hundred times higher than the baselines for neurological damage, passed in the breast milk of mothers to infants.
 
-Jiǎng and Mǔ Dān catch a concubine scheming against them. Jiǎng plays bad cop, and toys with his sword, threatening execution. Mǔ Dān steps in, with a speech.
-
-Or flee from cháotíng's dawn court 朝廷, she says, and its games of appearances. Its treacheries, and its rulers submerged 潜规则. Flee to the rivers 川 and lakes of jiānghú, where the mind is wind-blown and quiet as a whispering willow:
+And exeunt 出口 the Lady and her liege-league... Jiǎng and Mǔ Dān catch his concubine scheming against them. Jiǎng plays bad cop, and toys with his sword, threatening execution. Mǔ Dān steps in, with a speech.
 
 > Today, I want to give you a choice. Tomorrow, you can be sent back to Prince Ning's Mansion by Mr. Jiǎng. You might be given to some other noble man. Though you would lack nothing materially, most likely you will still be drawn into endless inner mansion struggles. Unless you will die today. From now on, you change your name and leave for a distant place. I will help you go to a place surrounded by mountains and rivers. There you can make a living with your skills and no longer be anyone's dependent. Perhaps there you will find a man who truly cares for you, and live the rest of your life safely and happily.
 
 But she chooses not to change. Forgoes the unknown for the hellish familiar. 
 
-If you die before you die, you'll never die, a wise man said.
+Flee from cháotíng's dawn court 朝廷 and its games of appearances. Its treacheries, and its rules submerged 潜规则. Flee to the rivers 川 and lakes of jiānghú, where the mind is wind-blown^[The sign for the wind originates in oracle bone script for a phoenix 鳳—the wings a metonym for the wind which carries them. The mind is likewise a leaper and flier, at its best.] and quiet as a whispering willow:
+
+What does 牡丹 know? 
+
+If you die before you die, you'll never die.
 
 * * *
+
+Blue cloud, white cloud. Red Pine says the question which runs through Chinese poetry is this: To serve or not to serve? To partake in court and its intrigues, its palace plots and dramas—to serve the nation, and quest for standing. Or to take to the mountains, and be drunk with one's friends, and be free as a whisp of cloud.
 
 Early dynasties clustered either around the fertile Yellow River, or a little west, where the mountains were more defensible against raiding nomads. The Han and Tang alike would keep twin, western and eastern, capitals, Cháng'ān and Luòyáng. The second character in Cháng'ān, 安, shows a woman beneath a roof: safety, protection, insurance. An aspirational name, given by an emperor for his descendants. Far to the east, guarding the narrow corridor between the Qinling and the Yellow River, stood the Tongguan and Hangu Pass 函谷關, the main gates 門 into Guanzhong 關中, "land within the passes." Qin held it against coalition after coalition; even the Japanese could not break it. The Hangu Pass, incidentally, is where Laotzu, by legend, birthed _Daodejing_. Then he headed west.
 
@@ -303,7 +309,7 @@ Thousand-armed Avalokiteśvara. A thousand ancestors' plaques upon the karmic co
 
 Endless identical altars. The inner 内 temple is holy because it is not for sale. Yet the temples sport more shops than shrines...
 
-And on the West Lake, pagodas mark the boundaries of the watery land.
+Stand at the threshold 梱. And on the West Lake, pagodas mark the boundaries of the watery land.
 
 Glistening ripples 瀲. Lotus leaves and flowers 華 reaching 接 toward the sky 天. Rising from the mud of this world, into a clear clear blue.
 
@@ -311,9 +317,9 @@ Water shimmers 水光 in the sun. White-sand causeway, in the shade of green wil
 
 Dangling orbs of green-globe pomelo. Walk beside the willow, the flowered hibiscus. Pink petals bob in the water brown; boats pass by like houses. Youngsters rush by—always rushing, rushing, thinks a man with sunspots upon his temples. 
 
-Warm breeze blows the hair of pleasure-seekers. Hills beyond hills 山, towers beyond towers 樓. Longjing tea, and sticky lotus root, stuffed with rice and soaked in osmanthus syrup.
+Warm breeze blows the hair of pleasure-seekers. Hills beyond hills 山, towers beyond towers 樓. Longjing tea, and sticky lotus root, stuffed with rice and soaked in osmanthus syrup. To avoid the tea dribbling down a teapot's spout, one must pour with calm decision and bravery. Uncertainty is the only enemy. A timid pour, hoping to avoid a spill, nigh guarantees it. 
 
-Ancient Hángzhōu a walled city with a wild landscape beside it. But the two came to resemble each other: Within the Deshou palace gardens, a Little West Lake 小西湖 was built, with replicas of local scenery. And in the heart of the real West Lake, a nested gridden garden assembled, a ringed ecology: a lake, within an island, within a lake. A man-made isle, of dredged silt—arrayed in a cardinal grid. They call it 三潭印月, Three Pools Mirroring the Moon.  But it takes the form of a gridded farm-field 田, or a window upon the water. Fishing was banned here, in the 11th century, and crowds began to release their captured birds and fish at the site, in Buddhist ritual.
+Ancient Hángzhōu is a walled city, with a wild landscape beside it. But the two came to resemble each other: Within the Deshou palace gardens, a Little West Lake 小西湖 was built, with replicas of local scenery. And in the heart of the real West Lake, a nested gridden garden assembled, a ringed ecology: a lake, within an island, within a lake. A man-made isle, of dredged silt—arrayed in a cardinal grid. They call it 三潭印月, Three Pools Mirroring the Moon.  But it takes the form of a gridded farm-field 田, or a window upon the water. Fishing was banned here, in the 11th century, and crowds began to release their captured birds and fish at the site, in Buddhist ritual.
 
 Little Yǐngzhōu, they call it, Xiāo Yǐngzhōu. The original Yǐngzhōu was a mirage, in the Bohai sea, like Pénglái. From a distance, it looked like clouds, but when any dared approached, they were pushed, by the wind, away, or else the isles sunken under. The Qi and the Yan, and the First Emperor, sent expeditions: some returned empty handed, some were lost forever. 
 
@@ -367,11 +373,17 @@ Or tour Columbia Circle, with its country-club pool. Here is the club, built by 
 
 * * *
 
-We eat plumsoaked pumpkin that night, and jellied passionfruit, and tripe. Huajiao-honey shrimp to numb the lips. For lunch it was brined tofu, peppered peanuts, coconut sagos. 
+For lunch it was brined tofu, peppered peanuts, coconut sagos. 
 
-The render distance was low, that night, from the Tower. And from Twin Hill Crest we gazed upon the Starlight Lawn.
+The young womens' faces white as lotus; and their breasts like polished jade. One carries a _Dalloway_ tote, in the park, ahead of us. From Twin Hill Crest, by dalight, we gazed upon the Starlight Lawn.
 
-To the Bund, and the world's busiest port. Fishing in Shànghǎi's Bay. Heaven's net 天网 is vast and wide-meshed, yet nothing slips through.
+And ate plumsoaked pumpkin that night, and jellied passionfruit, and tripe. Huajiao-honey shrimp to numb the lips. 
+
+The render distance was low, that night, from the Tower. 
+
+To the Bund, and the world's busiest port. _Move Free_, reads the ad on the subway. _Surrender your seat to your elders_, reads the government sign.
+
+Fishing in Shànghǎi's Bay. Heaven's net 天网 is vast and wide-meshed, yet nothing slips through.
 
 Among the concrete encrustations, from the far shore, I watched container ships come in, to port, from their Pacific sojourn. Imagine three-winged galleons in the bay, the rose-coloured clouds.
 
@@ -401,11 +413,9 @@ Rites grow in stability and sophistication: ding, dou, ding. Tools specialize, i
 
 * * *
 
-The young womens' faces white as lotus; and their breasts like polished jade. One carries a _Dalloway_ tote, in the park, ahead of us.
+Tán Jiǒngchéng 谈炯程—a poet from the provinces, come to Shànghǎi—joins us on the lawn. He is well-read in European modernism; Celan, above all. But he speaks fluently of Whitman, Hart Crane, Eliot, Robert Bly. He has written about all of them for the _Beijing Book Review Weekly_. He describes his work as "post-modern." He has written three books. _Platform_ 站臺. _Maze Therapy_ 迷宫疗法. _Bait & Anti-Theft Door_ 鱼饵与防盗门.
 
-Tan Jiongcheng 谈炯程—a poet from the provinces, come to Shànghǎi—joins us on the lawn. He is well-read in European modernism; Celan, above all. But he speaks fluently of Whitman, Hart Crane, Eliot, Robert Bly. He has written about all of them for the _Beijing Book Review Weekly_. He describes his work as "post-modern." He has written three books. _Platform_ 站臺. _Maze Therapy_ 迷宫疗法. _Bait & Anti-Theft Door_ 鱼饵与防盗门.
-
-In an echoing concave, concrete ampitheater, we read out poems. I choose Hopkins' "Leaden Echo," for its assonance. Jiongcheng, his own work. Owen reads a prose-poem about powder-dressed, jade-built snows, and the leaden-red clouds which precede them. Misha performs a poem from his heartland, full of pathos and homesickness. We are ex-pats and exiles, all of us, but the Russians moreso. 
+We drink, and wash off our white-leaden artifice. In a whispering gallery—in an echoing, outdoor ampitheater—we read aloud poems. I choose Hopkins' "Leaden Echo," for its assonance. Jiǒngchéng, his own work. Owen reads a prose-poem about powder-dressed, jade-built snows, and the leaden-red clouds which precede them. Misha performs a poem from his heartland, full of pathos and homesickness. We are ex-pats and exiles, all of us, but the Russians moreso. 
 
 > Стрекот аэропланов! Беги автомобилей!
 > Ветропросвист экспрессов! Крылолет буеров!
@@ -431,9 +441,9 @@ And then settle down in an underground bar, where a blonde middle-aged Swede har
 
 And then speak, into the wee hours, of hopes and dreams and politics...
 
-The Chinese, Wáng Xiaochuan 王小川 tells me, are obsessed with Byzantium. He is bald; clad in a long, swaying black robe; and brilliant with history. "We have drawn out the parallels—to our past, or government, to our culture," he says. To the continuous rise and fall of empire; to what persists, beyond supposed endings. "For we come in the wake of three imperial cycles." An age of order 治; an age, disordered, of chaos 亂. For all that's long united must divide; and all that's long divided, re-unite. Unity 合: a lid 亼 set on the mouth of a container 口.
+The Chinese, Wáng Xiǎochuān 王小川 tells me, are obsessed with Byzantium. He is bald; clad in a long, swaying black robe; and brilliant with history. "We have drawn out the parallels—to our past, or government, to our culture," he says. To the continuous rise and fall of empire; to what persists, beyond supposed endings. "For we come in the wake of three imperial cycles." An age of order 治; an age, disordered, of chaos 亂. For all that's long united must divide; and all that's long divided, re-unite. Unity 合: a lid 亼 set on the mouth of a container 口.
 
-America and China have much in common, Xiaochuan says. Massive. Sovereignty-obsessed. Her people speak only her language. 
+America and China have much in common, Xiǎochuān says. Massive. Sovereignty-obsessed. Her people speak only her language. 
 
 Both of us know the wounds of industrial civil war. Both of us are cohering internally, by wireless and wire. Transportation. Representation.
 
@@ -445,9 +455,9 @@ America will grow until she reaches her natural geographic resting points, swall
 
 And even Rome, he says. Think not of the Western Empire, but of Byzantium, which stood a thousand years, after the death of her sister.
 
-Peace is the first imperative, he says. Harmony within, harmony without. 
+Peace is the first imperative, he says. Harmony within, harmony without. America does not know what it wants; America is a house divided.
 
-Báizuǒ 白左, someone spits. Young. Too simple. Sometimes naïve.
+Báizuǒ 白左, someone spits. Young. Too simple. Sometimes naïve. America is a beetle on its back: squirming legs, helpless, unable to right itself.
 
 * * *
 
@@ -475,9 +485,7 @@ Today, the PRC refers to China as 中国, replacing the traditional 中國. Not 
 
 * * *
 
-We use AI to book a teahouse for our last supper. The transcript shows a lengthy deliberation with the owner—over menus, courses, time of arrival and stay. Show up and are shown to our room: Paper-covered latticed walls, and doors of sliding screen.
-
-And take:
+I remember our final night together. We used a language model to book a teahouse for a last supper. The transcript showed a lengthy deliberation with the owner—over menus, courses, time of arrival and stay. When we arrived, we were seamlessly shown to our room: Paper-covered latticed walls and sliding screens. To take:
 
 Sour soup with hydrangea, shredded tofu, bamboo shoots, night flowers, passion fruit, and citronella grass... 
 
@@ -493,7 +501,7 @@ The aging cats along the terrace have sad, sage-like faces: long whiskers, flat 
 
 The mountains, behind a haze of mist, are matted blue, a color I've never yet seen, nor hence.
 
-Walk Shuāngláng streets, and long the lakeside, in the moonlit dark, speaking of suicides, and Russian friends conscripted in the useless war, and memories of before...
+And walked the Shuāngláng streets, long the lakeside, in the moonlit dark, speaking of suicides, and Russian friends conscripted in the useless war,^[Ukrainians call the Russians orcs, says Vasya. And Moscow, Mordor. ] and memories of before...
 
 And I am teary-eyed at the songs of Shen Xiǎocén^[Xiǎocén a construction worker, who studied bel canto. In her breakout set, [when] she took the mic off the the stand and ran around the stage with it, wild and free, outrageous.]—with friends like these, who needs lovers?
 
@@ -541,61 +549,11 @@ Let the wind carry the years.
 # Etc
 
 
-Kafka took as his symbol the beetle on its back: squirming legs, helpless, unable to right itself.
 
-My heart is my lantern.
 
-The sign for the wind originates in oracle bone script for a phoenix 鳳, the wings a metonym for the wind which carries them. 
 
-A Lady and her liege-league
 
-The current is time; time is wind, and moving water.
 
-Sulfuric yellow springs the western dead.
 
-The solitude of a towering pine.
-
-To drop artifice: to wash off the white-lead flower.
-
-Blue cloud, white cloud. Red Pine says the question which runs through Chinese poetry is: To serve, or not to serve? To partake in court and its intrigues, or to take to the mountains, and be free as a whisp of cloud?
-
-"Peach blossoms, in the stream, disappear into the distance. There is another world, beyond the world of man." So wrote Li Bai, who drowned, drunk, reaching for the moon's watery reflection.
-
-Have you eaten? Misha greets me.
-
-While the door-guard eyes the passing tourists. Endlessly they come & go—to & fro, to & fro...
-
-Ten 十 upon the window, 十 upon the wall. 
-
-Eternity 永 is an inexhaustible flow, or a still stream, or a river without end. From 水, water—pictographic in its tributaries.
-
-Move Free, reads the ad on the subway. Surrender your seat to your elders, reads the government sign.
-
-The Chinese, [X] says, could learn the meaning of "less is more." The Chinese, [Y] says, could learn the meaning of "show don't tell." But these are small quibbles of a great civilization. 
-
-Ukrainians call the Russians orcs, says Vasya. And Moscow, Mordor. 
-
-Auspicious cloud.
-
-To avoid tea dribbling out of a teapot's spout, one must pour calmly and decisively. Uncertainty is the only enemy. If the pour is timid or trepid, hoping to avoid a dribble, then the dribble is guaranteed. Only bravery secures a clean pour. ^[And Markus Reiner did the math to back it up, in '56.]
-
-梱, a threshold.
 
 Missionaries stole silkworms from China in the hollowed-out cage of their canes. White men posed as Han in Hangzhou, smuggling tea plants and their secrets into Britain. A man named Fortune, with his pigtail queue and and his hairdo Manchurian—a gardener, by trade.
-
-Cold Mountain:
-> Two turtles aboard an ox cart 
-> took part in a highway drama
-> a scorpion came alongside
-> begging desperately for a ride
-> to refuse would violate goodwill
-> to accept would weigh them down
-> in a moment too brief to describe
-> acting kindly they got stung
-(Or as the kids call it: "suicidal empathy.")
-
-# Chinese Media
-
-Sinese television is full of moral exemplars, genuinely virtuous men and women. Where Western entertainment is obsessed with the antihero, with flawed and fallen men. _Governing by virtue is like the polestar: it keeps its place and all the stars turn round it..._
-
-And their Americans are mad, brash, arrogant, full of disrespect.
