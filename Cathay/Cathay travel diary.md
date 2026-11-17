@@ -31,7 +31,7 @@ Take the morning cerealia, vestigial rite. Join the milk-puppies in the restroom
 
 Then up and out, toward the exit 出口. Foot leaving hollowing. Same skein for wall and gate—the skin of the lips. Form is emptiness; mouths are open bounded open. 
 
-DiDi in to Ěryuán, on the ear-lake, with its sulfur springs. Bai country. Back country. Timber-framed with fired tiles; tiered and flying eaves with upturned corners. Screen walls set with family mottoes. Vernacular house-painting. White wall 白 grey tile  灰. Plaques upon the gate 門. 
+DiDi in to Ěryuán, on the ear-lake, with its sulfur springs. Bai country. Back country. Timber-framed with fired tiles; tiered and flying eaves with upturned corners. Screen walls set with family mottos. Vernacular house-painting. White wall 白 grey tile  灰. Plaques upon the gate 門. 
 
 The waists of homes ascroll with pale ink and moulded plaster... 
 
