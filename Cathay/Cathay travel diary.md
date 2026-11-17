@@ -126,7 +126,7 @@ Yellow brick against a dreary sky. Sprinkle of rain 雨. Streets of red dust. �
 
 A hundred highrises, each a hundred stories high. Just a village really. We are still on the outskirts of town. Moth-browed Éméi in the distance rising 山—white its downy peaks.
 
-O City of hibiscus. O City of the mechanized panda. More traces of home: "Oh Susanna" loops on local ice cream and tea shops, Alabama apparent in a Chinese dress. As "Auld Lang Syne" sang out, on zither, during our deplaning. Song of friendship. And Songbie's farewell? Is a Massachusetts number, made Japanese school song, imported to Chinese class.
+O City of Hibiscus. City of the Mechanized Panda. And many more traces of home: “Oh Susanna” loops on local ice cream and tea shops, Alabama apparent in a Chinese dress. As “Auld Lang Syne” sang out, on zither, during our deplaning. Song of friendship. And Songbie’s farewell? Is a Massachusetts number, made Japanese school song, imported to Chinese class.
 
 A running question, this trip: Are they the barbarians? Or am I? And the answer of course is both. And really it's about the spread, which is wider than the west: more civilization, and more barbarity side by side. In the tea-tavern, a man with a headlamp uses a microspatula to remove earwax from drinkers' ears. He knocks the spatula with his finger, to clear it, and little crumbs of wax fall onto shirts and tables, while a man on stage juggles tea kettles.
 
@@ -172,7 +172,7 @@ And the murals, on the mura, praise openness, valiance, resilience. The walls ar
 
 A wartime capital, once. A mountain fortress. And fog, fog and deep-dug bunkers for defense against the bombings.
 
-Cliffclung homes, and stork-leg stilts, above its strongcling currents. Ye olde parapets high and low. Walking the battlements; walking the wall that kept the enemy out. Scaffold and skybridge. Furrowing ficus. Resilience: clinging to a stoneface. The word for city's the word for a wall.
+Cliffclung homes, and stork-leg stilts, above its strongcling currents. Ye olde parapets high and low. Walking the battlements; walking the wall that kept the enemy out. Scaffold and skybridge. Furrowing ficus, root-suck-soil. Resilience: clinging to a stoneface. The word for city's the word for a wall.
 
 Beacons in the Foggy City. Ideals Firm as the Three Red Rocks...
 
@@ -261,36 +261,27 @@ If you die before you die, you'll never die.
 
 * * *
 
-Blue cloud, white cloud. Red Pine says the question which runs through Chinese poetry is this: To serve or not to serve? To partake in court and its intrigues, its palace plots and dramas—to serve the nation, and quest for standing. Or to take to the mountains, and be drunk with one's friends, and be free as a whisp of cloud.
+Blue cloud, white cloud. Red Pine says the question which runs through Chinese poetry is this: To serve or not to serve. To partake in court and its intrigues, its palace plots and dramas—to serve the nation, and quest for standing. Or to take to the mountains, and be drunk with one's friends, and be free as a whisp of cloud.
 
-Early dynasties clustered either around the fertile Yellow River, or a little west, where the mountains were more defensible against raiding nomads. The Han and Tang alike would keep the twin capitals.
+The Tang kept twin capitals here, in an extended motte and bailey. The mountains were well-defended, with narrow passes; and the Yellow River's plains were fertile for grain-growing. China was founded, says Red Pine 赤松, on grain^[_Grain_, from _granum_: the kernel or seed. Of sand or salt or truth. Then, from the particle to the particulate, from part to whole: the grain of a hide, or a fabric; the grain of wood or jade.] and salt. What civilization is otherwise? The grain is obvious,^[Though see Pound’s Guǎn Zhòng, in _Thrones_ CVI: _The strength of men is in grain_. The _Thrones_ cantos Pound’s _Paradiso_—having noticed that Dante and Kung-Fu-Tse learned and passed on virtues by way of specific, exalted exemplars.] but salt? Preserves food, lets you feed armies year-round. 
 
-It was a kind of extended motte and bailey. The mountains were well-defended, with narrow passes; and the plains were fertile with grain. China was founded, says Red Pine 赤松, on grain^[_Grain_, from _granum_: the kernel or seed. Of sand or salt or truth. Then, from the particle to the particulate, from part to whole: the grain of a hide, or a fabric; the grain of wood or jade.] and salt.
+The second character in Cháng'ān, 安, shows a woman beneath a roof: safety, protection, insurance. An aspirational name, given by an emperor for his descendants. The city's form was roughly square, but distorted for astrological reasons: the northern boundary was built in the twisted shape of the Celestial Emperor's Carriage^[Our Big Dipper], to accomplish harmony between heaven, earth, and man 天人合一.^[Other scholars claim the twisting boundary is pragmatic, and follows the Wèishuǐ 渭水, the waters Wèi.]
 
-Grain is obvious—but see Pound's Guǎn Zhòng, in _Thrones_ 106: _The strength of men is in grain._ And salt? by preserving food, lets you feed armies year-round. 
-
-The second character in Cháng'ān, 安, shows a woman beneath a roof: safety, protection, insurance. An aspirational name, given by an emperor for his descendants. Far to the east, guarding the narrow corridor between the Qínlǐng and the Yellow River, stood the Tóngguān and Hángǔ Pass 函谷關, the main gates 門 into Guānzhōng 關中, "land within the passes." Qin held it against coalition after coalition; even the Japanese could not break it. The Hangu Pass, incidentally, is where Lǎozi, by legend, birthed _Dàodéjīng_. Then he headed west.
-
-Cháng'ān's form was roughly square, but distorted for astrological reasons: the northern boundary was built in the twisted shape of the Celestial Emperor's Carriage (our Big Dipper), to accomplish harmony between heaven, earth, and man 天人合一. (Other scholars claim the twisting boundary is pragmatic, and follows the Wèishuǐ 渭水, the waters Wèi.)
-
-
-
+In the corridor between the capitals, stood the Tóngguān and Hángǔ Pass 函谷關, the main gates 門 into Guānzhōng 關中, "land within the passes." Here Lǎozi, by legend, birthed the _Dàodéjīng_. Then he headed west.
 
 Soon the Flatlanders.
 
 # III. The Plains
 
-The muddiest 污 river in the world. Not even the Colorado comes close. Flood and dredge, flood and dredge again. You can dig canals here with a wooden stick, and there's no need to clear trees or boulders. Fertile and fatal plain.
+Muddiest 污 river in the world, Yellow. Not even the clogged Colorado close. Flood and dredge, flood and dredge again. You can dig canals here with a wooden stick, and there's no need to clear trees or boulders. Fertile and fatal flood-plain.
 
-China's Sorrow, they called her. A wicked dragon, which the Sānménxiá Dam would de-claw and de-scale. Turn its mouth to gummy. 
+China's Sorrow, they called her. A wicked dragon, which the Sānménxiá Dam would de-claw and de-scale. Turn its mouth to gummy. In the old days, they'd keep building dykes. The silt accumulating, the riverbed rising, the water rising in turn. The dykes ever-heightening. Til all that weight sits fifty feet skyward; and when the levees breach, millions die by flooding. Hence why the weirs kept low.
 
-In the old days, they'd keep building dykes. The silt accumulating, the water level rising, the dykes heightening. Til it sits fifty feet above surrounds, and when the levees breach, millions died by flooding.
+And follow the Grand Canal the Sui dug, linking the Yangtze’s Blue to Huánghé’s Yellow. Wáng Huī 王翚 painted it, for the Kāngxī emperor, in the 1600s—and David Hockney? Three centuries later, unrolled the seventh scroll for viewers—a scroll running Wúxī to Sūzhōu.
 
-The Sui had dug a Grand Canal, linking the Yangtze to the Yellow, in the 7th Century. Wáng Huī 王翚 painted it, for the Kāngxī emperor, in the 1600s, and David Hockney, three centuries later, unrolled the seventh scroll for viewers, which runs from Wúxī to Sūzhōu.
+The scroll shows the emperor, traveling south to inspect the riverworks. What is special about the painting, and Eastern painting broadly, says Hockney, are its lack of fixed perspective. No Canaletto, with his linear point of convergence. Instead, the viewer can peer around houses, see the same object from two of its sides. Polytheist, maybe—or cubist—like Hockney's collages.
 
-The painting shows the emperor, traveling south to inspect the riverworks. What is special about the scroll, and eastern art, says Hockney, is its lack of fixed perspective. No Canaletto, with his linear point. Instead, the viewer may peer around houses, view the same object from two of its sides.
-
-The towns, long the water, fade into fog, and the coil and curl of talons.
+The towns, long the water, fade into fog, and the coil and curl of talons. In and out of clouds, we leap between the cities.^[Clouds, like the triple asterisks of section breaks, or the triple ellipses of line breaks, allow an artist to collect and present suggestive scenes, without the tedium of realist stitchwork. It is like the art of florigelia, compared to a real meadow. Might the true masterpiece find a higher level of order, stitching the fragments, revealing the rich interest in every inch of prairie? It might.]
 
 * * *
 
@@ -300,37 +291,35 @@ So we can understand perfectly the inscription scrived within a courtyard's timb
 
 * * *
 
-Harmony within. Harmony within creating harmony without. This is the Eastern equivalent of that Deist, Epicurean worldview, I say to Misha. To be a good man, and have a good life—or neither. Both or neither. Selfishness is selflessness. Strict selfishness undoes the self. And the hermit? Seeks a simpler environment to harmonize with. Thus goes the official to his garden miniature.
+Harmony within. Harmony within creating harmony without. This is the Eastern equivalent of that Deist, Epicurean worldview, I say to Misha. To be a good man, and have a good life—or neither. Both or neither. Selfishness is selflessness. Strict selfishness undoes the self. 
 
-So go we to lakes and rivers—to Hángzhōu, capital of the Southern Song, set upon the Qián's Dyke. A work of water engineering: once a hellish and brackish plain, undrinkable—til rulers dug wells, and built dykes, and dredged the silt.
+And the hermit? Seeks simpler settings with which to harmonize. Thus goes the official to his miniature garden, his world of gourds.
 
-The City of Heaven, Polo called it—misinterpreting the Southern Song's name, but naming a real paradisal element in its West Lake. A sweet-smelling city, once—of camphor laurel, and osmanthus. A city of silk.
+So we head to lakes and rivers—to Hángzhōu, hydro-engineered capital of the Southern Song, set upon the Qián's Dyke. Once a hellish and brackish plain, undrinkable. City of silt and silk. Sū Shì's project—and Su a poet and water official alike, a man who tended source. Then he was exiled to the yellow West—almost executed, after the Crow Terrace Poetry Case. Yet found, upon an Eastern slope a new beginning. 
 
-To get there—train past endless canals—small farms interspersed with high-rise developments. And modern Hángzhōu no retreat—a thousand skyscrapers and a thousand cranes, a thousand mega-complexes and arcologies—a scale of construction unknown in the West.^[Torino, a city of a million, has a single crane—visible from any direction.] Here an English teacher, living on instant noodles and inspired by the Stone 硅 Valley 谷^[谷: emerging spring above the mouth of a valley.] of Old 舊 Gold 金 Mountain's 山, launched the startup Alibaba. Whose AliPay mega-app is our constant companion, this trip—scanning into rail, buying late-night snacks at FamilyMart, or Gobi-style noodles from a family stall.
+The City of Heaven, Polo called it—misinterpreting the Southern Song's name, but naming a real paradisal element in its West Lake. A sweet-smelling city, once—of camphor laurel, and osmanthus.^[A sweet-smelling city no longer. As Peter Stuyvesant had thought Manhattan fragrant. It is fragrant still, but far from pleasant.]  
+
+Iron Way, in and out of the hill tunnels dark, the valleys' villages light. (As though through fog, quick-leaping...) Past endless canals, and over the goldengreen hills of my youth. Small farms smattered with high-rise. Modern Hángzhōu a garden-wall retreat no longer: a thousand skyscrapers and a thousand cranes, a thousand mega-complexes and arcologies—a scale of construction unknown in the West.^[Torino, a city of a million, has a single crane—visible from any direction.] Here an English teacher—living on instant noodles and inspired by the Stone 硅 Valley 谷^[谷: emerging spring above the mouth of a valley.] of Old 舊 Gold 金 Mountain 山— launched the startup Alibaba. Whose AliPay mega-app is our constant companion—scanning into rail, buying late-night snacks at FamilyMart, or Gobi-style noodles from a family stall.
 
 * * *
 
-Thousand-armed Avalokiteśvara. A thousand ancestors' plaques upon the karmic columbarium. A thousand prayer ribbons wrapped, around a Tree of Life. A thousand round red festival lanterns, dēnglong dangling, strung-up spheres like roe.
+Thousand-armed Avalokiteśvara! 
+
+A thousand ancestors' plaques upon the karmic columbarium.  A thousand prayer ribbons wrapped, around a Tree of Life. A thousand round red festival lanterns, dēnglong dangling, strung-up spheres like roe.
 
 Endless identical altars. The inner 内 temple is holy because it is not for sale. Yet the temples sport more shops than shrines...
 
 Stand at the threshold 梱. And on the West Lake, pagodas mark the boundaries of the watery land.
 
-Glistening ripples 瀲. Lotus leaves and flowers 華 reaching 接 toward the sky 天. Rising from the mud of this world, into a clear clear blue.
+Gilt-glittering, glistening ripples 瀲. Lotus leaves and flowers reaching for sky 天. Rising from the mud of this world, into a clear clear blue...
 
-Water shimmers 水光 in the sun. White-sand causeway, in the shade of green willows 綠楊陰裡白沙堤. Founded on dredged silt, Sū Shì's project—and Su a poet and water official alike, a man who tended source. Then he was exiled to the yellow west—was nearly executed after the Crow Terrace Poetry Case—yet found, upon an eastern slope 東坡, a new beginning. 
+Water shimmers 水光 in the sun. Sandy white causeway; the shade of green willows. Pollen; the wandering planetai; I. Dangling orbs of green-globe pomelo. Walk beside the willow, the flowered hibiscus. Pink petals bob in the water brown; boats pass by like houses. Youngsters rush by—always rushing, rushing, thinks a man with sunspots upon his temples. 
 
-Dangling orbs of green-globe pomelo. Walk beside the willow, the flowered hibiscus. Pink petals bob in the water brown; boats pass by like houses. Youngsters rush by—always rushing, rushing, thinks a man with sunspots upon his temples. 
+Warm breeze blows the hair of pleasure-seekers. Hills beyond hills 山, towers beyond towers 樓. Lóngjǐng tea, and sticky lotus root, stuffed with rice and soaked in osmanthus syrups. To avoid the tea dribbling down a teapot's spout, one must pour with calm decision and bravery. Uncertainty is the only enemy. A timid pour, hoping to avoid a spill, nigh guarantees it. 
 
-Warm breeze blows the hair of pleasure-seekers. Hills beyond hills 山, towers beyond towers 樓. Lóngjǐng tea, and sticky lotus root, stuffed with rice and soaked in osmanthus syrup. To avoid the tea dribbling down a teapot's spout, one must pour with calm decision and bravery. Uncertainty is the only enemy. A timid pour, hoping to avoid a spill, nigh guarantees it. 
+Boatto the heart of the West Lake—a gridded, nested garden assembled in a ringed ecology. A lake, within an island, within a lake. A man-made isle, of dredged silt—arrayed in a cardinal grid 田, or the shape of a window upon the water.^[Fishing was banned here, in the 11th century, and crowds began to release their captured birds and fish at the site, in Buddhist ritual.]
 
-Ancient Hángzhōu was a walled city, with a wild landscape beside it. But the two came to resemble each other: Within the Déshòu palace gardens, a Little West Lake 小西湖 was built, with replicas of local scenery. And in the heart of the real West Lake, a nested gridden garden assembled, a ringed ecology: a lake, within an island, within a lake. A man-made isle, of dredged silt—arrayed in a cardinal grid. They call it 三潭印月, Three Pools Mirroring the Moon.  But it takes the form of a gridded farm-field 田, or a window upon the water. Fishing was banned here, in the 11th century, and crowds began to release their captured birds and fish at the site, in Buddhist ritual.
-
-Little Yǐngzhōu, they call it, Xiǎo Yǐngzhōu. The original Yǐngzhōu was a mirage, in the Bohai sea, like Pénglái. From a distance, it looked like clouds, but when any dared approach, they were pushed, by the wind, away, or else the isles sunken under. The Qi and the Yan, and the First Emperor, sent expeditions: some returned empty handed, some were lost forever. 
-
-But the First Emperor built a pool, in his garden, using the waters Wèi, with a replica of Pénglái. The Seventh Han Emperor, Wǔ, followed suit, in his Tàiyè pool, with Pénglái and Yǐngzhōu alike. Later capitals emulated the layout, until it became a formula: one pool 一池, 三山 hills, three islands rising from the water. Thus did magistrate Niè Xīntāng, in 1607, build an artificial island, Little Yǐngzhōu, after that first mirage—as if all the lake were a pool 池, and all the world a landscaped park 园林. Art imitates life imitates art.
-
-Gardens have always worked this way in China. Pénjǐng and scholar's stones alike: a sealed paradise, a landscape in miniature. A world inside a gourd 壶中天地. Thus the retreat of the failed official.
+And sit on the silt, before a spirit stone—a water-weathered tàihú, lean and laky. Many such stones were faked—were farmed within the lakes—their patterns of weathering made by human hand, and hammer; ground and carved by chisel—before being placed, again, in the waters, so currents would wear at the cuts, and hide the artifice. Then gifted, as inheritance, after waiting generations in the waters.
 
 Be still, and slip—into that timeless pool of silence—永—silver silence, forever. 
 
@@ -342,7 +331,7 @@ Hángzhōu, city of silk! The silk which spun so many sentiments and concepts...
 
 For the silk loom gives the grid of the world: the warp thread 经 lent to longitudes, the weft threads 纬 to the lats. And an ideal capital's city plan? Nine 九 north-south 经 against nine 九 east-west 纬 aves? Is a woven cloth 九经九纬.
 
-And the Han weft-books 纬书 are apocrypha woven crosswise against the 经 classics. And the ordering of the world? Is to weave heaven and earth, 经天纬地. [[Sanxingdui|As if to fit]] a round peg of heaven in a square hole of earth: the jade cóng 琮. The curve belongs to God; the square and straight to Man. So follow the designs of the Chinese chariot, the Han divination board, the Temple of Heaven, and the Forbidden City. (And rules? Are a compass and a square 規矩. And coins?)
+And the Han weft-books 纬书 are apocrypha woven crosswise against the 经 classics. And the ordering of the world? Is to weave heaven and earth, 经天纬地. [[Sanxingdui|As if to fit]] a round peg of heaven in a square hole of earth (the cóng of jade). The curve belongs to God; the square and straight to Man. So follow the designs of the Chinese chariot, the Han divination board, the Temple of Heaven, and the Forbidden City. (And rules? Are a compass and a square 規矩. And coins?)
 
 Tǒng 统 the leading thread lends system 系统, tradition 传统, unification 统. The heddle 综 of the loom lends synthesis 综合, organisation 组织. A silk-knot 结 gives _conclusion_ 结论. And a silk-hem 缘 gives us fate 缘分. 
 
