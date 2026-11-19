@@ -126,7 +126,9 @@ Yellow brick against a dreary sky. Sprinkle of rain 雨. Streets of red dust. �
 
 A hundred highrises, each a hundred stories high. Just a village really. We are still on the outskirts of town. Moth-browed Éméi in the distance rising 山—white its downy peaks.
 
-O City of Hibiscus. City of the Mechanized Panda. And many more traces of home: “Oh Susanna” loops on local ice cream and tea shops, Alabama apparent in a Chinese dress. As “Auld Lang Syne” sang out, on zither, during our deplaning. Song of friendship. And Sòngbié’s farewell? Is a Massachusetts number, made Japanese school song, imported to Chinese class.
+O City of Hibiscus. City of the Mechanized Panda. Chengdu's streets once paved with violet sandstone soft. The stalls of glistening ham, and aromatic tobacco cords, tanned leathers, bells, and bandoliers, silk purple, garnet red and pigeon gray.
+
+So many more traces of home now: “Oh Susanna” loops on local ice cream and tea shops, Alabama apparent in a Chinese dress. As “Auld Lang Syne” sang out, on zither, during our deplaning. Song of friendship. And Sòngbié’s farewell? Is a Massachusetts number, made Japanese school song, imported to Chinese class.
 
 A running question, this trip: Are they the barbarians? Or am I? And the answer of course is both. And really it's about the spread, which is wider than the west: more civilization, and more barbarity side by side. In the tea-tavern, a man with a headlamp uses a microspatula to remove earwax from drinkers' ears. He knocks the spatula with his finger, to clear it, and little crumbs of wax fall onto shirts and tables, while a man on stage juggles tea kettles.
 
@@ -538,3 +540,17 @@ Oh beautiful and ordinary world! Outside the long pavilion, long the ancient rou
 Let the wind carry the years.
 
 —悬空理性, 261117
+
+<!-- NOTES FOR FUTURE DRAFTS -->
+
+<!-- 
+
+Mountain folds wet wrinkled cloth, or upright stegasaurous plates.
+
+Hongking horns in Chongqing
+
+(West) Where mountains are high, and the government far away
+
+(East) 9/9/6 weeks
+
+ -->
