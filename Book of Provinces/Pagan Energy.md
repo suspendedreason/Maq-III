@@ -987,6 +987,10 @@ _Adder stay, Adder..._
 
 # Overflow
 
+Hot-house Eden crawls with cold-blooded snakes...
+
+Conrad's Marlow: "Going up that river was like travelling back to the earliest beginnings of the world."
+
 Tim Buckley, "Jungle Fire":
 > Somewhere old memories
 > Echoed from the street in a
