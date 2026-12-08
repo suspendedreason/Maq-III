@@ -33,7 +33,7 @@ Liu Xie, author of the great classical treatise of Chinese aesthetics, recalls d
 
 Emerson, who had his own eastern tendencies, compares the poet to a mountain peak, or to a man who stands on such a peak & takes its prospect. The heights are realms of transcendence and higher consciousness. The true poet stands out from everyday man's "low limitations, like a Chimborazo under the line…" He gains new secrets of the world in his "mountain rambles"; he is like "the foremost watchman on the peak." The reader of such a poet reads with joy, knowing that soon he shall "mount above these clouds and opaque airs in which [he] live[s]... and from the heaven of truth [he] shall see and comprehend [his] relations."
 
-(Nietzsche, likewise, wrote of _Ecce Homo_ that a philosopher must live in high mountains, wrote in _Zarathustra_ that his enemy is gravity, that he himself has learnt to fly.)
+(Nietzsche, likewise, wrote of _Ecce Homo_ that a philosopher must live in high mountains, wrote in _Zarathustra_ that his enemy is gravity, that he himself has learnt to fly. "Jette dans l'abîme ce que tu as de plus lourd!"^[Bachelard describes the philosopher as a love of vertical ascent, as a [[Book of Arrows/The Tower|pine shooting upward]], vertico overcome.])
 
 And if the poet proves false, the reader shall "tumble down again," into mudded old nooks, in a loss of faith. Too often this "winged man" of the poet, "who will carry [him] into the heaven, whirls [him] into the clouds, then leaps and frisks about with [him] from cloud to cloud, still affirming that he is bound heavenward," but ultimately wanting only that the reader "should admire his skill to rise, like a flow or a flying fish, a little way from the ground or the water."
 
@@ -43,7 +43,7 @@ Socrates, first in the line, called the poet a light and wingèd and holy thing.
 
 Calvino, in his _Memos for the New Millennium_, writes of "…the sudden agile leap of the poet-philosopher who raises himself above the weight of the world, showing that with all his gravity he has the secret of lightness, and that what many consider to be the vitality of the times—noisy, aggressive, revving and roaring—belongs to the realm of death, like a cemetery for rusty old cars."
 
-Robert Bly, likewise, writes of "leaping poets"—but his authors equally take to magic carpets, or to dragons whose nostrils plume smoke. Shelley, for his part, placed texts in silken hot air balloons, and scattered them over all England. 
+Shelley spoke of the "suspended impulse" of an antelope in its lightness, at the top of a bound. Robert Bly, likewise, writes of "leaping poets"—but his authors equally take to magic carpets, or to dragons whose nostrils plume smoke. Shelley, for his part, placed texts in silken hot air balloons, and scattered them over all England. 
 
 The Romantics saw themselves in the birds—saw the birds as one of them. Wished to be a skylark, winging across the blue; soaring it singest. What music, the nightingale, pouring its soul out, ecstatic, millennia... What wings of Poesy...
 
