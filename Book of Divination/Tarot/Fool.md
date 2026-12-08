@@ -1,0 +1,1 @@
+The Fool represents an n-1 which sometimes finds itself n+1 (a step behind becoming a step behind). The possibility of a less biased or less corrupted perception, perceptive through its own ignorance. 

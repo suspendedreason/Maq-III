@@ -88,8 +88,6 @@ Andre Dubus warns us of the demons:
 
 These are the nights when we sit in that kitchen and talk too long and too much, so that the words multiply each other, and what they express — pain, doubt, anxiousness, dread — become emotions which are not rooted in our true (or better) selves, which exist apart from those two gentle people who shared eggs at this same table which now is soiled with ashes and glass-rings.
 
-  
-
 These nights can destroy us. With words we create genies which rise on the table between us, and fearfully we watch them hurt each other; they look like us, they sound like us, but they are not us, and we want to call them back, see them disappear like shriveling clouds back into our throats, down into our hearts where they can join our other selves and be forced again into their true size: a small I among many other I‘s. We try this with more words and too often the words are the wrong ones, the genies grow, and we are approaching those hours after midnight when lovers should never quarrel, for the night has its mystery too and will not be denied, it loves to distort the way we feel and if we let it, it will. We say: But wait a minute … But you said … But I always thought that …Well how do you think I feel, who do you think you are anyway? Just who in the hell do you think you are?
 
   
@@ -111,6 +109,25 @@ Silence is at the heart of music. Only from the emptiness of a gash can forms of
 And in the beginning there was a silence you took to mean the Word. And for the first time the expression that meaning was difference was beginning to make sense. I.e., was starting to mean something to this me by means of its difference from other claims. And in the beginning there was a zero; it derived its meaning from its difference from other states of mind. 
 
 And the numbers were defined by the rules by which their forms may be altered; by which forms those forms could be trans-formed into; in other words, in which order figures can follow one another in a sequence according to the rules.
+
+# Ebb and flow
+
+Henry Oliver, 2025: 
+> The words we use feel inevitable. We take them for granted. But they began life about 6,000 years ago, when copper was being smithed in the lands to the west of the Black Sea. [Laura] Spinney says “an aura of magic must have hovered around the early smiths, who drew this gleaming marvel from blue-green rock”. New language hovered around them, too.
+
+Yes, magic are the words, and the musical words. But magic is not merely words. Magic is also music, and all sources of creative inspiration. There are many ways to write to the world, as there are many ways to read it—as it may be read with one's nose or feet.
+
+There is a magic inside us, a divine spark of inspiration which ebbs and flows. Emerson:
+
+> I think it comes to some men but once in their life, sometimes a religious impulse, sometimes an intellectual insight. But what we want is consecutiveness. ’T is with us a flash of light, then a long darkness, then a flash again. The separation of our days by sleep almost destroys identity. Could we but turn these fugitive sparkles into an astronomy of Copernican worlds!
+
+> This insecurity of possession, this quick ebb of power,—as if life were a thunder-storm wherein you can see by a flash the horizon, and then cannot see your hand,—tantalizes us... A glimpse, a point of view that by its brightness excludes the purview is granted, but no panorama
+
+> Sometimes the Æolian harp is dumb all day in the window, and again it is garrulous and tells all the secrets of the world. In June the morning is noisy with birds; in August they are already getting old and silent... “I am not,” says the man, “at the top of my condition to-day, but the favorable hour will come when I can command all my powers, and when that will be easy to do which is at this moment impossible.
+
+> all poets have signalized their consciousness of rare moments when they were superior to themselves,—when a light, a freedom, a power came to them which lifted them to performances far better than they could reach at other times; so that a religious poet once told me that he valued his poems, not because they were his, but because they were not. He thought the angels brought them to him.
+
+So: Order the thoughts. Resolve the mind. Let there be no waffling or ambiguity, but clear direction and purpose. "It is a primal rule to defend your morning, to keep all its dews on, and with fine foresight to relieve it from any jangle of affairs—even from the question, Which task? I remember a capital prudence of old President Quincy, who told me that he never went to bed at night until he had laid out the studies for the next morning. I believe that in our good days a well-ordered mind has a new thought awaiting it every morning."
 
 ## Notes
 

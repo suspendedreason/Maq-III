@@ -1,4 +1,18 @@
-All the world may be read like a book—even the water. Tristan Gooley:
+_African Queen_:
+
+> Allnut: "You've got to learn to read the river... That long thing over there, looks kinda like a V? That means a snag. Now this choppy water over here, that means shallow. The Queen don't draw much water so we can go right over them. Most boats get their bottoms tore up."
+>
+> Rose: "And when it's smooth and flat like that over there, does that mean a rock Mr. Allnut?" 
+> 
+> Allnut: "Rock or hippo, but don't go bumping into a hippo, makes 'em awful mad."
+
+Suddenly the steam, streaming from the engine, stops; Allnut runs over, kicks the engine until steam is billowing out again. "What was the matter, Mr. Allnut?" "Sieve pump full of scum and rut. She gets clogged up. Kicking her starts her working again. I've got to ask fast because one of my boys dropped a screw driver down the safety valve." "What would happen if you didn't kick it?" "Whole boiler would blow up."
+
+Signs and strategies, reading and writing. "I kinda like kickin her, she's all I got." Kicking as communication...
+
+*
+
+For all the world may be read like a book—even the water. Tristan Gooley:
 
 > Once we know the things to look for and what these influence, every patch of water we see is beautiful, fascinating, and a clue to something else. We learn to see the water as part of an intricate network, a matrix if you like. At various times these skills have been called magic and more recently, psychic—they are neither. They are the fruits of a little curiosity, awareness and a willingness to join the dots.
 

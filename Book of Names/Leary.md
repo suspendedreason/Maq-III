@@ -8,7 +8,7 @@ Chalet. Liquidity. Clearlight LSD. A Porsche, canary yellow.
 
 Laguna Beach's dope-dealing Brotherhood of Eternal Love.
 
-A Crowley incarnation, and his sorceror's apprentice. (She pulled a [[The Wheel|Wheel]] with a [[Book of Divination/Tarot/The Tower|Tower]]—Prudence.)
+A Crowley incarnation, and his sorceror's apprentice. (She pulled a [[The Wheel|Wheel]] with a [[Tower|Tower]]—Prudence.)
 
 The plan was to record with the Stones. inJamaica. They would buy a Dutch sailer, convert it into radio station, and begin broadcasting the revolution, from the Bay of Egyptian. They would have a child, named Chrysalis.
 

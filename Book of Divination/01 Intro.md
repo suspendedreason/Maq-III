@@ -6,6 +6,10 @@ What else is this Maqamat? For the world was full of signs, and is still.
 
 Late 14c., _divinacioun_, future foretelling; the discovery of that which is hidden or obscure, from Latin _divinationem_ (nominative divinatio) "the power of foreseeing, prediction."
 
+Waves, in a sea of vibrations, are channeled into collection points, to be sampled and transformed. Structured differences in those waves become structured differences in the neuronal signal-complexes, which in turn become structured difference in the actions and consciousness of the sensing sampling organism.
+
+_Information in formation._ The sensory inputs, agentically structured, renew and renovate the structure of the agent.
+
 Divination is not passive, but active; "reading is active, an act of attention, an absorbed alertness—not all that different from hunting, in fact, or gathering..."^[Ursula Le Guin] Hunting not accidental—these are matters of survival.
 
 "Living systems are cognitive systems, and living as a process is a process of cognition. This statement is valid for all organisms, with or without a nervous system" (Maturana). And I would say, equally, that Living systems are communication systems, and living as a process is a process of communication. This statement is valid for all organisms, with or without a nervous system. There is no life without divination and magic, without reading and writing.
@@ -35,11 +39,41 @@ Leaving a trace to track; catching a cue to crack the case. For the world was fu
 > Stands tiptoe on the misty mountain tops.
 > I must be gone and live, or stay and die.
 
+# Weathers
+
+Perhaps chief among the signs we divine are the weather's. Emerson quotes Plutarch: Our “souls are naturally endowed with the faculty of prediction, and the chief cause that excites this faculty and virtue is a certain temperature of air and ==winds==.”
+
+Or at least it was so for tens of thousands of years. Today we are more shielded—windshield, and umbrella, and a roof above our heads, and a slicker, we cityslickers...
+
+Yet the weatherman remains a kind of prophet:
+
+> As he moves his hands toward the forecast a few days ahead he glowers darkly like a Pentecostal preacher reading from the Book of Revelation. “The weekend will be gloomy,” he says like a seer, reaching far beyond the physical weather and into the psycho-spiritual content of our days. His eyes twinkle with grief; “Thirty-eight degrees and a one-hundred-percent chance of rain, with some sleet forming on the roads after dinnertime…” He curses us to hate it, his bias is naked — he is a metaphysician, a Bishop of sun worship casting a spell designed to keep his flock from the theological dangers of enjoying the overcast and rain.^[A.M. Hickman, _Hickman's Hinterland_]
+
+Much of our intuitive ability to forecast weather is lost. Lost in a forest of buildings, we cannot so readily notice approaching stormclouds, or feel the lifting winds. Nor are we trained to. Nor do we spend much time outside.
+
+Yet some oldtimers remember.
+
+> ...storms can seem to “reverse” the direction of the ==wind== just before their arrival. Many an old-timer knows that if you feel a steady afternoon wind that gradually dies and then picks up in the exact opposite direction, it’s time to run for cover.^[Mrs & Mrs Psmith]
+
+Thus, in films and books, the animals always seem to  know first. That and men with knee replacements, or old scars, who can feel the changing wind pressure in their joints. 
+
+The dogs pulling at their chains, the horses braying and hopping fences, the farm animals and pets anxious, disturbed, by the approach of calamity, natural or supernatural. This is the mutual information we use to sense danger in the pilot of the post-apocalyptic television series, in the coming of pirates, in the terremoto shake-up from normalcy. Sirens blaring, television channels covered in snow and static and white noise. Information in the noise; information in the silence.
+
 # Social divination
 
 We read a person like a text, and a text like a person: heading, body, face.
 
+The gesture of a cigarette, flicked by the driver of a hearse. Or extinguished in cold coffee:
+
+> In the old days, when people smoked, and you could express things through smoking, I remember you'd be in a faculty meeting and you'd have your styrofoam cup you're clutching, and you'd be smoking and burning holes in the styrofoam cup... And you be doing this sort of thing where you put the cigarette out with a squash. When you put the cigarette out with the squash, the squash is still speaking there. It's indicating... Sherlock Holmes would pick up this cup and say, "This person didn't like Amendment 2."^[William Gass in conversation with Michael Silverblatt] 
+
+Everything speaks, and thus the subtlest gesture can be used to communicate. 
+
+> Kino put on his large straw hat and felt it with his hand to see that it was properly placed, not on the back or side of his head, like a rash, unmarried, irresponsible man, and not flat as an elder would wear it, but tilted a little forward to show aggressiveness and seriousness and vigor. There is a great deal to be seen in the tilt of a hat on a man.^[Steinbeck, _The Pearl_]
+
 # Urban divination
+
+For the world is full of life, all of it speaks. What we make speaks too. Not just handbills, but highrises.
 
 We read the cities we live in.
 
@@ -48,18 +82,44 @@ We read the cities we live in.
 > The ground beneath my feet, layered garbage in concrete
 > And now the tops of buildings, I can read them too...^[Vampire Weekend, "Mansard Roof"]
 
-Chesterton: "The lights of the city begin to glow like innumerable goblin eyes, since they are the guardians of some secret, however crude, which the writer knows and the reader does not. Every twist of the road is like a finger pointing to it; every fantastic skyline of chimney-pots seems wildly and derisively signalling the meaning of the mystery... there is no stone in the street and no brick in the wall that is not actually a deliberate symbol – a message from some man, as much as if it were a telegram or a post-card. The narrowest street possesses, in every crook and twist of its intention, the soul of the man who built it, perhaps long in his grave. Every brick has as human a hieroglyph as if it were a graven brick of Babylon; every late on the roof is as educational a document as if it were a slate covered with addition and subtraction sums." (His error was in downplaying nature, as if he had to dethrone in order to crown.)
+For the city is not unlike a man... "A city is a machine with innumerable parts made by the ==accumulation== of human gestures, a colossal organism forever dying and being born, an ongoing conflict between memory and erasure, a center for capital and for attacks on capital... The fragments make the mosaic we mean by city, and each of us grasps and inhabits only part of the pattern. The complexity beyond comprehension is one of the marvels of great cities, their inexhaustible, ever-renewing mystery..."^[Rebecca Solnit] 
 
-"A city is a machine with innumerable parts made by the accumulation of human gestures, a colossal organism forever dying and being born, an ongoing conflict between memory and erasure, a center for capital and for attacks on capital... The fragments make the mosaic we mean by city, and each of us grasps and inhabits only part of the pattern. The complexity beyond comprehension is one of the marvels of great cities, their inexhaustible, ever-renewing mystery..."
+"Every twist of the road is like a finger pointing to it; every fantastic skyline of chimney-pots seems wildly and derisively signalling the meaning of the mystery... there is no stone in the street and no brick in the wall that is not actually a deliberate symbol—a message from some man, as much as if it were a telegram or a post-card. The narrowest street possesses, in every crook and twist of its intention, the soul of the man who built it, perhaps long in his grave. Every brick has as human a hieroglyph as if it were a graven brick of Babylon; every late on the roof is as educational a document as if it were a slate covered with addition and subtraction sums."^[G.K. Chesterton]
 
-And Terry Pratchett, in _Night Watch_:
-> It was good to feel the streets with dry feet again. And after a lifetime of walking them, he did feel the streets. There were the cobblestones: catheads, trollheads, loaves, short and long setts, rounders, Morkpork Sixes, and the eighty-seven types of paving brick, and the fourteen types of stone slab, and the twelve types of stone never intended for street slabs but which had got used anyway and had their own patterns of wear, and the rubbles, and the gravels, and the repairs, and the thirteen different types of cellar covers, and twenty types of drain lids—
+A man, after a lifetime of walking such roads, and city streets, may be able to feel them through his feet, to read and divine through his toes. "There were the cobblestones: catheads, trollheads, loaves, short and long setts, rounders, Morkpork Sixes, and the eighty-seven types of paving brick, and the fourteen types of stone slab, and the twelve types of stone never intended for street slabs but which had got used anyway and had their own patterns of wear, and the rubbles, and the gravels, and the repairs, and the thirteen different types of cellar covers, and twenty types of drain lids..."^[Terry Pratchett, _Night Watch_]
+
+And the streets and sidewalks are chalked and painted with marks, an entire language of underland wire and pipes. Red for power cables, yellow for gas and steam, orange for comms lines and cable TV, blue for potable water, green for sewers and drains, purple for irrigation and slurrry, pink for temporary surveys, and white for proposed excavations.
+
+And the city, as we read it—often unconscious, and automatic, is our reading—the city's topography gives shape to our movement, a series of obstacles of affordances—guides how we lay down habits, which re-etch themselves in topography like a desire path.
+
+# Five senses
+
+We divine by touch and sound, through vibrations, mechanoreception. Vision of course by light, by photoreception. Smell and taste through chemical sampling—chemoreception. _And I said, In order of least to longest reach, tongue-shot,touch-shot, nose-shot, ear-shot, eye-shot._^[La Vento, 2017]
+
+Yes, we may read with our feet. We may read with any organ—with our noses. It is said, but often without sources, that the Ongee people of the Adaman Islands keep a scent calendar, in which the annum is tracked with reference to the floral scents of a given week or season. There are likewise realms of Japan which kept a calendar with the coursing currents of ==winds==.
+
+All these can be counted upon, more or less—timed and calculated—regularities spawning regularities, relied upon for behavior and habit. Holmes, _The Age of Wonder_:
+
+> At Uppsala [Linnaeus] planted a clock garden or 'botanical sundial', marking each hour by clumps of plants that opened only at one particular time of day (according to the strength of the sun). The time could thus be 'read' by the rotating patches of open petals, and even by the release of flower perfumes (such as tobacco plants in the early evening).
+
+What is better is to coordinate signs and sensory readings. 
+
+This is especially critical in adversarial situations, where beings and artifacts actively try to subvert your readings, your attempts at forecast and divination:
+
+> ...inquiry typically employs multiple modes of observation in order to gain access to [the world]... the nature of such observations is such that any information is likely to be of uncertain reliability and any analysis lacking a[n even pragmatically] complete understanding of the context in which the information was originally produced. Further... the [presence of adversaries] entail[s] the possibility that observations [are] vulnerable to [systematic] deception..."^[Sam Forsythe, Adversarial Abduction: The Logic of Detection and Deception]
+
 
 # Questionable concomitance
 
 And who's to say which correlations hold? Which concomitances questionable?
 
-We read futures on a skin's topography of blood-rivers.
+Some read futures on a skin's topography of blood-rivers.
+
+Some practice bibliomancy, divining by book.
+
+Some haruspicate, divining by inspecting the entrails of a slaughtered animal.
+
+So let us slaughter a lamb, and bleed it into the trenches we have dug, and leave out fruit to spoil in the sun, and finally set fire to the offerings, sending their smoke up to the heavens, and in the ashes of the sacrifice, we will set down a wall.^[In this way did the Romans enact their terminus rite, for setting [[2. Walls|boundaries]].]
 
 # Rainforest & Desert
 

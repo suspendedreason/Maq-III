@@ -94,3 +94,9 @@ Ratites, the large & flightless birds are called. Flight stops paying for itself
 *
 
 Gene Jolas (publisher of James Joyce's "Work in Forward Step," and Jol-ass, to Unkle Ez), caught on to the way poets exalted flying—flights of fancy, blue starry skies. These artist types are real into ascent! he said. He called the rest of us larval residents of the telluric cavern. He pointed out the examples of Wēland Smith and Nike; of Ygdrasil and the Gotchi cathedrals; of menhirs and obelisk, and the pyramids of America and Egypt. He exalted Lindbergh, who crossed the great blue voids. He said that though the mechanical problem of flight had been solved, the psychic problem of flight was old as dirt. Mankind needed to climb the metaphorical slopes of Mt. Carmel, which were also the steps of Climacus' scala paradisi, or the rungs of a gnostic celestial ladder. Pretty soon Jolas was penning manifestos on verticality. He started talking about cosmic divination and the fourth dimension, the mental ascent of man. It would be a psychic extension of our interstellar towers and cloudglass cities and skyscraper cathedrals. The many ideas and religions would all be reconciled, and a new language would get languaged, and there'd be an "oneiric ascension" like the Tower of Babel. At the top of this Tower of Babel, we'd be able to see really far; we'd develop what Jolas called zenith vision, or a "third eye." Our consciousness would expand into a planetary consciousness, with a planetary language, and everything would be connected.
+
+# Cloud suck
+
+> Glider pilots know well the powerful warm updraft that powers a storm, and call it “cloud suck”, because it can manifest as thermals so strong they seem to pull you into the sky.^[Mrs & Mrs Psmith]
+
+How many poet-pilots, how many flying philosophers, lost in such storms? Sucked up into the maelstrom of public opinion and discursive warfare, and destroyed by it?

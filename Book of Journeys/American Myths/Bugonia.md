@@ -62,7 +62,7 @@ Now watch, when she's warmed up and ready for it, when she's rolled up her sleev
 
 She's a serpent-tongue a silvertongue she can talk people into killing themselves, killing their mothers, or staying late in the office, she can talk you into anything. She is the perfect 90s politician. In her pantsuit and extreme self-assurance she can gaslight you into everything. She has decided she is the Boss, and she knows what's best. And she will insist on it til you break down.
 
-She wins by power poses, and by baby talk. She wins by mind games, hypnosis, and reconceptualization. She wins by [[01 Magic]].
+She wins by power poses, and by baby talk. She wins by mind games, hypnosis, and reconceptualization. She wins by [[Book of Magic/01 Intro]].
 
 > Don. Look here, with me Don. Put the gun down. Look at me. I know you would never hurt me. Thank you, Don. You could have shot me earlier upstairs, but you didn't. how you behaved was honestly heroic I don't use that word lately. You've been the only thing stopping him from doing God knows what to me. 
 > 
