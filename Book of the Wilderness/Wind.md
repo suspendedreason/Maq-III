@@ -1,12 +1,36 @@
+---
+aliases:
+  - tides
+Book candidates:
+  - Wilderness, Streams
+Campaigns:
+  - 
+Related entries:
+  - "[[Flying Poets]]"
+status: drafting
+tags:
+  - 
+Notes: 
+---
+
+
 _And the wind came over the hills, and muffled the sounds of the citizens... It came between buildings and market-stalls, whispering, "Who said, who said..."_^[_La Vento_]
 
 Wind of the Mountains! Wind of the Amorites!
 
 Wingèd snake of the West! Four-headed ram of the North! 
 
-Eastern Apeliotes, son of the sun! Western Zephyrus, with a cloak filled with flowers! Skiron, tipping a vase of hot calls!
+Eastern Apeliotes, son of the sun! In his gumboots with fruit! Western Zephyrus, with a cloak filled with flowers! Skiron, tipping a vase of hot calls!
 
-Favonial Föhn of the Po!
+Sea-sprung Favonius—fecundator, world-inseminator!
+
+Corpse-swallower! Shipwrecker! Eagle-winged jötunn-giant, Hræsvelgr!
+
+One wind brings pestilence; another wind scatters it. One wind brings foes, and another wind family. The Inuit believed the weather a mind, and the shifting winds its mood-swings.
+
+Brickfielder! Cape Doctor! The Newfoundland Barber! The Chicagoan Hawk! (The 23 skiddoo, at the Flatiron Gust...)
+
+Katabatic winds, rushing the downslopes, to the valley of Angels... Favonial Föhn of the Po! The Wind of Six-Score Days, in Sistan, land of wind and sand, where the mud-brick windmills spin all summer long...
 
 ## Moore & H.D.
 
@@ -65,6 +89,8 @@ Bill to Joe, right before the worst storm of their lives hits: “These pipes go
 
 And the wind brings the news, the news news news, and the new, it's brought by the wind. The soundwaves and scents, the radiowaves beamed through the atmosphere.
 
+Wind bends space like gravity.
+
 The wind: from whose unseen presence the dead and fallen leaves are driven... 
 
 The wind, which pollinates the grasses...
@@ -83,16 +109,47 @@ Enough wind, then, but not too much.
 
 The California nomad, writes Lewis Lapham—that "wandering bedouin of the American desert," who seeks paradise in the palm trees of the national oasis, "comes and goes as effortlessly as the wind, remarking on the sleaziness and impermanence of things, mocking the shabby masquerades (of governments and dictionaries) by which the prominent citizens in town cheat the innocent children of their primal inheritance..."
 
+Mercurial, sometimes—flighty. More head than body, ethereal. The winds which lead to madness...
+
 ## Animation and inspiration
 
-Headwind stinging my face, bringing the mist into my shirt, onto my skin.
+Headwind stinging my face, bringing the mist into my shirt, onto my skin. And Iam blown between worlds, winds the terrestrial tides. You can anchor down or wander. Leave the ==garden== and search, or let your food come to you...
 
-Wind the animating spirit, product of temperature differentials... Differences productive, their interaction a generator of transformation... 
+Ruwach: spirit, breath, voice—wind. Neshawmaw into Adam: Inspiration, respiration—"Oh spirit, move across these waters." All of life is herding wind...
+
+Ye, wind the animating spirit, product of temperature differentials... Differences productive, their interaction a generator of transformation... 
 
 Wind which inspired the poets; wind which put the warm breath in cold clay, to make Adam.
+
+Bringing perfume, the sandalwood scent off Malayas...
+
+Bringing the rain clouds which water the crops.
 
 ## Tides
 
 And the winds are merely the tidal drifts of our gaseous planet...
 
-Half of open-ocean animals drift in the tidal currents.
+Fluids, obeying the self-same laws of motion. _Noi viviamo sommersi nel fondo d'un pelago d'aria_ (Torricelli, 1644). Benthic animals us, bottom-dwellers of an ocean of air... And the birds its fish.
+
+Different engines, water-tides and air-winds. The tides gravitational, the pull of the sun and the moon. The winds mostly thermal, the uneven heat of the earth. (Though the atmosphere has tides its own: the daily cycle of solar warming and cooling.)
+
+Half of open-ocean animals drift in the tidal currents. And we, do we drift? Or are we bolted to the earth—we are bolted, we are.
+
+Parachutes. Men'o'War. O Medusa-stage scyphozoans. You sailers of wind, you catchers of currents. 
+
+The currents give, the currents take. The river animates the fingers of seagrass.
+
+The cup empties, the cup fills. The pools retain the tide, and drains it excess, and are replenished in the process. 
+
+The curtains blow, the curtains drape. The anchor is pulled at its fastenings. Is dragged by its kite.
+
+## Winds of time
+
+I remember the Azores, in Fajã. Wind in the curtains. Wind into the half-opened closet, rattling the bare wire hangers... Wind rustling the curled corner of peeling wallpaper...
+
+I remember the waterfall. I remember thinking _All my time is spilling out..._
+
+## Etc
+
+- The Egyptians were lucky: the current of the Nile ran northward, and the prevailing winds of the Nile southward. So that boats rowed down, with the current, and sailed up it, returning. North, with the sail furled (ḫdj, 𓊛); south, unfurled (ḫntj 𓊝) the hieroglyphs attest.
+- Kamikazi: Divine windspirit.
