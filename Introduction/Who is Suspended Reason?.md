@@ -88,3 +88,7 @@ _Warren, anonymous blog comment_
 *@Anthrolopagus, Twitter:*
 
 > shockingly readable; wide-ranging; curious and compassionate and beautiful and strange. One of the Internet God’s own prototypes. 
+
+# SR puns
+
+This is the Serial Registration. These are the Sequenced Relations. This is the Synoptic Report. 

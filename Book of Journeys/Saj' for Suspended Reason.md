@@ -77,3 +77,20 @@ LXI
 ONE of the elders used to say: In the beginning when we got together we used to talk about something that was good for our souls, and we went up and up, and ascended even to heaven. But now we get together and spend our time in criticizing everything, and we drag one another down into the abyss.
 
 *
+
+In a small port town I met a man who went only by the name Chaotropic, and told me he had recently returned from the Gobi. He'd been looking for the Mongolian Death Warm as part of a cryptozoology expedition, had spoken to a Russian scientist who'd watched lightning strike a well, and a dragon fly out, spiraling into stormclouds. He told me about Mongolian tribesmen who had dug dinosaurs out of frozen rivers and fed on the preserved meat during long winters. About dodging tornadoes in a jeep on an endless, flat plain like a Dali painting, mistaking mountains for clouds...
+
+*
+
+You are on the outskirts of a city which is still in the old style, tenement buildings from the turn of the century, brick with iron casements. You wander through, noticing that the inhabitants, too, seem from an earlier era, playing in the street, wearing more conservative clothing than one usually sees in a big city. A few blocks over, things begin to shift, and suddenly there are the early tracings of proto-modernism in the window frames and cleaner facades.
+
+You learn from a woman you stop on the pavement that long the city began enacting historical preservation laws such that every year a few more blocks freeze in time, illegal to alter or demolish. Navigating neighborhoods feels almost like time travel, for with the buildings come those who wish to live in them, and those who have always lived in them, and the customs and accomodations suited to a certain way of living. The paintings and art works which adorn these buildings, which are purchased to suit them, also similarly reflect the passage of time, the fitness of their integration with the architectural structure requires it. 
+
+We are living in a time of man versus history, you think, and this city is merely an acknowledgment of that fact. The historical accumulation, in the archive, overwhelms. The knowledge of future encasement in that archive affects and paralyzes, constitutes an ever-watching eye over the artist’s shoulder, a knowledge gleaned from the spied-on’s own time spent inside the archives, from his own voyeurisms. The self composes, composes himself. Logging becomes self-conscious. Private labors are done in the expectation of future reward. The self never escapes an audience. Trope legibility causes the modern subject to squirm, and try to squirm out of his inevitable pigeonholing. “Metamodernism,” and sincerity as a whole, is best understood as Man vs. History, the Bloomian anxiety of influence pushed to a point of no return. 
+Long before the memory tank, early in your youth, you can remember the hysteria upon the death of Nelson Mandela. Entire continents were convinced the man had already passed in prison decades before. Some termed this, and similar collective inventions or distortions of memory, the Mandela Effect. 
+
+Sometimes from the archive emerges Mandela effects. The shape of cultural works is misremembered, the position of the figures, the compositional clutter. One is so convinced the work is one way, and then it turns out to be the other. Why? What is it our brains are collectively resolving in the pieces? What is it that lends them to consistent alteration in the minds of those who remember them, the same modifications, shared patterns of misrememberance?
+
+*
+
+You realize you are in a city of great eclecticism. The builds are every which way, to move between neighborhoods is as if time travel. You wander the city until a young child or Minerva enshrined greets you, and you ask him to direct you to the city hall.
