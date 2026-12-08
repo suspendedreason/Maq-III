@@ -1,8 +1,7 @@
 ---
 related entries:
-  - "[[Poetic Reciprocities]]"
+  - "[[Poetic Reciprocities]], [[Flying Poets]]"
 ---
-
 
 Space Age poet-prophets of the zoomed-out view. _A long time ago, in a galaxy far far away..._
 

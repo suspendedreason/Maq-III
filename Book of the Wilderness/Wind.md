@@ -119,7 +119,7 @@ Ruwach: spirit, breath, voice—wind. Neshawmaw into Adam: Inspiration, respirat
 
 Ye, wind the animating spirit, product of temperature differentials... Differences productive, their interaction a generator of transformation... 
 
-Wind which inspired the poets; wind which put the warm breath in cold clay, to make Adam.
+Wind which [[Flying Poets|inspired the poets]]; wind which put the warm breath in cold clay, to make Adam.
 
 Bringing perfume, the sandalwood scent off Malayas...
 
