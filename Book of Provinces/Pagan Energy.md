@@ -243,9 +243,9 @@ The secret of _Howl_: Ginsberg had taken the Bible for a kind of exotica. _Moham
 
 * * *
 
-The dreams of Kubla Khan influenced by travelogues: specifically, Purchas's Marco Polo, tho Purchas had never left England, but rather compiled others' accounts.
+The dreams of Kubla Khan influenced by travelogues: specifically, Purchas's Marco Polo, tho Purchas had never left England, but rather compiled others' accounts. A kind of magic carpet ride, a [[flying poets|flying poet]]...
 
-For the Romantics, inspiration comes in the muse of the wind. Birds were their interlocutors; nightingales bore news of a distant sunny south. Were not travelogues the wind-borne words, carried by sails and sailors, from far-off lands?
+For the Romantics, inspiration comes in the muse of the [[wind]]. Birds were their interlocutors; nightingales bore news of a distant sunny south. Were not travelogues the wind-borne words, carried by sails and sailors, from far-off lands?
 
 Wordsworth, is a passionate armchair traveler, writing poems like "Ruth" out of Bartram's _Travels_ (1791) across the American South: the cypress, magnolia, green savannah. The poet believes landscapes and climates shape man's moral character. _Gators in a steaming swamp... Gothic moors and Spanish moss..._
 
@@ -953,7 +953,7 @@ The wind, which drives the ships across the sea and wrecks them, on the rocks an
 
 The wind, which dying into doldrums, drives the mates insane...
 
-You want enough wind, then, but not too much of it.
+Enough wind, then, but not too much.
 
 * * *
 

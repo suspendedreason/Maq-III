@@ -18,4 +18,18 @@ And what d'ye take with ye?
 
 [TK Orpheus myth]
 
-[TK ]
+## Iatromantis & incubator
+
+Intoxicant vapors at Delphi... It is said of Pythagoras, on Samos, learned the octave from a blacksmith hammering at his volcanic forge. It is said that Euripides wrote his plays underground, keeping company with muses.
+
+It is even said that Western rationality itself was born underground, in visionary experience: Dionysian caves, Parmenidean meditation. The sun lives in the underland, leaving each morning, returning at night. 
+
+Parmenides, _iatromantis_, healer-seer, _pholarchos_, lord of the lair! Master of incubation, who lay still, as if dead, awaiting the onset of wisdom. Waiting to be healed.
+
+So Neolithic cave artists exited the blooming blossoming overwhelming external world, and go deep within the wombearth which created them, and in that originary absolute darkness, gain inner space, inner reality: come into tune with inner thoughts, through sensory deprivation, like Cage hearing his heartbeats at Harvard. 
+
+Incubator! Volcanic launching platform for the journey to the empyrean, through the impossible crater! So Lidenbrock and Axel are blasted back to surface on a wooden raft, in Verne. Cycling through the tiered world...
+
+Go down far enough, deep enough, through the center of the earth, and find yourself ascending—as Dante did, up Purgatory. The earliest iron was sky-fallen—meteoric daggers and knives.
+
+

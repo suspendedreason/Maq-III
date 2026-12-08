@@ -1,0 +1,1 @@
+"To express emotions one must begin with ==[[wind]]==; to organize the words, one must have ==bone==... the perfect combination or balance of ==wind== and ==bone==, the metaphor for the ideal poem, is a bird."^[Eliot Weinberger, paraphrasing Liu Xie's _The Literary Mind and the Carving of Dragons_]

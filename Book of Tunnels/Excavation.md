@@ -26,7 +26,7 @@ That which we fear; that which disgusts us; that which we wish to shed. That whi
 
 But we also go below ground to seek minerals, metaphors, visions. Winter tubers. [[Detectorists]]. Drilling for core samples. Setting up a dark-matter lab, in a Boulby potash mine. Zìgòng's bamboo-boring, for brine, and natural gas, in Sichuan. Geothermal electricity in Larderello, Tuscany, in the underland heat. The Oracle of Trophonius, at Lebadea. A Greek iatromantis, incubating, for days in the dark. (A season underground... The taste of a pomegranate...)
 
-And food scraps, buried, become black gold... The German Hügelkultur...
+And food scraps, buried, become black gold... The German Hügelkultur... Earthworms aerate the soil, unlock nitrogen, and recycle leaf litter.
 
 # Underground as repository for the past
 

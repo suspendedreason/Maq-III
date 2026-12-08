@@ -1,10 +1,18 @@
-_All HD quotes from Sea Garden._
+_And the wind came over the hills, and muffled the sounds of the citizens... It came between buildings and market-stalls, whispering, "Who said, who said..."_^[_La Vento_]
 
-_And the wind said..._
+Wind of the Mountains! Wind of the Amorites!
+
+Wingèd snake of the West! Four-headed ram of the North! 
+
+Eastern Apeliotes, son of the sun! Western Zephyrus, with a cloak filled with flowers! Skiron, tipping a vase of hot calls!
+
+Favonial Föhn of the Po!
+
+## Moore & H.D.
 
 Wind, in Marianne Moore's poem-worlds, widens clouds and disperses their vapor. It ripples—causes ripples, creates waves—in fir like wheat like water. It polishes the stone of the mountain, and carries the eagles as they fly. Wind, in Marianne Moore's poem-worlds, widens clouds and disperses their vapor. The East Wind brings the smell of apples and hay, and the West Wind speaks. It sways daisies, and scatters seed.  
   
-In H.D., wind drives the ships, and the helmsman flees inland with his flocks, to pasture them in hollows sheltered from the wind. We are entranced by the inland distinctions; "we parted green from green, we sought further thickets... and the feel of the clefts in the bark [enchanted us], and the slope between tree and tree, and a slender path strung field to field, and wood to wood, and hill to hill, and the forest after it." But the helmsman carries us back, across the Styx again, to that undifferentiated space.  
+In H.D.'s "Sea Garden," wind drives the ships, and the helmsman flees inland with his flocks, to pasture them in hollows sheltered from the wind. We are entranced by the inland distinctions; "we parted green from green, we sought further thickets... and the feel of the clefts in the bark [enchanted us], and the slope between tree and tree, and a slender path strung field to field, and wood to wood, and hill to hill, and the forest after it." But the helmsman carries us back, across the Styx again, to that undifferentiated space.  
   
 Wind is deadly: is shatters life and "slashes" at the protective buffer of bark. It beats at ships, and wrecks them on the fore-beach—but a "slight wind shakes the seed-pods," is a carrier the way wind carries ships, in addition to beating them. It is always in the dosage; there is always a Goldilocks Zone; and the sailor is as discouraged by no wind as he is the gale. (And both are equally deadly, the terrible squall of chaos, and the stagnation of stillness.)[^1]  
   
@@ -14,7 +22,7 @@ Wind makes the great dunes, and wind rushes over them, and wind cuts and dispers
   
 [^1]: "But you—you are unsheltered, / cut with the weight of wind—/ you shudder when it strikes, / then lift, swelled with the blast..."  
 
-*
+## Wind hiding tracks
 
 > And in that day the wind rose up to beat the Gulf and tore the kelps and weeds that lined the shore, and the wind cried through the brush houses and no boat was safe on the water... The wind screamed over the Gulf and turned the water white, and the mangroves plunged like frightened cattle, and a fine sandy dust arose from the land and hung in a stifling cloud over the sea. The wind drove off the clouds and skimmed the sky clean and drifted the sand of the country like snow. [Steinbeck, _The Pearl_]
 
@@ -28,11 +36,7 @@ The winds, especially at altitude, weather down trees, stripping them of branche
 
 The wandering violin mantis (Gongylus gongylodes), which mimics the shape of twigs and dead leaves, habitually sways, imitating the movement of a leaf in wind.
 
-*
-
-Apeliotes! Zephyrus! 
-
-*
+## Cycling in a tiered world: boost, soaring
 
 > Mi dipingevo le mani e la faccia di blue
 > Poi d'improvviso venivo dalvento rapito
@@ -45,5 +49,50 @@ Apeliotes! Zephyrus!
 
 Fly, Icarus, fly!
 
-*
+## Twister
 
+The wind begins to pick up. At first it's just a breeze, lifting the corners of linen, but soon the curtains begin to move and billow, and the trees begin rustling in the wind. First Joe's hair trails back behind her, and then the corners of Bill's collar and shirt tail begin whipping up.
+
+He is a man who reads winds. A man who was taken by winds, shaken by winds, and set down again, changed. He who lost his family to winds, uncontrollable. The winds of war, politics, destiny, sweeping cross the land... 
+
+Twisters, like life and fire, are a form of far-from-equilibrium open systems, or dissipative structures. 
+
+“Chasing tornadoes—I thought it was a metaphor,” Bill’s new fiance says. The whole film is non-stop metaphors, the ex-lovers busting top-speed through a house plopped smack-dab on the highway. Domesticity sets itself right in their path and these speed junkies plow right through it, flooring the pedal to avoid slowing down or getting stuck. Or the truck’s caught in a ditch, rutted and railroaded in, unable to turn off. “I think we should get off this road” but it doesn’t matter when the walls are this steep. There’s one way in and one way out so either kick into gear or hit reverse, but either way it’s pedal to medal. What is this whole movie anyway? A couple chasing adrenaline rushes and close encounters, always trying to get near to disaster without becoming casualties. Cutting blindly through cornfields, off-roading to stay ahead of it, trying to learn as much about the complexity of catastrophe without becoming its victim. Not unlike trying to summon demons to study them.
+
+Bill to Joe, right before the worst storm of their lives hits: “These pipes go down at least thirty feet, if we anchor to them we might stand a chance.” So they belt themselves to the mast like Odysseus, refusing temptation, anchoring themselves in the same spot. Deep ==roots== to prevent uprooting and dispersal. The storm comes right over them but they’re tethered, grounded. At the center the eye of the storm they can look up, safe together, in the relative calm of inside. When it passes, god rays peirce the black clouds. “Look at that, it didn’t take the house”—another metaphor. “Look at that—Dorothy really flew.” Just chant “There’s no place like home” until you disappear together.
+
+## News
+
+And the wind brings the news, the news news news, and the new, it's brought by the wind. The soundwaves and scents, the radiowaves beamed through the atmosphere.
+
+The wind: from whose unseen presence the dead and fallen leaves are driven... 
+
+The wind, which pollinates the grasses...
+
+The wind, which stirs and mixes the sun-hot surface, and deep abyssal cold, of lakes, and other waters...
+
+The wind, which drives the ships across the sea and wrecks them, on the rocks and reef...
+
+The wind, which dying into doldrums, drives the mates insane...
+
+Enough wind, then, but not too much.
+
+## Freedom
+
+"Oh Lord, what I'd give Lord, to be the wind" (Roger Miller)—here one day, gone the next—pure animating spirit, unencumbered by body, without investment in structure—to be a man without history—to be light without the burden of history.
+
+The California nomad, writes Lewis Lapham—that "wandering bedouin of the American desert," who seeks paradise in the palm trees of the national oasis, "comes and goes as effortlessly as the wind, remarking on the sleaziness and impermanence of things, mocking the shabby masquerades (of governments and dictionaries) by which the prominent citizens in town cheat the innocent children of their primal inheritance..."
+
+## Animation and inspiration
+
+Headwind stinging my face, bringing the mist into my shirt, onto my skin.
+
+Wind the animating spirit, product of temperature differentials... Differences productive, their interaction a generator of transformation... 
+
+Wind which inspired the poets; wind which put the warm breath in cold clay, to make Adam.
+
+## Tides
+
+And the winds are merely the tidal drifts of our gaseous planet...
+
+Half of open-ocean animals drift in the tidal currents.
