@@ -16,15 +16,15 @@ Below, in the sinkholes and the hollowed-out karst, the flowing process of dripp
 
 There are three reasons we go to the Underland, writes Robert Macfarlane. 
 
-We go to shelter memories, messages, precious matter—drawing art on the walls of the womb-cave; burying treasure; building seed vaults; storing Dead Sea Scrolls. The Library Cave at Dūnhuáng, sealed by monks behind plaster for nine hundred years—the Diamond Sutra within. The Nazi horde in the Altaussee salt mine. Here, underground, they are hidden, and sheltered from the elements. (Here our storehouses, our salted meats and vintage draughts.)
+We go to shelter memories, messages, precious matter—drawing art on the walls of the womb-cave; burying treasure; building seed vaults; storing Dead Sea Scrolls. The Library Cave at Dūnhuáng, sealed by monks behind plaster for nine hundred years—the Diamond Sutra within. The Nazi horde in the Altaussee salt mine. Bunkers for a final stand.
 
-Root cellars. A clamp of carrots, buried in sand, through winter. Kimchi in onggi jars, covered to their necks. Storm cellar, tornado basement.
+Here, underground, we are hidden, and sheltered from the elements. Storm cellar. Tornado basement. Here the temperature is constant, and sun never shines. Here we keep our storehouses, our salted meats and vintage draughts. Here are our root cellars. A clamp of carrots, buried in sand, through winter. Kimchi in onggi jars, covered to their necks. 
 
 We go to dispose of waste—burying trash, our nuclear byproducts. Septic tank and cathole. Romans' curse tablets, leaden sheets of grievances tossed in a sacred spring.
 
-That which we fear; that which disgusts us; that which we wish to shed. That which we love; that which we hope to preserve.
+That which we fear; that which disgusts us; that which we wish to shed. That which we love; that which we hope to preserve. Often both—our chamber of secrets...
 
-But we also go to seek minerals, metaphors, visions. Winter tubers. [[Detectorists]]. Drilling for core samples. Setting up a dark-matter lab, in a Boulby potash mine. Zìgòng's bamboo-boring, for brine, and natural gas, in Sichuan. Geothermal electricity in Larderello, Tuscany, in the underland heat. The Oracle of Trophonius, at Lebadea. A Greek iatromantis, incubating, for days in the dark. (A season underground... The taste of a pomegranate...)
+But we also go below ground to seek minerals, metaphors, visions. Winter tubers. [[Detectorists]]. Drilling for core samples. Setting up a dark-matter lab, in a Boulby potash mine. Zìgòng's bamboo-boring, for brine, and natural gas, in Sichuan. Geothermal electricity in Larderello, Tuscany, in the underland heat. The Oracle of Trophonius, at Lebadea. A Greek iatromantis, incubating, for days in the dark. (A season underground... The taste of a pomegranate...)
 
 And food scraps, buried, become black gold... The German Hügelkultur...
 
@@ -38,11 +38,19 @@ And food scraps, buried, become black gold... The German Hügelkultur...
 
 # Underground Culture
 
-The Underground conceals structure's inevitable destroyers, marshalling powerout of site... An underworld of revolution, crime, terrorism, trafficking... The underground man, lit up by a thousand brilliant bulbs: Ellison's Invisible, Hemingway's Jake, Dostoevsky's titular; neurotic rebel against prevailing norms; a Subterranean, in [[Greenwich]].
+Into the sewers, katabatic... Greeting the _Les Miserables_. Here reside the Mole Men of New York, under Riverside Park.
 
-> Using excavation of the earth as a metaphor, Francis Bacon suggested researchers should dig "further and further into the mine of natural knowledge." For deep within the earth "the truth of nature lies hid in certain deep mines and caves" (in Williams, _Notes on the Underground_)... _Les Miserables_, Victor Hugo's 1862 book on the underclass uprising in France, is a prime example of a narrative exploring the underground, metaphorically and literally.
+The Underground conceals the Overland's eventual conquerors destroyers, marshalling powerout of site... An underworld of revolution, crime, terrorism, trafficking... From deep in the earth, the quake that topples ==towers==...
 
-But not just the down & out, not merely the Mole-Men in Riverside Park.
+Underground culture. Christian martyrs in the catacombs. Slaves in the Underground Rail. The revolutionary podpol'e, the space beneath the floorboards, for Russian radicals. Bohemian unconscious, and the psychic underland of demons: Ellison's invisible man; Kerouac's subterraneans. Underground cinema; out-of-bounds sex. The Velvet Underground. The Underground Press. Detroit's Underground Resistance: techno a guerilla war. Deep web and dark web. Down the rabbit hole now...
+
+So that record labels and hipsters search for veins, strip-mine scenes, leave the tailings behind them, a pile of waste. Or perhaps the underland is an aquifer, a subsurface river, slow-flowing, seeping up from to feed the mainstream through spring and seepage, bubbling up.
+
+## Delving as dwarves delve
+
+But not merely the down'n'out.
+
+> Using excavation of the earth as a metaphor, Francis Bacon suggested researchers should dig "further and further into the mine of natural knowledge." For deep within the earth "the truth of nature lies hid in certain deep mines and caves" (in Williams, _Notes on the Underground_)... 
 
 But dwarves who delve too deep, discovering a Balrog in the depths, and barring the doors, for final stand & Domesday. They had headed the wrong direction, lured by gold, a false & second sun. (A ring cycle.)
 
@@ -80,9 +88,9 @@ The invasive strain that merely wipes out less fit rivals is not what we can be 
 
 # Nakatomi Space
 
-Tunneling as a subversive act. Not accepting the walls and empty space, the form inherited, the topography provided. But boring through, and boring slowly...
+Tunneling as a military act: Siege-mining beneath an enemy's lines, or ==walls==: Persians, in Syria; the British, at Messines; sappers in the Dolomites. Or honeycombing cliff-faces, turning monoliths into castles: the Great Siege tunnels in Gibraltar, and the coast of Kent—stockhouses for munitions and men. The endless winding tunnels of the Viet Cong, at Cu Chi. Tunnels allowing surprise attacks, enemies appearing out of nowhere, and disappearing like ghosts. As shelter from surface bombast: Beijing's Underland City. Tunnels as walls—the Great and Underground Wall at Rànzhuāng, Hebei. Siege from below: the Battle of Triangle Hill.
 
-Eyal Weizman, “Lethal Theory”:
+Tunneling as a subversive act. Not accepting the walls and empty space, the form inherited, the topography provided. But boring through, and boring slowly. Eyal Weizman, “Lethal Theory”:
 
 > During the battle, soldiers moved within the city across hundred-meter-long “over-ground-tunnels” carved through a dense and contiguous urban fabric. Although several thousand soldiers and several hundred Palestinian guerilla fighters were maneuvering simultaneously in the city, they were so “saturated” within its fabric that very few would have been visible from an aerial perspective at any given moment. Furthermore, soldiers used none of the streets, roads, alleys, or courtyards that constitute the syntax of the city, and none of the external doors, internal stairwells, and windows that constitute the order of buildings, but rather moved horizontally through party walls, and vertically through holes blasted in ceilings and floors. This form of movement, described by the military as “infestation,” sough tto redefine inside as outside, and domestic interiors as thoroughfares.
 
@@ -96,7 +104,7 @@ Why invert the standard pragmatic ontology and navigational schema?
 
 Because defensive attention by Palestinians has been placed on streets and doorways—a form of tactical commitment which in turn subsidizes other means of navigating. That is, Palestinian guerillas anticipated a set of moves by Israelis, tethered to and defined by the usual ontology of space. This anticipation itself inverted the usual strategic-pragmatic character of streets and doorways, from being the easiest and quickest (i.e. “cheapest”) means of navigating a city, to being the most expensive (in terms of lives and effort expended to make tactical progress):
 
-Palestinian resistance composed of about 1,000 guerrilla fighters from all Palestinian armed organizations had barricaded all entries to the Kasbah (old city) of Nablus and the adjacent Balata refugee camp by filling oil barrels with cement, digging trenches, and piling up trash and rubble. Streets and alleys were mined along their length with improvised explosives and tanks of gasoline. Entrances to buildings facing these routes were also booby-trapped, as were the interiors of some prominent or strategically important structures. Several independent bands lightly armed with AK47s, RPGs, and explosives were organized deep within the camp and based along major routes or at prominent intersections.
+> Palestinian resistance composed of about 1,000 guerrilla fighters from all Palestinian armed organizations had barricaded all entries to the Kasbah (old city) of Nablus and the adjacent Balata refugee camp by filling oil barrels with cement, digging trenches, and piling up trash and rubble. Streets and alleys were mined along their length with improvised explosives and tanks of gasoline. Entrances to buildings facing these routes were also booby-trapped, as were the interiors of some prominent or strategically important structures. Several independent bands lightly armed with AK47s, RPGs, and explosives were organized deep within the camp and based along major routes or at prominent intersections.
 
 To operate with a different ontology than one’s enemy is one thing—sometimes boon, sometimes bane. But to operate with a different ontology than one’s enemy while understanding, at a deep and intuitive level, the enemy’s ontology—that is always advantageous. One’s actions do not make sense to, do not cohere, for, the enemy, who becomes unable to anticipate and thereby preemptively counter such actions.
 
@@ -109,3 +117,8 @@ This space that you look at, this room that you look at, is nothing but your int
 And we see here exactly the emphasis on surprisal and expectation—on not being surprised by one’s opponent, while trying to surprise one’s opponent—that we expect in adversarial games. As Schelling was (one of) the first to argue, cooperation is founded on a converge in mutual expectations of the kind recently theorized by Karl Friston in “Duet For One.” We should expect, then, for players in adversarial games to instead seek an advantageous divergence in priors: to have one’s enemy believe that the poisoned goblet is in front of him, when I believe it is in front of me.
 
 In this vein, it becomes advantageous to players to actively alter the environment of hosted play, such that the environment actively defies and fails to live out the regularities of an opponent’s ontology. To create exactly that contextual drift—and thereby, the fitness-decreasing problem-solution decoupling—which defangs a player’s tactical repertoire.
+
+# Etc
+
+- Halo therapy, in the speleosanitoriums of the Soledar salt mines—underland city—with its concert hall and chapel.
+- As above, so below, in Airy isostasy: "According to the Great Soviet Encyclopedia, our planet's most pronounced topographical features comprise an approximate mirror image of the crust's underside. The steppes of the Ukraine thus roof the cratonic platforms which replicate them, while the Ural Mountains not only project into the sky, but in equal measure stab down like daggers trained upon the magma on which our continents uneasily slither. To me, the thought that this world is doubled within its own red, liquid hell is a profoundly unnerving one. Chaos seethes beneath my feet."^[William T. Vollmann, _Europe Central_ (2005)] 
