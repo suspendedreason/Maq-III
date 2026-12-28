@@ -4,7 +4,7 @@ Earworms, memes, pets and plough animals—all these patterns that support one a
 
 *
 
-> _Spotted: a dirty brown bag crushed under a tennis shoe. Looks like someone won’t be eating dinner tonight. XOXO… Gossip Girl._ The thing about voices is they are contagious.  I can’t do accents, but spend a week watching TV re-runs and I can GPT-3 an essay in the narrator’s delivery.[^1]
+> _Spotted: a dirty brown bag crushed under a tennis shoe. Looks like someone won’t be eating dinner tonight. XOXO… Gossip Girl._ The thing about voices is they are contagious.  I can’t do accents, but spend a week watching TV re-runs and I can GPT-3 an essay in the narrator’s delivery.^[TIS Discord server]
 
 Most people who play Tetris are familiar with the Tetris Effect, through experience if not name—the blocks streaming down the eyelids before bedtime, gamespace continuing via closed-eye visual. And those who seriously game may have experienced other, similar “game transfer phenomena”—mild closed- or open-eye hallucinations, the framing and transformation of real-life perception by the paradigms of the game. The boundaries on what constitutes game transfer phenomena are hazy—full-blown hallucinations at one end, the mere use of game metaphors (“leveling up,” “scoring points”) at the other. But what members of this set have in common is that sensory inputs in one cognitively and attentionally intensive task become top-down psychological projections onto another task or domain. (In this way, they resemble the waterfall illusion.)
 
@@ -57,5 +57,3 @@ And a key technology for this dialect formation is linguistic and interpersonal 
 In thinking through _why_ we might have the cognitive equipment to perform style transfers, one possibility I’ve entertained is that this is an extension of, or connected to, our natural abilities to synchronize with each other, and imitate others’ speech patterns. 
 
 People seem to have tones and registers—dialects, we might call them—that they prefer to operate on, and that when people interact, they varyingly learn the other’s dialect and adopt it. There is a lot of variation in interactants’ flexibility—some people have basically one register, and either you adapt to them or interactions between you two will always feel slightly strained. Others change their own registers more flexibly, so that the more stubborn speaker has more “gravity.” And when you have two relatively flexible people it’s a matter of meeting in the middle, and you develop a particular dialect to your social interaction. This, along with the shared construction of an experientially-based vocabulary, creates the interpersonal dialects discussed.
-
-[^1]: TIS Discord server

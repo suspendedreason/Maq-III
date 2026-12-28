@@ -1,4 +1,4 @@
-"Early in the Miocene epoch our ancestors quit the trees... No movement, no looking, no exploration, no social contact, no impress of the world on us omits the use of structures and conduct fundamentally organized by a sequence of now extinct monkeys."[^1] "The statement that those animals [that preceded the existence of man] paved the way for the arrival of man does not seem very fortuitous to me: it is a sign of an excessively selfish anthropocentrism."[^2]
+"Early in the Miocene epoch our ancestors quit the trees... No movement, no looking, no exploration, no social contact, no impress of the world on us omits the use of structures and conduct fundamentally organized by a sequence of now extinct monkeys."^[Paul Shepherd, _Man in the Landscape_] "The statement that those animals [that preceded the existence of man] paved the way for the arrival of man does not seem very fortuitous to me: it is a sign of an excessively selfish anthropocentrism."^[Stanislaw Lem]
 
 But fitness is always dependent on—defined by—environment. There can be no better or worse outside situation, outside circumstance.
 
@@ -39,6 +39,3 @@ In other words, we would need a taxonomy of every plausible goal in every plausi
 But even if this were possible, both the environment, and individuals' goals, constantly change. What's more, it would be in the active interest of individuals, faced with adversarial situations, to "break" the existing representational schemas of their opponents—that is, to be illegible. So even if the environment and goals were not drifting naturally, the quest for authenticity and ungovernability would uncouple them from the representational schema used. The perfect language would constantly become imperfect—be made imperfect.
 
 ---
-
-[^1]: Paul Shepherd, _Man in the Landscape_
-[^2]: Stanislaw Lem

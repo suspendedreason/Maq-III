@@ -10,11 +10,13 @@ Related entries:
 status: drafting
 tags:
   - 
-Notes: 
+Notes: See MAQ.WIND-DRAWING GPhotos
 ---
 
 
 _And the wind came over the hills, and muffled the sounds of the citizens... It came between buildings and market-stalls, whispering, "Who said, who said..."_^[_La Vento_]
+
+_And wild is the wind..._^[Nina Simone]
 
 Wind of the Mountains! Wind of the Amorites!
 
@@ -38,14 +40,12 @@ Wind, in Marianne Moore's poem-worlds, widens clouds and disperses their vapor. 
   
 In H.D.'s "Sea Garden," wind drives the ships, and the helmsman flees inland with his flocks, to pasture them in hollows sheltered from the wind. We are entranced by the inland distinctions; "we parted green from green, we sought further thickets... and the feel of the clefts in the bark [enchanted us], and the slope between tree and tree, and a slender path strung field to field, and wood to wood, and hill to hill, and the forest after it." But the helmsman carries us back, across the Styx again, to that undifferentiated space.  
   
-Wind is deadly: is shatters life and "slashes" at the protective buffer of bark. It beats at ships, and wrecks them on the fore-beach—but a "slight wind shakes the seed-pods," is a carrier the way wind carries ships, in addition to beating them. It is always in the dosage; there is always a Goldilocks Zone; and the sailor is as discouraged by no wind as he is the gale. (And both are equally deadly, the terrible squall of chaos, and the stagnation of stillness.)[^1]  
+Wind is deadly: is shatters life and "slashes" at the protective buffer of bark. It beats at ships, and wrecks them on the fore-beach—but a "slight wind shakes the seed-pods," is a carrier the way wind carries ships, in addition to beating them. It is always in the dosage; there is always a Goldilocks Zone; and the sailor is as discouraged by no wind as he is the gale. (And both are equally deadly, the terrible squall of chaos, and the stagnation of stillness.)^["But you—you are unsheltered, / cut with the weight of wind—/ you shudder when it strikes, / then lift, swelled with the blast..."]  
   
 The wilderness is a "wind-tortured place," but its weathering strengthens the stalks and branches of the plants which live under it—while those behind the walls of a garden are weak and sheltered, untested, which H.D. finds almost pathetic in its pinkness, both feminine and infantile.  
   
 Wind makes the great dunes, and wind rushes over them, and wind cuts and disperses the heat that gathers in the garden and the concrete jungle's urban heat islands with news of an outside. (Hermes, messenger god, was frequently shown with winged sandals, and was said to be swift as the wind).  
   
-[^1]: "But you—you are unsheltered, / cut with the weight of wind—/ you shudder when it strikes, / then lift, swelled with the blast..."  
-
 ## Wind hiding tracks
 
 > And in that day the wind rose up to beat the Gulf and tore the kelps and weeds that lined the shore, and the wind cried through the brush houses and no boat was safe on the water... The wind screamed over the Gulf and turned the water white, and the mangroves plunged like frightened cattle, and a fine sandy dust arose from the land and hung in a stifling cloud over the sea. The wind drove off the clouds and skimmed the sky clean and drifted the sand of the country like snow. [Steinbeck, _The Pearl_]
@@ -153,3 +153,4 @@ I remember the waterfall. I remember thinking _All my time is spilling out..._
 
 - The Egyptians were lucky: the current of the Nile ran northward, and the prevailing winds of the Nile southward. So that boats rowed down, with the current, and sailed up it, returning. North, with the sail furled (ḫdj, 𓊛); south, unfurled (ḫntj 𓊝) the hieroglyphs attest.
 - Kamikazi: Divine windspirit.
+- Ruskin speaks of Theseus—heroic, and mythopoetic idea—as power, a force, an influence men live under—as ruling, from its hour of conception, the minds of men, traveling paths of influence as mysterious as the paths of the wind.

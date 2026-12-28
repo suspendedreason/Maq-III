@@ -3,14 +3,14 @@ In the age of city walls & megalithic faces, in Sanxingdui—
 The Shu lived much majestic, near the Shang, upon the Chengdu plain.
 Fertile was the Chengdu plain, and blessèd were the Shu.
 
-Their first king was a silkworm bush, and he taught the people silk.
-He wore protruding pupils, in his robe of blue cocoon.
+Their first king was a silkworm bush, and he taught the women silk.
+He wore protruding pupils, in his coat of blue cocoon.
 
 The second king was a heron, and he waded long the Min.
 And he taught the Shu the weathers, and when each year begins.
 
 Their third king was an cormorant, and he taught the men to fish.
-A fisherking, he found his dao and vanished from the town.
+A fisherking, he found the Dao, and vanished from the town.
 
 The fourth king was a cuckoo bird, and he taught the Shu to farm.
 But he could not solve the Yangtze's floods, and he's buried in its mud.

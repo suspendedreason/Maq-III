@@ -6,27 +6,47 @@ tags:
 
 > In Have One on Me, that narrator was “extremely feminine and into clothing and staying up late and going to parties.”
 
+Decadence, then, and the church of pleasure which parties promise. (And oft default on: The public sphere as panopticon, as a place of insincere masks and painful performance.) Woman as bound in gauze, and sickly dressaged. Beauty as pain. Newsom appears corseted, in the box set's inlays.
+
 So did Newsom testify, as the album in question had concluded with empty closets, unburdened hooks, and vacant drawers. So did the papers uncover: «Silly vicarious feelings, mostly... *Have One On Me*, was (and this is no secret, though reviewers seem hesitant to state it outright) a breakup album concerning the thoughtful, enigmatic songwriter Bill Callahan. Callahan, in turn, had turned around and written a breakup album about Newsom—*Sometimes I Wish We Were An Eagle*. That two of our most talented songwriters have offered accounts of the psychology of romantic collapse, and the albums sketch the same events from distinct points of view, is a gift to listeners.»
 
 There had been a shared life. It had been destroyed, and by fire. Dresses, as well as songs, persisted. And "gilded buttons": they had indeed adorned cartouche and tweed; so closets (which listeners thought Callahan's) would yield coats of bouclé, jacquard and cashmere. A paisley shirt was found in photographs, the couple on a velvet couch, a green-glass Becks in Newsom's hands. A print of Jo's high-heeled tootsies pressed on silent organ pedals, "X-Ray Waiting" stickered pinkly to its side. (A photograph! It is like a photograph of Penelope at her string-ed loom, warp-woof-wimble weaving time.)
 
-So did Callahan complain of "too many birds," of too many words on a branching line. (We might remember Emperor Joseph's infamous "too many notes.") _Eagle_ imagined the thrill of flight but also its homelessness, its lack of "place to land." This on the tail of their "Only Skin" harmonies: "Last week, our picture window / Produced a half-word / Heavy and hollow / Hit by a brown bird." The waxwing presumed dead, it was taken by Newsom—we must posit the bird once-living and real—to some higher place, where no carrion bird could toy with it, pick at it, like a gossip rag a relationship. Here, elevated, it suddenly took flight—resurrected—but still in peril, as "Dogs still run roughly around." This, written at the midway point of the romance: was Bill, all along, Monkey, and Joanna Bear? Was it somehow disrespectful seeking correspondence to concretes? Were the verses in reference to some other lover? There was no question that Newsom was the brown bird, or half of it: "You stopped by; I was all alive / In my doorway, we shucked and jived / And when you wept, I was gone; / See, I got gone when I got wise / But I can’t with certainty" (here inverting _Pale Fire_[^2]) "say we survived." And in _Eagle_, Callahan repeats the image: "And when the wind just dies / And the dove won't rise / From your window sill." Perhaps it was Jerry Jeff Walker's influence alone, on "Little Bird"—just a bit of synchronicity. But then there was the choice of dove, a bird "made with love: made with glue, and a glove, and some pliers."[^1]
+So did Callahan complain of "too many birds," of too many words on a branching line. (We might remember Emperor Joseph's infamous "too many notes.") _Eagle_ imagined the thrill of flight but also its homelessness, its lack of "place to land." This on the tail of their "Only Skin" harmonies: "Last week, our picture window / Produced a half-word / Heavy and hollow / Hit by a brown bird." The waxwing presumed dead, it was taken by Newsom—we must posit the bird once-living and real—to some higher place, where no carrion bird could toy with it, pick at it, like a gossip rag a relationship. Here, elevated, it suddenly took flight—resurrected—but still in peril, as "Dogs still run roughly around." This, written at the midway point of the romance: was Bill, all along, Monkey, and Joanna Bear? Was it somehow disrespectful seeking correspondence to concretes? Were the verses in reference to some other lover? There was no question that Newsom was the brown bird, or half of it: "You stopped by; I was all alive / In my doorway, we shucked and jived / And when you wept, I was gone; / See, I got gone when I got wise / But I can’t with certainty" (here inverting _Pale Fire_^[Nabokov's "I’m reasonably sure that we survive"]) "say we survived." And in _Eagle_, Callahan repeats the image: "And when the wind just dies / And the dove won't rise / From your window sill." Perhaps it was Jerry Jeff Walker's influence alone, on "Little Bird"—just a bit of synchronicity. But then there was the choice of dove, a bird "made with love: made with glue, and a glove, and some pliers."^[Sawdust & Diamonds]
 
 ![[TooManyBirds.jpeg]]
 
-
-
 Instrumentation: Hammond and pump organs, harpsichords and accordions, Bulgarian tamburas, Balkan kavals, bass clarinets, banjos and mandolins, the medieval vielle and rebec, koras and recorders, gamba, a tarhu (a 1980s invention of Australian craftsman Peter Biffin), a Mediterranean lyra, 
 
-Where Ys was airy, watery, filled with fire, Newsom described Have One On Me as a grounded record of earth.
+Where Ys was airy, watery, filled with fire, Newsom described _Have One On Me_ as a grounded record, a record of the earth. As Moses, walking past a burning bush, had heard the word of God, and removes his shoes. “Take off your sandals, for the place where you are standing is holy ground.”
+
+An album, as Gavin Leech notes, about love in all its forms: "divine or agape (tracks 3, 7, 14); filial (track 9, 14); courtly (track 2); obsessional (tracks 1, 5, 10); maternal (track 6! but touches in 1, 5, 11, 14); platonic (passionate friendship: track 8 and maybe 11); panicked (track 4); dependent (track 5, 10, 16); wilful (track 1, 16); of place (track 9); destructive (2, 8, 10, 15, 16?, 17?); forbidden (track 2); unrequited (track 18 above all, but 1, 7, 10, 15) and love of self (track 3, 4, 13)."
+
+And a record haunted by musics dead and lost: "he blues; Ol’ Opry cakewalks; cabaret; parlour-music; Appalachiana; and gospel."^[Gavin Leech]
 
 ## Cover
 
-> She is a lifelong insomniac — she says that she goes to bed “somewhere in the 4 a.m. to 8 a.m. window” — and often spends the wee hours looking for antiques online. Her taste leans toward Victoriana and Deco and taxidermy; she has a particular fondness for the opulent Orientalism of the interiors at [[Hearst Castle]], William Randolph Hearst’s estate in San Simeon, Calif.
-> 
-> For the cover photo of “Have One on Me,” Newsom dragged many of her belongings into her living room — a stuffed peacock,[^4] a leopard-print ottoman, tchotchkes and clothes and rugs and partitions — and arranged them on and around her couch, which sits in front of a wall-hung 18th-century tapestry. It’s a cabinet of curiosities, with Newsom mounted in the middle: stretched out on the sofa wearing a strapless dress and a flapper headband, peering back at the viewer, sphinxlike, with mascara-ringed eyes.
+A lifelong insomniac, awake til dawn. So Rosen describes her, in the _Times_, and who are we to argue? But not an insomniac, not really. Rather, constantly postponing the little death of sleep. She slept just fine once she got there, thank you very much. The problem was putting herself down. Wee hours spent, in time-travel through eons lost. Browsing online antiques—Victoriana, Deco, taxidermy, chinoisie. "A particular fondness for the opulent Orientalism of the interiors at [[Hearst Castle]]," San Simeon. 
 
-But insomniac isn't quite right—more like a constant postponement of the little death. She slept fine once she got there. It was the acceptance of getting there, putting oneself down, that was the problem.
+A thousand years asleep; a thousand dreams, of different colors, made of tears...^[The Velvet Underground, "Venus in Furs"] And in the morning, the antiques dragged out, from private chamber to the hosting salon, of presentation. Careful staged, around an ottoman, on which she lies, half odalisque, half Venus in Furs^[![[(Insert) Venus in Furs]]]: gazing at us, "sphinxlike," with a flapper headband, and Egyptian eyes.
+
+Behind her, Aubusson's 18th century _Aviary_, or _La Volière_: a chinoisie tapestry, showing birds as they fly from their cages. A bird safe in its cage, implying, to the 18th C French, virginity preserved. (And the birds in flight virginity's loss.)^[To the Dutch, birding's _vogelen_ slang for sex.]
+
+A fowler in the foreground kneels with his knives. The mistress behind him, her hair decorated with the feathers of pheasants. (Newsom's hair, decorated with the feathers of a hawk.)
+
+Part of a larger set, the Aubusson. Xenoskeptical riots accompanied their English exposition, as they would faux-Spanish Montez. The tapestries made in three stages: An artist designs; a painter enlarges; and a weaver weaves.^[Weaving: Women's work, and a spider's art. Arachne is punished for weaving a picture that mocks the god, by showing them seducing women in disguise. See the wolf spider of "Go Long," the tarantulas and daddy longlegs of the title track.] Likewise, Newsom's staging photographed, by Mehran, and painted by the woman, Mann.
+
+Surrounding Newsom, presented and supplicant before the altar of the woven _Aviary_, the whole emptied cabinet of curiosities: All her pretty dressed packed, the pretty horses haltered. Travelling furs, a wardrobe a bedroom a life and a home, dragged out, displayed. Throws and shawls and skirts and bonnets.
+
+And Newsom an odalisque, a Venus in Furs amidst the "curious apparatus, skeletons of animals, stuffed birds, globes, plaster casts."^[Leopold von Sacher-Masoch, _Venus in Furs_.] A stuffed peacock, full train.^[A symbol of vanity, today. But also linked to nobility, grace, and watchful protection, in the traditions of the East and near-East. The Greeks tell that the peacock was made by Hera, from the corpse of Argus Panoptes, Argus the All-Seeing. She had tasked Argus to watch and guard Io, priestess and lover of Zeus—her hide disguised, transformed by Zeus, to a marble-white heiffer. But Hermes, god of boundary-crossing, plays his pipe music for Argus—lulling Argus to sleep, and slaying him. For his vigil, rewarded by reincarnation, the most beautiful of birds. And Io? Fled to Egypt, pursued by gadflies...] A leopard-printed _sella curulis_. (Leopard, mount of Dionysus, god of wine.) A white dove, made with glue and with gloves and some pliers. Furs, skins, a taxidermied fawn—all these skinned rabbits and frozen waxwings, clutched—a palanquin made of the many bodies of dismemberment. A woman is alive! And then she is decoration, ornament, ottoman or odalisque: Odalisque, from Turkish oda, chamber. A woman named for the cage that holds her. The photo staged as Fenton did it, from a London studio, in '58—the year Montez published _The Arts of Beauty_—or a Matisse had fitted out his studio in Nice, in Moorish style, with the violinist Henriette as odalisque. A model, dulled by absinthe—dulled and dumbed, half-drunk, perhaps half-dead.^[‡ See "dulling and dumbing," on "Easy," and "half-dead" on "Have One On Me.]
+
+And all of it exploring Lacan's idea that a woman is a symptom of man. The enslaving Venus in Furs and the enslaved Turkish odalisque two poses of the woman, imagined by, and catering to another's gaze.
+
+To be kept; to be a kept woman. All surface and feathers, but hollowed out, inside. Donna Haraway said the animals, in the African dioramas of the American Natural History Museum, were slain in the pursuit of permanence and perfection.
+
+But sometimes liberating, to be so skinned, or skinless. Ursula's coat shed, her spirit sky-ward flown. Or "Baby Birch's" rabbit, running. A soul escaped, as from the snare of fowlers...^[KJV, Psalms 124:7].
+
+## Title
 
 The title of HOOM, like Ys, again about decadence (an "intense physicality") but also feminine self-sacrifice, the pouring of the self from the bottle. (Lola Montez like a Giving Tree.)
 
@@ -35,11 +55,14 @@ The title of HOOM, like Ys, again about decadence (an "intense physicality") but
 "Esme" emerges in September 2007, in Rome. (She seems to have a habit of European debuts, perhaps a safer space for trial.) In January 2008, "Ribbon Bows" is added. "Jackrabbits," "Baby Birch," and "In California" in July for Summer Series. An early cover of Dalton's "Same Old Man" in February at BAM, NYC.
 
 Nov 4, 2007: Joanna Newsom returns to Nevada City, playing a sold-out show at an old farmhouse auditorium in the local fairgrounds—just the Ys tracklist, straight through, with the Solisti Glitterati Chamber Orchestra backing. Neal Morgan & Ryan Francesconi present of Ys Street Band. Then a curtsy, a wardrobe change, and a mix of Milk-Eyed Mender and newer songs including "Colleen," and some untitled work-in-progress. A local reporter failed to note its names or lyrics, but cited a sound "like a mix of Scottish folk influences, technical mandolin accompaniment, and a rustic, harvest vibe." “This is a special show for me,” said Newsom. “A lot of people I love are here. Lots and lots of them.”
+
 ## Easy
 
 _Easy, my man & me—could rest & remain here, easily._ That—in part—was what the online antiqueing was about. "I really would have preferred if everything I need to do in this life would just come to my front door." Home a little plot of land in a Garden of Eden, so did she discover the world through books, and (it is as if anathema!) the Net. All the world at an arm's reach, a finger's press—it is as if magic.
 
-But the record will end with her cast out of a paradise that can no longer be hers, is no longer paradise. (Fall as exile, like a selkie from the sea.)
+"This bed thy center is, these walls thy sphere." But the record will end with the bed-chamber a cage. With Newsom like a skinned rabbit, or a freed bird—or an Eve, cast out of a paradise that can no longer be hers, is no longer paradise. Fall as exile, as a selkie from the sea...
+
+All so unsettled feeling, this song. And a rare direct address.
 
 ## Have One On Me
 
@@ -48,7 +71,6 @@ The frametale, the synoptic introduction. Eleven minutes of whiplashing tempo an
 The song narrating one of those infinite split-seconds—a still point, in a turning world—inside Montez's mind, as it alternates between the fever and its break: between moments of clarity, and moments of "scattered, hallucinatory narration."^[J. Newsom]A narrative of illness and disease—not so far, perhaps, from that which featured on _Ys_.
 
 And the subject of a dancer, first set out in "Monkey & Bear," was here extended with through Lola, ta da, doing her famous spider-dance for you. Here to "Lighten up your pockets"—tossed coins, as Bear was tos't—or perhaps the lightened, pregnant pockets of "Only Skin." The dancer would become one of Newsom's central themes, carrying through to _Divers_: at once an image of freedom (the wild, original movements of the young-girl) and oppression (the forming and performing of a body—for money; for male gaze; for the manners of society), and the way that a woman's wildness strains against the forms that keep her, as Lola's wildness emerged with a horsewhip in hand, or two pistols cocked at a Russian ambassador. 
-
 
 ![[(Insert) Lola Montez]]
 
@@ -90,6 +112,7 @@ When I get to the border
 ## No Provenance
 
 A barn burning from Faulkner's Snopes fam, or Nabokov's Ada, or even the referential Murakami.
+
 ## Baby Birch
 
 “Told her wherever you go little runaway bunny I will find you” (Baby Birch)
@@ -98,6 +121,7 @@ A barn burning from Faulkner's Snopes fam, or Nabokov's Ada, or even the referen
 
 "I saw a rabbit as slick as a knife and as pale as a candlestick /
 And I had thought it'd be harder to do but I caught her and skinned her quick" (See "Jackrabbits")
+
 ## Jackrabbits
 
 Loosing, binding, broken necks, encincture.
@@ -184,8 +208,3 @@ The Fisherking tale a crisis of phallic faith. The King believes, the King has v
 	- > For two months she went around with a notebook, forbidden from singing, speaking or even crying. “In fact crying was the absolutely worst thing I could do to my voice. So I was constantly telling myself, don’t feel, don’t feel, don’t feel.”
 - Ys was a water-sign album; HOOM is all "earth and dirt," grounded, interested in home.
 - https://web.archive.org/web/20110615123238/http://entertainment.timesonline.co.uk/tol/arts_and_entertainment/music/article7032768.ece
-
-[^1]: Sawdust & Diamonds
-[^2]: Nabokov's "I’m reasonably sure that we survive"
-[^3]: Sargent
-[^4]: Newsom a collector of taxidermied birds

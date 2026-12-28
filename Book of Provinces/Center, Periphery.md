@@ -18,7 +18,7 @@ Provinces v Imperial Core, City v Country, the age-old debate. The center is cro
 
 The center is a rainforest, a jungle; the periphery is a desert.
 
-> “Apropos of what you said about wearing harness,” Lydgate began, after they had sat down, “I made up my mind some time ago to do with as little of it as possible. That was why I determined not to try anything in London, for a good many years at least. I didn’t like what I saw when I was studying there—so much empty bigwiggism, and obstructive trickery. In the country, people have less pretension to knowledge, and are less of companions, but for that reason they affect one’s amour-propre less: one makes less bad blood, and can follow one’s own course more quietly.”[^2]
+> “Apropos of what you said about wearing harness,” Lydgate began, after they had sat down, “I made up my mind some time ago to do with as little of it as possible. That was why I determined not to try anything in London, for a good many years at least. I didn’t like what I saw when I was studying there—so much empty bigwiggism, and obstructive trickery. In the country, people have less pretension to knowledge, and are less of companions, but for that reason they affect one’s amour-propre less: one makes less bad blood, and can follow one’s own course more quietly.”^[Middlemarch]
 
 In this, one M Crumps, speculated glowie and established scene reporter, would agree, describing the Dimes Square culture as a "meta-theatrical war of illusions ...in which a bunch of bourgeois theater kids in the imperial core try to humiliate/fuck/kill each other with the art they make."
 
@@ -28,7 +28,7 @@ The Monk Merton: “What the Fathers sought most of all was their own true self,
 
 Not all went by choice. The Aged Youth Macarius, prophet and healer, was banished to an island in the Nile for heresy.
 
-> The early monks who followed Anthony into the desert considered themselves the vanguard of God’s army, and, by fasting and performing other ascetic practices, they attempted to attain the same state of spiritual purity and freedom from temptation that they saw realized in Anthony. Anthony’s spiritual combats with what he envisioned as the forces of evil made his life one long struggle against the Devil. According to St. Athanasius, the bishop of Alexandria, the Devil’s assault on Anthony took the form of visions, either seductive or horrible, experienced by the saint. For example, at times the Devil appeared in the guise of a monk bringing bread during his fasts or in the form of wild beasts, women, or soldiers, sometimes beating the saint and leaving him in a deathly state.[^3] 
+> The early monks who followed Anthony into the desert considered themselves the vanguard of God’s army, and, by fasting and performing other ascetic practices, they attempted to attain the same state of spiritual purity and freedom from temptation that they saw realized in Anthony. Anthony’s spiritual combats with what he envisioned as the forces of evil made his life one long struggle against the Devil. According to St. Athanasius, the bishop of Alexandria, the Devil’s assault on Anthony took the form of visions, either seductive or horrible, experienced by the saint. For example, at times the Devil appeared in the guise of a monk bringing bread during his fasts or in the form of wild beasts, women, or soldiers, sometimes beating the saint and leaving him in a deathly state.^[Britannica] 
 
 Anthony immortalized by Ernst, Dali, Bosch, and all the other freaks of painting. And among such strange creatures as Bosch was wont to furnish, like a Herodotus, his chimeras and bird-headed bipeds, his skeletal mantas and treewalkers, his feline-human hybrids and his monastic monkeys, his sprites and giants and aardvark-nosed men and sky-bourne demons, all the disorders and hybridities and violations of the wilderness, as town burns in the backdrop, and fish fly. But are the demons metaphysical, metaphor, or hallucination? Some scholars interpret Bosch's work as an extended parable for ergotism, a then-common form of poisoning by ergot, a mind-altering fungus which grows naturally on cereal grains and is used as a precursor to LSD-25. The malady itself often called St Anthony's Fire, a cousin of St. Elmo's shiply flames. (Ergot was also frequently used in controlled doses to induce Middle Aged abortions.) Some speculate Bosch was flying on witches' pomatum, but he may also have been altered by ergot, or at least observed the hallucinations and visions of those who did.
 
@@ -58,7 +58,7 @@ Pynchon has this recurring theme of differentiating between the “elect” and 
 
 Pynchon himself being one of those whose birthright is in the center, yet born too late to inherit. The Pynchon family, once a great New England household name, a dynasty in the Rockefeller Stanford and Carnegie modes, loses its capital in the Great Depression. In this perhaps he saw himself in T.S.E.:
 
-> Going on my own logical paths, much like those of Charles Hollander, I find that T.S. Eliot's The Waste Land has at least as big as place in CoL49 as JFK, if not bigger—when it comes to family history, the Pynchon clan is all over America's "Waste Doctrine", with T.S. Eliot's ancestors, the Sterns family, working as a counterforce to the Pynchons. Interesting to see the fall of the house of Stearns—the first big indicator of our current depression—as a counterpart to the Fall of the house of Pynchon back during the previous depression.[^1]
+> Going on my own logical paths, much like those of Charles Hollander, I find that T.S. Eliot's The Waste Land has at least as big as place in CoL49 as JFK, if not bigger—when it comes to family history, the Pynchon clan is all over America's "Waste Doctrine", with T.S. Eliot's ancestors, the Sterns family, working as a counterforce to the Pynchons. Interesting to see the fall of the house of Stearns—the first big indicator of our current depression—as a counterpart to the Fall of the house of Pynchon back during the previous depression.^[Robin Landseadel, Waste.org]
 
 Pynchon, especially beginning with _Against the Day_, goes all-in on making genre & pulp-inspired work, particularly stuff in the tradition of the “romance” (noir and detective stories, westerns, space operas…).
 
@@ -96,6 +96,3 @@ Keith Critchlow, _Islamic Patterns_:
 *
 
 *
-[^1]: Robin Landseadel, Waste.org
-[^2]: Middlemarch
-[^3]: Britannica

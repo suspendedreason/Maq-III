@@ -10,9 +10,9 @@ Cellular communication originates in waste products, the adaptive response to th
 
 _Auto-poetic poop tunnels. Stories dribble out of our mouth like half-digested Tamarind._
 
-> Primates mark their territories with excretions, and sometimes they threw excretions at each other when disputing over territories... The warring tribes of humanity stopped throwing feces and invented language to more effectively police each other... One primate wrote a long book describing in vivid detail how his political enemies should be punished. He imagined them in an enormous hole in the ground, with flames and smoke and rivers of shit. This primate was named Dante Alighieri.[^1] 
+> Primates mark their territories with excretions, and sometimes they threw excretions at each other when disputing over territories... The warring tribes of humanity stopped throwing feces and invented language to more effectively police each other... One primate wrote a long book describing in vivid detail how his political enemies should be punished. He imagined them in an enormous hole in the ground, with flames and smoke and rivers of shit. This primate was named Dante Alighieri.^[_Prometheus Rising_ by Robert Anton Wilson. H/t Ultimape.] 
 
-The management of waste is a critical step in the evolution of eusociality: “The ancestors of social insects are parasitic wasps. As a parasite, you don't want to make your host sick until you're going to kill it, so these wasps don’t really poop as larvae. They just sort of hold it in. The same goes with social insects you really don't want to poop in the nest. How you control the poop in social organisms is a really important question.”[^2]
+The management of waste is a critical step in the evolution of eusociality: “The ancestors of social insects are parasitic wasps. As a parasite, you don't want to make your host sick until you're going to kill it, so these wasps don’t really poop as larvae. They just sort of hold it in. The same goes with social insects you really don't want to poop in the nest. How you control the poop in social organisms is a really important question.”^[Biologist Joan Strassman, interview. H/t Ultimape.]
 
 And what is the Sea? A saline basin of bacteria.
 
@@ -35,6 +35,3 @@ Evolution does the dirtywork—every available mineral incorporated—so that on
 Excrement & urine, previously byproducts of a consumption process, become expressive signatures of the consumer—markers of his territory.
 
 *
-
-[^1]: _Prometheus Rising_ by Robert Anton Wilson. H/t Ultimape.
-[^2]:  Biologist Joan Strassman, interview. H/t Ultimape.

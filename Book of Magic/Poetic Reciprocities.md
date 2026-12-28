@@ -18,7 +18,7 @@ related entries:
   - "[[Space Age Poets]]"
 notes: Arguably part 1, a setup to the "Space Age Poets" entry.
 ---
-*Perhaps the most influential rhetorical incorporation of perspectival reciprocity was recovered by Tânia Stolze Lima (1999) from the Tupinamba of eastern Brazil: when a peccary looks at a peccary, it sees a human being, but when it looks at a human being, it sees another peccary*.[^2]
+*Perhaps the most influential rhetorical incorporation of perspectival reciprocity was recovered by Tânia Stolze Lima (1999) from the Tupinamba of eastern Brazil: when a peccary looks at a peccary, it sees a human being, but when it looks at a human being, it sees another peccary*.^[Wagner, “The reciprocity of perspectives,” 2018.]
 
 When the Spanish scourged Cornwall half a millennium ago, they wrote that they had scourged several "mosques"—a surprising word, til you remember the Spanish saw the English as heathens, on a footing with Arabs.
 
@@ -40,9 +40,9 @@ Modernism was a product of perspectivalism, and “primitive” import. The Long
 
 The English Romantics, identifying with the birds, climbed great peaks to view the world from avian vantage. They came to see themselves as birds—as creatures caught in currents, riding those currents—and brought about a quasi-daoist conversion of consciousness. They wandered, windblown by forces which had traveled over oceans to reach & great them—from Aeolean kingdoms, carrying scents of the summery south across the channel.
 
-(“And should the chosen guide / Be nothing better than a wandering cloud, / I cannot miss my way.”[^3])
+(“And should the chosen guide / Be nothing better than a wandering cloud, / I cannot miss my way.”^[Wordsworth, Prelude, 1805.])
 
-Man has always taken Animal as challenge and chance; as rival subjectivity and alternate intelligence; as a source of critique and a resource of examples. Too often their alien forms have been assimilated into our schemas and schemes—Christianity purchasing its “world-brother” at the cost of homocentrism. “The wolf, the snake, the hog, not wanting in me.”[^4] Was it negative capability which the Sioux practiced when they clad themselves in wolf hides, and watched the wolf, and channeled the wolf, stalking bison? Was it negative capability which the Tolai of Papua New Guinea call *pire wuo*, and the anthropologist Wagner translated as a reciprocity of perspectives? 
+Man has always taken Animal as challenge and chance; as rival subjectivity and alternate intelligence; as a source of critique and a resource of examples. Too often their alien forms have been assimilated into our schemas and schemes—Christianity purchasing its “world-brother” at the cost of homocentrism. “The wolf, the snake, the hog, not wanting in me.”^[Whitman, “Crossing Brooklyn Ferry,” 1856.] Was it negative capability which the Sioux practiced when they clad themselves in wolf hides, and watched the wolf, and channeled the wolf, stalking bison? Was it negative capability which the Tolai of Papua New Guinea call *pire wuo*, and the anthropologist Wagner translated as a reciprocity of perspectives? 
 
 To secure a more holistic conception of world, there must be an exchange of viewpoints; not just the peccary, viewed from the eyes of a man, but man, viewed from the eyes of a peccary, in a radical theory of mind. The world must be allowed and welcomed in, in all its strangeness; and its presence will present a critique. Poets at their best are edge-dwellers, making themselves permeable to weak spots in the Field.
 
@@ -50,7 +50,7 @@ The originary image of the English Romantic tradition—Blake’s universe in a 
 
 Reciprocities came to define the Age of Wonder, in which Romantic minds were reared. Herschel, who discovered Uranus—that “new planet,” which swam inside of all mankind’s ken—believed the Moon inhabited. Peering through his scope (as Byron did) it was possible to look at the Moon and see Earth—and to imagine a man on the Moon, looking at Earth, and seeing the Moon. 
 
-Meanwhile imperial Britain spann’d, & connected by network,[^5] all the world by way of rail, trade route, and telegraph. A New World had been discovered—indeed, many new worlds; and each reshaped the European imagination. Melville’s polytheism—a postmodern precursor—came out of *Typee*’s peep at Polynesia. Colonized cultures, economically and militarily dominated, won their wending way within memetic mainstreams—even against the obstructing & assimilatory forces of Orientalism. The mere existence of alternate cosmologies comprised an implicit critique of Anglo & Anglican concepts. The indigenous Iroquois—as much as the alien Greeks of Homer’s demesne—inspired America’s mass-remodel of Western Civ. Buddhist and Hindu concepts—including emptiness & non-grasping—circulated among the Boston Brahmins a century before California zen. 
+Meanwhile imperial Britain spann’d, & connected by network,^[Whitman, “Passage to India,” 1871.] all the world by way of rail, trade route, and telegraph. A New World had been discovered—indeed, many new worlds; and each reshaped the European imagination. Melville’s polytheism—a postmodern precursor—came out of *Typee*’s peep at Polynesia. Colonized cultures, economically and militarily dominated, won their wending way within memetic mainstreams—even against the obstructing & assimilatory forces of Orientalism. The mere existence of alternate cosmologies comprised an implicit critique of Anglo & Anglican concepts. The indigenous Iroquois—as much as the alien Greeks of Homer’s demesne—inspired America’s mass-remodel of Western Civ. Buddhist and Hindu concepts—including emptiness & non-grasping—circulated among the Boston Brahmins a century before California zen. 
 
 (Periphery and capital, caught, in incessant co-creation.)
 
@@ -58,7 +58,7 @@ Even time was developing reciprocities, as archival technologies accelerated acr
 
 (Without such reciprocities, an avant-garde is unthinkable.) 
 
-The “armchair traveler” was a commonplace of the 19th century, able to vicariously visit new worlds through travelogue. The armchair traveler remains a commonplace of our Long 19th C, albeit in photographic forms. Similarly, one might (then or now) be a time-traveler among the “realms of gold.”[^6] Writing, etched in stone, could travel through time, the mineral weathered but the chiseled relief robust and readable. 
+The “armchair traveler” was a commonplace of the 19th century, able to vicariously visit new worlds through travelogue. The armchair traveler remains a commonplace of our Long 19th C, albeit in photographic forms. Similarly, one might (then or now) be a time-traveler among the “realms of gold.”^[Keats, “On First Looking into Chapman’s Homer,” 1816.] Writing, etched in stone, could travel through time, the mineral weathered but the chiseled relief robust and readable. 
 
 (Ozymandias.)
 
@@ -70,21 +70,6 @@ To be silent upon a peak in Darien: an explorer, as Keats imagined Cortez; and n
 
 [^1]:
      Informed in conversation with Christian Bök, Uncle Lou, 26.5.16.
-
-[^2]:
-     Wagner, “The reciprocity of perspectives,” 2018.
-
-[^3]:
-     Wordsworth, Prelude, 1805.
-
-[^4]:
-     Whitman, “Crossing Brooklyn Ferry,” 1856.
-
-[^5]:
-     Whitman, “Passage to India,” 1871.
-
-[^6]:
-     Keats, “On First Looking into Chapman’s Homer,” 1816.
 
 
 *

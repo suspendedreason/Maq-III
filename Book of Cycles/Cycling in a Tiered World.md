@@ -162,7 +162,7 @@ And James Joyce answers:
 
 > the Stephen Dedalus of earlier portions of _Portrait of the Artist as a Young Man_ embodies the young Joyce for whom the universe was an organized, systematic whole in which lists, inventories, keys to symbolic interpretation, cyclical conceptions of nature, and hierarchical chains of events demonstrate a “medieval disposition” in the aesthetic principles of the author. Stephen’s subsequent loss of faith in the course of the book creates a significant break with his medieval forebears and produces a crisis in which individual consciousness must ultimately take philosophical primacy…  
 > 
-> In the absence of God, Joyce offers the presence of art filtered through the individual consciousness in the nature of the epiphany. More than a way of discovering and understanding the world. the epiphany reveals to the poet "the profound soul of things, and it is he who makes them exist solely through the poetic word.” ...[F]orm constitutes the essential meaning of _Ulysses_, a book which exemplifies the chaos of life yet uses structural order and coherence reminiscent of medieval models [to organize that chaos].[^1]  
+> In the absence of God, Joyce offers the presence of art filtered through the individual consciousness in the nature of the epiphany. More than a way of discovering and understanding the world. the epiphany reveals to the poet "the profound soul of things, and it is he who makes them exist solely through the poetic word.” ...[F]orm constitutes the essential meaning of _Ulysses_, a book which exemplifies the chaos of life yet uses structural order and coherence reminiscent of medieval models [to organize that chaos].^[Colleen Jaurretche, review of Umberto Eco, The Aesthetics of Chaosmos: The Middle Ages of James Joyce.]  
 
 Where do these systems come from; where and why does the author project them? Bourdieusean habitus responds, echoing the American pragmatists' habits of conceptualization: These systems are cultural schemas which are structured and structuring, designed and selected for their accomplishment of practical tasks. And the practical tasks and purposes which underlying these schemas are themselves contributory to the survival of the organism. All myth and archetype, all religion and worldview, may be traced back to this evolutionary origin—even if their present branch is a cult-de-sac, evolutionarily speaking.
 
@@ -226,7 +226,7 @@ Here is Mark Fisher on depressive ontology—the ontology of the Pit:
 
 Manic ontology—the ontology of the peak, as opposed to to the trough—is the opposite. It is a “wet brain” condition. Meaning flows through every stimulus. Even losses carry a felt sense of their own momentum, their larger perspective within a narrative of annealing…  
 
-Peak and trough bothmake claim to reality; peak and trough are equivalent inversions… Lucas’s _THX 1138_ encodes this in its mythic structure, a hybrid of Plato’s Cave and the Biblical Fall… In a classic midcentury depiction of future dystopia—clonal, insectoid unity, vaguely oriental—top-down, drugged-up, and deindividualized[^2]—Eve’s LUH ceases THX Adam’s sedative regime. Having bitten-by-unbiting (it is like unclenching a muscle) THX no longer fits within the system; even as he is “awoken” or “enlightened” he becomes maladapted. “I can’t work this way… I can’t go on like this…” (It is like the attention-deficient off his stimulants; it is like an acid dropout…) Cast out of the underground garden, exiled in the wilderness of the outer shell,[^3] he eventually climbs endless rungs (the manhole-like hatch, from underground, resembles a tower) until he surfaces. Light streams in from the dark, as THX emerges from steel and concrete caverns. Above ground, the sun beats hellish and orange. A bird (is it Noah’s dove?) flies across the screen, before the film cuts to black… Flood and fire are the same… Forms of renewing the Earth… 
+Peak and trough bothmake claim to reality; peak and trough are equivalent inversions… Lucas’s _THX 1138_ encodes this in its mythic structure, a hybrid of Plato’s Cave and the Biblical Fall… In a classic midcentury depiction of future dystopia—clonal, insectoid unity, vaguely oriental—top-down, drugged-up, and deindividualized^[Their prayer-chant is notable for its foreshadowing of Eastern religion in _Star Wars_: "To remain still is to flow with the will of Omm... Omm is one. We are one... All are one... Unity of minds, unity of thought, unity of occupations…”]—Eve’s LUH ceases THX Adam’s sedative regime. Having bitten-by-unbiting (it is like unclenching a muscle) THX no longer fits within the system; even as he is “awoken” or “enlightened” he becomes maladapted. “I can’t work this way… I can’t go on like this…” (It is like the attention-deficient off his stimulants; it is like an acid dropout…) Cast out of the underground garden, exiled in the wilderness of the outer shell,^[One thinks “Outer Rim,” after _Star Wars_.] he eventually climbs endless rungs (the manhole-like hatch, from underground, resembles a tower) until he surfaces. Light streams in from the dark, as THX emerges from steel and concrete caverns. Above ground, the sun beats hellish and orange. A bird (is it Noah’s dove?) flies across the screen, before the film cuts to black… Flood and fire are the same… Forms of renewing the Earth… 
 
 
 ## On epiphany
@@ -251,7 +251,7 @@ The greatest self-love becomes the greatest self-loathing. Violent delights meet
 Wet brain: the condition of Fool’s Gold. 
 
 
-    > Dud, our Holy Fool, enchants everything he touches; he’ll step off a cliff because he’s busy starting at the stars; he embodies an eternally optimistic, energized and eager belief. (See e.g. the gorgeous golden Volkswagen he drives, which lacks both seatbelts and airbags.) “I kinda feel like I’m floating on air,” Dud tells surfer-girl Alice; while Dud speaks, in the backdrop, we can see the enforcer for local loan-shark Burt, patiently waiting for him. Liz is terrified that Dud will get killed, or kill himself, the way Dad went. That the compound interest of living inside a fantasy will keep on piling, til it buries him alive.[^4]
+    > Dud, our Holy Fool, enchants everything he touches; he’ll step off a cliff because he’s busy starting at the stars; he embodies an eternally optimistic, energized and eager belief. (See e.g. the gorgeous golden Volkswagen he drives, which lacks both seatbelts and airbags.) “I kinda feel like I’m floating on air,” Dud tells surfer-girl Alice; while Dud speaks, in the backdrop, we can see the enforcer for local loan-shark Burt, patiently waiting for him. Liz is terrified that Dud will get killed, or kill himself, the way Dad went. That the compound interest of living inside a fantasy will keep on piling, til it buries him alive.^[“Fool’s Gold, pt 2”]
 
 
 ## The Pit
@@ -327,16 +327,6 @@ The metaphor of gravitational force… the force which we have been using to und
 Magnetism, a metaphor for Falling in love… Love is prohibited by the state, in dystopian sci-fi, because it poses a threat to the state. To fall in love is to fall out of primary loyalty to society “in general.” Every family is a scandal, the scandal of valuing a few members of the superorganism over all others… 
 
 Metaphor by of _The_ _Matrix _(a modern adaptation of Plato’s Cave…): the pill. Not quite Lucas’s waste chutes in _New Hope _and _Empire Strikes Back_. A traversal from illusion to reality, figure inverted from Greek classicism—breaking through surface, diving into depths. “The real” that underlies simulation. The Internet has appropriated the pilling metaphor to describe any process of disillusionment, any fall from belief to disbelief (or rebelief, more usually)… The Internet is an Internet of [[Book of Tunnels|Tunnels]]… One takes a pill, plunges down a tunnel-chute (a rabbithole), and ends up a Type of Guy… 
-
-## Notes
-
-[^1]: Colleen Jaurretche, review of Umberto Eco, The Aesthetics of Chaosmos: The Middle Ages of James Joyce.
-
-[^2]: Their prayer-chant is notable for its foreshadowing of Eastern religion in _Star Wars_: "To remain still is to flow with the will of Omm... Omm is one. We are one... All are one... Unity of minds, unity of thought, unity of occupations…”
-
-[^3]: One thinks “Outer Rim,” after _Star Wars_.
-
-[^4]: “Fool’s Gold, pt 2”
 
 ---
 

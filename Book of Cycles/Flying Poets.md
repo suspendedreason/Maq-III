@@ -19,15 +19,15 @@ tags:
 Notes: 
 ---
 
-"To express emotions one must begin with ==[[wind]]==; to organize the words, one must have ==bone==... the perfect combination or balance of ==wind== and ==bone==, the metaphor for the ideal poem, is a bird."^[Eliot Weinberger, paraphrasing Liu Xie's _The Literary Mind and the Carving of Dragons_]
+"To express emotions one must begin with ==[[wind]]==; to organize the words, one must have ==bone==... the perfect combination or balance of ==wind== and ==bone==, the metaphor for the ideal poem, is a bird."^[Eliot Weinberger, paraphrasing Liú Xié.] Liú Xié 劉勰 writes, in _The Literary Mind & the Carving of Dragons_, that a poem must have "wind and bone to keep it airborne."
 
-Cue Valery, in eerie echo: "Il faut être léger comme l'oiseau et non comme la plume." Be light like a bird, and not a feather.
+Cue Valery, in eerie echo: "Il faut être léger comme l'oiseau et non comme la plume." Be light like a bird, and not a feather. 
 
 The Han Dynasty poem "Far Roaming"  遠遊 features a speaker grieved by the mud of the vulgar world, wishing to rise. He learns breath techniques from immortals, lives off vapors and dews. 餐六气而饮沆瀣兮。保神明之清澄兮，精气入而麤秽除。Then he rises in a chariot, pulled by dragons and carrying cloud banners, and tours the cosmos in Daoist flight. 经营四方兮，周流六漠。The poem set a template for Chinese spirit-journey verses to come.
 
 Tsang-kié, credited with inventing Chinese characters, in legend learned the form from bird tracks, in fluvial sand—and Pound returning the favor, referring to the characters as crows' tracks.
 
-Liu Xie, author of the great classical treatise of Chinese aesthetics, recalls dreaming, as a young child, of clouds like brocade—of climbing to pick the clouds, of harvesting a pattern from the sky. Likewise it is said in Cathay that great heights inspired great poets 登高能赋.
+And Xié also recalls dreaming, as a young child, of clouds like brocade—of climbing to pick the clouds, of harvesting a pattern from the sky. Likewise it is said in Cathay that great heights inspired great poets 登高能赋.
 
 *
 
@@ -39,7 +39,7 @@ And if the poet proves false, the reader shall "tumble down again," into mudded 
 
 * 
 
-Socrates, first in the line, called the poet a light and wingèd and holy thing.
+Socrates, first in the line, called the poet a light and wingèd and holy thing. 
 
 Calvino, in his _Memos for the New Millennium_, writes of "…the sudden agile leap of the poet-philosopher who raises himself above the weight of the world, showing that with all his gravity he has the secret of lightness, and that what many consider to be the vitality of the times—noisy, aggressive, revving and roaring—belongs to the realm of death, like a cemetery for rusty old cars."
 
@@ -54,6 +54,10 @@ Hart Crane was fond of his lyrical flights, ascent often chemically accomplished
 Marianne Moore cast the swallowtail butterfly as half deity, half worm—something in the middle tier between heaven and earth—a metaphor for the artist-poet (alongside the “plumet basilisk, frigate pelican, and pangolin”).
 
 *
+
+Joyce saw the artist as a flier and a maze-designer at once... As a bird who knows no borders. As one able to transcend, by third dimension, the limitations of a 2D world—its walls, its structured ==grid==. But also as one who lays down the grid, who surveys from above, and learns the way of labyrinths, and builds such terrible traps. 
+
+Or perhaps hospitable. Perhaps who crafts the trellis which holds the vine up, to the light.
 
 Joyce, _Portrait of the Artist_:
 

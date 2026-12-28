@@ -135,7 +135,7 @@ journeys are really narratives about ecology. The causal ripples, the
 structural interdependence, the pressures and tides. The hero is
 significant because of how he alters the balance. All heroes---and all
 villains---are either disruptors, protectors, or restorers of
-equilibrium.[^1] This is why all monomyths begin with departures from
+equilibrium.^[Sometimes disruption is a necessary precursor to restoration. Sometimes destruction is a necessary part of preservation. Sometimes the hero's disruption is the very destructive force the ecology needs protecting from. Sometimes the hero is the protector against the villain's disrupting force.] This is why all monomyths begin with departures from
 reality: the arrival of a falling star, or a new stranger in town: a
 causal ripple which journeys through time and space to the hero's world.
 The ready-at-hand becomes present-to-hand. The inherited rituals grow
@@ -188,7 +188,7 @@ of Theseus for a changing sense of self, of family, of relation through
 time. And a note or chord that sounds utterly alien, utterly dissonant?
 Might find itself utterly at home, a few bars later. The Great
 Improviser modulates his song to incorporate error---to erase its status
-as error---a status only determined in the rear-view.[^3]
+as error---a status only determined in the rear-view.^[Miles Davis: "It's the next note that you play that determines if \[the note before is\] good or bad." Herbie Hancock: "It was a really hot night, the music was on. Right in the middle of Miles's solo, I played the wrong chord. Completely wrong. It sounded like a big mistake. And Miles paused for a second, and then he played some notes that made my chord right. He made it correct. Miles didn't hear it as a mistake. He heard it as something that happened. An event. Part of the reality of what was happening at that moment, and he dealt with it. Since he didn't hear it as a mistake, he felt it was his responsibility to find something that fit."]
 
 Sully: "A bead for when we adopted our daughter, Kiri, born of Grace's
 avatar"---mystery origin, given Grace is dead, her avatar sealed in a
@@ -270,7 +270,7 @@ while they shout: "It's mine!" "I hate you," cries Lo'ak. "I hate you
 times infinity," Tuk rebuts. Dad steps in and softly polices them,
 "Don't make me come over there." Children's games like a microcosm of
 adult conflict, but is materialism the way of the Na'vi, or is this
-Sully's influence showing?[^4]
+Sully's influence showing?^[Brian Hayden, archaeologist with experience on four continents, reports: "I can say categorically that the people of *all* the cultures I have come in contact with exhibit a strong desire to have the benefits of industrial goods that are available. I am convinced that the 'nonmaterialistic culture' is a myth... We are all materialistic." The nonmaterialistic culture myth: a projection of our own envied antitheses onto the Other.]
 
 Now we get a scene for the parents in the audience---of "date nights
 away from the kids," Jake and Neytiri performing aerial acrobatic
@@ -296,7 +296,7 @@ conflicts and relations that we are all, irretrievably, enmeshed in.
 
 > "Thrice happy are they who, inhabiting some yet undiscovered island in
 > the midst of the ocean, have never been brought into contaminating
-> contact."[^5]
+> contact."^[Melville, *Typee*. And for a sci-fi reference point, compare *Star Trek*'s Prime Directive: That the technologically advanced Federation not contact, or otherwise interfere with, less advanced worlds.]
 
 "Happiness is simple." Happiness as resting protocol. Happiness as an
 equilibrium that feels like it'll last forever. Everything suddenly
@@ -333,7 +333,7 @@ white and blue, a gun-metal gray: Great ships, lowering landing modules,
 beams of fire shooting out below the rockets as they land and napalm
 everything for miles. Huge billowing clouds of flame, the megafauna
 panicking, fleeing in every direction but without hope---a sequence
-which evokes nothing if not the aboriginal conquest of Australia.[^6]
+which evokes nothing if not the aboriginal conquest of Australia.^[Quickly, but this is important to get out of the way: the modern West idealizes pre-European indigenous populations as pacifists living in uncomplicated harmony with an Edenic nature. There are shades of comparative truth in this picture: nomads may live more lightly off of land; slow-changing cultures keep better equilibrium with environments. But our best attempts at serious historiography show that geo-engineering, deforestation, environmental destruction, species extinction, and agricultural breeding programs were all common in the pre-Columbian Americas. If there is a difference between indigenous and Western peoples, it is of degree and not of kind---of situation and techno-capacity, more than disposition. It is probably time to dispense with the simplistic view that *Avatar* depicts the "true, essential barbarity" and parasitism---the "carcinogenic" quality, quoting Sontag---of Western peoples and cultures, at least in contrast with some inherent, mutualistic, quasi-Zen enlightenment of indigenous Na'vi. Cameron's Na'vi---or at least, the Na'vi as they are commonly interpreted---are closer to Western caricatures of "indigenius" than to flesh-and-blood organisms. They have the feel of a colonial-era, quasi-Christian moral construct---as contra Darwin as creationism. And Cameron has repeatedly hinted that darker, more violent "fire" tribes also inhabit Pandora, and will make an appearance in future films---this at least being faithful to the cultural and moral heterogeneity of native peoples across the Americas. There is no monolith known as the American Indian, though historical compression, and pragmatic indifference, conspire to make one. There are the Republican Iroqouis (*Haudenosaunee*), and there are the Imperialist Aztec (*Mexica*), and there is a world of difference between. Western homogenization of indigenous peoples as culturally fungible reminds one of nothing less than the common American error of believing Africa to be a country instead of continent.]
 
 This is a film, Disney funding not withstanding, that depicts what it
 really means to be an organism: the darker, tribal, "chthonic" realities
@@ -528,7 +528,7 @@ binary fission of bacteria is supplemented by prokaryotes' promiscuous
 swapping of DNA strands. "The idea of a tree of life should be replaced
 by the image of a more tangled mosaic of interacting lives in which
 \[different species\] may continue to exchange some genes for millions
-of years after they first separate."[^8]
+of years after they first separate."^[Chris D. Thomas, *Inheritors of the Earth*.]
 
 Every known organism is an extensive system of symbiosis. One cannot
 conceive of the concept of the supposedly individual or atomic organism
@@ -551,7 +551,7 @@ long enough, battle someone long enough, and they're the closest thing
 you've got to a peer. It's why Bond villains endlessly postpone on
 killing Bond. "You are my enemy now, and you shall be my
 brother-in-war." Cue the ghost of Quaritch, speaking through the screen,
-still obsessed with his old rival[^9]: "Well, whatever happened, if
+still obsessed with his old rival^[Insert wormhole to "rival" etymology discussion in water sections.]: "Well, whatever happened, if
 you're any clone of mine you'll be looking for payback, and Jake Sully
 would be the top of that list. Remember kid, a marine can't be defeated.
 Oh you can kill us, but we'll just regroup in hell. *Semper fi*!"
@@ -678,7 +678,7 @@ to get---the near escapes that say: *Change your life---or else*.
 > fault. Screwing up constantly. But very, very brave. Strong Heart, No
 > Fear, but Stupid, as it were. It's natural Jake wouldn't like seeing
 > that part of himself. Neytiri isn't as hard on \[Lo'ak\], because she
-> loves Jake, so of course she loves her son who is like him.[^10]
+> loves Jake, so of course she loves her son who is like him.^[/u/Thesalanian, Reddit.]
 
 Strong heart, no fear, but stupid. Ignorant like a child. That's how
 Neytiri described Jake, when they first met. When he was just an avatar;
@@ -714,7 +714,7 @@ Puebloan cliff dwellings of the American Southwest were built into sheer
 rock faces, and ground floors devoid of windows or doors---accessed only
 through retractable ladders which were raised at time of threat. "The
 house of every one is to him as his Castle and Fortress as well for
-defence against injury and violence, as for his repose."[^11]
+defence against injury and violence, as for his repose."^[Sir Edward Coke, 1604.]
 
 The Sully family dismounts. "Fall in," the father barks like a drill
 sergeant. Jake still hasn't left his marine past behind him. That was
@@ -806,7 +806,7 @@ dereliction of duty.
 
 > "There is a singular unifying reality underlying every biologic
 > interaction on our planet. In immunology, that which does not kill you
-> makes you different."[^12]
+> makes you different."^[William B. Miller, Jr., evolutionary biologist.]
 
 So Miles has drawn blue stripes all over himself to fit in. He and Lo'ak
 and Kiri trek through a tent structure with Norm and some scientists and
@@ -872,7 +872,7 @@ hatred, othering... states which lead us down the path of bitter
 suffering. Not only because they lead to unnecessary and unproductive
 emotional anguish, but because they perpetuate sub-optimal solutions,
 are fundamentally wasteful, destroy and squander. To be so much less
-than you could be, to quote *Farscape*'s Crichton.[^14] Grace, like its
+than you could be, to quote *Farscape*'s Crichton.^[Wormhole to *Farscape*.] Grace, like its
 fellow approximation wisdom, is associated with greater perspective and
 spirituality, an understanding of relatedness (of oneness, of the
 genetic brotherhood of all life)---in direct opposition with myopia and
@@ -955,13 +955,13 @@ from two, mutually exclusive desires. But it gets us closer to Heaven.
 >
 > The oceans to be crossed, the distant brought near
 >
-> The lands to be welded together[^15]
+> The lands to be welded together^[Whitman, *Leaves of Grass*.]
 
 ### Lab Rats, part 2
 
 Anyway, Kiri and Miles and Lo'ak are at the lab together. From Kiri's
 perspective---as Kiri, with Kiri, connected---we watch a recording of
-Grace on the holo-screen, making Lovelockian/Gaian[^16] speculations
+Grace on the holo-screen, making Lovelockian/Gaian^[The Gaia Hypothesis: James Lovelock's theory, co-developed with Lynn Margulis, that says membraned Earth is it's own sort of sentient, self-stabilizing system, all its organisms held together in a synergistic, self-regulating equilibrium.] speculations
 about Pandora. All these messages from the past. Welcome to orientation.
 "Maybe I'm just losing it out here, but I'm seeing real evidence of a
 systemic response on a global level. I can't\... I won't use the term
@@ -995,7 +995,7 @@ every line of dialogue---in this film is in some way about connection.
 See e.g. what happens next: Lo'ak and Miles bro it up, teasing Kiri
 about her dad, the basic algebra---bonding by choosing a common target.
 "I'm thinking their two avatars went out together in the woods..." More
-algebra in the fucking.[^17] Lo'ak and Miles fist-bump. But now Kiri,
+algebra in the fucking.^[Wormhole to AMNH, *Field of Mars* section.] Lo'ak and Miles fist-bump. But now Kiri,
 fierce and wounded, hisses at Miles---"Hey!"---and you can tell it
 bothers her, and Miles, seeing it, eats his smile, looks at the ground
 abashed. The basic triangle---pairing up in twos. First Miles played
@@ -1121,7 +1121,7 @@ RDA started as a Silicon Valley startup that connected the world with
 high-speed rail. Then, when the resource wars broke out, they pivoted to
 algae farming, to feed humanity. The search for unobtainium, and for a
 livable planet, was always an existential mission. Offense, in service
-of defense.[^18]
+of defense.^[Most violence is like this, an almost involution. The bar gets louder and louder; as others raise their voices to be heard, ours too must raise its voices, increasing others' background noise in turn (so they must raise their voices again).]
 
 Earth is dying. Ten billion lives are at stake. It's one thing to fight
 for your country---but to fight for your species?
@@ -1194,7 +1194,7 @@ The recombs, too, have found the ruins. Nature reclaiming artifice,
 burying a Tower of Babel---in verdure, in sand, in water, whatever. The
 corporal swats at buzzing bloodsuckers. Quaritch-Reincarnate leans down,
 swipes at the overgrowth, reveals a single stenciled word on the metal
-beneath. "QUARITCH."[^19]
+beneath. "QUARITCH."^[There are gaps in the san-serif, capitalized letters---vertical gaps in the "Q," the "U," the "R;" between the trunk and the cross of the "T." The same stenciled typeface you find on military crates or construction zones. Those gaps are called bridges; the bridges create stability, prevent parts of the stencil---the center of an "O," say---from breaking off.]
 
 Above it, a blue wreath of stars. Quaritch straightens, peers over the
 metal and into the cockpit of the AMP exoskeleton, where a pilot had
@@ -1248,7 +1248,7 @@ is to say they're still kids; the worst thing they can imagine is
 parental discipline. This is the moment their imagination expands---not
 by inches, but a whole paradigm shift---because the recombs leap out
 from the undergrowth, and shortbows don't inspire confidence when you're
-looking down the barrel of a 50-caliber assault rifle.[^20]
+looking down the barrel of a 50-caliber assault rifle.^[That's the size caliber used in WWI anti-aircraft guns, or which the modern-day U.S. Coast Guard puts on helicopters to disable boats. AR-15s fire cartridges half that size. Ostensibly, it's to handle Pandoran megafauna as well as Na'vi, who can stand over ten feet tall.]
 
 "*Mawey*," says Kiri to Tuk. Be calm. But she and Tuk are the only ones
 struggling. Lo'ak and Miles, on their knees, stand stock-still, chests
@@ -1457,7 +1457,7 @@ end of this story, it won't be.
 ### Theater (Interlude)
 
 In front of the screen, a black shadow---as a man stands up in the
-IMAX[^21] theater, heading for the restrooms, and the whole aisle
+IMAX^[This text is based on the original IMAX release, with some reference to alternate cuts. Thirty-two versions of the original Avatar were made for different theatrical and home releases---for different aspect ratios, sound systems, 2- vs 3D, IMAX and regular. There is no authoritative version. This messiness is more typical of art than the cellophane-illusions of the 20th C. And the mess accumulates, the cellophane is undone, as digitization eats the world: Kanye and Playboi Carti tracks leak at various stages of production and overhaul; fans collate different versions and cuts to form their own album-interpretations, their own personal visions of the artist.] theater, heading for the restrooms, and the whole aisle
 shifting in our seats to let him pass. It's the imposition of one upon
 dozens that leads to bladder-holding, and latent regret at not sitting
 aisle, or at drinking that soda. A man stands up; you judge him harshly,
@@ -1749,7 +1749,7 @@ breakwater formed by a long line of travertine terraces, geothermally
 heated, cascading limestone pools that ring and protect the bay. Not
 much different than a cell membrane---a way of limiting the effects of
 outer, tidal forces; a way of incubating life. There is whooping and
-hollering as the banshees approach the great mangrove-style roots[^22]
+hollering as the banshees approach the great mangrove-style roots^[St. Petersburg wormhole.]
 of the Metkayina village, *Awa'atlu*. Conch trumpets herald their
 arrival.
 
@@ -1758,7 +1758,7 @@ homes of the Omatikaya Clan; and the dolphin-like *Ilus*, and the
 skimwings (*tsurak*) like an amphibious banshee. Hybrids: nostrils for
 surface air; gills for breathing underwater. Adapted to two atmospheres,
 two environments. The Sully children are not yet adjusted to the sea,
-lack the bio-adaptations of the Metkayina,[^23] which will become a plot
+lack the bio-adaptations of the Metkayina,^[Not so crazy a plot-point, although for political reasons, human genetic variation is often downplayed, so that it seems shocking to imagine differing anatomies within a species. But the Bajau "Sea Nomads" of Southeast Asia have enlarged spleens, providing them a greater than average reservoir of oxygenated blood cells, and may carry the mammalian dive reflex (present in all humans, at infancy) well into adulthood.] which will become a plot
 point but also adds another star to the whole insider/outsider,
 adapted/maladapted, your-atmosphere/ my-atmosphere constellation.
 
@@ -1835,7 +1835,7 @@ Speaking of story, back to the narrative: Tonowari, chief of the
 Metkayina (i.e. "reef people") emerges and exchanges greetings with
 Sully and Neytiri. He has beautiful, Pacific-island style tribal tattoos
 all over his face and breast and shoulders, as many of the Metkayina do.
-Now we get the Galadriel-style tsahìk, Ronal.[^24] She is more reserved,
+Now we get the Galadriel-style tsahìk, Ronal.^[Played by Kate Winslet, star of Cameron's *Titanic*.] She is more reserved,
 less welcoming. Her face gives nothing away; she stays empowered,
 reserving the right to decide. She oozes power and authority and
 self-assurance; her husband, the ostensible clan-leader, seems like mere
@@ -1892,7 +1892,7 @@ trouble leaps across such connections, which are agnostic to their use
 as medium of creation, or medium of destruction.
 
 Jake again protests weakly, unconvincingly, that the family will adapt.
-Which is what this film's about, adaptation.[^25] But when you change,
+Which is what this film's about, adaptation.^[Marco Milella, Italian anthropologist at Çatalhöyük: "You cannot stop this ability of our species to change. It is like trying to stop a river." Ian Hodder, British archeologist at Çatalhöyük: "\[As a species\] we're manically concerned with temporality and change." One narrative of human evolutionary history traces our dominance to the following feedback loop: Humans, being highly adaptive generalists---see e.g. our prolonged childhoods, for greater cultural and environmental learning---humans, being highly adaptive generalists, outcompete rival organisms in highly disrupted environments. Then they go on to alter their environments through tools and niche construction, increasing their advantage.] But when you change,
 you don't just gain something new; you give up part of yourself in the
 bargain. It's like heart surgery. "I was born of the Skypeople, and now
 I am Na'vi. You can adapt. We will adapt, OK?" Any strength in his
@@ -2019,7 +2019,7 @@ vertebrate-like mangrove roots of the village *marui*. A Metkayina on a
 paddleboard is seen casting his net, its geometric beauty distracting us
 from its vicious work of killing. A web of connections---tantras,
 links---which catches all in its path. Like Kiri's shawl---a web of
-life.[^26] Jake calls a family meeting, gives the kids the normal
+life.^[Kiri's a collector, accumulating meaningful artifacts into assemblage costumes "like charm bracelets," each object-node related through the linkages of twine (D. L. Scott, *Avatar* costume designer).] Jake calls a family meeting, gives the kids the normal
 rundown. Keep up, help out, and stay out of trouble. "I want to go
 home," cries Tuk. "This is our home now," dad answers; "We're gonna get
 through this if we have each others' backs." They will learn to breathe
@@ -2038,7 +2038,7 @@ children---he just tells them how they should feel, and cajoles them til
 they express it. At some point, they quit speaking up. The distinct
 irony here is that Jake's vision of a family "sticking together" is just
 standard military hierarchy; it translates to "do what I say and don't
-argue."[^27] In this, he's stricter than Ardmore, who for all her faults
+argue."^[Not to mention that military command structure, at least in functional units, is far more flexible, with far more bottom-up feedback, than is usually assumed.] In this, he's stricter than Ardmore, who for all her faults
 is at least open to suggestion.
 
 Cut scene to morning, and the Metkayina prince and princess are show
@@ -2224,7 +2224,7 @@ pool to adapt to new worlds. And sex, as much as it's a means of genetic
 survival, is also genetic suicide. Half the proteins make it; like all
 successions, you can't pass down everything. You barely set the terms.
 *Turn and face the strange ch-ch-changes\... Just gonna have to be a
-different man...*[^28] And all these changes? Make for shifting party
+different man...*^[David Bowie.] And all these changes? Make for shifting party
 lines.
 
 They're going native. The guys who most looked down on the savages are
@@ -2377,7 +2377,7 @@ for other marines, but he's normally not so clever. He seems genuinely
 glum, his face set, his abdomen distended, his eyes downcast. Then a
 banshee rises above them, hovering in midair, the Colonel on top,
 whooping, and the squad whoops with him. He's bonded with a creature of
-Pandora, a creature of Eywa.[^29] He's survived this most difficult of
+Pandora, a creature of Eywa.^[The queue bond's closest Terran proxy the sexual symbiosis, which may "take the form of a profound mystical experience," in which "individual boundaries seem to dissolve and the partners feel reconnected to their divine source" (Paul Wyld). Making the banshee-bond another step in Quaritch's identity dissolution, his integration with nature.] He's survived this most difficult of
 trials---despite all ignorance, despite Spider's bad advice. And
 something like admiration comes across Jr.'s face as he smiles and
 shakes his head. Not so different from Neytiri, coming across her own
@@ -2396,7 +2396,7 @@ One takeaway I had from reading all of Jacob Clifton's incredible
 Sci-Fi---goes like this: Science-fiction is fundamentally premised on
 the horrifying discovery that the Other is inside you---has either
 always been part of you, or has recently got there---"contaminated"
-you.[^30] (Contact and contagion: all these words share the Latin root
+you.^[This also squares with Lovecraftian theories of horror (the unknown & spatiotemporally distant Other, penetrating the domestic-familiar) and Campbellian mythic cycles (where the hero leaves the familiar behind in search of the Other).] (Contact and contagion: all these words share the Latin root
 *-con*: together; touching. See also *connect*, *confide*,
 *collaborate*, *cooperate*, *coordinate*, *compete*, *combat*,
 *combust*, *conduit*, *commerce*, *commit*, *compadre*, *company*,
@@ -2489,7 +2489,7 @@ her is born of Grace.
 Tsireya leads the Sully children as they sit in a circle, legs crossed
 in lotus position. "Breathe in," she says, and demonstrates. "And
 breathe out. Imagine a flickering flame. You must slow down your heart
-rate."[^31] Rotxo is being unusually helpful here, perhaps in the
+rate."^[Crucial to holding one's breath underwater, we learn, is staying calm. *Mawey, Na'vi, mawey*. Warding off stress or anxiety. Kiri does this best and is consistently calmest, whereas the adults can't do this naturally, need to be talked through it by the kids. This makes sense: there is a sense of heightened stakes, of responsibility, that comes with adulthood and parenthood alike. Symbolically too it makes sense: water is fluid uncertainty is nature, and Kiri is more at home there.] Rotxo is being unusually helpful here, perhaps in the
 absence of pain-in-the-royal-ass Aonung. He mimes the actions and waves
 his hand in a gesture that illustrates the flame. Water, fire, air.
 "Entropy increases with melting, vaporization or sublimation." Tsireya
@@ -2550,7 +2550,7 @@ broken by the surface, and he swims towards her, swims towards the
 light, his lungs beginning a long muted scream. "Water connects all
 things. Life to death; darkness to light." And when he breaks through,
 to the other side---gasping, holding the shell above his head in
-triumph---the first thing he shouts is her name.[^32]
+triumph---the first thing he shouts is her name.^[Wormhole to *Book of Pearls*, and Lucia Joyce as (Newsomian) diver.]
 
 The shell is shaped like a crescent moon, with a half-ring of
 pearl-sized holes for a mollusc's respiration. Sea stars prey on abalone
@@ -2590,7 +2590,7 @@ the logic of connection. "Back off, Fish Lips," he says, determination
 and anger lighting up his eyes. They mock his tail like they're mocking
 Kiri's hands. Ugliness in this aquatic Eden, in this breakwatered
 Paradise. If the French orientalized Tahiti, the Tahitians
-occidentalized France. (See Melville, fascination of the Typee.)[^33]
+occidentalized France. (See Melville, fascination of the Typee.)^[Melville's *Typee* a founding document of South Seas lit---a premonition of a tiki culture to come. (Wormhole: "Pagan Energies.") Tsireya Lo'ak's South Seas girl; and Lo'ak like Gidget, initiate of the coast, learning to surf and swim.]
 That's how it works---human nature---and it goes way beyond humans.
 
 Now Neteyam notices, runs over, and the music changes. The sound of
@@ -2771,7 +2771,7 @@ surface.
 
 > "Coal-black seas towered up on all sides, and a glittering myriad of
 > tropical stars drew a faint reflection from plankton in the water. The
-> world was simple---stars in the darkness."[^34]
+> world was simple---stars in the darkness."^[Thor Heyerdahl, *The Kon-Tiki Expedition.*]
 
 Lo'ak awakens to the sound of Pandoran gulls, cast up on what appear to
 be rocks---but then slits open up in the hard armored plates, and air
@@ -3000,7 +3000,7 @@ at the centre doing all the reproduction while her workers/drones go out
 to find bodies to be impregnated. By aligning the aliens so closely to
 the insect world, *Aliens* is able to remove all audience sympathy from
 them as being part of the natural order. They are not a misunderstood
-species that only attack when provoked but are a deadly parasite[^35]
+species that only attack when provoked but are a deadly parasite^[Parasitism: one of the most powerful evolutionary strategies. Carl Zimmer, parasite expert and author of *Parasite Rex*: "There are over a million species of parasitic wasps. Of all the animals in the animal kingdom, the number one form of animal is a parasitic wasp." They control their hosts minds, and feed off their hosts from the inside. "Once those wasps are ready, they blast their ways out of the host and if that's lethal to the host, fine, that doesn't matter... Getting inside something else and feeding on it from within is a really great way to survive and evolve. The alien is just fitting into this fundamental basic pattern that you find in life, probably the most successful way to be alive on earth."]
 that destroys other life so that it may continue." (If you've seen
 *Farscape*, this is all sounding awful familiar, very "I, E.T." and
 "Exodus from Genesis.") The amp-suit exoskeleton that Quaritch uses to
@@ -3009,7 +3009,7 @@ wears to beat the bitch back with in *Aliens*---except now Sigourney's a
 Na'vi and the aliens are us. One hand protects, the other kills.
 
 Cameron's 1989 *The Abyss* is like a slant-rhyme of both *Avatar* and
-*Alien*, a bridge that connects their conceptual systems.[^36] Coffey is
+*Alien*, a bridge that connects their conceptual systems.^[The SeaWasp, for instance, gets its name from an underwater camera rig built by the director's brother, Mike Cameron, for the making of *The Abyss*.] Coffey is
 Quaritch; Virgil is Jake.[^37] The blue-collar workers are Na'vi; the
 SEALs are the Marines. The corporation is the corporation; and Lindsey
 is Grace. Only by giving himself up does Virgil save himself; Cameron:
@@ -3020,7 +3020,7 @@ willingness for self-sacrifice."
 
 The first thing we hear, as *The Abyss* opens, is the ping of sonar, and
 the first thing we see is an endless, undifferentiated sea of blue. Then
-the slow shape of a submarine, like Kubrick's black-slab monolith.[^38]
+the slow shape of a submarine, like Kubrick's black-slab monolith.^[The ending of *The Abyss* is a direct reference to *2001: A Space Odyssey* and Spielberg's *Close Encounters*. As a teen, Cameron watched *Space Odyssey* in theaters; the closing gave him vertigo, and he threw up on the street afterward, but couldn't purge the memory; when he went to write *The Abyss*, he framed it explicitly as *2001* set underwater.]
 
 A military sub. Nothing more terrifying than being in a submarine, a tin
 can underwater. A single breach of airlock---well, it's just like outer
@@ -3141,7 +3141,7 @@ canonical white men have claimed just the opposite---but it does mean
 Or else hooking up to Eywa's like..."What will I see in the mirror?"
 "Even the wisest cannot tell, for the mirror shows many things. Things
 that were; things that are; and some things that have not yet come to
-pass."[^39] Kiri---played by Sigourney Weaver---breaks through to find
+pass."^[Peter Jackson, *Lord of the Rings*, Galadriel to Frodo] Kiri---played by Sigourney Weaver---breaks through to find
 her mother Grace---also played by Sigourney Weaver---sitting in her old
 lab, a glowing hologram model of the spirit tree in the same electric
 blue as Na'vi skin, the same electric blue as the *Ranteng Utralti*. The
@@ -3236,7 +3236,7 @@ of the Na'vi, and not merely a perceptual marker; it refers to a kind of
 "true" sight unbiased by the baggage of personal interest and
 history---a recognition of Other which goes beyond whatever instrumental
 or relational meaning that Other might have to you (as asset, as master,
-as enemy).[^40]"I see you" will mark a major moment of actualization in
+as enemy).^[Greater mutual understanding means greater ability to coordinate, to find and suggest mutually beneficial arrangements, to coexist in positive sum ways. Symbiosis, like a queue.]"I see you" will mark a major moment of actualization in
 the relationship between Sully and his youngest son Lo'ak. And perhaps
 it marks such a moment here. To say "I see you" in such a context is to
 say "I finally see you, I have *learned* to see you, I was blind but now
@@ -3394,7 +3394,7 @@ What do we make of a civilization whose primary form of entertainment,
 the action film---whose sub-genres include war films, spy movies, and
 the top-grossing superhero/comic book franchises of the 2010s---employs
 as its bread and butter the *explosion*? The rapid combustion of
-structure. Molten metal. Michael Bay shit.[^41] Extreme increases in
+structure. Molten metal. Michael Bay shit.^[Mark Hofmeyer's Rotten Tomato report counted 1649 explosions across Bey's filmography, averaging 0.8 explosions per minute of film; it also noted an inverse correlation between explosion count and critical reception, and a positive correlation between explosion count and popular box office.] Extreme increases in
 entropy. Matter mushrooming into gas plumes. Flashy, showy destruction.
 Films which feature extended scenes of great men being tossed among
 glass and steel skyscrapers, which shatter, break, buckle, and collapse
@@ -3414,7 +3414,7 @@ become rubble. In their mindless joy, Shiva the Destroyer.
 > cheese; very unctuous and savory withal. You might easily dent it with
 > your thumb; it is of a hue between yellow and ash color. And this,
 > good friends, is ambergris, worth a gold guinea an ounce to any
-> druggist. Some six handfuls were obtained...[^42]
+> druggist. Some six handfuls were obtained...^[*Moby-Dick.* (& wormhole to "Polytheism, or, an Ecology of Practice.")]
 
 Now we see the message get through. Tonowari, clan chief of the coastal
 folk, walks grim-faced up to Sully's house on stilts. Sully and Neytiri
@@ -3733,7 +3733,7 @@ complexity---punctured, lifewater spilled, depleted, spent. All the
 energy gone, all the wealth, all the ornament. Maybe, if you're very
 lucky, in small traces as a byproduct, you leave a transformation on the
 evil arm that slew you---another tempering, another softening, of the
-marine Colonel Miles.[^43]
+marine Colonel Miles.^[See e.g. the pacifist school of the 50s Civil Rights movement: by remaining nonviolent, and becoming visible martyrs, one wins sympathy, makes clearer the right side and the wrong side. But this requires a broadcast medium, and a sympathetic audience large enough and powerful enough that their sympathies can change things.]
 
 This sort of martyrdom is admirable, but also self-defeating; as a
 cultural or behavioral pattern, it dies out by definition, and cedes the
@@ -3758,7 +3758,7 @@ which threaten the security of his rule. This is a complex calculus,
 without correct answers---except that the most self-serving
 will-to-powers can never be ethical, and the most selfless ethic will
 never retain power, and so the answer is always somewhere in the
-middle,[^44] being as generous as one can be without ceding ground in
+middle,^[The problem, of course, is that this evolutionary theory of ethics, over the long-term, obliterates our usual sense of ethic. The best algorithm for long-term survival will end up surviving, and so the ethical algorithm is equivalent to the survival algorithm, and all selflessness is really selfish.] being as generous as one can be without ceding ground in
 the game: finding win-wins which build political and economic strength
 while also uplifting and improving the lives of one's subjects; and the
 worst response is a disavowal of power, a disavowal of this calculus, a
@@ -3868,7 +3868,7 @@ threat to his existence. "Humanity comes together and builds this big
 central civilization to control everything. It's fragile and hubristic.
 But once you do that, all the ambition in the system is towards
 differentiation, and the system fragments back down to some stability.
-God has a plan for this, so to speak."[^46] The mother's eyes roll up in
+God has a plan for this, so to speak."^[Wolf Tivvy, *Palladium*.] The mother's eyes roll up in
 her head, as her calf tries to nestle against her, and the crew cheers;
 the crab subs, like ocean scavengers, scuttle atop her and insert bolts
 for trawling her home; the scientist and Miles stand silent: the
@@ -3878,7 +3878,7 @@ witnessing---disgusted.
 The two get paired up because they're both outsiders, and because they
 don't fully approve of what's going on. Same reason, structurally, that
 Jake was assigned to the science unit in the first *Avatar*, why Norm
-and Grace were the few humans to oppose the RDA's actions.[^47] There's
+and Grace were the few humans to oppose the RDA's actions.^[*TVTropes*, "Solder vs. Scientist" entry: "The Scientist wants to study and understand the unknown, or discovering/inventing something new, while the Military either tries to exploit it, or destroy it (out of fear of endangering the populace)." And: "In a First Contact scenario the scientist will most probably be the one who advises a peaceful, careful and thorough approach to meeting the aliens while the military man will offer nothing but varying degrees of Gunboat Diplomacy."] There's
 a standard narrative---the narrative of the crew's cheers---which is
 advanced and maintained by the captain, and by the company that he works
 for, and the anthropocentric philosophy which backs all of them. In this
@@ -3903,7 +3903,7 @@ also young, unhardened: able to be soft in ways that others are hard,
 curious about parts of the world others have long taken for granted. (In
 the sci-fi canon, an obvious comparison to Miles here is Luke
 Skywalker---*Star Wars* being a franchise Cameron has explicitly
-compared *Avatar* to.[^48] Luke is raised by farmers but son of Vader.
+compared *Avatar* to.^[Wormhole to "Force & Communication."] Luke is raised by farmers but son of Vader.
 This is the Skywalkers on the Death Star, Luke outwardly resisting but
 maybe a little tempted by all this "dark side" business. This---and a
 whole bunch of other things---point to Miles Jr. maybe being a big deal
@@ -3948,7 +3948,7 @@ grifts in the knock-off brands and generic cereal boxes.
 This film has a bit of the institutional pessimism around science you
 get in, say, *Indiana Jones*---which despite all its orientalism can be
 coherently read as a critique of colonialism and of idol-robbing; see
-e.g. the way that Indie[^49]---despite accusing his Nazi anthropologist
+e.g. the way that Indie^[Wormhole to I.J. V discussion in Azores journal.]---despite accusing his Nazi anthropologist
 counterpart of naïveté re: being used as a pawn by Germany---is
 similarly used by the American military. Rather than being studied or
 put in a museum, the Arc ends up in an anonymous military storage
@@ -3970,7 +3970,7 @@ awareness about environmental and indigenous issues. *Avatar* is his
 personal grift on top of Hollywood's corporate machinations, just like
 Garvin's Tulkun research, and there's no question in my mind that the
 film's scientist is intentionally written in as a parallel to Cameron's
-own life.[^50] Some dreams---most dreams---need money to fuel them,
+own life.^["I pitched \[*Titanic*\] to the studio as *Romeo & Juliet* on a ship\... an epic romance\... Secretly what I wanted to do was dive to the wreck of the Titanic, and that's why I made the movie\... I said we'll be using it in the opening of the film\... a great marketing hook, and I talked them into funding an expedition. "] Some dreams---most dreams---need money to fuel them,
 which means making a pact, a sacrifice, selling some part of your dream
 so the rest can survive. Artists compromise their art to fit funding and
 gallery opportunities, to sell work and make a living---all in the hope
@@ -4192,7 +4192,7 @@ back.
 > reeled. Some fell flat upon their faces. Like dislodged trucks, the
 > heads of the harpooneers aloft shook on their bull-like necks. Through
 > the breach, they heard the waters pour, as mountain torrents down a
-> flume.[^51]
+> flume.^[*Moby-Dick*.]
 
 By now the warparty is one great advancing wedge, Sully and Tonowari the
 tip of the spear. Skimwings dive and resurface as Neytiri plummets like
@@ -4539,7 +4539,7 @@ they're rocked and carried by waves, and the ship turns belly up.
 ### The Sinking of the Titanic
 
 > "Why does nature vie with itself? The land contend with the sea? Is
-> there an avenging power in nature? Not one power but two?"[^52]
+> there an avenging power in nature? Not one power but two?"^[Malick, *The Thin Red Line*.]
 
 There are only a few feet of air left below deck, mother and daughter
 hunting desperately for an escape route, Quaritch chuckling demonic as
@@ -4787,14 +4787,14 @@ practices of resource extraction, of amrita-as-death-defier, of
 meat-as-death-defier, are the same.
 
 The only way out of complicity is to let yourself starve. In the long
-run, technology[^53] and coordination might banish violence from our
+run, technology^[Lord knows solar power is the closest we've gotten to an ethically uncomplicated power supply; and lab-grown meat may soon end factory farming.] and coordination might banish violence from our
 world, but that is not the world we presently live in. To starve: To
-wither and disintegrate through sheer force of will.[^54] To not
-reproduce; to leave behind no heirs.[^55] Because sooner or later, you
+wither and disintegrate through sheer force of will.^[The Simone Weil option.] To not
+reproduce; to leave behind no heirs.^[The antinatalist, degrowth option.] Because sooner or later, you
 must plunder from structure---destroy and *de-*structure---to perpetuate
 your own survival. To keep entropy at bay internally, by accelerating it
 externally. My order for your disorder. Raiding the world to feed the
-factory inside the fortress.[^56]
+factory inside the fortress.^[Maybe, just maybe, you rig up a system whereby you live off the waste products of another organism. Maybe, just maybe, rather than compete over those limited waste products, you grow the population of the waste-producer---but now you're eating into the habitats of other species, so either (a) get off-planet and terraform Mars, or (b) figure out how to keep a stable population indefinitely, and create a perfect barrier between yourself and the rest of the world, because otherwise it'll aggress the hell out of you, with violence, because nature is violent. The second option is implausible, and functionally a form of suicide; the first requires a million years of genocide, to develop adequate technology. But if there is any redemptive future for mankind, whereby it breaks out of these eternal cycles, and fully realizes its progressive vision of an expanding ethical circle, Peter Singer style, it will look something like this.]
 
 To be like cyanobacteria and live freely off sunlight, carbon dioxide,
 water. (Yet plants, too, compete for space, for turf, for sunlight,
@@ -4802,7 +4802,7 @@ crowding and shading each other out, a kind of killing. And all gasses,
 all Earth-bound minerals limited.) (Yet in an ideal ecosystem: "The
 waste of one is the food of the other, and that's how the ecosystem goes
 around. If we didn't have \[that\] we'd be drowning, as we are, in the
-urine- or feces-equivalent of the production."[^57])
+urine- or feces-equivalent of the production."^[Lynn Margulis. Later on, in the aquarium at Dive 75, one fish shits, and another swims up to sniff it, hoping for a meal.])
 
 Sometimes the destruction is accidental, or not even: sometimes we are
 not even aware, the worlds we are destroying are invisible to us, like
@@ -4852,7 +4852,7 @@ becoming increasingly complex with greater scale.[^59]
 The brutal truth of Power, a truth which transcends all our contemporary
 racial and geo-politics, and had its way in the Americas long before
 Europeans arrived,[^60] is that unless you develop or bind yourself to
-power, one day power will show up at your door,[^61] and it will take
+power, one day power will show up at your door,^[The great mistake of the Na'vi is failing to get off-world. Anything less is inevitable doom. The death of a star, the arrival of a meteor, a plague, or just E.T.s. The more ecosystems you spread to, the better your chances. The great sea must be sailed, the island left behind. A pathogen must, like rocket fuel, use the sneezes of its host to cross the vast distance of interpersonal space, and continue replicating.] and it will take
 your children and it will destroy all the intricate complex structure
 that you hold sacred be a cultural fabric or literal buildings, or the
 organisms you care about, and it will enslave or harness this structure
@@ -4885,7 +4885,7 @@ your conquerors. Here is what such a process may look like:
 > treason or rebellion. The victim was thrown into an underground pit,
 > called a *sankacancha*, containing pumas, bears, jaguars, or poisonous
 > snakes" (McEwan, *The Incas: New Perspectives*). Nonviolent civil
-> disobedience was often met by brutal state repression.[^62]
+> disobedience was often met by brutal state repression.^[Charles Mann, *1491: New Revelations of the Americas Before Columbus*.]
 
 The byproducts of this subjugation---writing; roads; a complex
 economy---we call progress. (Benjamin's *Angelus Novus*.) The Inkans
@@ -4903,7 +4903,7 @@ what you're dealing with, do you? A perfect organism\... I admire its
 purity. A survivor. Unclouded by conscience, remorse, or delusions of
 morality."
 
-And part of the perfect organism?[^63] Is the capacity to work together.
+And part of the perfect organism?^[A phrase used by the androids of *Alien*, to describe its xenomorph: which is perfect from the neo-Darwinist, conflict-forward perspective, but (insofar as it lacks any sophisticated forms of coordination) will ultimately be defeated by the radically sophisticated coordination capacities of Homo sapiens.] Is the capacity to work together.
 Just look at the Marines. Conflict and cooperation are not antagonistic
 concepts; they are inextricable, one in the service of the other. What
 brings warring families together is a new shared threat, a new enemy, a
@@ -4973,17 +4973,11 @@ miscegenation. Sex is dialectic, dialogos, a merging of models. Sex is
 hybridity. Sex makes "survival," in any more-than-temporary way, a
 farce: persistence can only be accomplished by radical compromise, a
 half-life of one generation. If sex is survival, survival is
-suicide.[^64] Carbon-14? Immortal by contrast. But it's the only sort of
+suicide.^[*Sex-slain*. *Sex as suicide.* There is an established, cross-cultural tradition of linking sex and death. Stanslav Grof:"Sex also has important transpersonal dimensions: on the one hand, it is a vehicle for transcending the biological mortality of the individual by leading to new birth. On the other it has deep connections with death. The French actually call sexual orgasm 'small death'\..."] Carbon-14? Immortal by contrast. But it's the only sort of
 survival we've got.
 
 Jake Sully, Toruk Makto of the Metkayina, opens his eyes. The orchestra
 swells.
-
-[^1]: Sometimes disruption is a necessary precursor to restoration.
-    Sometimes destruction is a necessary part of preservation. Sometimes
-    the hero's disruption is the very destructive force the ecology
-    needs protecting from. Sometimes the hero is the protector against
-    the villain's disrupting force.
 
 [^2]: Pandora's Box is often likened to a vagina, and there is evidence
     in the original myth that this connection was intentional, built
@@ -4999,62 +4993,6 @@ swells.
     systemically mistranslated as *box*. The evils are contained by the
     boundaries of the jar, but when that boundary is unsealed, they
     escape, initiating a causal ripple of strife.
-
-[^3]: Miles Davis: "It's the next note that you play that determines if
-    \[the note before is\] good or bad." Herbie Hancock: "It was a
-    really hot night, the music was on. Right in the middle of Miles's
-    solo, I played the wrong chord. Completely wrong. It sounded like a
-    big mistake. And Miles paused for a second, and then he played some
-    notes that made my chord right. He made it correct. Miles didn't
-    hear it as a mistake. He heard it as something that happened. An
-    event. Part of the reality of what was happening at that moment, and
-    he dealt with it. Since he didn't hear it as a mistake, he felt it
-    was his responsibility to find something that fit."
-
-[^4]: Brian Hayden, archaeologist with experience on four continents,
-    reports: "I can say categorically that the people of *all* the
-    cultures I have come in contact with exhibit a strong desire to have
-    the benefits of industrial goods that are available. I am convinced
-    that the 'nonmaterialistic culture' is a myth... We are all
-    materialistic." The nonmaterialistic culture myth: a projection of
-    our own envied antitheses onto the Other.
-
-[^5]: Melville, *Typee*. And for a sci-fi reference point, compare *Star
-    Trek*'s Prime Directive: That the technologically advanced
-    Federation not contact, or otherwise interfere with, less advanced
-    worlds.
-
-[^6]: Quickly, but this is important to get out of the way: the modern
-    West idealizes pre-European indigenous populations as pacifists
-    living in uncomplicated harmony with an Edenic nature. There are
-    shades of comparative truth in this picture: nomads may live more
-    lightly off of land; slow-changing cultures keep better equilibrium
-    with environments. But our best attempts at serious historiography
-    show that geo-engineering, deforestation, environmental destruction,
-    species extinction, and agricultural breeding programs were all
-    common in the pre-Columbian Americas. If there is a difference
-    between indigenous and Western peoples, it is of degree and not of
-    kind---of situation and techno-capacity, more than disposition. It
-    is probably time to dispense with the simplistic view that *Avatar*
-    depicts the "true, essential barbarity" and parasitism---the
-    "carcinogenic" quality, quoting Sontag---of Western peoples and
-    cultures, at least in contrast with some inherent, mutualistic,
-    quasi-Zen enlightenment of indigenous Na'vi. Cameron's Na'vi---or at
-    least, the Na'vi as they are commonly interpreted---are closer to
-    Western caricatures of "indigenius" than to flesh-and-blood
-    organisms. They have the feel of a colonial-era, quasi-Christian
-    moral construct---as contra Darwin as creationism. And Cameron has
-    repeatedly hinted that darker, more violent "fire" tribes also
-    inhabit Pandora, and will make an appearance in future films---this
-    at least being faithful to the cultural and moral heterogeneity of
-    native peoples across the Americas. There is no monolith known as
-    the American Indian, though historical compression, and pragmatic
-    indifference, conspire to make one. There are the Republican
-    Iroqouis (*Haudenosaunee*), and there are the Imperialist Aztec
-    (*Mexica*), and there is a world of difference between. Western
-    homogenization of indigenous peoples as culturally fungible reminds
-    one of nothing less than the common American error of believing
-    Africa to be a country instead of continent.
 
 [^7]: This, of course, mirrors the "pave paradise, put up a parking lot"
     images of the original *Avatar*. Some key themes in that film were
@@ -5091,16 +5029,6 @@ swells.
     > and they were massacred and forcibly moved across the country to
     > the most marginal lands.
 
-[^8]: Chris D. Thomas, *Inheritors of the Earth*.
-
-[^9]: Insert wormhole to "rival" etymology discussion in water sections.
-
-[^10]: /u/Thesalanian, Reddit.
-
-[^11]: Sir Edward Coke, 1604.
-
-[^12]: William B. Miller, Jr., evolutionary biologist.
-
 [^13]: We get a ton of contemporary American nuclear family metaphors
     structuring the Na'vi's social relationships, making them palatable.
     Some are more explicit, some more subtle. The Sully family is
@@ -5127,129 +5055,6 @@ swells.
     > his wheelchair-bound disability into his new Na'vi avatar body).
     > This is the eco-primitivist fantasy, which has always had
     > troubling eco-fascist tendencies; ones that go unexamined here.
-
-[^14]: Wormhole to *Farscape*.
-
-[^15]: Whitman, *Leaves of Grass*.
-
-[^16]: The Gaia Hypothesis: James Lovelock's theory, co-developed with
-    Lynn Margulis, that says membraned Earth is it's own sort of
-    sentient, self-stabilizing system, all its organisms held together
-    in a synergistic, self-regulating equilibrium.
-
-[^17]: Wormhole to AMNH, *Field of Mars* section.
-
-[^18]: Most violence is like this, an almost involution. The bar gets
-    louder and louder; as others raise their voices to be heard, ours
-    too must raise its voices, increasing others' background noise in
-    turn (so they must raise their voices again).
-
-[^19]: There are gaps in the san-serif, capitalized letters---vertical
-    gaps in the "Q," the "U," the "R;" between the trunk and the cross
-    of the "T." The same stenciled typeface you find on military crates
-    or construction zones. Those gaps are called bridges; the bridges
-    create stability, prevent parts of the stencil---the center of an
-    "O," say---from breaking off.
-
-[^20]: That's the size caliber used in WWI anti-aircraft guns, or which
-    the modern-day U.S. Coast Guard puts on helicopters to disable
-    boats. AR-15s fire cartridges half that size. Ostensibly, it's to
-    handle Pandoran megafauna as well as Na'vi, who can stand over ten
-    feet tall.
-
-[^21]: This text is based on the original IMAX release, with some
-    reference to alternate cuts. Thirty-two versions of the original
-    Avatar were made for different theatrical and home releases---for
-    different aspect ratios, sound systems, 2- vs 3D, IMAX and regular.
-    There is no authoritative version. This messiness is more typical of
-    art than the cellophane-illusions of the 20th C. And the mess
-    accumulates, the cellophane is undone, as digitization eats the
-    world: Kanye and Playboi Carti tracks leak at various stages of
-    production and overhaul; fans collate different versions and cuts to
-    form their own album-interpretations, their own personal visions of
-    the artist.
-
-[^22]: St. Petersburg wormhole.
-
-[^23]: Not so crazy a plot-point, although for political reasons, human
-    genetic variation is often downplayed, so that it seems shocking to
-    imagine differing anatomies within a species. But the Bajau "Sea
-    Nomads" of Southeast Asia have enlarged spleens, providing them a
-    greater than average reservoir of oxygenated blood cells, and may
-    carry the mammalian dive reflex (present in all humans, at infancy)
-    well into adulthood.
-
-[^24]: Played by Kate Winslet, star of Cameron's *Titanic*.
-
-[^25]: Marco Milella, Italian anthropologist at Çatalhöyük: "You cannot
-    stop this ability of our species to change. It is like trying to
-    stop a river." Ian Hodder, British archeologist at Çatalhöyük: "\[As
-    a species\] we're manically concerned with temporality and change."
-    One narrative of human evolutionary history traces our dominance to
-    the following feedback loop: Humans, being highly adaptive
-    generalists---see e.g. our prolonged childhoods, for greater
-    cultural and environmental learning---humans, being highly adaptive
-    generalists, outcompete rival organisms in highly disrupted
-    environments. Then they go on to alter their environments through
-    tools and niche construction, increasing their advantage.
-
-[^26]: Kiri's a collector, accumulating meaningful artifacts into
-    assemblage costumes "like charm bracelets," each object-node related
-    through the linkages of twine (D. L. Scott, *Avatar* costume
-    designer).
-
-[^27]: Not to mention that military command structure, at least in
-    functional units, is far more flexible, with far more bottom-up
-    feedback, than is usually assumed.
-
-[^28]: David Bowie.
-
-[^29]: The queue bond's closest Terran proxy the sexual symbiosis, which
-    may "take the form of a profound mystical experience," in which
-    "individual boundaries seem to dissolve and the partners feel
-    reconnected to their divine source" (Paul Wyld). Making the
-    banshee-bond another step in Quaritch's identity dissolution, his
-    integration with nature.
-
-[^30]: This also squares with Lovecraftian theories of horror (the
-    unknown & spatiotemporally distant Other, penetrating the
-    domestic-familiar) and Campbellian mythic cycles (where the hero
-    leaves the familiar behind in search of the Other).
-
-[^31]: Crucial to holding one's breath underwater, we learn, is staying
-    calm. *Mawey, Na'vi, mawey*. Warding off stress or anxiety. Kiri
-    does this best and is consistently calmest, whereas the adults can't
-    do this naturally, need to be talked through it by the kids. This
-    makes sense: there is a sense of heightened stakes, of
-    responsibility, that comes with adulthood and parenthood alike.
-    Symbolically too it makes sense: water is fluid uncertainty is
-    nature, and Kiri is more at home there.
-
-[^32]: Wormhole to *Book of Pearls*, and Lucia Joyce as (Newsomian)
-    diver.
-
-[^33]: Melville's *Typee* a founding document of South Seas lit---a
-    premonition of a tiki culture to come. (Wormhole: "Pagan Energies.")
-    Tsireya Lo'ak's South Seas girl; and Lo'ak like Gidget, initiate of
-    the coast, learning to surf and swim.
-
-[^34]: Thor Heyerdahl, *The Kon-Tiki Expedition.*
-
-[^35]: Parasitism: one of the most powerful evolutionary strategies.
-    Carl Zimmer, parasite expert and author of *Parasite Rex*: "There
-    are over a million species of parasitic wasps. Of all the animals in
-    the animal kingdom, the number one form of animal is a parasitic
-    wasp." They control their hosts minds, and feed off their hosts from
-    the inside. "Once those wasps are ready, they blast their ways out
-    of the host and if that's lethal to the host, fine, that doesn't
-    matter... Getting inside something else and feeding on it from
-    within is a really great way to survive and evolve. The alien is
-    just fitting into this fundamental basic pattern that you find in
-    life, probably the most successful way to be alive on earth."
-
-[^36]: The SeaWasp, for instance, gets its name from an underwater
-    camera rig built by the director's brother, Mike Cameron, for the
-    making of *The Abyss*.
 
 [^37]: The damaged, DeepCore drilling platform is a metaphor for Lindsey
     and Virgil's marriage. (The way all Jake's fleeing is a metaphor for
@@ -5284,40 +5089,6 @@ swells.
     atomized. Husband and wife belong to the corporation---more
     accurately, to two different corporations, a house divided a la *Mr.
     and Mrs. Smith*.
-
-[^38]: The ending of *The Abyss* is a direct reference to *2001: A Space
-    Odyssey* and Spielberg's *Close Encounters*. As a teen, Cameron
-    watched *Space Odyssey* in theaters; the closing gave him vertigo,
-    and he threw up on the street afterward, but couldn't purge the
-    memory; when he went to write *The Abyss*, he framed it explicitly
-    as *2001* set underwater.
-
-[^39]: Peter Jackson, *Lord of the Rings*, Galadriel to Frodo
-
-[^40]: Greater mutual understanding means greater ability to coordinate,
-    to find and suggest mutually beneficial arrangements, to coexist in
-    positive sum ways. Symbiosis, like a queue.
-
-[^41]: Mark Hofmeyer's Rotten Tomato report counted 1649 explosions
-    across Bey's filmography, averaging 0.8 explosions per minute of
-    film; it also noted an inverse correlation between explosion count
-    and critical reception, and a positive correlation between explosion
-    count and popular box office.
-
-[^42]: *Moby-Dick.* (& wormhole to "Polytheism, or, an Ecology of
-    Practice.")
-
-[^43]: See e.g. the pacifist school of the 50s Civil Rights movement: by
-    remaining nonviolent, and becoming visible martyrs, one wins
-    sympathy, makes clearer the right side and the wrong side. But this
-    requires a broadcast medium, and a sympathetic audience large enough
-    and powerful enough that their sympathies can change things.
-
-[^44]: The problem, of course, is that this evolutionary theory of
-    ethics, over the long-term, obliterates our usual sense of ethic.
-    The best algorithm for long-term survival will end up surviving, and
-    so the ethical algorithm is equivalent to the survival algorithm,
-    and all selflessness is really selfish.
 
 [^45]: Some readers may have a problem with my always making the selfish
     argument, so let me address it head-on. From where I stand, the
@@ -5366,58 +5137,6 @@ swells.
     self-preservation, or as complex and culturally learned as religion.
     And that all persuasion must proceed on the basis of the Other's
     values.
-
-[^46]: Wolf Tivvy, *Palladium*.
-
-[^47]: *TVTropes*, "Solder vs. Scientist" entry: "The Scientist wants to
-    study and understand the unknown, or discovering/inventing something
-    new, while the Military either tries to exploit it, or destroy it
-    (out of fear of endangering the populace)." And: "In a First Contact
-    scenario the scientist will most probably be the one who advises a
-    peaceful, careful and thorough approach to meeting the aliens while
-    the military man will offer nothing but varying degrees of Gunboat
-    Diplomacy."
-
-[^48]: Wormhole to "Force & Communication."
-
-[^49]: Wormhole to I.J. V discussion in Azores journal.
-
-[^50]: "I pitched \[*Titanic*\] to the studio as *Romeo & Juliet* on a
-    ship\... an epic romance\... Secretly what I wanted to do was dive
-    to the wreck of the Titanic, and that's why I made the movie\... I
-    said we'll be using it in the opening of the film\... a great
-    marketing hook, and I talked them into funding an expedition. "
-
-[^51]: *Moby-Dick*.
-
-[^52]: Malick, *The Thin Red Line*.
-
-[^53]: Lord knows solar power is the closest we've gotten to an
-    ethically uncomplicated power supply; and lab-grown meat may soon
-    end factory farming.
-
-[^54]: The Simone Weil option.
-
-[^55]: The antinatalist, degrowth option.
-
-[^56]: Maybe, just maybe, you rig up a system whereby you live off the
-    waste products of another organism. Maybe, just maybe, rather than
-    compete over those limited waste products, you grow the population
-    of the waste-producer---but now you're eating into the habitats of
-    other species, so either (a) get off-planet and terraform Mars, or
-    (b) figure out how to keep a stable population indefinitely, and
-    create a perfect barrier between yourself and the rest of the world,
-    because otherwise it'll aggress the hell out of you, with violence,
-    because nature is violent. The second option is implausible, and
-    functionally a form of suicide; the first requires a million years
-    of genocide, to develop adequate technology. But if there is any
-    redemptive future for mankind, whereby it breaks out of these
-    eternal cycles, and fully realizes its progressive vision of an
-    expanding ethical circle, Peter Singer style, it will look something
-    like this.
-
-[^57]: Lynn Margulis. Later on, in the aquarium at Dive 75, one fish
-    shits, and another swims up to sniff it, hoping for a meal.
 
 [^58]: Substack, *Mr. & Mrs. Psmith:*
 
@@ -5471,28 +5190,3 @@ swells.
     > the modern Inuit. (Ironically, the people who drove the Norse out
     > of Vinland might have been better off if they'd stayed; they could
     > hardly have done worse.)
-
-[^61]: The great mistake of the Na'vi is failing to get off-world.
-    Anything less is inevitable doom. The death of a star, the arrival
-    of a meteor, a plague, or just E.T.s. The more ecosystems you spread
-    to, the better your chances. The great sea must be sailed, the
-    island left behind. A pathogen must, like rocket fuel, use the
-    sneezes of its host to cross the vast distance of interpersonal
-    space, and continue replicating.
-
-[^62]: Charles Mann, *1491: New Revelations of the Americas Before
-    Columbus*.
-
-[^63]: A phrase used by the androids of *Alien*, to describe its
-    xenomorph: which is perfect from the neo-Darwinist, conflict-forward
-    perspective, but (insofar as it lacks any sophisticated forms of
-    coordination) will ultimately be defeated by the radically
-    sophisticated coordination capacities of Homo sapiens.
-
-[^64]: *Sex-slain*. *Sex as suicide.* There is an established,
-    cross-cultural tradition of linking sex and death. Stanslav
-    Grof:"Sex also has important transpersonal dimensions: on the one
-    hand, it is a vehicle for transcending the biological mortality of
-    the individual by leading to new birth. On the other it has deep
-    connections with death. The French actually call sexual orgasm
-    'small death'\..."

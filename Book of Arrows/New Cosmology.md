@@ -46,8 +46,6 @@ Complexification: The simultaneous differentiation and integration of a system's
 
 The term Noösphere came from an interdisciplinary meeting of minds. Paris, 1924. The geologist Vernadsky, the mathematician Le Roy, and the paleo-priest: Teilhard de Chardin. The Universe trended to a final unification, toward an endpoint of evolution which emerged from the interaction of human minds. Matter was growing conscious of itself. Thought would become an envelope. This end they called the Logos and in the beginning was the Logos: A porous word and a membrane of clay.
 
-The group anticipated the coinage of the Anthropocene. "For the first time, man becomes a large-scale geological force." It stands as a complement to Lovelock and Margulis's Gaia: a "family of concepts describing planetary envelopes or domains that have shaped the earth’s history: biosphere, hydrosphere, atmosphere, lithosphere, and so on."[^1] 
+The group anticipated the coinage of the Anthropocene. "For the first time, man becomes a large-scale geological force." It stands as a complement to Lovelock and Margulis's Gaia: a "family of concepts describing planetary envelopes or domains that have shaped the earth’s history: biosphere, hydrosphere, atmosphere, lithosphere, and so on."^[David Christian, _Edge_.] 
 
 *
-
-[^1]: David Christian, _Edge_.

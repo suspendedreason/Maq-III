@@ -10,7 +10,7 @@ The book tells of a unicorn who, happy in her woodland home, overhears two hunte
 
 > "Men knew that the only way to hunt me was to make the chase so wondrous that I would come near to see it. And even so I was never once captured."
 
-She leaves her forest, and travels on man's road. ("Horizon rising up to meet the purple dawn... Here I am on Man's road, walking Man's road... It will be a long time till I find my abode..."[^1]) The towns are full of clumsy, ignorant men who try to capture or noose her, but all fail. "I've never understood," she muses, "what they dream of doing with me, once they've caught me."
+She leaves her forest, and travels on man's road. ("Horizon rising up to meet the purple dawn... Here I am on Man's road, walking Man's road... It will be a long time till I find my abode..."^["Man's Road," the America cover, had been written for the soundtrack by Jimmy Webb.]) The towns are full of clumsy, ignorant men who try to capture or noose her, but all fail. "I've never understood," she muses, "what they dream of doing with me, once they've caught me."
 
 Nor can they recognize her. They have long since lost belief that such a creature exists. They have lost the ability to recognize a unicorn when it crosses their path. They mistake her for a horse, for a dirty white mare. Only the animals know what she is. She begins avoiding the towns along her path.
 
@@ -120,5 +120,3 @@ And the unicorn disappears, though she revisits the magician and Molly in their 
 > That I lied for your love most monstrously?"
 > "Why, then I'll teach you to play and sing,
 > For I dearly love a good harp," said she.
-
-[^1]: "Man's Road," the America cover, had been written for the soundtrack by Jimmy Webb.

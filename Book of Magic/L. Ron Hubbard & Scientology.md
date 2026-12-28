@@ -22,6 +22,4 @@ Especially fervent initiates were funneled to the Sea Org sub-order, where on pa
 
 On the decks of the church's derelict ships, Org members lay on their back spellbound as LRH told initiates of aliens and spaceships and other worlds, casting a finger across the sky, gesturing at moving orbs and colors.  The Sea Org was tapped to man a flotilla, crewed by the faithful, which would keep Hubbard on the high seas, always moving, safe from the various jurisdictions that pursued him for tax evasion or worse. 
  
-The last decades of Hubbard's life were spent in hiding. His body was discovered "in a motor home... tucked behind animal stables on a small ranch" in San Luis Obispo County, the AC unit still running.[^1] His ashes were scattered at sea.
-
-[^1]: *New Times*.
+The last decades of Hubbard's life were spent in hiding. His body was discovered "in a motor home... tucked behind animal stables on a small ranch" in San Luis Obispo County, the AC unit still running.^[*New Times*.] His ashes were scattered at sea.

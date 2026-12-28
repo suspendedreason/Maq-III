@@ -1,0 +1,3 @@
+The arts lie dreaming of the life to come...
+
+Art leads the way
