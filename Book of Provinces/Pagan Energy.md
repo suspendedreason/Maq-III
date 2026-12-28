@@ -989,6 +989,8 @@ _Adder stay, Adder..._
 
 Hot-house Eden crawls with cold-blooded snakes...
 
+On the Romantic love of ruins: objects whose chief eloquence lay in their testimonies of destruction.
+
 Conrad's Marlow: "Going up that river was like travelling back to the earliest beginnings of the world."
 
 Nacio Herb Brown and Arthur Freed pen "Pagan Love Song" for 1929's MGM feature _The Pagan_, filmed in Tahiti. The song becomes a standard, covered by the the Andrews Sisters, the Glenn Miller Orchestra, and the Paradise Island Trio. Its popularity in turn spawns a Technicolor aquamusical, _Pagan Love Song_—again set in Tahiti, featuring water-ballerina Esther Williams—built around the titular track.
