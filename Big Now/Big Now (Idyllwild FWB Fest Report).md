@@ -77,7 +77,7 @@ And the Bend team sells tokens with scratch-lotto tactics: for every $20 bought,
 
 Along the mountain trail, tucked in the shade of a scrub-brush, a rounded Persian rug. And a speaker—its plastic casing resembling a dusty rock, as if to blend in—which thrums with ambient synth. And I liked to think that the person who set it here, for his peers, himself sat here once, in this very spot at some earlier Fest. Had looked across and seen the bees pollinating the creamy white flowers of the buckwheat, above the rust-red ants industrious, and had felt the way that the music was making me feel. Had wanted that most simple and fundamental of art effects—to put another in your place, your seat, your experience. 
 
-And the ants, too, use man's road, though the risk of crushing footfall is high. For the time saved in walking a cleared course outweighs the calories lost by the colony, shoe-squished.
+And the ants, too, use man's road, though the risk of crushing footfall is high. Little Myrmidons! So just like us. For the time saved walking a cleared course outweighs the colony's calories lost, to shoe-squish...
 
 *
 

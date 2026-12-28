@@ -1,7 +1,17 @@
 workspace.json
 .obsidian/workspace.json
 */workspace.json
+# macOS clutter
 .DS_Store
+.DS_Store?
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.DocumentRevisions-V100
 
 # Not published
 /_Claude/
