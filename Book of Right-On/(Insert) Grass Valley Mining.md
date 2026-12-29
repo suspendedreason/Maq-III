@@ -8,7 +8,7 @@ Scales to assay. Cyanide to separate sulfarets. Lumber metabolized to steampower
 
 Miners descending in manskips, plunging into darkness, into the earth. The work deafening, dirty, and dangerous. Powder monkeys, packing drilled cylinders explosive. Muckers loading and clearing the now-exploded ore—praying for white rock, pocketing white rock; and the waste rock, gray, reused in building. Cornish tin-miners, migrated Montez-style across the Atlantic, with their tea and pasties, candle-heated^[Sticking Tommies]; pasties whose crimped crust were used as handles, for sooted hands, and fed as mule-treat after. Like Lola, the tin-men would continue on again, across the Pacific to Australia, ever-westward looking.
 
-And finally, the divers, reascending with their pearly white stones, were frisked and naked, preventing theft. 
+And finally, the divers, reascending from the darkness, where they sought the precious stones, were frisked, stripped naked. For the silver belonged to the company; and they were here to work it.
 
 _Highgrading_: Taking of hard-rock gold for personal use by miners.
 

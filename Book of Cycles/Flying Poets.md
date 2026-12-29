@@ -27,6 +27,10 @@ The Han Dynasty poem "Far Roaming"  遠遊 features a speaker grieved by the mud
 
 Tsang-kié, credited with inventing Chinese characters, in legend learned the form from bird tracks, in fluvial sand—and Pound returning the favor, referring to the characters as crows' tracks.
 
+*
+
+> A pheasant, with all its colorful feathers, is limited in its scope of flight to a hundred paces, because it is fat-fleshed and has little or no vigor. An eagle may not have beautiful plumage patterns, but its wings carry it high in the sky, because of its strong bone structure and mighty vitality... Only when a literary piece has both beautiful colors and the ability to soar high do we have a singing phoenix in the world of literature. (_The Carving of Dragons_)
+
 And Xié also recalls dreaming, as a young child, of clouds like brocade—of climbing to pick the clouds, of harvesting a pattern from the sky. Likewise it is said in Cathay that great heights inspired great poets 登高能赋.
 
 *
