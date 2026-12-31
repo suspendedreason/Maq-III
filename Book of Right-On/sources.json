@@ -373,5 +373,39 @@
     "custom": {
       "local-copy": "Sources/vaziri2004.md"
     }
+  },
+  {
+    "id": "kamps2003",
+    "type": "article-newspaper",
+    "author": [
+      {
+        "family": "Kamps",
+        "given": "Garrett"
+      }
+    ],
+    "title": "Outer Child",
+    "container-title": "East Bay Express",
+    "issued": {
+      "date-parts": [
+        [
+          2003,
+          3,
+          12
+        ]
+      ]
+    },
+    "URL": "https://eastbayexpress.com/outer-child-1/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/kamps2003.md"
+    }
   }
 ]
