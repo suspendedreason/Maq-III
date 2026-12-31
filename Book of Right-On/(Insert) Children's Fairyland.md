@@ -1,0 +1,5 @@
+Passing, on the bus, in her final year at Mills, a small 50s amuseument park, Children's Fairyland, in Lake Merritt.[@kamps2003] Remembering her bus rides to gradeschool, the other kids asleep—her with her nose pressed, perhaps, to glass, in some effort to witness, understand, communicate.  Sometimes, dark figures moving behind the houses' windows, or a couple, sitting around the table, with the kettle on.
+
+(Its entrance, the shoe of the Old Woman Who Lived in a Shoe fame—ring eyelets, a bulbous, upturned toe—by fantasy architect William Russell Everritt—the mock-ups made of gingerbread.)
+
+Sitting on a choo-choo bench, in Fairyland, one day, with Garrett from the East Bay Express, answering questions about childhood. The sky is like a road, and then—then and a flying V of geese across it, overhead, and she pauses, nods, and bids farewell. Feelings and dreams of her past more distant now. But no cause for adult sadness.[@kamps2003]
