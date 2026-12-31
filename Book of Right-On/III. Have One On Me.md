@@ -66,7 +66,7 @@ All so unsettled feeling, this song. And a rare direct address.
 
 ## Have One On Me
 
-The frametale, the synoptic introduction. Eleven minutes of whiplashing tempo and time-signature changes, moving from dreamy harp arpeggiation to Old West saloon-song styles and jaunty tarantellas.^[Jody Rosen, in "Joanna Newsom, the Changeling," for the _Times_ (what audacious name, like _Union_).] Perhaps the first song written for _HOOM_—a draft composed during a break from mixing _Ys_ in New York's Sear Studio—mere miles (a river, a bridge) from where Lola Montez, nee Eliza Gilbert, breathed her last & passed paralysis. 
+The frametale, the synoptic introduction. Eleven minutes of whiplashing tempo and time-signature changes, moving from dreamy harp arpeggiation to Old West saloon-song styles and jaunty tarantellas.^[Jody Rosen, in "Joanna Newsom, the Changeling," for the _Times_ (what audacious name, like _Union_) [@rosen2010].] Perhaps the first song written for _HOOM_—a draft composed during a break from mixing _Ys_ in New York's Sear Studio—mere miles (a river, a bridge) from where Lola Montez, nee Eliza Gilbert, breathed her last & passed paralysis. 
 
 The song narrating one of those infinite split-seconds—a still point, in a turning world—inside Montez's mind, as it alternates between the fever and its break: between moments of clarity, and moments of "scattered, hallucinatory narration."^[J. Newsom]A narrative of illness and disease—not so far, perhaps, from that which featured on _Ys_.
 

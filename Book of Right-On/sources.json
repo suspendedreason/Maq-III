@@ -1,17 +1,214 @@
 [
   {
-    "id": "newsom2006radar",
+    "id": "gillespie2006",
     "type": "interview",
-    "author": [{ "family": "Newsom", "given": "Joanna" }],
-    "interviewer": [{ "family": "Gillespie", "given": "Ryan" }],
+    "author": [
+      {
+        "family": "Newsom",
+        "given": "Joanna"
+      }
+    ],
+    "interviewer": [
+      {
+        "family": "Gillespie",
+        "given": "Ryan"
+      }
+    ],
     "title": "Joanna Newsom Interview",
     "container-title": "Under the Radar",
-    "issued": { "date-parts": [[2006, 10]] },
+    "issued": {
+      "date-parts": [
+        [
+          2006,
+          10
+        ]
+      ]
+    },
     "URL": "https://web.archive.org/web/20071013111802/http://undertheradarmag.com/newsom.html",
-    "accessed": { "date-parts": [[2026, 12, 31]] },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
     "custom": {
-      "local-copy": "Sources/newsom2006radar — Under the Radar interview.md",
+      "local-copy": "Sources/gillespie2006.md",
       "original-url": "http://undertheradarmag.com/newsom.html"
+    }
+  },
+  {
+    "id": "grossman2022",
+    "type": "article-magazine",
+    "author": [
+      {
+        "family": "Grossman",
+        "given": "David Meir"
+      }
+    ],
+    "title": "Ungodlike Music: Bill Callahan’s Folk Songs Are Myths That Still Feel Human",
+    "container-title": "Tablet",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          10,
+          21
+        ]
+      ]
+    },
+    "URL": "https://www.tabletmag.com/sections/arts-letters/articles/ungodlike-music-bill-callahan"
+  },
+  {
+    "id": "rosen2010",
+    "type": "article-magazine",
+    "author": [
+      {
+        "family": "Rosen",
+        "given": "Jody"
+      }
+    ],
+    "title": "Joanna Newsom, the Changeling",
+    "container-title": "The New York Times Magazine",
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          3,
+          7
+        ]
+      ]
+    },
+    "URL": "https://www.nytimes.com/2010/03/07/magazine/07Newsom-t.html"
+  },
+  {
+    "id": "gevinson2015",
+    "type": "interview",
+    "author": [
+      {
+        "family": "Newsom",
+        "given": "Joanna"
+      }
+    ],
+    "interviewer": [
+      {
+        "family": "Gevinson",
+        "given": "Tavi"
+      }
+    ],
+    "title": "Stand Brave, Life-Liver",
+    "container-title": "Rookie",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "smart2014",
+    "type": "article-magazine",
+    "author": [
+      {
+        "family": "Smart",
+        "given": "J."
+      }
+    ],
+    "title": "Joanna Newsom on Finding the Music in Acting",
+    "container-title": "Backstage",
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          12,
+          23
+        ]
+      ]
+    },
+    "URL": "https://www.backstage.com/magazine/article/joanna-newsom-finding-music-acting-9963/"
+  },
+  {
+    "id": "newsom2026",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Newsom",
+        "given": "Joanna"
+      }
+    ],
+    "title": "Remarks on Receiving the Key to Nevada City",
+    "event-title": "Nevada City City Council meeting (Joanna Newsom Day)",
+    "event-place": "Nevada City, CA",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "sargent1856",
+    "type": "book",
+    "author": [
+      {
+        "family": "Sargent",
+        "given": "Aaron Augustus"
+      }
+    ],
+    "title": "Brown and Dallison’s Nevada, Grass Valley, and Rough and Ready Directory, for the Year Commencing January 1st, 1856",
+    "issued": {
+      "date-parts": [
+        [
+          1856
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anderson2005",
+    "type": "book",
+    "author": [
+      {
+        "family": "Anderson",
+        "given": "M. Kat"
+      }
+    ],
+    "title": "Tending the Wild: Native American Knowledge and the Management of California’s Natural Resources",
+    "publisher": "University of California Press",
+    "publisher-place": "Berkeley",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    }
+  },
+  {
+    "id": "woolf1925",
+    "type": "book",
+    "author": [
+      {
+        "family": "Woolf",
+        "given": "Virginia"
+      }
+    ],
+    "title": "Mrs Dalloway",
+    "publisher": "Hogarth Press",
+    "publisher-place": "London",
+    "issued": {
+      "date-parts": [
+        [
+          1925
+        ]
+      ]
     }
   }
 ]

@@ -1,7 +1,7 @@
 ---
-citekey: newsom2006radar
+citekey: gillespie2006
 aliases:
-  - newsom2006radar
+  - Gillespie 2006
   - Under the Radar interview (2006)
 source-type: interview
 interviewee: Joanna Newsom
@@ -12,6 +12,7 @@ url-original: http://undertheradarmag.com/newsom.html
 url-archive: https://web.archive.org/web/20071013111802/http://undertheradarmag.com/newsom.html
 archive-capture: 2007-10-13
 transcribed: 2026-12-31
+Notes: Web-exclusive, full unedited e-mail transcript; a shorter two-page article ran in the Fall 2006 print issue.
 tags:
   - joanna-newsom
   - source
@@ -19,16 +20,6 @@ tags:
 _Written by Claude._ This is a verbatim transcription of the source below. The interview text is unchanged. Only the formatting was converted from the archived HTML.
 
 # Under the Radar: Joanna Newsom Interview (2006)
-
-> **Cite as** `[@newsom2006radar]`. Joanna Newsom, interview by Ryan Gillespie, *Under the Radar*, web exclusive, October 2006. This is the full, unedited e-mail transcript; a shorter two-page article ran in the Fall 2006 print issue.
->
-> - **Original:** <http://undertheradarmag.com/newsom.html> (may no longer be live)
-> - **Archived:** [Wayback Machine, 13 Oct 2007 capture](https://web.archive.org/web/20071013111802/http://undertheradarmag.com/newsom.html)
-> - **Not transcribed:** three photos (two credited to Amy Cobden), the title banner, and site navigation.
-
----
-
-*Interview by Ryan Gillespie*
 
 That voice. All that it means to be human—the tragedy, the comedy, the nostalgia, the abyss, the vulnerability, the penchant for being off-key—is present in the textured force of Joanna Newsom’s voice. Delicate and confident, innocent but jagged, mature yet wistful, the grain of Joanna Newsom’s voice is the grain of democracy: polysemic, contradictory, fluid. If the voice on *The Milk-Eyed Mender*, Newsom’s arresting debut album, was the sound of democracy in Ancient Greece then, the voice on *Ys*, Newsom’s highly anticipated sophomore LP, sounds like democracy in America: mature, confident, progressive. The pluralities of democracy in content—all the causes, the mantras, the politics, and the religions—could be distilled into one abstract, layered and innocent form: the initially distancing but deeply familiar voice that unifies, that shakes us to our core, that reminds us that we are more the same than we are different. That voice. Her voice.
 
@@ -99,7 +90,3 @@ And with that, Drag City released Newsom’s *The Milk-Eyed Mender*. Artisticall
 **UTR: If you were not a musical artist, what would you be doing professionally?**
 
 **Newsom:** I would be an English teacher. Maybe 7th grade or 10th grade. And I would be thinking that someday I'd try to publish some short stories.
-
----
-
-*Original sign-off: link to www.dragcity.com/bands/newsom.html; dated 10/2006.*

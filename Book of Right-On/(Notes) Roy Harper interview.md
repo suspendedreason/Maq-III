@@ -18,6 +18,8 @@ The songs gardened, rather than carpentered, in the way one might raise up child
 
 > All my three record covers depicted “me” in an allegorical setting—embroidered, on the first album cover; painted, on the second; and then photographed on the third. In each case, there are factors relating to physical appearance that can be tempered to underscore the spirit of the album and the identity of its narrator. 
 
+A changed position: At 25, she was "definitely not into, like, 'costuming' or constructing a persona through clothing"—merely favoring a silhouette and style.[@gillespie2006]
+
 [On HOOM cover]
 > The idea was to mock-up a shabby, 1920s Parisian studio with an absinthe-dulled lady posing on a divan in bits of old drapery fabric, and then paint over the resulting tableau into some idealized, Technicolor, hedonistic fantasy set.
 
