@@ -151,6 +151,9 @@
           27
         ]
       ]
+    },
+    "custom": {
+      "local-copy": "Sources/newsom2026.md"
     }
   },
   {
@@ -209,6 +212,166 @@
           1925
         ]
       ]
+    }
+  },
+  {
+    "id": "chonin2005",
+    "type": "article-newspaper",
+    "author": [
+      {
+        "family": "Chonin",
+        "given": "Neva"
+      }
+    ],
+    "title": "Whiskers and whimsy from indie harpist",
+    "container-title": "San Francisco Chronicle",
+    "issued": {
+      "date-parts": [
+        [
+          2005,
+          2,
+          28
+        ]
+      ]
+    },
+    "URL": "https://www.sfgate.com/music/article/REVIEW-Whiskers-and-whimsy-from-indie-harpist-2695585.php",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/chonin2005.md"
+    }
+  },
+  {
+    "id": "sfist2005",
+    "type": "post-weblog",
+    "author": [
+      {
+        "literal": "rita"
+      }
+    ],
+    "title": "Noise Pop: Joanna Newsom",
+    "container-title": "SFist",
+    "issued": {
+      "date-parts": [
+        [
+          2005,
+          2,
+          28
+        ]
+      ]
+    },
+    "URL": "https://sfist.com/2005/02/28/noise_pop_joanna_newsom/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/sfist2005.md"
+    }
+  },
+  {
+    "id": "vaziri2026",
+    "type": "article-newspaper",
+    "author": [
+      {
+        "family": "Vaziri",
+        "given": "Aidin"
+      }
+    ],
+    "title": "Joanna Newsom returns to Nevada City for a day in her honor",
+    "container-title": "San Francisco Chronicle",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          30
+        ]
+      ]
+    },
+    "URL": "https://www.sfchronicle.com/entertainment/music/article/joanna-newsom-day-nevada-city-22283202.php",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/vaziri2026.md"
+    }
+  },
+  {
+    "id": "berger2003",
+    "type": "article-magazine",
+    "author": [
+      {
+        "family": "Berger",
+        "given": "Jamie"
+      }
+    ],
+    "title": "Joanna Newsom: Don't Call Her a Prodigy. Or Maybe Do.",
+    "container-title": "West Coast Performer",
+    "issued": {
+      "date-parts": [
+        [
+          2003,
+          9
+        ]
+      ]
+    },
+    "URL": "https://web.archive.org/web/20080319032133/http://www.jamiebergerwords.com/html/articles/articles/joannanewsom.htm",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "custom": {
+      "original-url": "http://www.jamiebergerwords.com/html/articles/articles/joannanewsom.htm",
+      "local-copy": "Sources/berger2003.md"
+    }
+  },
+  {
+    "id": "vaziri2004",
+    "type": "article-newspaper",
+    "author": [
+      {
+        "family": "Vaziri",
+        "given": "Aidin"
+      }
+    ],
+    "title": "In Her World: She Isn't Quite Like Anybody Else",
+    "container-title": "San Francisco Chronicle",
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          3,
+          21
+        ]
+      ]
+    },
+    "URL": "https://www.sfgate.com/entertainment/article/IN-HER-WORLD-SHE-ISN-T-QUITE-LIKE-ANYBODY-ELSE-2805649.php",
+    "custom": {
+      "local-copy": "Sources/vaziri2004.md"
     }
   }
 ]
