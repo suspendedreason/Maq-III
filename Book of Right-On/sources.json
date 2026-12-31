@@ -1,0 +1,17 @@
+[
+  {
+    "id": "newsom2006radar",
+    "type": "interview",
+    "author": [{ "family": "Newsom", "given": "Joanna" }],
+    "interviewer": [{ "family": "Gillespie", "given": "Ryan" }],
+    "title": "Joanna Newsom Interview",
+    "container-title": "Under the Radar",
+    "issued": { "date-parts": [[2006, 10]] },
+    "URL": "https://web.archive.org/web/20071013111802/http://undertheradarmag.com/newsom.html",
+    "accessed": { "date-parts": [[2026, 12, 31]] },
+    "custom": {
+      "local-copy": "Sources/newsom2006radar — Under the Radar interview.md",
+      "original-url": "http://undertheradarmag.com/newsom.html"
+    }
+  }
+]
