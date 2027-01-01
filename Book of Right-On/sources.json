@@ -407,5 +407,28 @@
     "custom": {
       "local-copy": "Sources/kamps2003.md"
     }
+  },
+  {
+    "id": "martinson2026",
+    "type": "personal_communication",
+    "author": [
+      {
+        "family": "Martinson",
+        "given": "Neil"
+      }
+    ],
+    "title": "Email to the author on Joanna Newsom’s first show",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/martinson2026.md"
+    }
   }
 ]
