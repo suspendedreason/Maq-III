@@ -430,5 +430,33 @@
     "custom": {
       "local-copy": "Sources/martinson2026.md"
     }
+  },
+  {
+    "id": "sfchronicle2000",
+    "type": "article-newspaper",
+    "title": "Dr. William Newsom",
+    "container-title": "San Francisco Chronicle",
+    "issued": {
+      "date-parts": [
+        [
+          2000,
+          3,
+          1
+        ]
+      ]
+    },
+    "URL": "https://www.sfgate.com/news/article/Dr-William-Newsom-2800150.php",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/sfchronicle2000.md"
+    }
   }
 ]
