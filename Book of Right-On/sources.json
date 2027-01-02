@@ -458,5 +458,209 @@
     "custom": {
       "local-copy": "Sources/sfchronicle2000.md"
     }
+  },
+  {
+    "id": "laurence2003",
+    "type": "interview",
+    "author": [
+      {
+        "family": "Newsom",
+        "given": "Joanna"
+      }
+    ],
+    "interviewer": [
+      {
+        "family": "Laurence",
+        "given": "Alexander"
+      }
+    ],
+    "title": "Joanna Newsom Interview",
+    "container-title": "Free Williamsburg",
+    "issued": {
+      "date-parts": [
+        [
+          2003,
+          7
+        ]
+      ]
+    },
+    "URL": "https://portable-infinite.blogspot.com/2005/03/joanna-newsom-interview.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/laurence2003.md",
+      "original-url": "http://www.freewilliamsburg.com/july_2003/newsom.html"
+    }
+  },
+  {
+    "id": "newsom2025",
+    "type": "article-magazine",
+    "author": [
+      {
+        "family": "Newsom",
+        "given": "Christine Mueller"
+      }
+    ],
+    "title": "In Memoriam: William A. Newsom, Jr.",
+    "container-title": "UC Davis Health Magazine",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          21
+        ]
+      ]
+    },
+    "URL": "https://health.ucdavis.edu/health-magazine/fall-2025/som-alumni/in-memoriam",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/newsom2025.md"
+    }
+  },
+  {
+    "id": "bine1945",
+    "type": "webpage",
+    "author": [
+      {
+        "family": "Bine",
+        "given": "René",
+        "suffix": "Jr."
+      }
+    ],
+    "title": "Letter from Dachau, June 11, 1945",
+    "container-title": "DearFolksies.com",
+    "issued": {
+      "date-parts": [
+        [
+          1945,
+          6,
+          11
+        ]
+      ]
+    },
+    "URL": "https://www.dearfolksies.com/june-11-1945-75-years-ago-in-a-ww2-m-a-s-h-unit/",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/bine1945.md"
+    }
+  },
+  {
+    "id": "bine1945b",
+    "type": "webpage",
+    "author": [
+      {
+        "family": "Bine",
+        "given": "René",
+        "suffix": "Jr."
+      }
+    ],
+    "title": "Letter from Wabern, July 13, 1945",
+    "container-title": "DearFolksies.com",
+    "issued": {
+      "date-parts": [
+        [
+          1945,
+          7,
+          13
+        ]
+      ]
+    },
+    "URL": "https://www.dearfolksies.com/july-13-1945-75-years-ago-in-a-ww2-m-a-s-h-unit/",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/bine1945b.md"
+    }
+  },
+  {
+    "id": "meddept2008",
+    "type": "webpage",
+    "title": "59th Evacuation Hospital",
+    "container-title": "WW2 US Medical Research Centre",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ],
+      "circa": true
+    },
+    "URL": "https://www.med-dept.com/unit-histories/59th-evacuation-hospital/",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/meddept2008.md"
+    }
+  },
+  {
+    "id": "fisk2010",
+    "type": "chapter",
+    "author": [
+      {
+        "family": "Fisk",
+        "given": "Molly"
+      }
+    ],
+    "title": "Washington Square—New York, 1941",
+    "container-title": "The More Difficult Beauty",
+    "publisher": "Hip Pocket Press",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "URL": "https://poets.org/poem/washington-square-new-york-1941",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/fisk2010.md"
+    }
   }
 ]
