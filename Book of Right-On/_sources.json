@@ -662,5 +662,88 @@
     "custom": {
       "local-copy": "Sources/fisk2010.md"
     }
+  },
+  {
+    "id": "pearis2021",
+    "type": "interview",
+    "author": [
+      {
+        "family": "Banhart",
+        "given": "Devendra"
+      },
+      {
+        "family": "Georgeson",
+        "given": "Noah"
+      }
+    ],
+    "interviewer": [
+      {
+        "family": "Pearis",
+        "given": "Bill"
+      }
+    ],
+    "title": "Devendra Banhart & Noah Georgeson discuss the inspirations behind new album ‘Refuge’",
+    "container-title": "BrooklynVegan",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          8,
+          13
+        ]
+      ]
+    },
+    "URL": "https://brooklynvegan.com/blogs/magazine/devendra-banhart-noah-georgeson-discuss-the-inspirations-behind-new-album-refuge",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/pearis2021.md"
+    }
+  },
+  {
+    "id": "laurence2004",
+    "type": "interview",
+    "author": [
+      {
+        "literal": "The Pleased"
+      }
+    ],
+    "interviewer": [
+      {
+        "family": "Laurence",
+        "given": "Alexander"
+      }
+    ],
+    "title": "The Pleased Interview",
+    "container-title": "Free Williamsburg",
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          1
+        ]
+      ]
+    },
+    "URL": "https://portable-infinite.blogspot.com/2006/05/pleased.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/laurence2004.md",
+      "original-url": "http://www.freewilliamsburg.com/january_2004/pleased.html"
+    }
   }
 ]
