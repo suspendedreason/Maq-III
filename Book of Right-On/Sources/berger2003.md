@@ -1,22 +1,12 @@
 ---
 citekey: berger2003
-aliases:
-  - Berger 2003
-  - West Coast Performer profile (2003)
-source-type: profile
 author: Jamie Berger
-publication: West Coast Performer
 published: 2003-09
-url-original: http://www.jamiebergerwords.com/html/articles/articles/joannanewsom.htm
+publication: West Coast Performer
+url: http://www.jamiebergerwords.com/html/articles/articles/joannanewsom.htm
 url-archive: https://web.archive.org/web/20080319032133/http://www.jamiebergerwords.com/html/articles/articles/joannanewsom.htm
-archive-capture: 2008-03-19
-transcribed: 2026-12-31
-Notes: "Text from the reprint on the author's own website (page footer '© 2006 Jamie Berger'), as captured by the Wayback Machine; not checked against the printed magazine. Apostrophes are as on the page, a mix of straight and curly. The missing punctuation after 'Diana Stork' is the page's."
-tags:
-  - joanna-newsom
-  - source
 ---
-_Written by Claude._ This is a verbatim transcription of the source below. The article text is unchanged. Only the formatting was converted from the archived HTML.
+_Transcribed by Claude._
 
 # West Coast Performer: Joanna Newsom: Don’t Call Her A Prodigy. Or Maybe Do. (2003)
 

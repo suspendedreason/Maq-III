@@ -1,20 +1,11 @@
 ---
 citekey: kamps2003
-aliases:
-  - Kamps 2003
-  - East Bay Express profile (2003)
-source-type: profile
 author: Garrett Kamps
-publication: East Bay Express
 published: 2003-03-12
-url-original: https://eastbayexpress.com/outer-child-1/
-transcribed: 2026-12-31
-Notes: "The byline on the current page is blank; Garrett Kamps is credited in the page's metadata. The dek reads 'How a girl who plays the harp became an overnight sensation.' The page dates the piece March 12, 2003; the text is the paper's current web copy (last modified 2026-08-29), not checked against print. The section break is the page's horizontal rule. 'Newsome' (in the paragraph beginning 'Sitting on a bench') and 'for something to not to end' are as printed."
-tags:
-  - joanna-newsom
-  - source
+publication: East Bay Express
+url: https://eastbayexpress.com/outer-child-1/
 ---
-_Written by Claude._ This is a verbatim transcription of the source below. The article text is unchanged. Only the formatting was converted from the saved HTML.
+_Transcribed by Claude._
 
 # East Bay Express: Outer Child (2003)
 

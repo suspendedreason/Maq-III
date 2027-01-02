@@ -1,23 +1,11 @@
 ---
 citekey: chonin2005
-aliases:
-  - Chonin 2005
-  - Chronicle Noise Pop review (2005)
-source-type: review
 author: Neva Chonin
-author-role: Chronicle Critic at Large
-publication: San Francisco Chronicle
 published: 2005-02-28
-event: Noise Pop Festival, Swedish American Hall, San Francisco, 2005-02-26 (Saturday)
-url-original: https://www.sfgate.com/music/article/REVIEW-Whiskers-and-whimsy-from-indie-harpist-2695585.php
-transcribed: 2026-12-31
-Notes: "The SFGate headline carries the kicker 'REVIEW /'. Photo and caption omitted."
-tags:
-  - joanna-newsom
-  - source
+publication: San Francisco Chronicle
+url: https://www.sfgate.com/music/article/REVIEW-Whiskers-and-whimsy-from-indie-harpist-2695585.php
 ---
-
-_Written by Claude._ This is a verbatim transcription of the source below. The article text is unchanged. Only the formatting was converted from the saved HTML.
+_Transcribed by Claude._
 
 # San Francisco Chronicle: Whiskers and whimsy from indie harpist (2005)
 

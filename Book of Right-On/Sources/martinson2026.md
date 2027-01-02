@@ -1,19 +1,11 @@
 ---
 citekey: martinson2026
-aliases:
-  - Martinson 2026
-  - Neil Martinson email (2026)
-source-type: correspondence
 author: Neil Martinson
-author-role: Booker, host and DJ of the SMiLE! nights at the Hush Hush, San Francisco
-sent: 2026-12-31
-transcribed: 2027-01-01
-Notes: "Private email to the author, unpublished; text taken from a pasted copy. Recollections of events in 2002-2003, written some 24 years later; Martinson flags several details as uncertain and says he will check his email records and old posters for the spring bill. The H1 title is editorial. Omitted: the mail header and Martinson's phone number. Spellings are his: 'Barnhart' (Banhart) in the second paragraph, and 'JOHANNA NEWSOME (sic)', where the '(sic)' is also his. The Vivian Girls here are David Copenhafer's band, not the later Brooklyn group of the same name."
-tags:
-  - joanna-newsom
-  - source
+published: 2026-12-31
+publication: Email to the author
+Notes: "Phone number omitted."
 ---
-_Written by Claude._ This is a verbatim transcription of the source below. The text is unchanged, except that the sender's phone number is omitted.
+_Transcribed by Claude._
 
 # Neil Martinson: Email on Joanna Newsom's First Show (2026)
 

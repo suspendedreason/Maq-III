@@ -1,23 +1,14 @@
 ---
 citekey: gillespie2006
-aliases:
-  - Gillespie 2006
-  - Under the Radar interview (2006)
-source-type: interview
-interviewee: Joanna Newsom
 interviewer: Ryan Gillespie
-publication: Under the Radar
+interviewee: Joanna Newsom
 published: 2006-10
-url-original: http://undertheradarmag.com/newsom.html
+publication: Under the Radar
+url: http://undertheradarmag.com/newsom.html
 url-archive: https://web.archive.org/web/20071013111802/http://undertheradarmag.com/newsom.html
-archive-capture: 2007-10-13
-transcribed: 2026-12-31
-Notes: Web-exclusive, full unedited e-mail transcript; a shorter two-page article ran in the Fall 2006 print issue.
-tags:
-  - joanna-newsom
-  - source
+Notes: "Full web version; the Fall 2006 print article is shorter."
 ---
-_Written by Claude._ This is a verbatim transcription of the source below. The interview text is unchanged. Only the formatting was converted from the archived HTML.
+_Transcribed by Claude._
 
 # Under the Radar: Joanna Newsom Interview (2006)
 

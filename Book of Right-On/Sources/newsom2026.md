@@ -1,20 +1,12 @@
 ---
 citekey: newsom2026
-aliases:
-  - Newsom 2026
-  - Joanna Newsom Day remarks (2026)
-source-type: speech
-speaker: Joanna Newsom
+author: Joanna Newsom
 published: 2026-05-27
-event: Nevada City City Council meeting (Joanna Newsom Day), 2026-05-27
-url-video: "https://www.youtube.com/watch?v=PiY7JG_i_V4&t=581s"
-transcribed: 2026-12-31
-Notes: "Cleaned transcript of the Joanna Newsom Day segment of the meeting, made from YouTube's auto-generated English captions (downloaded via DownSub) and not checked against the audio. Fillers, stammered repeats and false starts are removed. Names and misheard words are corrected by inference (listed at the end), and readings marked [?] are guesses. Paragraphing, punctuation and speaker labels are editorial. The proclamation's reader is presumed to be Mayor Adam Kline, who chairs the meeting and whom Newsom thanks next. 'Will' is presumably Will Oldham (see vaziri2026). Omitted: the rest of the meeting, an unclear line after the key is handed over ('carried to the ribbon' in the captions), and the photo call that ends the segment. The video URL is kept for provenance only."
-tags:
-  - joanna-newsom
-  - source
+publication: Nevada City City Council meeting
+url: "https://www.youtube.com/watch?v=PiY7JG_i_V4&t=581s"
+Notes: "Cleaned up from YouTube auto-captions, not checked against the audio. Corrections are listed at the end; [?] marks a guess."
 ---
-_Written by Claude._ This is a cleaned transcript, not a verbatim one. It was made from the video's auto-generated captions, and the corrections are listed at the end.
+_Transcribed by Claude._
 
 # Nevada City City Council: Remarks on Receiving the Key to Nevada City (2026)
 

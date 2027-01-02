@@ -1,20 +1,11 @@
 ---
 citekey: vaziri2004
-aliases:
-  - Vaziri 2004
-  - Chronicle profile (2004)
-source-type: profile
 author: Aidin Vaziri
-publication: San Francisco Chronicle
 published: 2004-03-21
-url-original: https://www.sfgate.com/entertainment/article/IN-HER-WORLD-SHE-ISN-T-QUITE-LIKE-ANYBODY-ELSE-2805649.php
-transcribed: 2026-12-31
-Notes: "The page prints the headline in capitals, 'IN HER WORLD / SHE ISN'T QUITE LIKE ANYBODY ELSE'; a 2026 Chronicle 'From the archives' link styles it 'Joanna Newsom: In her world, she isn't quite like anybody else'. The same article is served at sfchronicle.com (the copy saved here). Double hyphens are as printed. Omitted: the end-of-article bullet. Metered paywall; text taken from the saved page."
-tags:
-  - joanna-newsom
-  - source
+publication: San Francisco Chronicle
+url: https://www.sfgate.com/entertainment/article/IN-HER-WORLD-SHE-ISN-T-QUITE-LIKE-ANYBODY-ELSE-2805649.php
 ---
-_Written by Claude._ This is a verbatim transcription of the source below. The article text is unchanged. Only the formatting was converted from the saved HTML.
+_Transcribed by Claude._
 
 # San Francisco Chronicle: In Her World: She Isn't Quite Like Anybody Else (2004)
 

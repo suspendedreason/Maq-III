@@ -1,24 +1,11 @@
 ---
 citekey: vaziri2026
-aliases:
-  - Vaziri 2026
-  - Chronicle Joanna Newsom Day report (2026)
-source-type: article
 author: Aidin Vaziri
-author-role: Staff Writer
-publication: San Francisco Chronicle
 published: 2026-05-30
-event: Nevada City City Council meeting (Joanna Newsom Day), 2026-05-27
-url-original: https://www.sfchronicle.com/entertainment/music/article/joanna-newsom-day-nevada-city-22283202.php
-url-video: "https://www.youtube.com/watch?v=PiY7JG_i_V4&t=581s"
-transcribed: 2026-12-31
-Notes: "A news report on the speech cited as newsom2026. Newsom's words here are the Chronicle's excerpts, not a full transcript. The article spells the harp teacher 'Lisa Stine' (the page's auto-generated tags say 'Lisa Stein'); transcribed as printed. Omitted: photos and captions; and the embedded council-meeting video (url-video above, the Chronicle's link starts at 9:41). Metered paywall; text taken from the saved page."
-tags:
-  - joanna-newsom
-  - source
+publication: San Francisco Chronicle
+url: https://www.sfchronicle.com/entertainment/music/article/joanna-newsom-day-nevada-city-22283202.php
 ---
-
-_Written by Claude._ This is a verbatim transcription of the source below. The article text is unchanged. Only the formatting was converted from the saved HTML.
+_Transcribed by Claude._
 
 # San Francisco Chronicle: Joanna Newsom returns to Nevada City for a day in her honor (2026)
 

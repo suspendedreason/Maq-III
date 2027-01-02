@@ -1,22 +1,12 @@
 ---
 citekey: sfist2005
-aliases:
-  - SFist 2005
-  - SFist Noise Pop review (2005)
-source-type: review
 author: rita
-publication: SFist
 published: 2005-02-28
-event: Noise Pop Festival, Swedish American Hall, San Francisco (weekend of 2005-02-26)
-url-original: https://sfist.com/2005/02/28/noise_pop_joanna_newsom/
-transcribed: 2026-12-31
-Notes: "Byline is the username 'rita' only, so the key uses the outlet slug. PARTIAL: the current sfist.com page keeps only the text before the 'after the jump' break, and the rest of the post is missing. The original 2005 address was probably http://www.sfist.com/archives/2005/02/28/noise_pop_joanna_newsom.php (unverified, inferred from the site's old link pattern); an archived copy of it may hold the full post. The italic phrase 'actually snowing' had been displaced from its sentence on the current page (leaving a gap at 'it was  at the time'); it is restored in brackets where it belongs. Photo caption omitted."
-tags:
-  - joanna-newsom
-  - source
+publication: SFist
+url: https://sfist.com/2005/02/28/noise_pop_joanna_newsom/
+Notes: "Incomplete; the live page cuts off at the jump. One displaced phrase is restored in brackets."
 ---
-
-_Written by Claude._ This is a verbatim transcription of the source below. The article text is unchanged. Only the formatting was converted from the saved HTML. One displaced phrase is restored in brackets (see Notes).
+_Transcribed by Claude._
 
 # SFist: Noise Pop: Joanna Newsom (2005)
 
