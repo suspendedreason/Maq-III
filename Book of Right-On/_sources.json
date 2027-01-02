@@ -844,7 +844,14 @@
     ],
     "title": "Joanna Newsom Covers in the Blogosphere",
     "container-title": "Visions of Joanna Newsom",
+    "editor": [
+      {
+        "family": "Buchanan",
+        "given": "Brad"
+      }
+    ],
     "publisher": "Roan Press",
+    "publisher-place": "Sacramento",
     "issued": {
       "date-parts": [
         [
@@ -945,6 +952,49 @@
     },
     "custom": {
       "local-copy": "Sources/harper2011.md"
+    }
+  },
+  {
+    "id": "buchanan2010",
+    "type": "book",
+    "editor": [
+      {
+        "family": "Buchanan",
+        "given": "Brad"
+      }
+    ],
+    "title": "Visions of Joanna Newsom",
+    "publisher": "Roan Press",
+    "publisher-place": "Sacramento",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    }
+  },
+  {
+    "id": "martinson2027",
+    "type": "personal_communication",
+    "author": [
+      {
+        "family": "Martinson",
+        "given": "Neil"
+      }
+    ],
+    "title": "Email to the author on the Hush Hush and the freak folk scene",
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          1
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/martinson2027.md"
     }
   }
 ]
