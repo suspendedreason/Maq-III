@@ -2,7 +2,7 @@ Typography for MEM and Walnut Whales based on a Last Unicorn cover. Cover color 
 
 ---
 
-Tiny Mix Tapes, 2006 interview: "One of the greatest literary meditations on beauty, sickness, mortality, loneliness, perfection, defection, bravery/heroism, regret, pity, purity, magic, and power, of all time"
+Tiny Mix Tapes, 2004 interview: "One of the greatest literary meditations on beauty, sickness, mortality, loneliness, perfection, defection, bravery/heroism, regret, pity, purity, magic, and power, of all time"[@tinymixtapes2004]
 
 ---
 

@@ -1,10 +1,10 @@
 - A Capricorn, born on a Christian feast day
 - "I used to love Paula Abdul. I lead a Paula Abdul dance troupe. We choreographed dances exclusively to Paula Abdul songs and performed them outside the auditorium on the lawn by the school."[@laurence2004]
 - played with Bright Black early in her career
-- "All my songs tend to be autobiographical" (2006, TMT)
-	- "the voice does sort of just come straight from my gut, my muscles, blood and bones'
+- "All my songs tend to be autobiographical"[@tinymixtapes2004]
+	- "the voice does sort of just come straight from my gut, my muscles, blood and bones'[@tinymixtapes2004]
 - Lyrical technique:
-	- "stringing words together so their syllabic emphases intersect or syncopate with the harp's downbeat in interesting ways; or playing with assonance, alliteration, interior rhymes, chiasmi, zeugmas, double meanings"
-	- "I've always been sort of obsessed by the alchemy of closeness, of cramming things together, compacting myth denser and denser."
+	- "stringing words together so their syllabic emphases intersect or syncopate with the harp's downbeat in interesting ways; or playing with assonance, alliteration, interior rhymes, chiasmi, zeugmas, double meanings"[@tinymixtapes2004]
+	- "I've always been sort of obsessed by the alchemy of closeness, of cramming things together, compacting myth denser and denser."[@tinymixtapes2004]
 	- 'Among the responsibilities of any writer is that, no matter what else, they know what they mean. So, even if no one else knows what you're talking about, you do. The listener can sense that, even if they don't get the literal meaning. The faith that they place in the clues and the connections and the secrets of the lyrics is of the utmost importance.'
 - "Some of the records she grew up listening to include Texas Gladden, Ruth Crawford Seeger, The Lomax Brothers, Donovan, Karen Dalton, Patti Smith, and Billie Holiday."[@laurence2003]

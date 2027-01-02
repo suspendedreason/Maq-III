@@ -780,5 +780,171 @@
     "custom": {
       "local-copy": "Sources/tinkham2010.md"
     }
+  },
+  {
+    "id": "tinymixtapes2004",
+    "type": "interview",
+    "author": [
+      {
+        "family": "Newsom",
+        "given": "Joanna"
+      }
+    ],
+    "title": "Joanna Newsom: Of Narwhales, Zeugmas, and Will Oldham",
+    "container-title": "Tiny Mix Tapes",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "URL": "https://www.tinymixtapes.com/features/joanna-newsom",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/tinymixtapes2004.md"
+    }
+  },
+  {
+    "id": "steinbeck1952",
+    "type": "book",
+    "author": [
+      {
+        "family": "Steinbeck",
+        "given": "John"
+      }
+    ],
+    "title": "East of Eden",
+    "publisher": "Viking Press",
+    "publisher-place": "New York",
+    "issued": {
+      "date-parts": [
+        [
+          1952
+        ]
+      ]
+    }
+  },
+  {
+    "id": "pepper2010",
+    "type": "chapter",
+    "author": [
+      {
+        "family": "Pepper",
+        "given": "Shayne"
+      }
+    ],
+    "title": "Joanna Newsom Covers in the Blogosphere",
+    "container-title": "Visions of Joanna Newsom",
+    "publisher": "Roan Press",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "URL": "https://neiudc.neiu.edu/cmt-pub/3",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/pepper2010.md"
+    }
+  },
+  {
+    "id": "budnitz2004",
+    "type": "interview",
+    "author": [
+      {
+        "family": "Newsom",
+        "given": "Joanna"
+      }
+    ],
+    "interviewer": [
+      {
+        "family": "Budnitz",
+        "given": "Judy"
+      }
+    ],
+    "title": "An Interview with Joanna Newsom",
+    "container-title": "The Believer",
+    "issue": "14",
+    "issued": {
+      "date-parts": [
+        [
+          2004,
+          6
+        ]
+      ]
+    },
+    "URL": "https://www.thebeliever.net/an-interview-with-joanna-newsom/",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/budnitz2004.md"
+    }
+  },
+  {
+    "id": "harper2011",
+    "type": "interview",
+    "author": [
+      {
+        "family": "Newsom",
+        "given": "Joanna"
+      }
+    ],
+    "interviewer": [
+      {
+        "family": "Harper",
+        "given": "Roy"
+      }
+    ],
+    "title": "Joanna Newsom by Roy Harper",
+    "container-title": "BOMB Magazine",
+    "issue": "116",
+    "issued": {
+      "date-parts": [
+        [
+          2011,
+          7,
+          1
+        ]
+      ]
+    },
+    "URL": "https://bombmagazine.org/articles/2011/07/01/joanna-newsom-interviewed/",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/harper2011.md"
+    }
   }
 ]
