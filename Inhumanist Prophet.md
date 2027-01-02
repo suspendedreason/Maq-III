@@ -163,7 +163,7 @@ Analyzed in its component parts & concepts
 Another war approached.
 His own sons now of age, at risk.
 Saturnine infanticide!
-He would be unbuffered; with [[II. Ys|skinless sympathy]], vicariously suffered.
+He would be unbuffered; with [[2. Ys|skinless sympathy]], vicariously suffered.
 Distance was abolished, and now he thought of million persons dying,
 In the Cathay province, in the Russian labor camps and German prisons.
 "Only fool or drunkard makes happy songs," he wrote, of the world.

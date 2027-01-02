@@ -101,7 +101,7 @@ A metaphor for memory. Maxwell’s demon, shuffling nodes. All living forms? Are
 
 And bits themselves can rot, at least in figures of speech. The links decay, the context lost deictic, all precision gone in treadmills, function degradation, incoherence—hence the IA, and the art of ten-millennium warnings. Obelisks, atomic priesthoods, hieroglyphics. Permapoetics: Preserve in verse a chiliad, as paper dries and crumbles into dust, or water wipes away the ink, or hardbaked clay, in flood, reverts to sludge. 
 
-Carve it, ye carve in stone, and the winds’ll weather it down over ten thousand years, ten-thousand years of breeze-blown particles, sanding abrasion. [[IV. Divers#Sapokanikan|Leveled and beveled]], saved in partial form by repetition: “Two vast and trunkless legs,” now amputated.
+Carve it, ye carve in stone, and the winds’ll weather it down over ten thousand years, ten-thousand years of breeze-blown particles, sanding abrasion. [[4. Divers#Sapokanikan|Leveled and beveled]], saved in partial form by repetition: “Two vast and trunkless legs,” now amputated.
 
 *
 
