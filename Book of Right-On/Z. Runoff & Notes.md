@@ -35,7 +35,7 @@ In 2006, her influences:
 
 https://www.youtube.com/watch?v=osSPitXrXzw&list=PLoQaIms-NdJO1Th_nPCQSYJ8bxwez179H
 
-Dusted Mag, late 00s: "My favorite authors are Hemingway, Faulkner, Nabokov, Virginia Woolf and Cormac McCarthy." Reading Faulkner with a growing "electric sensation of summoning and possession and resurrection"—walking freely within his symbolic domain, a world somehow more tangible than her own. A moment (we are in Carl Sandburg's world now) the fog never could have rolled in on anything besides little cat feet.
+Dusted Mag, late 00s: "My favorite authors are Hemingway, Faulkner, Nabokov, Virginia Woolf and Cormac McCarthy." Reading Faulkner with a growing "electric sensation of summoning and possession and resurrection"[@newsom2026]—walking freely within his symbolic domain, a world somehow more tangible than her own. A moment (we are in Carl Sandburg's world now) the fog never could have rolled in on anything besides little cat feet.
 
 
 

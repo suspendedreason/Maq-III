@@ -745,5 +745,40 @@
       "local-copy": "Sources/laurence2004.md",
       "original-url": "http://www.freewilliamsburg.com/january_2004/pleased.html"
     }
+  },
+  {
+    "id": "tinkham2010",
+    "type": "article-magazine",
+    "author": [
+      {
+        "family": "Tinkham",
+        "given": "Chris"
+      }
+    ],
+    "title": "Joanna Newsom: Persistence of Vision",
+    "container-title": "Under the Radar",
+    "issue": "31",
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          4,
+          4
+        ]
+      ]
+    },
+    "URL": "https://www.undertheradarmag.com/interviews/joanna_newsom/",
+    "accessed": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "custom": {
+      "local-copy": "Sources/tinkham2010.md"
+    }
   }
 ]
